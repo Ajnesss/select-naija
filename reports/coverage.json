@@ -1,37 +1,37 @@
 {
  "playable": 12638,
- "youtubeOnly": 12485,
+ "youtubeOnly": 12482,
  "youtubeShare": 98.8,
- "nonYoutube": 153,
+ "nonYoutube": 156,
  "nonYoutubeBySource": {
   "Plex": 14,
-  "Tubi": 139,
+  "Tubi": 142,
   "Prime Video": 19
  },
  "bySource": {
   "Plex": 14,
-  "Tubi": 139,
-  "YouTube": 12507,
+  "Tubi": 142,
+  "YouTube": 12504,
   "Prime Video": 19
  },
  "byChannel": {
   "Plex: -": 14,
-  "Tubi: -": 139,
+  "Tubi: -": 142,
   "YouTube: ROCKCELLY NOLLYWOOD FILMS TV": 835,
-  "YouTube: BTAtv": 1404,
-  "YouTube: Uchenna Mbunabo Tv": 164,
   "Prime Video: -": 19,
+  "YouTube: BTAtv": 1404,
   "YouTube: EbonyLife Films": 1,
-  "YouTube: Uche Nancy tv": 667,
-  "YouTube: Nigerian Movies Plus": 2010,
+  "YouTube: Uchenna Mbunabo Tv": 164,
+  "YouTube: Nigerian Movies Plus": 2013,
+  "YouTube: Uche Nancy tv": 665,
   "YouTube: Nollywood RealnollyTV": 702,
   "YouTube: nollynetwork": 114,
-  "YouTube: Nollywoodpicturestv": 1661,
-  "YouTube: RuthKadiri247": 175,
+  "YouTube: Nollywoodpicturestv": 1654,
+  "YouTube: RuthKadiri247": 176,
   "YouTube: Omoni Oboli TV": 106,
   "YouTube: NollyReel": 365,
   "YouTube: APATATV+": 341,
-  "YouTube: Uduak Isong TV": 72,
+  "YouTube: Uduak Isong TV": 73,
   "YouTube: OrjiTv": 120,
   "YouTube: Maurice Sam TV": 101,
   "YouTube: FAAN TV": 50,
@@ -40,7 +40,7 @@
   "YouTube: Sonia Uche Tv": 61,
   "YouTube: GEORGINA IBEH TV": 33,
   "YouTube: Uche Montana TV": 24,
-  "YouTube: ChinneyLoveEze Tv": 65,
+  "YouTube: ChinneyLoveEze Tv": 66,
   "YouTube: Frederick Leonard TV.": 29,
   "YouTube: IBAKATV": 11,
   "YouTube: LibraTv": 168,
@@ -69,8 +69,8 @@
   "YouTube: SceneOne TV": 1,
   "YouTube: EL'S NOLLY TV ": 24
  },
- "generatedAt": "2026-11-27T19:24:13.357Z",
- "statusGeneratedAt": "2026-11-27T19:24:13.314Z",
+ "generatedAt": "2026-11-28T17:53:27.056Z",
+ "statusGeneratedAt": "2026-11-28T17:53:27.010Z",
  "groups": {
   "classics": {
    "total": 1,
@@ -85,9 +85,9 @@
  },
  "languages": {
   "en": {
-   "catalogued": 12825,
-   "covered": 11368,
-   "withoutTmdb": 12631,
+   "catalogued": 12834,
+   "covered": 11369,
+   "withoutTmdb": 12640,
    "coverage": 88.6
   },
   "yo": {
@@ -98,7 +98,7 @@
   },
   "ig": {
    "catalogued": 1352,
-   "covered": 1335,
+   "covered": 1334,
    "withoutTmdb": 1336,
    "coverage": 98.7
   },
@@ -124,31 +124,31 @@
  "providers": {
   "tubi": {
    "score": 90,
-   "reliability30d": 84,
+   "reliability30d": 83,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 3282
+   "checks30d": 3490
   },
   "plex": {
    "score": 96,
    "reliability30d": 93,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 40
+   "checks30d": 41
   },
   "selftest": {
    "score": 100,
    "reliability30d": 100,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 42
+   "checks30d": 43
   },
   "youtube": {
    "score": 100,
    "reliability30d": 100,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 27
+   "checks30d": 28
   }
  },
  "gaps": [
