@@ -952,7 +952,8 @@
    ],
    "owner": "Ebele Okaro Onyiuke; 'a video company owned by ... EBELE OKARO ONYIUKE'",
    "approved": true,
-   "handle": "@ebeleokarotv"
+   "handle": "@ebeleokarotv",
+   "skip": "\\b(burial|funeral|tribute)\\b"
   },
   {
    "platform": "youtube",
@@ -973,7 +974,8 @@
    ],
    "owner": "Ekene Umenwa, actress-producer; her named channel",
    "approved": true,
-   "handle": "@ekeneumenwatv"
+   "handle": "@ekeneumenwatv",
+   "skip": "\\bofficial (?:traditional |white )?wedding video\\b"
   },
   {
    "platform": "youtube",
@@ -1043,7 +1045,7 @@
    "owner": "Sylvester Uwadiae, Edo-language film producer; 'Official YouTube Channel ... Latest Edo Movies'",
    "approved": true,
    "handle": "@sylvesteruwadiaetv",
-   "skip": "\\b(live on stage|comedy show|concert)\\b"
+   "skip": "\\b(live on stage|comedy show|concert|surprise birthday|album launch|courtesy visit|unveiling)\\b"
   },
   {
    "platform": "youtube",
@@ -1128,7 +1130,8 @@
    ],
    "owner": "Tonto Dikeh; 'THE OFFICIAL YOUTUBE CHANNEL OF KING TONTO DIKEH'",
    "approved": true,
-   "handle": "@kingtontodikeh"
+   "handle": "@kingtontodikeh",
+   "skip": "\\bbirthday\\b.*\\bclip\\b|\\bfull video clip\\b"
   }
  ]
 }
