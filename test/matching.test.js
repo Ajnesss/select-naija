@@ -98,10 +98,12 @@ test('channel rules leave out event livestreams and talk shows, keep films and e
 });
 
 test('Kannywood volume pairs ("Mela 1&2", "Mela 3&4") are the parts of one film', () => {
-  const { parseTitle } = require('../scripts/discover-dailymotion');
-  assert.deepEqual([parseTitle('MELA 1&2 ORIGINAL').part, parseTitle('MELA 3&4 ORIGINAL').part], [1, 2]);
-  assert.equal(parseTitle('MELA 3&4 ORIGINAL').name, 'Mela');
-  assert.equal(parseTitle('Tom & Jerry').part, null);
+  const { parseTitle, kannywoodVolumes } = require('../scripts/discover-dailymotion');
+  const p = (t) => parseTitle(kannywoodVolumes(t));
+  assert.deepEqual([p('MELA 1&2 ORIGINAL').part, p('MELA 3&4 ORIGINAL').part], [1, 2]);
+  assert.equal(p('MELA 3&4 ORIGINAL').name, 'Mela');
+  assert.equal(p('Tom & Jerry').part, null);
+  assert.equal(parseTitle('Deep Lust 11&12').part, null, 'only applied on Hausa channels');
 });
 
 test('FaithStream: a thinly described film counts as Nigerian when two credited cast names are distinctively Nigerian', () => {
