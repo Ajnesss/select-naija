@@ -65,7 +65,9 @@ const listedWithoutStream = noStream.length;
 const devicePath = path.join(root, 'data', 'device-playback.json');
 const device = fs.existsSync(devicePath) ? JSON.parse(fs.readFileSync(devicePath, 'utf8')).tests : [];
 const deviceTested = new Set(device.filter((x) => /play/i.test(x.result)).map((x) => `${x.titleId}|${x.provider}`)).size;
-const films = [...targets.entries()].filter(([k, t]) => t.title.type === 'movie' && !k.includes(':'));
+// Films with parts never uploaded (only part 2 of 2, …) are not counted as playable films; reported separately.
+const incompleteFilms = [...targets.entries()].filter(([k, t]) => t.title.type === 'movie' && !k.includes(':') && t.title.partsMissing?.length);
+const films = [...targets.entries()].filter(([k, t]) => t.title.type === 'movie' && !k.includes(':') && !t.title.partsMissing?.length);
 const eps = [...targets.entries()].filter(([k, t]) => t.title.type === 'series' && k.includes(':'));
 const working = (t) => [...t.sources.values()].filter((s) => s.working);
 const providersOf = (t) => new Set(working(t).map((s) => s.provider));
@@ -115,7 +117,7 @@ const fails = { YouTube: { checks: 0, failed: 0 }, };
 for (const h of Object.values(yt)) for (const c of h.checks || []) { fails.YouTube.checks += 1; if (c !== true) fails.YouTube.failed += 1; }
 for (const e of Object.values(live)) { const p = e.provider || 'live'; fails[p] = fails[p] || { checks: 0, failed: 0 }; for (const c of e.checks) if (now - Date.parse(c.at) <= 7 * DAY) { fails[p].checks += 1; if (c.result !== 'ok') fails[p].failed += 1; } }
 
-const out = { phase, filmsBySource: bySource(playableFilms), episodesBySource: bySource(playableEps), generatedAt: new Date(now).toISOString(), catalogueFilms: allFilms.length, listedWithoutStream, noStreamExternalOnly, nuvioDeviceTested: deviceTested, films: summarise(films), episodes: { ...summarise(eps), seriesWithPlayableEpisodes: seriesPlayable }, byLanguage: byLang, providerFailureRate7d: Object.fromEntries(Object.entries(fails).map(([k, v]) => [k, v.checks ? Number((v.failed / v.checks).toFixed(4)) : null])) };
+const out = { incompleteFilms: incompleteFilms.length, phase, filmsBySource: bySource(playableFilms), episodesBySource: bySource(playableEps), generatedAt: new Date(now).toISOString(), catalogueFilms: allFilms.length, listedWithoutStream, noStreamExternalOnly, nuvioDeviceTested: deviceTested, films: summarise(films), episodes: { ...summarise(eps), seriesWithPlayableEpisodes: seriesPlayable }, byLanguage: byLang, providerFailureRate7d: Object.fromEntries(Object.entries(fails).map(([k, v]) => [k, v.checks ? Number((v.failed / v.checks).toFixed(4)) : null])) };
 const pct = (a, b) => (b ? `${((100 * a) / b).toFixed(1)}%` : '–');
 const md = [
   `# Playable coverage — ${out.generatedAt.slice(0, 16).replace('T', ' ')} UTC`,
@@ -137,6 +139,7 @@ const md = [
   `| …of which on several YouTube channels | ${out.films.twoSources - out.films.twoProviders} | ${pct(out.films.twoSources - out.films.twoProviders, out.catalogueFilms)} |`,
   `| Playable from 2+ independent providers | ${out.films.twoProviders} | ${pct(out.films.twoProviders, out.catalogueFilms)} |`,
   `| Stream listed, none playable at last check | ${out.films.total - out.films.working} | ${pct(out.films.total - out.films.working, out.catalogueFilms)} |`,
+  `| Incomplete: some parts never uploaded (not counted as playable) | ${out.incompleteFilms} | ${pct(out.incompleteFilms, out.catalogueFilms)} |`,
   `| No in-app stream at all | ${out.listedWithoutStream} | ${pct(out.listedWithoutStream, out.catalogueFilms)} |`,
   `| …of which only an outside-app link (Tubi, Prime, Netflix…) | ${out.noStreamExternalOnly} | |`,
   `| Stable (playable in ≥ 90% of checks over 14 days) | ${out.films.stable} | ${pct(out.films.stable, out.catalogueFilms)} |`,

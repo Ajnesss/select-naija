@@ -112,3 +112,28 @@ test('FaithStream: a thinly described film counts as Nigerian when two credited 
   assert.ok(!isNigerian({ title: 'Million Dollar Baby', description: 'An old coach trains a boxer', cast: ['Clint Eastwood', 'Hilary Swank'] }, 'Million Dollar Baby'));
   assert.ok(!isNigerian({ title: 'X', description: '', cast: ['Chris Pratt', 'Chiwetel Ejiofor'] }, 'X'), 'one Nigerian-looking name is not enough');
 });
+
+test('series uploads with slash separators and "Episode EP12" parse; 12-minute sitcom episodes count', () => {
+  const { parseTitle, buildTitles } = require('../scripts/discover-dailymotion');
+  assert.deepEqual(['season', 'episode'].map((k) => parseTitle("THE MEN'S CLUB / SEASON 2 / EPISODE 10 / A THIN LINE")[k]), [2, 10]);
+  assert.equal(parseTitle("THE MEN'S CLUB / SEASON 2 / EPISODE 10 / A THIN LINE").name, "The Men's Club");
+  assert.deepEqual(['season', 'episode'].map((k) => parseTitle("Jenifa's Diary Season 15 Episode EP12 - THE INVESTIGATOR")[k]), [15, 12]);
+  const v = (id, title, min) => ({ id, title, duration: min * 60, status: 'published', created_time: 1700000000 });
+  const t = buildTitles({ name: 'x', user: 'u', platform: 'youtube' }, [
+    v('a', "Papa Ajasco and Company Classics 'SWEET MONICA' Episode 3", 16),
+    v('b', "Papa Ajasco and Company Classics 'SWEET MONICA' Episode 4", 17),
+    v('c', 'Some Film Trailer Clip', 15),
+  ], { idPrefix: 't' });
+  assert.equal(t.length, 1); assert.equal(t[0].episodes.length, 2);
+});
+
+test('films whose earlier parts were never uploaded are flagged incomplete; "X" + "X Final" join as parts 1 and 2', () => {
+  const { buildTitles } = require('../scripts/discover-dailymotion');
+  const v = (id, title, min) => ({ id, title, duration: min * 60, status: 'published', created_time: 1700000000 });
+  const t = buildTitles({ name: 'x', user: 'u', platform: 'youtube', finalIsPart: true }, [
+    v('a', 'Ukinebo', 60), v('b', 'Ukinebo Final', 35), v('c', 'Okuo Final', 38),
+  ], { idPrefix: 't' });
+  const u = t.find((x) => x.name === 'Ukinebo'); const o = t.find((x) => x.name === 'Okuo');
+  assert.deepEqual(u.parts.map((p) => p.part), [1, 2]); assert.equal(u.partsMissing, undefined);
+  assert.deepEqual(o.partsMissing, [1]);
+});

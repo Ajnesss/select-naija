@@ -16,6 +16,8 @@ const OUT = path.join(ROOT, 'data', 'dailymotion.json');
 const API = 'https://api.dailymotion.com';
 const FIELDS = 'id,title,duration,created_time,thumbnail_720_url,description,geoblocking,status,private,language';
 const MIN_SECONDS = 20 * 60;
+const MIN_EPISODE_SECONDS = 12 * 60;
+const EPISODE_MARK = /\b(?:episode|ep\.?\s*\d|s\d{1,2}\s*e\d{1,3}|s\d{1,2}\s*ep|season\s*\d+\s*(?:episode|ep))/i;
 const MIN_FILM_MINUTES = 30;
 const SKIP = /\b(sceneone ?tv live|our view on|masterclass|campaign|birthday (?:party|celebration)|recap|highlights?|trailer|teaser|preview|remix|behind the scenes|bts|interview|music video|official video|skit|vlog|livestream|live stream|is live|live now|podcast|reaction|prank|unboxing|q ?& ?a|meet the cast|compilation|meditation|sermon|worship service|showing (?:tonight|now|soon)|coming soon|conference|fiesta|power night|crusade|convention|camp meeting|vigil|church service|(?:morning|afternoon|evening) session|grand finale|24\/7|(?:honest )?movie review|game show|true talk game|ggdm|drama ministers?'? (?:power )?night|minnister'?s power night)\b/i;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -37,6 +39,7 @@ function parseTitle(raw) {
   let s = String(raw)
     .replace(/\p{Extended_Pictographic}|\uFE0F/gu, ' ')
     .replace(/@[\w.]+/g, ' ')
+    .replace(/\s+\/\s+/g, ' | ') // "THE MEN'S CLUB / SEASON 2 / EPISODE 10 / A THIN LINE"
     .replace(/\s+/g, ' ')
     // Clickbait and channel labels are never part of the name.
     .replace(/\b(?:please\s+)?don'?t\s+leave\s+you\s?tube\s+without\s+watching(?:\s+this)?\b/gi, ' | ')
@@ -69,7 +72,7 @@ function parseTitle(raw) {
   s = s.replace(/[\s|\-–:]*\bkashi\s+na\s+(\d{1,3})\b/i, ' part $1 | ');
   s = s.replace(/\bsaison\b/gi, 'season').replace(/\b[ée]pisode\b/gi, 'episode');
   // Series episodes: "Aiyetoro Town Season 2 Episode 19", "Best Friends in the World - S02E10".
-  const ep = s.match(/^(.*?)[\s\-–:|]*\b(?:season|s)\s*(\d{1,2})\s*[-:,]?\s*(?:episode|ep\.?|e)\s*(\d{1,3})\b/i);
+  const ep = s.match(/^(.*?)[\s\-–:|]*\b(?:season|s)\s*(\d{1,2})\s*[-:,|]?\s*(?:episode\s*(?:ep\.?)?|ep\.?|e)\s*-?\s*(\d{1,3})\b/i);
   if (ep && ep[1].trim().length >= 2) {
     const base = parseTitle(ep[1]);
     const yearMatch = String(raw).match(/\b(19[89]\d|20[0-3]\d)\b/);
@@ -77,7 +80,7 @@ function parseTitle(raw) {
   }
   // Episodes without a season ("Obidike Episode 12", "Sibe Episode One", "Jenifa's Diary 16 Episode") are season 1.
   const WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
-  const ep1 = s.match(/^(.*?)[\s\-–:|(]*\b(?:final\s+episode\s*\(\s*)?(?:episode|ep\.?)\s*(\d{1,3}|one|two|three|four|five|six|seven|eight|nine|ten)\b/i)
+  const ep1 = s.match(/^(.*?)[\s\-–:|(]*\b(?:final\s+episode\s*\(\s*)?(?:episode|ep\.?)\s*[-(]?\s*(\d{1,3}|one|two|three|four|five|six|seven|eight|nine|ten)\b/i)
     || s.match(/^(.*?)\s+(\d{1,3})\s*(?:st|nd|rd|th)?\s+episode\b/i);
   if (ep1 && ep1[1].replace(/[^a-z]/gi, '').length >= 2 && !/\bfunny\b/i.test(s)) {
     const base = parseTitle(ep1[1]);
@@ -235,14 +238,22 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
   const groups = new Map();
   for (const v of videos) {
     if (v.private || (v.status && v.status !== 'published')) continue;
-    if ((v.duration || 0) < MIN_SECONDS || SKIP.test(v.title || '')) continue;
+    // Sitcom/drama episodes run 12–20 minutes (Papa Ajasco, House Helps); films and anything unmarked need 20.
+    const looksEpisode = EPISODE_MARK.test(v.title || '');
+    if ((v.duration || 0) < (looksEpisode ? MIN_EPISODE_SECONDS : MIN_SECONDS) || SKIP.test(v.title || '')) continue;
     // Per-channel rules for channels that mix films with event livestreams (channels.json: skip, maxMinutes).
     if (channel.skip && new RegExp(channel.skip, 'i').test(v.title || '')) continue;
     if (channel.maxMinutes && (v.duration || 0) > channel.maxMinutes * 60) continue;
     if (!ukAllowed(v.geoblocking)) continue;
     // Kannywood channels number the halves of a film as DVD volumes: "Mela 1&2", "Mela 3&4" = part 1, part 2.
     // (Elsewhere "Deep Lust 11&12" style uploads are kept as they were.)
-    const parsed = parseTitle((channel.languages || []).includes('ha') ? kannywoodVolumes(v.title) : v.title);
+    let raw = v.title || '';
+    if (channel.volumes || (channel.languages || []).includes('ha')) raw = kannywoodVolumes(raw);
+    // Channel rules: "Sa Adai 1"/"Sa Adai 2" are the halves of one film (numberedParts); "Ukinebo" + "Ukinebo Final"
+    // are part 1 and part 2 (finalIsPart).
+    if (channel.numberedParts && !EPISODE_MARK.test(raw) && !/\bpart\s*\d/i.test(raw)) raw = raw.replace(/^([^|\-–(]+?)\s+([1-9])\b(?!\s*(?:&|st\b|nd\b|rd\b|th\b|\d))/i, '$1 part $2 | ');
+    if (channel.finalIsPart) raw = raw.replace(/^([^|(]+?)\s+final\b(?!\s*(?:episode|ep\b))/i, '$1 part 2 | ');
+    const parsed = parseTitle(raw);
     if (!parsed.name || parsed.name.length < 2) continue;
     // TV drama channels (AREWA24) number episodes as parts.
     if (channel.episodic && parsed.part != null && parsed.episode == null) Object.assign(parsed, { season: 1, episode: parsed.part, part: null });
@@ -351,6 +362,8 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
       genres: genresFor(`${parsed.name} ${first.description || ''}`),
       cast: [...new Set(vids.flatMap((v) => parseTitle(v.title).cast))].slice(0, 8),
       runtime: `${parts.reduce((n, p) => n + p.minutes, 0)} min`,
+      // Parts that were never uploaded (e.g. only "Season 2" of a two-part film): the film is incomplete.
+      ...(() => { const have = new Set(parts.map((p) => p.part)); const max = Math.max(...have); const missing = []; for (let i = 1; i < max; i += 1) if (!have.has(i)) missing.push(i); return missing.length ? { partsMissing: missing } : {}; })(),
       description: cleanDescription(first.description),
       uploadedAt,
       poster: first.thumbnail_720_url || null,

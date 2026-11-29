@@ -142,8 +142,15 @@ function toPreview(title) {
     posterShape: title.posterShape || 'poster',
     releaseInfo: title.year ? String(title.year) : undefined,
     genres: title.genres || [],
-    description: title.description || undefined,
+    description: incompleteNote(title) + (title.description || '') || undefined,
   };
+}
+
+/** Honest label for a film whose earlier parts were never uploaded ("Part 1 isn't available"). */
+function incompleteNote(title) {
+  const m = title.partsMissing;
+  if (!m?.length) return '';
+  return `Incomplete: part${m.length > 1 ? 's' : ''} ${m.join(', ')} ${m.length > 1 ? "aren't" : "isn't"} available. `;
 }
 
 function searchScore(title, query) {

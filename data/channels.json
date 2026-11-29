@@ -761,7 +761,8 @@
    ],
    "owner": "Dorayi Films Ltd, Kano producer (Gidan Badamasi); 'The Official YouTube channel of Dorayi Films Ltd'",
    "approved": true,
-   "handle": "@dorayifilms"
+   "handle": "@dorayifilms",
+   "numberedParts": true
   },
   {
    "platform": "youtube",
@@ -783,7 +784,10 @@
    ],
    "owner": "Destiny Etiko, actress-producer; channel describes itself as her official channel",
    "approved": true,
-   "handle": "@destinyetikotv"
+   "handle": "@destinyetikotv",
+   "volumes": true,
+   "episodic": true,
+   "skip": "\\b(funeral|burial|reception|birthday|vlog)\\b"
   },
   {
    "platform": "youtube",
@@ -835,7 +839,8 @@
    ],
    "owner": "Lateef Adedimeji, Yoruba actor-producer; 'Official YouTube channel of Adedimeji lateef'",
    "approved": true,
-   "handle": "@lateefadedimejitv"
+   "handle": "@lateefadedimejitv",
+   "skip": "^(?:january|february|march|april|may|june|july|august|september|october|november|december) \\d"
   },
   {
    "platform": "youtube",
@@ -868,7 +873,8 @@
    "approved": true,
    "handle": "@ndanitv",
    "seriesOnly": true,
-   "minEpisodes": 3
+   "minEpisodes": 3,
+   "skip": "\\b(realtalk|ndanirealtalk|real talk|analyse this|tgif|the juice|my daily|conversations? with|react|fashion|food ?drink|highlights|travel destinations)\\b"
   },
   {
    "platform": "youtube",
@@ -1001,7 +1007,7 @@
    "handle": "@waptvchannel",
    "seriesOnly": true,
    "minEpisodes": 3,
-   "skip": "\\b(health matta|money matta|marry me|love battle|trends\\.com|workshop|tcoa|talk show|interview|review)\\b"
+   "skip": "\\b(health matta|money matta|marry me|love battle|trends\\.com|workshop|tcoa|talk show|interview|review|brainpower|family talk|giveaway|waparazzi|festival|tutorial|learn a skill|property matta|one on one|walk for life)\\b"
   },
   {
    "platform": "youtube",
@@ -1013,7 +1019,8 @@
    "approved": true,
    "handle": "@itsredtv",
    "seriesOnly": true,
-   "minEpisodes": 3
+   "minEpisodes": 3,
+   "skip": "\\b(red hot topics|interiors by design|next top model|the sauce|afropolitan chef|boutique hotel|interview|aftv|futuristic|dark hearts)\\b"
   },
   {
    "platform": "youtube",
@@ -1023,7 +1030,8 @@
    ],
    "owner": "Matashiya Films, Kano film/TV production company",
    "approved": true,
-   "handle": "@matashiyatv"
+   "handle": "@matashiyatv",
+   "numberedParts": true
   },
   {
    "platform": "youtube",
@@ -1045,7 +1053,8 @@
    "owner": "Sylvester Uwadiae, Edo-language film producer; 'Official YouTube Channel ... Latest Edo Movies'",
    "approved": true,
    "handle": "@sylvesteruwadiaetv",
-   "skip": "\\b(live on stage|comedy show|concert|surprise birthday|album launch|courtesy visit|unveiling)\\b"
+   "skip": "\\b(live on stage|comedy show|concert|surprise birthday|album launch|courtesy visit|unveiling)\\b",
+   "finalIsPart": true
   },
   {
    "platform": "youtube",
@@ -1066,7 +1075,7 @@
    "owner": "Hadiza Aliyu Gabon, Kannywood actress-producer; 'Hadiza Aliyu Gabon official YouTube channel'",
    "approved": true,
    "handle": "@hadizagabonofficial",
-   "skip": "^hadiza gabon\\s*:|\\bhira\\b|interview"
+   "skip": "^hadiza gabon\\s*:|\\bhira\\b|interview|\\bq ?/ ?a\\b|kowa ya zama"
   },
   {
    "platform": "youtube",
@@ -1077,7 +1086,8 @@
    ],
    "owner": "Mercy Aigbe, actress-filmmaker; 'Online TV channel for Award winning Nigerian Actress/Filmmaker'",
    "approved": true,
-   "handle": "@mercyaigbetv1242"
+   "handle": "@mercyaigbetv1242",
+   "skip": "\\b(video call|fans|vlog|raises his hand)\\b"
   },
   {
    "platform": "youtube",
@@ -1131,7 +1141,7 @@
    "owner": "Tonto Dikeh; 'THE OFFICIAL YOUTUBE CHANNEL OF KING TONTO DIKEH'",
    "approved": true,
    "handle": "@kingtontodikeh",
-   "skip": "\\bbirthday\\b.*\\bclip\\b|\\bfull video clip\\b"
+   "skip": "\\bbirthday\\b.*\\bclip\\b|\\bfull video clip\\b|grub (?:and|&) rub"
   }
  ]
 }
