@@ -1,23 +1,23 @@
-# Live providers — 2026-11-29T14:02:43.808Z
+# Live providers — 2026-11-29T14:22:03.531Z
 
 ## Coverage
 
 - **archive**: 200 title(s)
-  - Ise agbe (2023) — CC BY-SA 4.0
-  - VCWA: New Media Delegation - Africa's Political Contributions To The World (2025) — CC BY-NC-SA 4.0
-  - NTA News [January 27, 2002] (2002) — CC BY-ND 4.0
-  - Should Museums Return Their Stolen Objects Empires Of Dirt (2020) — CC0
-  - EKEREAGWU/AGBOROGWỤ DANCE (2022) — CC BY-NC-ND 4.0
-  - How to Handle Complaints (CIAPS Lecture) (2024) — CC BY-NC-ND 4.0
-  - New Year’s Eve Sunday Service December 31st, 2023 (2024) — CC0
-  - EN-HB(MM) (?) — CC BY 3.0
-  - final_clean_version-7IMPACT OF INDIGENOUS KNOWLEDGE ON ECOTOURISM IN OHAFIA LGA, ABIA STATE, NIGERIA (2026) — CC0
-  - Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0
-  - MULTI OBJECTIVE PARTICLE SWARM OPTIMISATION FOR COVERAGE AND COST TRADE OFFS IN NIGERIAN 6G ORIENTED SMALL CELL DEPLOYMENT (2026) — CC0
-  - Katsina State Television Service Livestream [December 7, 2020] (2020) — CC BY-ND 4.0
-  - 2021 AUG 12 World Health Tedros Adhanom Ghebreyesus Announces Marburg Virus (2021) — Public domain
-  - 2025-08-17 - BTWRLM641 - Only Federal Purposes (2025) — CC BY-NC-ND 4.0
-  - DC TIMES Solar Induction Cookers (2026) — Public domain
+  - How To Write a Case Study (CIAPS Class) (2024) — CC BY-NC-ND 4.0
+  - ISE ALAGBEDE (2023) — CC BY-SA 4.0
+  - The Backyardigans: Escape from Fairytale Village (American 2008 DVD ISO) (2008) — Public domain
+  - Uwa Diva (2020) — CC0
+  - Eduardo Fuentes (1997) (1997) — CC BY-ND 4.0
+  - NYC General Assembly, January 12, 2012 (?) — CC BY-NC-ND 3.0
+  - new world next week - jan14 (2010) — Public domain
+  - OluTimehin Adegbeye: Who belongs in a city? (2017) — CC BY-NC-ND 4.0
+  - Sex Show 07mayo 2012 (?) — CC BY-ND 3.0
+  - IKORODO DANCE (2022) — CC BY-NC-ND 4.0
+  - Human Touch 68 Democracy And Destabilization (?) — CC BY-NC-ND 4.0
+  - Case Study: Return (?) — CC BY-NC-ND 3.0
+  - Ebola – soll eine weltweite Epidemie ausgerufen werden? (2014) — CC BY 3.0
+  - Busso Ganga. Musica e danze delle confraternite Gnawa del Marocco: 4 dicembre 1992 - Multisala via dello Scalo (1992) — CC BY-ND 4.0
+  - Shock (?) — CC BY-ND 3.0
 - **commons**: 0 title(s)
 - **faithstream**: 16 title(s) · types {"series_episode/null":10,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":25,"PrayerStreams/Prayer-room":27}
   - BREAKING POINT (61 min)

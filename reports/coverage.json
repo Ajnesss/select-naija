@@ -1,48 +1,108 @@
 {
- "generatedAt": "2026-11-29T14:02:14.494Z",
- "catalogueFilms": 14165,
+ "phase": {
+  "since": "b81b24b",
+  "films": {
+   "before": 12535,
+   "now": 13443,
+   "added": 1059,
+   "noLongerPlayable": 151,
+   "addedBySource": {
+    "youtube": 1059,
+    "youtubeOnly": 1059,
+    "independent": 0,
+    "independentOnly": 0,
+    "perProvider": {
+     "YouTube": 1059
+    }
+   }
+  },
+  "episodes": {
+   "before": 3715,
+   "now": 4789,
+   "added": 1088,
+   "addedBySource": {
+    "youtube": 1088,
+    "youtubeOnly": 1088,
+    "independent": 0,
+    "independentOnly": 0,
+    "perProvider": {
+     "YouTube": 1088
+    }
+   }
+  },
+  "series": {
+   "before": 229,
+   "now": 337
+  }
+ },
+ "filmsBySource": {
+  "youtube": 13427,
+  "youtubeOnly": 13414,
+  "independent": 29,
+  "independentOnly": 16,
+  "perProvider": {
+   "YouTube": 13427,
+   "faithstream": 29
+  }
+ },
+ "episodesBySource": {
+  "youtube": 4772,
+  "youtubeOnly": 4772,
+  "independent": 17,
+  "independentOnly": 17,
+  "perProvider": {
+   "YouTube": 4772,
+   "faithstream": 17
+  }
+ },
+ "generatedAt": "2026-11-29T14:21:32.461Z",
+ "catalogueFilms": 15074,
  "listedWithoutStream": 1611,
  "noStreamExternalOnly": 1461,
  "nuvioDeviceTested": 1,
  "films": {
-  "total": 12554,
-  "working": 12535,
-  "sameProviderMulti": 1339,
-  "twoSources": 38,
-  "twoProviders": 12,
-  "stable": 12328,
+  "total": 13463,
+  "working": 13443,
+  "sameProviderMulti": 1374,
+  "twoSources": 41,
+  "twoProviders": 13,
+  "stable": 12719,
   "recovered": 0
  },
  "episodes": {
-  "total": 3716,
-  "working": 3715,
-  "sameProviderMulti": 157,
+  "total": 4792,
+  "working": 4789,
+  "sameProviderMulti": 162,
   "twoSources": 0,
   "twoProviders": 0,
-  "stable": 3642,
+  "stable": 4073,
   "recovered": 0,
-  "seriesWithPlayableEpisodes": 229
+  "seriesWithPlayableEpisodes": 337
  },
  "byLanguage": {
   "en": {
-   "total": 11421,
-   "working": 11404
+   "total": 11923,
+   "working": 11905
   },
   "yo": {
-   "total": 930,
-   "working": 929
+   "total": 1169,
+   "working": 1168
   },
   "ig": {
-   "total": 1332,
-   "working": 1330
+   "total": 1586,
+   "working": 1583
   },
   "ha": {
-   "total": 377,
-   "working": 377
+   "total": 572,
+   "working": 572
+  },
+  "bin": {
+   "total": 247,
+   "working": 247
   }
  },
  "providerFailureRate7d": {
-  "YouTube": 0.002,
+  "YouTube": 0.0023,
   "faithstream": 0
  }
 }
