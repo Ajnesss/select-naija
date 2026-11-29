@@ -1172,6 +1172,38 @@
    "owner": "AFOREVO (Murphy Ben International) distributor channel",
    "approved": true,
    "handle": "@aforevotv1"
+  },
+  {
+   "platform": "youtube",
+   "name": "Sani Danja TV",
+   "languages": [
+    "ha"
+   ],
+   "owner": "Sani Musa Danja, Kannywood actor-producer; his official channel",
+   "approved": true,
+   "handle": "@sanidanja",
+   "skip": "\\b(reality tv show|agrivest|interview|concert|campaign)\\b"
+  },
+  {
+   "platform": "youtube",
+   "name": "MOUNTZIONFILMS",
+   "languages": [
+    "en",
+    "yo"
+   ],
+   "owner": "Mount Zion Film Productions' own channel ('Clips of Movies and Jingles of Mount Zion Films Productions'); full films kept, clips filtered",
+   "approved": true,
+   "handle": "@mountzionfilms"
+  },
+  {
+   "platform": "youtube",
+   "name": "The Philm Republic",
+   "languages": [
+    "en"
+   ],
+   "owner": "The Philm Republic Production, John Chizoba Vincent's company ('the Official Page for The Philm Republic Production')",
+   "approved": true,
+   "handle": "@thephilmrepublic"
   }
  ]
 }
