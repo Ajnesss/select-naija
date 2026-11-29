@@ -369,3 +369,26 @@ Hollywood titles (Million Dollar Baby, Bagger Vance, Hachiko…), devotionals, o
 
 Independent providers: nothing new could be integrated; see rounds 1–21 for the restriction behind each candidate
 (paid, DRM, app-only, ad-funded own player, IP/domain lock, not available in the UK).
+
+## Round 23 (29 Nov 2026): series recovery, parts, older libraries
+
+- **Series recovered from channels we already read.** Episodes of 12–20 minutes were being dropped (the 20-minute film floor
+  applied to episodes too), slash-separated titles ("THE MEN'S CLUB / SEASON 2 / EPISODE 10") and "Season 15 Episode EP12"
+  were not parsed, and talk shows were mixed in. Now: wapTV 43 series / 354 episodes (Super Story, Papa Ajasco and Company
+  classics, Akpan and Oduma; was 164), FAAN TV 504 episodes (Jenifa's Diary 354, Aiyetoro Town, Industreet, House Helps 38),
+  NdaniTV 196 (Skinny Girl in Transit 61, Rumour Has It 28, Game On, Lagos Big Boy…), REDTV 148 (The Men's Club 35,
+  Inspector K 28, Public Figure…). SceneOne's Jenifa's Diary is on FAAN TV (Funke Akindele's company), not a separate channel.
+- **Parts and incomplete films.** Films whose earlier parts were never uploaded (e.g. only "Season 2" of a two-part film) are
+  flagged `partsMissing`, labelled "Incomplete: part 1 isn't available" in Nuvio, and no longer counted as playable (346, mostly
+  older English uploads). Channel rules join halves: Kannywood "1&2/3&4" volumes and "Sa Adai 1/2" (Dorayi, Matashiya),
+  Edo "X" + "X Final" (Sylvester Uwadiae), Destiny Etiko's multi-part uploads become series.
+- **20–40 minute group** (45 left after channel rules): complete short Edo films (16, kept), halves of Hausa films (11, now joined
+  or flagged), final parts/episodes (8, joined or parsed as episodes), talk shows/vlogs (10, removed).
+- **New official channels:** Royal Arts TV (Emem Isong), AFOREVO MAX TV and AFOREVO TV (distributor that licenses films),
+  Sani Danja TV, Mount Zion's own MOUNTZIONFILMS channel, The Philm Republic (John Chizoba Vincent). Older Yoruba classics
+  (Saworoide, Agogo Èèwò, Thunderbolt) are on TK ÒPÓMÚLÉRÓ, already included.
+- **Not approved:** Nollywood Vintage TV (888K, classics, owner unconfirmed), Sarauniya TV (talk/news/trailers), Afristar Media,
+  Igbo Amaka TV, MURYAR HAUSA TV (owner unclear), TVC (talk shows).
+- **Independent providers:** omonioboli.tv (Omoni Oboli's site) is a front-end for her YouTube uploads — not independent.
+- **Incident:** the day's YouTube API quota ran out during a rebuild; channels added by @handle were dropped from the run.
+  Fixed: on an API error a channel is rebuilt from its stored uploads. Data restored from the last complete run.

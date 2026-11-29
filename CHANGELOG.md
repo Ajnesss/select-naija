@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.13.0
+- Series recovery: 12–20 min episodes, slash-separated and 'Episode EP12' titles; talk shows filtered (wapTV, FAAN TV, NdaniTV, REDTV).
+- Films with parts never uploaded are flagged and labelled incomplete, not counted as playable.
+- Part joining rules per channel (Kannywood volumes, numbered halves, 'Final' parts, episodic uploads).
+- 6 more official channels (Royal Arts TV, AFOREVO MAX TV, AFOREVO TV, Sani Danja TV, MOUNTZIONFILMS, The Philm Republic).
+- Fix: YouTube quota errors no longer drop channels added by handle.
+
 ## 0.12.0
 - 34 official rights-holder YouTube channels added after credit-by-credit research (Kannywood, Yoruba, Igbo/English, Edo, series studios), with per-channel rules that keep films and episodes only (seriesOnly, minEpisodes, skip, maxMinutes).
 - Five impostor channel matches disabled.
