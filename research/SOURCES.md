@@ -339,3 +339,33 @@ Not merged, correctly: Abattoir (FaithStream cuts its episodes differently: S1E1
 (94 vs 121 min), Youthful Lust (92 vs 98), Ina Abe Aso (64 vs 69). FaithStream "films" under 40 min (Haunted 10,
 Dying with the King 23, Stalker 26, Rapture Nightmare 23, Eternal Verdict 24) turned out to be fragments of
 longer films and are now left out.
+
+## Round 22 (29 Nov 2026): coverage phase — official channels by credits, FaithStream cast data
+
+Method: worked from producers, directors and actor-producers per industry (Yoruba, Kannywood, Igbo/English, Edo,
+series studios), looked each up with the YouTube API (`scripts/research-channels.js`, manual workflow; handle lookups
+first, name searches only where needed) and approved a channel only when it identifies itself as the rights-holder's
+own (named person or company, "official channel of …"). Every new channel was spot-checked; uploads that are not
+films or episodes (interviews, conferences, ceremonies, talk shows, try-ons, birthdays) are filtered per channel.
+
+Found by this method and added: Ali Nuhu, Dorayi Films (Gidan Badamasi), Matashiya Films, Fauziyya D Sulaiman,
+Sadiq Sani Sadiq, Hadiza Gabon (Kannywood); OAFP/Odunlade Adekola, Femi Adebayo, Muyiwa Ademola, Kolawole and Toyin
+Ajeyemi, Eniola Ajao, Wumi Toriola, Lateef Adedimeji, Mide Martins, Yinka Quadri, Mercy Aigbe (Yoruba); Mercy Johnson
+Okojie, Destiny Etiko, Yul Edochie, Uju Okoli, Ini Edo, Mike Ezuruonye, Ebele Okaro, Angela Eguavoen, Ekene Umenwa,
+Lizzy Gold, Patience Ozokwo, KOK TV (Kanayo O. Kanayo), Tonto Dikeh (Igbo/English); Sylvester Uwadiae (Edo-language);
+wapTV (Wale Adenuga: Super Story, Papa Ajasco), NdaniTV, REDTV (series only).
+
+Corrected: five channels the old name search had matched to impostor or near-empty accounts (Funke Akindele TV,
+Ken Erics TV, FKD Production, SceneOne TV, YorubaLove: 20–8,860 subscribers) are disabled. iROKO's NollywoodLove and
+YorubaLove channels no longer exist under those names. Not approved (owner unconfirmed or aggregator): Yorubaplus,
+Nollywood Vintage TV, Yoruba Pictures TV, Oyinmomo TV, Adekaz Premium, African Family TV, Exclusive Films TV, Muryar
+Hausa TV, Danny Studio; disabled after review: Kunle Afod TV (mostly gist/interviews), Kanayo O Kanayo Tv (unrelated
+uploads). Shuga Global left out (mostly non-Nigerian seasons).
+
+FaithStream: full catalogue reviewed (`reports/faithstream-catalogue.json`). Credited cast and keywords are now read;
+Harmony Deal (Nigerian cast) and Breaking Point (cast Okoligwe Macdonald, Peace Iboi, Elizabeth Okerinu) added —
+both are also on their producers' YouTube channels, so they became two-provider films. The remaining films are
+Hollywood titles (Million Dollar Baby, Bagger Vance, Hachiko…), devotionals, or uploads without any metadata.
+
+Independent providers: nothing new could be integrated; see rounds 1–21 for the restriction behind each candidate
+(paid, DRM, app-only, ad-funded own player, IP/domain lock, not available in the UK).

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.12.0
+- 34 official rights-holder YouTube channels added after credit-by-credit research (Kannywood, Yoruba, Igbo/English, Edo, series studios), with per-channel rules that keep films and episodes only (seriesOnly, minEpisodes, skip, maxMinutes).
+- Five impostor channel matches disabled.
+- FaithStream: cast and keywords used to recognise Nigerian films; Harmony Deal and Breaking Point added.
+- Kannywood DVD-volume uploads (1&2, 3&4) grouped as parts of one film.
+- Edo language label.
+- Coverage report: by source and gains against a stored baseline.
+
 ## 0.11.0
 - Second independent provider for FaithStream films: the producer's own YouTube channel (Damilola Mike-Bamiloye, Mount Zion), with rules that leave out its livestreams, trailers and talk shows. 12 films now play from two independent providers.
 - FaithStream running times read from the playlists (the catalogue has none), so titles can be matched across providers; series match by episode lengths.
