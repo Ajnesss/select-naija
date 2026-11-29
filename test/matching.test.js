@@ -73,3 +73,12 @@ test('live-provider titles merge into catalogue titles only when year or running
     assert.deepEqual(catalogue[0].fsIds, ['b']);
   }
 });
+
+test('series from two providers merge only when episode running times agree', () => {
+  const { sameEpisodes } = require('../src/data');
+  const yt = [{ season: 1, episode: 1, minutes: 52 }, { season: 1, episode: 2, minutes: 48 }, { season: 1, episode: 3, minutes: 50 }];
+  assert.ok(sameEpisodes(yt, [{ season: 1, episode: 1, minutes: 53 }, { season: 1, episode: 2, minutes: 47 }]));
+  assert.ok(!sameEpisodes(yt, [{ season: 1, episode: 1, minutes: 21 }, { season: 1, episode: 2, minutes: 22 }]), 'different show, same name');
+  assert.ok(!sameEpisodes(yt, [{ season: 1, episode: 1, minutes: 52 }]), 'one shared episode is not enough');
+  assert.ok(!sameEpisodes(yt, [{ season: 1, episode: 1 }, { season: 1, episode: 2 }]), 'no running times, no evidence');
+});

@@ -328,3 +328,21 @@ test('faithstream: hands Nuvio fixed-quality variants (best ≤1080p and ~480p),
   assert.match(streams[0].name, /1080p/);
   assert.match(streams[1].title, /slow connections/);
 });
+
+test('faithstream: running time is read from the playlist when the catalogue has none', async () => {
+  faithstream._reset();
+  const master = '#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=900000,RESOLUTION=854x480\n480/i.m3u8?playbackToken=t\n#EXT-X-STREAM-INF:BANDWIDTH=200000,RESOLUTION=256x144\n144/i.m3u8?playbackToken=t\n';
+  const media = `#EXTM3U\n#EXT-X-TARGETDURATION:10\n${'#EXTINF:10.0,\nseg.ts\n'.repeat(450)}#EXT-X-ENDLIST\n`; // 75 min
+  const fetchImpl = async (url) => {
+    if (url.endsWith('/auth/login')) return res(200, { data: { accessToken: 'acct-token-0123456789abcdef' } });
+    if (url.includes('streaming-profiles')) return res(200, { data: [] });
+    if (url.includes('/content/playback/url/f1')) return res(200, { data: { url: 'https://gateway.thefaithstream.com/hls/f1/master.m3u8?playbackToken=t' } });
+    if (url.includes('/hls/f1/master.m3u8')) return res(200, master, { 'content-type': 'application/vnd.apple.mpegurl' });
+    if (url.includes('/hls/f1/144/i.m3u8')) return res(200, media, { 'content-type': 'application/vnd.apple.mpegurl' });
+    return res(404, 'x');
+  };
+  const { createClient } = require('../src/engine/http');
+  const ctx = { client: createClient({ fetchImpl, retries: 0 }), env: { FAITHSTREAM_EMAIL: 'me@example.com', FAITHSTREAM_PASSWORD: 'pw' }, log() {}, cache: new Map() };
+  assert.equal(await faithstream.minutes(ctx, 'f1'), 75);
+  assert.equal(await faithstream.minutes(ctx, 'missing'), null);
+});

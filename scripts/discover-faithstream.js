@@ -131,6 +131,19 @@ async function main() {
     }
   }
   out.titles = out.titles.filter((t) => (t.fsIds ? t.fsIds.length : t.videos?.length));
+  // Running times, read from the playlists when the catalogue has none, so these titles can be matched to the same
+  // film or series from another provider (e.g. the producer's own YouTube channel) by running time.
+  let measured = 0;
+  for (const t of out.titles) {
+    if (t.type === 'movie' && !t.runtime && t.fsIds?.length) {
+      const ids = t.fsParts ? t.fsIds : [t.fsIds[0]];
+      const m = [];
+      for (const id of ids) m.push(await faithstream.minutes(ctx, id));
+      if (m.every((x) => x)) { t.runtime = `${m.reduce((a, b) => a + b, 0)} min`; measured += 1; }
+    }
+    for (const v of t.videos || []) if (!v.minutes) { v.minutes = (await faithstream.minutes(ctx, v.fsId)) || undefined; if (v.minutes) measured += 1; }
+  }
+  console.log(`  › running time read from the playlist for ${measured} film(s)/episode(s)`);
   console.log(`  › ${dropped} listed video(s) not playable on FaithStream right now; left out`);
   fs.writeFileSync(path.join(__dirname, '..', 'data', 'faithstream.json'), `${JSON.stringify(out, null, 1)}\n`);
   const nFilms = out.titles.filter((t) => t.type === 'movie').length;

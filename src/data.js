@@ -38,6 +38,14 @@ const { credentialsFor } = require('./resolvers/dailymotion');
 // their install link (config.js). SELECT_NAIJA_IN_APP_ONLY=1 drops them on the server altogether.
 
 /** Total minutes of a channel title (all parts), or null for titles without parts. */
+/** Same series? ≥ 2 shared season/episode numbers, ≥ 60% of them with running times within `tolerance` minutes. */
+function sameEpisodes(a = [], b = [], tolerance = 3) {
+  const len = new Map((a || []).filter((e) => e.minutes).map((e) => [`${e.season}:${e.episode}`, e.minutes]));
+  const shared = (b || []).filter((e) => e.minutes && len.has(`${e.season}:${e.episode}`));
+  const matching = shared.filter((e) => Math.abs(len.get(`${e.season}:${e.episode}`) - e.minutes) <= tolerance);
+  return shared.length >= 2 && matching.length >= 0.6 * shared.length;
+}
+
 function totalMinutes(t) {
   const parts = t.parts || [];
   return parts.length ? parts.reduce((n, p) => n + (p.minutes || 0), 0) : null;
@@ -239,7 +247,9 @@ function loadData(
     // Same name is not enough (Nollywood reuses names): the year or the running time must also agree.
     const mins = (x) => Number(String(x.runtime || '').match(/\d+/)?.[0]) || null;
     const confirmed = (t) => (t.year && lt.year && Math.abs(t.year - lt.year) <= 1)
-      || (mins(t) && mins(lt) && Math.abs(mins(t) - mins(lt)) <= Math.max(4, 0.05 * Math.max(mins(t), mins(lt))));
+      || (mins(t) && mins(lt) && Math.abs(mins(t) - mins(lt)) <= Math.max(4, 0.05 * Math.max(mins(t), mins(lt))))
+      // Series: at least two shared episodes, most of them within 3 minutes of each other.
+      || (t.type === 'series' && sameEpisodes(t.episodes, lt.videos));
     const same = titles.find((t) => t.type === lt.type && normalizeName(t.name) === normalizeName(lt.name) && confirmed(t));
     if (same) {
       // Keep the provider's own ids on the merged title, so play requests go straight to the right video.
@@ -448,4 +458,4 @@ function loadData(
   };
 }
 
-module.exports = { loadData, LANGUAGES, readJson, sameWork, totalMinutes };
+module.exports = { loadData, LANGUAGES, readJson, sameWork, sameEpisodes, totalMinutes };

@@ -194,6 +194,28 @@ module.exports = {
   async playable(ctx, id) {
     try { const p = await api(ctx, `/content/playback/url/${id}?region=GB`); return Boolean(p.data?.url || p.data?.cloudFrontUrl); } catch { return false; }
   },
+  /**
+   * Running time of a video in minutes, read from its HLS playlist (FaithStream's catalogue often has no
+   * duration). Used by the nightly catalogue run so a FaithStream title can be matched to the same film from
+   * another provider by running time. null when it cannot be read.
+   */
+  async minutes(ctx, id) {
+    try {
+      const p = await api(ctx, `/content/playback/url/${id}?region=GB`);
+      const url = p.data?.url || p.data?.cloudFrontUrl;
+      if (!url) return null;
+      const headers = { Referer: `${SITE}/`, Origin: SITE };
+      const master = await ctx.client.request(url, { headers });
+      const list = parsePlaylist(await master.text(), master.finalUrl || url);
+      let media = list;
+      if (list.variants.length) {
+        const v = [...list.variants].sort((a, b) => (a.bandwidth || 0) - (b.bandwidth || 0))[0];
+        const res = await ctx.client.request(v.url, { headers });
+        media = parsePlaylist(await res.text(), res.finalUrl || v.url);
+      }
+      return media.duration ? Math.round(media.duration / 60) : null;
+    } catch { return null; }
+  },
   _token: () => session?.token,
   _reset() { session = null; catalogue = null; },
 };
