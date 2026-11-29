@@ -44,7 +44,8 @@ module.exports = {
       rateLimit: 4,
       headers: {},
       auth: { email: 'FAITHSTREAM_EMAIL', password: 'FAITHSTREAM_PASSWORD' },
-      cacheHours: 0.75, // playback URLs expire after an hour
+      cacheHours: 0.75, // playback URLs expire after an hour (cache also stops 20 min before a link's expiry)
+      validate: true, // check each stream (playlist → variant → segments) before handing it to Nuvio
     },
     template: {
       name: 'Template',

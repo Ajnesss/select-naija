@@ -1,162 +1,42 @@
 {
- "playable": 12638,
- "youtubeOnly": 12482,
- "youtubeShare": 98.8,
- "nonYoutube": 156,
- "nonYoutubeBySource": {
-  "Plex": 14,
-  "Tubi": 142,
-  "Prime Video": 19
+ "generatedAt": "2026-11-29T11:50:31.686Z",
+ "listedWithoutStream": 1636,
+ "films": {
+  "total": 12319,
+  "working": 12301,
+  "twoSources": 27,
+  "twoProviders": 0,
+  "stable": 12298,
+  "recovered": 0
  },
- "bySource": {
-  "Plex": 14,
-  "Tubi": 142,
-  "YouTube": 12504,
-  "Prime Video": 19
+ "episodes": {
+  "total": 3626,
+  "working": 3625,
+  "twoSources": 0,
+  "twoProviders": 0,
+  "stable": 3625,
+  "recovered": 0,
+  "seriesWithPlayableEpisodes": 207
  },
- "byChannel": {
-  "Plex: -": 14,
-  "Tubi: -": 142,
-  "YouTube: ROCKCELLY NOLLYWOOD FILMS TV": 835,
-  "Prime Video: -": 19,
-  "YouTube: BTAtv": 1404,
-  "YouTube: EbonyLife Films": 1,
-  "YouTube: Uchenna Mbunabo Tv": 164,
-  "YouTube: Nigerian Movies Plus": 2013,
-  "YouTube: Uche Nancy tv": 665,
-  "YouTube: Nollywood RealnollyTV": 702,
-  "YouTube: nollynetwork": 114,
-  "YouTube: Nollywoodpicturestv": 1654,
-  "YouTube: RuthKadiri247": 176,
-  "YouTube: Omoni Oboli TV": 106,
-  "YouTube: NollyReel": 365,
-  "YouTube: APATATV+": 341,
-  "YouTube: Uduak Isong TV": 73,
-  "YouTube: OrjiTv": 120,
-  "YouTube: Maurice Sam TV": 101,
-  "YouTube: FAAN TV": 50,
-  "YouTube: Bimbo Ademoye TV": 16,
-  "YouTube: SANDRA OKUNZUWA TV": 43,
-  "YouTube: Sonia Uche Tv": 61,
-  "YouTube: GEORGINA IBEH TV": 33,
-  "YouTube: Uche Montana TV": 24,
-  "YouTube: ChinneyLoveEze Tv": 66,
-  "YouTube: Frederick Leonard TV.": 29,
-  "YouTube: IBAKATV": 11,
-  "YouTube: LibraTv": 168,
-  "YouTube: Regina Daniels Tv": 4,
-  "YouTube: AFOREVO STAGE": 2169,
-  "YouTube: Bconceptnetwork": 13,
-  "YouTube: Neptune3 Studios": 12,
-  "YouTube: Global Update Movies Nollywood": 146,
-  "YouTube: OLUCHI AFUNDU TV": 65,
-  "YouTube: EDDIE WATSON TV": 28,
-  "YouTube: TK ÒPÓMÚLÉRÓ": 58,
-  "YouTube: Saira Movies": 7,
-  "YouTube: BAKORI TV": 11,
-  "YouTube: UK ENTERTAINMENT": 7,
-  "YouTube: ABNUR ENTERTAINMENT": 34,
-  "YouTube: YAKUBU MOHAMMED 2EFFECT TV": 31,
-  "YouTube: Maishadda Global Resources": 18,
-  "YouTube: AREWA24": 390,
-  "YouTube: Lilin Baba": 1,
-  "YouTube: KAP STREAM": 7,
-  "YouTube: BIODUNSTEPHEN TV": 36,
-  "YouTube: The Chioma Chukwuka TV": 9,
-  "YouTube: AMCChannels": 75,
-  "YouTube: Okiki Premium TV": 47,
-  "YouTube: YORUBAPLAY": 3,
-  "YouTube: SceneOne TV": 1,
-  "YouTube: EL'S NOLLY TV ": 24
- },
- "generatedAt": "2026-11-28T17:53:27.056Z",
- "statusGeneratedAt": "2026-11-28T17:53:27.010Z",
- "groups": {
-  "classics": {
-   "total": 1,
-   "covered": 1,
-   "coverage": 100
-  },
-  "recent": {
-   "total": 1,
-   "covered": 0,
-   "coverage": 0
-  }
- },
- "languages": {
+ "byLanguage": {
   "en": {
-   "catalogued": 12834,
-   "covered": 11369,
-   "withoutTmdb": 12640,
-   "coverage": 88.6
+   "total": 11188,
+   "working": 11171
   },
   "yo": {
-   "catalogued": 849,
-   "covered": 744,
-   "withoutTmdb": 802,
-   "coverage": 87.6
+   "total": 712,
+   "working": 712
   },
   "ig": {
-   "catalogued": 1352,
-   "covered": 1334,
-   "withoutTmdb": 1336,
-   "coverage": 98.7
+   "total": 1332,
+   "working": 1330
   },
   "ha": {
-   "catalogued": 507,
-   "covered": 502,
-   "withoutTmdb": 501,
-   "coverage": 99
-  },
-  "fr": {
-   "catalogued": 1,
-   "covered": 1,
-   "withoutTmdb": 1,
-   "coverage": 100
-  },
-  "de": {
-   "catalogued": 1,
-   "covered": 1,
-   "withoutTmdb": 0,
-   "coverage": 100
+   "total": 377,
+   "working": 377
   }
  },
- "providers": {
-  "tubi": {
-   "score": 90,
-   "reliability30d": 83,
-   "accuracy": 100,
-   "freshness": 100,
-   "checks30d": 3490
-  },
-  "plex": {
-   "score": 96,
-   "reliability30d": 93,
-   "accuracy": 100,
-   "freshness": 100,
-   "checks30d": 41
-  },
-  "selftest": {
-   "score": 100,
-   "reliability30d": 100,
-   "accuracy": 100,
-   "freshness": 100,
-   "checks30d": 43
-  },
-  "youtube": {
-   "score": 100,
-   "reliability30d": 100,
-   "accuracy": 100,
-   "freshness": 100,
-   "checks30d": 28
-  }
- },
- "gaps": [
-  {
-   "id": "tt8355352",
-   "group": "recent",
-   "note": "documentary, Tubi (marked unavailable on 10 Nov 2026)",
-   "name": "Buddy Goes to Nollywood"
-  }
- ]
+ "providerFailureRate7d": {
+  "YouTube": 0.0016
+ }
 }

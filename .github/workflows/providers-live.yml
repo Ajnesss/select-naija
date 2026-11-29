@@ -26,6 +26,13 @@ jobs:
           FAITHSTREAM_EMAIL: ${{ secrets.FAITHSTREAM_EMAIL }}
           FAITHSTREAM_PASSWORD: ${{ secrets.FAITHSTREAM_PASSWORD }}
         run: node scripts/discover-faithstream.js || echo "FaithStream discovery failed; keeping the previous list"
+      - name: Full stream check of every live-provider title
+        env:
+          FAITHSTREAM_EMAIL: ${{ secrets.FAITHSTREAM_EMAIL }}
+          FAITHSTREAM_PASSWORD: ${{ secrets.FAITHSTREAM_PASSWORD }}
+        run: node scripts/check-live.js || echo "live check failed; keeping previous results"
+      - name: Playable coverage report
+        run: node scripts/coverage.js
       - name: Run providers against the test titles
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
@@ -41,7 +48,7 @@ jobs:
         run: |
           git config user.name "select-naija-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add reports/providers-live.json reports/providers-live.md data/faithstream.json 2>/dev/null || git add reports/providers-live.json reports/providers-live.md
+          git add reports/providers-live.json reports/providers-live.md reports/coverage.md reports/coverage.json data/live-health.json data/faithstream.json 2>/dev/null || git add reports/providers-live.json reports/providers-live.md
           node --test test/*.test.js >/dev/null || { echo "tests fail with the new data; not saving"; git checkout -- data/faithstream.json 2>/dev/null; git reset -q data/faithstream.json 2>/dev/null; }
           git diff --cached --quiet || git commit -m "Live providers report $(date -u +%Y-%m-%d)"
           for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done

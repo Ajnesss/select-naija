@@ -69,13 +69,18 @@ const c = process.stdout.isTTY ? { g: (s) => `\x1b[32m${s}\x1b[0m`, r: (s) => `\
     console.log(`\n${c.b(r.name)} ${tag} ${c.d(`${r.ms} ms`)}${r.error ? ` ${c.r(r.error)}` : ''}`);
     for (const s of r.steps) console.log(c.d(`  › ${s}`));
     for (const m of r.matches) console.log(`  match: ${m.title}${m.year ? ` (${m.year})` : ''} score ${m.score}${m.licence ? ` · ${m.licence}` : ''}\n         ${c.d(m.ref || '')}`);
+    if (r.dropped) console.log(c.y(`  ${r.dropped} link(s) failed the stream check and were dropped`));
     for (const x of r.results) {
-      const v = x.verified;
-      const vtxt = !v ? c.d('not checked') : v.ok ? c.g(`HTTP ${v.status} ${v.type} ${v.length ? `${Math.round(v.length / 1e6)} MB` : ''} ${v.ms} ms`) : c.r(`HTTP ${v.status || '-'} ${v.type || v.error || ''}`);
-      console.log(`  stream${x.part ? ` part ${x.part}/${x.partCount}` : ''}: ${x.url}\n         ${vtxt}${v?.finalUrl && v.finalUrl !== x.url ? c.d(` → ${v.finalUrl}`) : ''}`);
+      const v = x.validation;
+      const exp = x.expiresAt ? ` · link expires in ${Math.round((Date.parse(x.expiresAt) - Date.now()) / 60000)} min` : '';
+      const vtxt = !v ? c.d('not checked') : v.ok
+        ? c.g(`PLAYABLE ${v.kind.toUpperCase()}${v.heights?.length ? ` ${v.heights.join('/')}p` : ''}${v.durationMinutes ? ` · ${v.durationMinutes} min` : ''} · ${v.segmentFormat}${v.tokenOnSegments === true ? '' : v.tokenOnSegments ? ` · ${v.tokenOnSegments}` : ''}${exp}`)
+        : c.r(`NOT PLAYABLE: ${v.reason}${exp}`);
+      console.log(`  stream${x.part ? ` part ${x.part}/${x.partCount}` : ''}: ${mask(x.url)}\n         ${vtxt}`);
+      if (v?.checks?.length) console.log(c.d(`         checks: ${v.checks.join(' → ')}`));
     }
   }
-  const verified = reports.flatMap((r) => r.results).filter((x) => x.verified?.ok).length;
-  console.log(c.b(`\n${streams.length} stream(s) from ${reports.filter((r) => r.results.length).length} provider(s)`), opt.verify ? `· ${verified} answered as media` : '', c.d(`· ${Date.now() - started} ms`));
-  console.log(c.d('A link that answers is not proof it plays: playback is confirmed separately in Nuvio.'));
+  const verified = reports.flatMap((r) => r.results).filter((x) => x.validation?.ok).length;
+  console.log(c.b(`\n${streams.length} stream(s) from ${reports.filter((r) => r.results.length).length} provider(s)`), opt.verify ? `· ${verified} passed the stream check` : '', c.d(`· ${Date.now() - started} ms`));
+  console.log(c.d('Stream check = playlist, variant and video segments (or file bytes) fetched and recognised. Playback on a device is confirmed separately in Nuvio.'));
 })().catch((err) => { console.error(err); process.exit(1); });

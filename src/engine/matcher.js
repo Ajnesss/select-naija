@@ -26,6 +26,7 @@ function cleanTitle(raw) {
   let t = String(raw || '');
   for (const re of NOISE) t = t.replace(re, ' ');
   t = t.replace(/\s+/g, ' ').trim().replace(/\s*[-–—:|]+\s*(?:19|20)\d{2}\s*$/, '');
+  t = t.replace(/\(\s*\)|\[\s*\]/g, ' ').replace(/\s+/g, ' ').trim();
   return t.replace(/\s*[-–—:|]+\s*$/g, '').replace(/^\s*[-–—:|]+\s*/g, '').replace(/\s+/g, ' ').trim();
 }
 
@@ -35,7 +36,7 @@ function detectPart(raw) {
   let part = null;
   let season = null;
   let episode = null;
-  const se = t.match(/\bS(\d{1,2})\s*E(\d{1,3})\b/i);
+  const se = t.match(/\bS(?:eason)?\s*(\d{1,2})\s*[-_.,]?\s*E(?:P(?:ISODE)?)?\.?\s*(\d{1,3})\b/i);
   if (se) { season = Number(se[1]); episode = Number(se[2]); t = t.replace(se[0], ' '); }
   const ep = t.match(/\b(?:episode|ep)\.?\s*(\d{1,3})\b/i);
   if (ep) { episode = Number(ep[1]); t = t.replace(ep[0], ' '); }
@@ -48,12 +49,13 @@ function detectPart(raw) {
 }
 
 const STOP = new Set(['the', 'a', 'an', 'of', 'and', 'movie', 'film']);
-const tokens = (s) => normalize(s).replace(/['’]/g, '').split(' ').filter((w) => w && !STOP.has(w));
+const unquote = (s) => String(s || '').replace(/['’`]/g, '');
+const tokens = (s) => normalize(unquote(s)).split(' ').filter((w) => w && !STOP.has(w));
 
 /** 0..1 similarity of two titles (token Dice coefficient, exact normalized match = 1). */
 function similarity(a, b) {
-  const na = normalize(cleanTitle(a));
-  const nb = normalize(cleanTitle(b));
+  const na = normalize(unquote(cleanTitle(a)));
+  const nb = normalize(unquote(cleanTitle(b)));
   if (!na || !nb) return 0;
   if (na === nb) return 1;
   const ta = tokens(a);
@@ -68,9 +70,20 @@ function similarity(a, b) {
  * Scores a candidate against the requested title. Returns 0 when it is not the same work.
  * candidate: { title, year }   want: { name, aliases?, year }
  */
+// Sequel numbers in a title ("Stranded 2", "King of Boys II", "Ipenija Two"), ignoring years.
+const ROMAN_RE = /^(?:i{1,3}|iv|v|vi{1,3}|ix|x)$/;
+function sequelNumbers(title) {
+  return tokens(cleanTitle(title))
+    .map((w) => (/^\d{1,2}$/.test(w) ? Number(w) : ROMAN_RE.test(w) && w !== 'i' ? ROMAN[w] : null))
+    .filter((n) => n != null && n > 1)
+    .join(',');
+}
+
 function scoreMatch(candidate, want, { yearTolerance = 1, threshold = 0.85 } = {}) {
   const { base } = detectPart(candidate.title);
   const names = [want.name, ...(want.aliases || [])].filter(Boolean);
+  // A sequel is a different film: "Stranded 2" never answers "Stranded", and the reverse.
+  if (!names.some((n) => sequelNumbers(n) === sequelNumbers(base))) return 0;
   const sim = Math.max(...names.map((n) => similarity(base, n)));
   if (sim < threshold) return 0;
   if (want.year && candidate.year) {
@@ -137,4 +150,4 @@ function fromText(text, type = 'movie') {
   return { type, requestId: null, id: null, imdb: null, name: (m ? m[1] : text).trim(), aliases: [], year: m ? Number(m[2]) : null, season: null, episode: null, source: 'text' };
 }
 
-module.exports = { cleanTitle, detectPart, similarity, scoreMatch, isMatch, parseId, resolveRequest, fromText };
+module.exports = { cleanTitle, detectPart, similarity, scoreMatch, isMatch, parseId, resolveRequest, fromText, sequelNumbers };

@@ -155,6 +155,7 @@ module.exports = {
         season: request.season,
         episode: request.episode,
         headers: { Referer: `${SITE}/`, Origin: SITE },
+        expiresAt: p.data.expiresAt || null,
         groupKey: parts.length > 1 ? 'parts' : x.id,
         note: [request.fsIds?.length > 1 && !request.fsParts ? `upload ${request.fsIds.indexOf(x.id) + 1} of ${request.fsIds.length}` : '', 'free, no adverts (donation-funded)'].filter(Boolean).join(' · '),
       });

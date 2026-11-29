@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.10.0 — 29 Nov 2026
+
+- Stream validation beyond HTTP 200 (`src/engine/validate.js`): HLS master → variant → first and middle segment
+  (MPEG-TS / fMP4 bytes), DRM and AES-128 key detection; files checked by their first bytes (MP4/WebM/MKV) and
+  range support; link expiry read from tokens.
+- Engine: providers with `validate: true` (FaithStream) drop links that fail the check, so the next upload moves up;
+  results are never cached within 20 minutes of a link's expiry.
+- Matching: sequel numbers must agree ("Stranded" ≠ "Stranded 2", roman numerals and words too); apostrophes ignored;
+  "S2 EP6" style episodes; regression suite (`test/matching.test.js`).
+- Playable coverage report (`scripts/coverage.js` → reports/coverage.md): films/episodes with a working stream,
+  2+ independent sources, stability across repeated checks, provider failure rates. Full nightly stream check of
+  every live-provider title (`scripts/check-live.js` → data/live-health.json), inside the existing nightly job.
+- `node test.js` shows per-stream results: PLAYABLE/NOT PLAYABLE, qualities, duration, format, expiry, check chain.
+
 ## 0.9.0 — 17 Nov 2026
 
 - Live provider engine: `config/providers.js` (enable/disable, base-URL fallbacks, headers, rate limits, credentials by env name),

@@ -38,7 +38,9 @@ function build(r) {
   const ep = r.season != null && r.episode != null ? `S${String(r.season).padStart(2, '0')}E${String(r.episode).padStart(2, '0')}` : '';
   const line1 = [`▶ ${r.title}`, ep, part].filter(Boolean).join(' · ');
   const line2 = [quality, formatOf(r.url, r.type), sizeLabel(r.size), r.language].filter(Boolean).join(' · ');
-  const line3 = [r.licence, r.verified?.status ? `link answered ${r.verified.status}` : '', r.note].filter(Boolean).join(' · ');
+  const v = r.validation;
+  const checked = v ? (v.ok ? `stream checked${v.heights?.length ? ` · ${v.heights[0]}p max` : ''}` : '') : r.verified?.status ? `link answered ${r.verified.status}` : '';
+  const line3 = [r.licence, checked, r.note].filter(Boolean).join(' · ');
   const stream = {
     name: `Select Naija\n${r.providerName || r.provider}${quality ? ` ${quality}` : ''}`,
     title: [line1, line2, line3].filter(Boolean).join('\n'),
@@ -52,7 +54,7 @@ function build(r) {
   }
   if (r.size) stream.behaviorHints.videoSize = r.size;
   if (r.filename) stream.behaviorHints.filename = r.filename;
-  stream._sort = { quality: qualityRank(quality), verified: r.verified?.ok ? 0 : 1, group: `${r.provider}|${r.groupKey || r.url}`, part: r.part || 0 };
+  stream._sort = { quality: qualityRank(quality || (v?.heights?.[0] ? `${v.heights[0]}p` : '')), verified: r.verified?.ok ? 0 : 1, group: `${r.provider}|${r.groupKey || r.url}`, part: r.part || 0 };
   return stream;
 }
 

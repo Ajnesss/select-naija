@@ -23,6 +23,7 @@ const defaults = require('../../config/providers');
 const { createClient } = require('./http');
 const { build, finalize } = require('./streamBuilder');
 const { resolveRequest } = require('./matcher');
+const { validateStream, expiryOf } = require('./validate');
 
 const PROVIDERS_DIR = path.join(__dirname, '..', 'providers');
 
@@ -99,10 +100,18 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
     try {
       const results = await withTimeout(Promise.resolve(m.resolve(request, ctx)), engineCfg.providerTimeoutMs, m.key);
       report.results = (results || []).filter((r) => r && r.url).map((r) => ({ ...r, provider: m.key, providerName: r.providerName || s.name || m.key }));
-      if (verify) {
+      for (const r of report.results) r.expiresAt = r.expiresAt || expiryOf(r.url);
+      // Deep check (manifest → variant → segments, or container bytes) for the CLI and for providers whose links
+      // can break individually (config `validate: true`). Links that fail are dropped, so the next upload or
+      // source moves up instead of Nuvio being handed a dead stream.
+      if (verify || s.validate) {
         await Promise.all(report.results.map(async (r) => {
-          r.verified = await ctx.client.probe(r.url, { headers: r.headers });
+          r.validation = await withTimeout(validateStream(r.url, { headers: r.headers, fetchImpl, now: now() }), verify ? 20000 : 5000, 'validation').catch((err) => ({ ok: false, reason: err.message, checks: [] }));
+          r.verified = { ok: r.validation.ok, status: r.validation.ok ? 'stream checked' : r.validation.reason, type: r.validation.kind, length: null };
         }));
+        const before = report.results.length;
+        if (!verify) report.results = report.results.filter((r) => r.validation.ok || /timed out/.test(r.validation.reason || ''));
+        report.dropped = before - report.results.length;
       }
       st.ok += 1; st.consecutive = 0; st.lastOkAt = new Date(now()).toISOString();
       report.status = report.results.length ? 'ok' : 'no-match';
@@ -115,7 +124,10 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
     report.ms = now() - started;
     st.lastMs = report.ms;
     if (report.status !== 'error') {
-      const ttl = report.status === 'ok' ? (s.cacheHours || 6) * 3600000 : engineCfg.negativeCacheMinutes * 60000;
+      let ttl = report.status === 'ok' ? (s.cacheHours || 6) * 3600000 : engineCfg.negativeCacheMinutes * 60000;
+      // Never reuse a link close to its expiry: keep a margin so a film started from the cache can begin playing.
+      const expiries = report.results.map((r) => Date.parse(r.expiresAt || '')).filter(Number.isFinite);
+      if (expiries.length) ttl = Math.min(ttl, Math.max(0, Math.min(...expiries) - now() - 20 * 60000));
       if (cache.size > 5000) cache.delete(cache.keys().next().value);
       cache.set(cacheKey, { until: now() + ttl, report });
     }
