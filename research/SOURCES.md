@@ -296,3 +296,46 @@ same name (running times differ), so they are not added as backups.
 - **Merge evidence tightened:** a title only merges into another when the names match AND runtime or both years confirm it. A missing year no longer counts. This removed 8 unsupported merges (incl. FaithStream *Stranded* wrongly joined to the 2022 IMDb *Stranded*).
 - **Checked, not viable:** NaijaStreams, TvNolly, Naijapals (no licensed, playable catalogue reachable without bypassing restrictions).
 - Regression after the change: nightly live check 50/50 passing; CLI shows PLAYABLE fixed-quality streams with tokens masked.
+
+## Round 21 (29 Nov 2026): independent providers as the main priority
+
+Scope: platforms not covered in rounds 1–20, checked in a headless browser (`research/out/xhr/`) plus web sources.
+
+| Lead | What was found (delivery, access) | Verdict |
+| --- | --- | --- |
+| YouVersion (bible.com), publisher "Damilola Bamiloye" (Mount Zion) | Free, no ads; but the publisher page lists **no videos**; /videos sits behind a bot challenge | Nothing to integrate |
+| Mansa (mansa.com) | 460 titles incl. a few Nigerian (Big Man Wahala, Chidera, Dan Bature Kudawa); Bitmovin player with **Axinom DRM**; RevenueCat/Stripe subscriptions | No (DRM) |
+| Ugonna Village | Wix site, "Pricing Plans", log-in | No (paid) |
+| Flixora (Martins Osuofia) | Viewers pay $1/film or $5/month; site behind a Vercel bot check | No (paid) |
+| Naija Prime | Pay-per-stream (₦50–100), Nigeria only | No (paid) |
+| ArewaFlix (new iOS app, Dec 2025) | App only, "screen-capture protection"; arewaflix.com does not resolve | No web route; protected |
+| NolliStream (re-check) | Website is marketing only (GoDaddy); app-only, DRM (round 8) | No |
+| MTN One TV | Country-gated MTN service | No |
+| Openview Stream (eMedia, FAST) | Kenya, Ghana, Rwanda, Zambia, Botswana, Namibia, Mauritius only | Not available in the UK |
+| SABC+ | Geo-restricted to South Africa | Not available in the UK |
+| Afree TV (Sentech / Freevision Play) | Mostly SA programmes; site not reachable by name | No Nigerian film library found |
+| Mount Zion own site (mzfm.org) | "Under development", invited reviewers only | Re-check later |
+| Apata TV, Nigerian Nolly Movies, FilmFlux, Vuma+ | YouTube front-ends | Not independent |
+
+**Underlying video infrastructure (rounds 6–21 combined).** Nigerian platforms do not share one host that could be
+used legitimately. What sits behind them: YouTube embeds (most producer sites and several "apps"); Vimeo OTT/VHX
+with signed, expiring HLS for subscribers (Kava, Filmporte, Ebrohimie Road) and domain-locked Vimeo embeds (ZeraTV);
+OTTera with client-side Google IMA ads (AfroLandTV, AVAZ); Univtec + Widevine/FairPlay (Circuits); Bitmovin + Axinom
+DRM (Mansa, AVO TV); Bunny Stream MP4 behind a subscription (Olaniitv); Linode HLS behind a subscription (HomiTV);
+CloudFront pay-per-view (Wanzami TV); TV Anywhere (Glo TV, AfriPlay); Dailymotion's player with IP-locked HLS
+(Extra Nolly TV, YORUBAWOOD); FaithStream's own gateway (free account, no ads, no DRM — integrated). Each route is
+either paid, DRM-protected, ad-funded in its own player, IP/domain-locked, or limited by terms to the platform's
+own apps. Finding a shared host does not grant access, so none of these is used.
+
+**What did work: a second independent provider for FaithStream films.** The producer's own YouTube channel
+(Damilola Mike-Bamiloye, Mount Zion; 1,625 uploads) was never ingested: the name search for "Mount Zion Film
+Productions" returned this channel under a different name and it was skipped. Added by channel ID, with rules that
+leave out its event livestreams, trailers and talk shows (235 films/series kept). FaithStream titles had no running
+times (the catalogue omits them), so they could not be matched; the nightly run now reads the running time from
+each video's playlist. Matching stays strict (name + running time within 5%, or matching episode lengths).
+Result: films playable from two independent providers went from 0 to 12 (Land of Fury, Undersiege, Legion, Jailer,
+Fiwajomi, Burning Coles, Apoti Eri, Recitation, Tribulation Night, Family Riot, The Accountant, The Manager).
+Not merged, correctly: Abattoir (FaithStream cuts its episodes differently: S1E1 45 vs 87 min), Broken Pitcher
+(94 vs 121 min), Youthful Lust (92 vs 98), Ina Abe Aso (64 vs 69). FaithStream "films" under 40 min (Haunted 10,
+Dying with the King 23, Stalker 26, Rapture Nightmare 23, Eternal Verdict 24) turned out to be fragments of
+longer films and are now left out.
