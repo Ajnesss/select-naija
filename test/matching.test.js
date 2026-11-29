@@ -82,3 +82,17 @@ test('series from two providers merge only when episode running times agree', ()
   assert.ok(!sameEpisodes(yt, [{ season: 1, episode: 1, minutes: 52 }]), 'one shared episode is not enough');
   assert.ok(!sameEpisodes(yt, [{ season: 1, episode: 1 }, { season: 1, episode: 2 }]), 'no running times, no evidence');
 });
+
+test('channel rules leave out event livestreams and talk shows, keep films and episodes', () => {
+  const { buildTitles } = require('../scripts/discover-dailymotion');
+  const ch = require('../data/channels.json').channels.find((c) => c.channelId === 'UCGyPHwlkRV_Ai7aLRXpXJow');
+  const v = (id, title, min) => ({ id, title, duration: min * 60, status: 'published' });
+  const titles = buildTitles({ ...ch, user: 'u' }, [
+    v('a', 'LAND OF FURY || Mount Zion Movie', 80),
+    v('b', "OVERCOMERS' CONFERENCE 2026 || DAY 2 || AFTERNOON SESSION", 204),
+    v('c', 'Abattoir 24/7 Stream', 504),
+    v('d', 'I AM PREGNANT|| TRUE TALK with TOLU, ELLA and DARA|| Episode 27', 27),
+    v('e', 'All Mothers Summit 4.0 || Spirit of Deborah || Day 1', 185),
+  ], { idPrefix: 'snaija-yt' });
+  assert.deepEqual(titles.map((t) => t.name), ['Land of Fury']);
+});

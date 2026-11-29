@@ -17,7 +17,7 @@ const API = 'https://api.dailymotion.com';
 const FIELDS = 'id,title,duration,created_time,thumbnail_720_url,description,geoblocking,status,private,language';
 const MIN_SECONDS = 20 * 60;
 const MIN_FILM_MINUTES = 30;
-const SKIP = /\b(sceneone ?tv live|our view on|masterclass|campaign|birthday (?:party|celebration)|recap|highlights?|trailer|teaser|preview|remix|behind the scenes|bts|interview|music video|official video|skit|vlog|livestream|live stream|is live|live now|podcast|reaction|prank|unboxing|q ?& ?a|meet the cast|compilation|meditation|sermon|worship service|showing (?:tonight|now|soon)|coming soon)\b/i;
+const SKIP = /\b(sceneone ?tv live|our view on|masterclass|campaign|birthday (?:party|celebration)|recap|highlights?|trailer|teaser|preview|remix|behind the scenes|bts|interview|music video|official video|skit|vlog|livestream|live stream|is live|live now|podcast|reaction|prank|unboxing|q ?& ?a|meet the cast|compilation|meditation|sermon|worship service|showing (?:tonight|now|soon)|coming soon|conference|fiesta|power night|crusade|convention|camp meeting|vigil|church service|(?:morning|afternoon|evening) session|grand finale|24\/7|(?:honest )?movie review|game show|true talk game|ggdm|drama ministers?'? (?:power )?night|minnister'?s power night)\b/i;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** True when Dailymotion's geoblocking list lets UK viewers watch. */
@@ -231,6 +231,9 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
   for (const v of videos) {
     if (v.private || (v.status && v.status !== 'published')) continue;
     if ((v.duration || 0) < MIN_SECONDS || SKIP.test(v.title || '')) continue;
+    // Per-channel rules for channels that mix films with event livestreams (channels.json: skip, maxMinutes).
+    if (channel.skip && new RegExp(channel.skip, 'i').test(v.title || '')) continue;
+    if (channel.maxMinutes && (v.duration || 0) > channel.maxMinutes * 60) continue;
     if (!ukAllowed(v.geoblocking)) continue;
     const parsed = parseTitle(v.title);
     if (!parsed.name || parsed.name.length < 2) continue;

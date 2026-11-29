@@ -144,6 +144,12 @@ async function main() {
     for (const v of t.videos || []) if (!v.minutes) { v.minutes = (await faithstream.minutes(ctx, v.fsId)) || undefined; if (v.minutes) measured += 1; }
   }
   console.log(`  › running time read from the playlist for ${measured} film(s)/episode(s)`);
+  // A "film" under 40 minutes on FaithStream is a fragment, not the film: e.g. Haunted 10 min, Dying with the King
+  // 23 min, Stalker 26 min, where the producer's full uploads run 50, 123 and 59 minutes. Offering it as the film
+  // would mislead, so it is left out (series episodes are not affected).
+  const short = out.titles.filter((t) => t.type === 'movie' && Number(String(t.runtime || '').match(/\d+/)?.[0]) < 40);
+  if (short.length) console.log(`  › left out as incomplete (under 40 min): ${short.map((t) => `${t.name} ${t.runtime}`).join(', ')}`);
+  out.titles = out.titles.filter((t) => !short.includes(t));
   console.log(`  › ${dropped} listed video(s) not playable on FaithStream right now; left out`);
   fs.writeFileSync(path.join(__dirname, '..', 'data', 'faithstream.json'), `${JSON.stringify(out, null, 1)}\n`);
   const nFilms = out.titles.filter((t) => t.type === 'movie').length;
