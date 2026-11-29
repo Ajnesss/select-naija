@@ -878,7 +878,9 @@
    ],
    "owner": "Odunlade Adekola Films Production; 'Official YouTube Channel Of Odunlade Adekola Films Production'",
    "approved": true,
-   "handle": "@oafptv"
+   "handle": "@oafptv",
+   "skip": "\\b(graduation|ceremony|award presentation|behind the scenes?|re-upload)\\b",
+   "minEpisodes": 2
   },
   {
    "platform": "youtube",
@@ -994,7 +996,10 @@
    ],
    "owner": "Wale Adenuga Productions (WAP); 'The official YouTube channel for wapTV' (Super Story, Papa Ajasco, This Life)",
    "approved": true,
-   "handle": "@waptvchannel"
+   "handle": "@waptvchannel",
+   "seriesOnly": true,
+   "minEpisodes": 3,
+   "skip": "\\b(health matta|money matta|marry me|love battle|trends\\.com|workshop|tcoa|talk show|interview|review)\\b"
   },
   {
    "platform": "youtube",
@@ -1037,7 +1042,8 @@
    ],
    "owner": "Sylvester Uwadiae, Edo-language film producer; 'Official YouTube Channel ... Latest Edo Movies'",
    "approved": true,
-   "handle": "@sylvesteruwadiaetv"
+   "handle": "@sylvesteruwadiaetv",
+   "skip": "\\b(live on stage|comedy show|concert)\\b"
   }
  ]
 }
