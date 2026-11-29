@@ -62,3 +62,9 @@ test('diagnostics row exposes the test title with an in-app stream', async () =>
     assert.equal(st.streams[0].url, 'https://files.example/t.mp4');
   });
 });
+
+test('test.js never prints playback tokens', () => {
+  const src = require('fs').readFileSync(require('path').join(__dirname, '..', 'test.js'), 'utf8');
+  require('node:assert').match(src, /const mask = /);
+  require('node:assert').doesNotMatch(src, /\$\{x\.url\}/);
+});

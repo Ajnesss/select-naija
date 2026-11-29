@@ -31,6 +31,9 @@ function args(argv) {
   return out;
 }
 
+// Never print access tokens (CI logs are public).
+const mask = (u) => String(u || '').replace(/(playbackToken|token|Signature|Key-Pair-Id|Policy)=[^&\s"]+/g, '$1=<hidden>');
+
 const c = process.stdout.isTTY ? { g: (s) => `\x1b[32m${s}\x1b[0m`, r: (s) => `\x1b[31m${s}\x1b[0m`, y: (s) => `\x1b[33m${s}\x1b[0m`, b: (s) => `\x1b[1m${s}\x1b[0m`, d: (s) => `\x1b[2m${s}\x1b[0m` } : { g: String, r: String, y: String, b: String, d: String };
 
 (async () => {
@@ -61,7 +64,7 @@ const c = process.stdout.isTTY ? { g: (s) => `\x1b[32m${s}\x1b[0m`, r: (s) => `\
 
   const started = Date.now();
   const { streams, reports } = await engine.run({ ...request, private: true }, { verify: opt.verify, useCache: false });
-  if (opt.json) return console.log(JSON.stringify({ request, reports, streams }, null, 2));
+  if (opt.json) return console.log(mask(JSON.stringify({ request, reports, streams }, null, 2)));
 
   console.log(c.b(`\n${request.name}${request.year ? ` (${request.year})` : ''}`), c.d(`[${request.type}${request.season != null ? ` S${request.season}E${request.episode}` : ''}] resolved via ${request.source}`));
   for (const r of reports) {
