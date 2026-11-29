@@ -26,9 +26,11 @@ const stability = (checks, okTest) => {
 
 // Per stream target (film or episode): list of working sources.
 const targets = new Map(); // key -> { title, type, lang, sources: Map(sourceKey -> {provider, working, stable}) }
-const add = (key, title, src, working, stable) => {
-  if (!targets.has(key)) targets.set(key, { title, sources: new Map() });
+const add = (key, title, src, working, stable, upload) => {
+  if (!targets.has(key)) targets.set(key, { title, sources: new Map(), uploads: new Map() });
   const t = targets.get(key);
+  // Distinct playable videos per provider (quality variants of one video are one upload).
+  if (working && upload) { if (!t.uploads.has(src.provider)) t.uploads.set(src.provider, new Set()); t.uploads.get(src.provider).add(upload); }
   const prevSrc = t.sources.get(src.key);
   // A source counts as working if any of its uploads works (that is the in-source fallback).
   t.sources.set(src.key, { provider: src.provider, working: working || prevSrc?.working || false, stable: (stable ?? 0) >= 0.9 || prevSrc?.stable || false, checked: stable != null || prevSrc?.checked || false });
@@ -41,16 +43,28 @@ for (const link of data.allLinks.filter((l) => l.kind === 'youtube' && l.ytId)) 
   const h = yt[link.ytId];
   const working = h?.api === 'ok';
   const stab = stability(h?.checks, (c) => c === true);
-  add(key, t, { key: `youtube:${link.source || link.channel || 'unknown'}`, provider: 'YouTube' }, working, stab);
+  add(key, t, { key: `youtube:${link.source || link.channel || 'unknown'}`, provider: 'YouTube' }, working, stab,
+    // Parts of one film (Part 1 of 2, …) are one upload, not alternatives. (Simplification: a part counts the set as playable.)
+    /^Part \d+ of \d+/i.test(link.label || '') ? `${link.source || 'unknown'}:parts` : link.ytId);
 }
 for (const [key, e] of Object.entries(live)) {
   const t = data.byId.get(key.split(':')[0]);
   if (!t) continue;
   const last = e.checks.at(-1);
-  add(key, t, { key: e.provider || 'live', provider: e.provider || 'live' }, last?.result === 'ok', stability(e.checks, (c) => c.result === 'ok'));
+  add(key, t, { key: e.provider || 'live', provider: e.provider || 'live' }, last?.result === 'ok', stability(e.checks, (c) => c.result === 'ok'), key);
 }
 
-const listedWithoutStream = data.titles.filter((t) => t.type === 'movie' && !targets.has(t.id)).length;
+// One population for every film figure: all films in the catalogue.
+const allFilms = data.titles.filter((t) => t.type === 'movie');
+const noStream = allFilms.filter((t) => !targets.has(t.id));
+const linkKinds = new Map();
+for (const l of data.allLinks) { if (!linkKinds.has(l.titleId)) linkKinds.set(l.titleId, new Set()); linkKinds.get(l.titleId).add(l.kind); }
+const noStreamExternalOnly = noStream.filter((t) => linkKinds.get(t.id)?.has('external')).length;
+const listedWithoutStream = noStream.length;
+// Device playback in Nuvio, as reported by the user (data/device-playback.json). Not automated.
+const devicePath = path.join(root, 'data', 'device-playback.json');
+const device = fs.existsSync(devicePath) ? JSON.parse(fs.readFileSync(devicePath, 'utf8')).tests : [];
+const deviceTested = new Set(device.filter((x) => /play/i.test(x.result)).map((x) => `${x.titleId}|${x.provider}`)).size;
 const films = [...targets.entries()].filter(([k, t]) => t.title.type === 'movie' && !k.includes(':'));
 const eps = [...targets.entries()].filter(([k, t]) => t.title.type === 'series' && k.includes(':'));
 const working = (t) => [...t.sources.values()].filter((s) => s.working);
@@ -58,6 +72,7 @@ const providersOf = (t) => new Set(working(t).map((s) => s.provider));
 const summarise = (list) => ({
   total: list.length,
   working: list.filter(([, t]) => working(t).length).length,
+  sameProviderMulti: list.filter(([, t]) => [...t.uploads.values()].some((u) => u.size >= 2)).length,
   twoSources: list.filter(([, t]) => working(t).length >= 2).length,
   twoProviders: list.filter(([, t]) => providersOf(t).size >= 2).length,
   stable: list.filter(([, t]) => working(t).some((s) => s.stable)).length,
@@ -78,23 +93,39 @@ const fails = { YouTube: { checks: 0, failed: 0 }, };
 for (const h of Object.values(yt)) for (const c of h.checks || []) { fails.YouTube.checks += 1; if (c !== true) fails.YouTube.failed += 1; }
 for (const e of Object.values(live)) { const p = e.provider || 'live'; fails[p] = fails[p] || { checks: 0, failed: 0 }; for (const c of e.checks) if (now - Date.parse(c.at) <= 7 * DAY) { fails[p].checks += 1; if (c.result !== 'ok') fails[p].failed += 1; } }
 
-const out = { generatedAt: new Date(now).toISOString(), listedWithoutStream, films: summarise(films), episodes: { ...summarise(eps), seriesWithPlayableEpisodes: seriesPlayable }, byLanguage: byLang, providerFailureRate7d: Object.fromEntries(Object.entries(fails).map(([k, v]) => [k, v.checks ? Number((v.failed / v.checks).toFixed(4)) : null])) };
+const out = { generatedAt: new Date(now).toISOString(), catalogueFilms: allFilms.length, listedWithoutStream, noStreamExternalOnly, nuvioDeviceTested: deviceTested, films: summarise(films), episodes: { ...summarise(eps), seriesWithPlayableEpisodes: seriesPlayable }, byLanguage: byLang, providerFailureRate7d: Object.fromEntries(Object.entries(fails).map(([k, v]) => [k, v.checks ? Number((v.failed / v.checks).toFixed(4)) : null])) };
 const pct = (a, b) => (b ? `${((100 * a) / b).toFixed(1)}%` : '–');
 const md = [
   `# Playable coverage — ${out.generatedAt.slice(0, 16).replace('T', ' ')} UTC`,
   '',
-  '"Working" = YouTube says available (checked every 4 h) or the live provider\'s stream passed the full stream check (nightly).',
-  '"Stable" = working in ≥ 90% of checks over 14 days. Device playback in Nuvio is recorded separately.',
+  'Definitions:',
+  '- **Playable**: YouTube, the official API reports the video available (every 4 h; YouTube streams themselves are not fetched). Live providers (FaithStream), the full stream check passed in the latest nightly run (playlist, variant and video segments recognised).',
+  '- **Several streams, same provider**: two or more different playable videos from one provider. Quality variants of one video do not count.',
+  '- **Several YouTube channels**: playable uploads from 2+ different channels. Still one provider: if YouTube fails, all fail.',
+  '- **Independent providers**: playable streams from 2+ different providers (e.g. YouTube and FaithStream).',
+  '- **Nuvio device-tested**: the user confirmed playback on a real device (data/device-playback.json). Automated checks are not device tests.',
   '',
-  '| | Films | Episodes |',
+  `Every film figure uses the same population: all ${out.catalogueFilms} films in the catalogue.`,
+  '',
+  '| Films | Count | Share of catalogue |',
   '| --- | --- | --- |',
-  `| With at least one working stream | ${out.films.working} of ${out.films.total} (${pct(out.films.working, out.films.total)}) | ${out.episodes.working} of ${out.episodes.total} (${pct(out.episodes.working, out.episodes.total)}) |`,
-  `| With 2+ working independent sources | ${out.films.twoSources} | ${out.episodes.twoSources} |`,
-  `| …of which from 2+ different providers | ${out.films.twoProviders} | ${out.episodes.twoProviders} |`,
-  `| Stable (survive repeated checks) | ${out.films.stable} | ${out.episodes.stable} |`,
-  `| A source failed but another still works (recovered) | ${out.films.recovered} | ${out.episodes.recovered} |`,
-  `| Series with playable episodes | | ${seriesPlayable} |`,
-  `| Films in the catalogue with no stream source at all | ${listedWithoutStream} | |`,
+  `| In the catalogue | ${out.catalogueFilms} | 100% |`,
+  `| At least one playable stream | ${out.films.working} | ${pct(out.films.working, out.catalogueFilms)} |`,
+  `| Several playable streams, same provider | ${out.films.sameProviderMulti} | ${pct(out.films.sameProviderMulti, out.catalogueFilms)} |`,
+  `| …of which on several YouTube channels | ${out.films.twoSources - out.films.twoProviders} | ${pct(out.films.twoSources - out.films.twoProviders, out.catalogueFilms)} |`,
+  `| Playable from 2+ independent providers | ${out.films.twoProviders} | ${pct(out.films.twoProviders, out.catalogueFilms)} |`,
+  `| Stream listed, none playable at last check | ${out.films.total - out.films.working} | ${pct(out.films.total - out.films.working, out.catalogueFilms)} |`,
+  `| No in-app stream at all | ${out.listedWithoutStream} | ${pct(out.listedWithoutStream, out.catalogueFilms)} |`,
+  `| …of which only an outside-app link (Tubi, Prime, Netflix…) | ${out.noStreamExternalOnly} | |`,
+  `| Stable (playable in ≥ 90% of checks over 14 days) | ${out.films.stable} | ${pct(out.films.stable, out.catalogueFilms)} |`,
+  `| Nuvio device-tested (title + provider pairs) | ${out.nuvioDeviceTested} | |`,
+  '',
+  '| Episodes | Count |',
+  '| --- | --- |',
+  `| With a stream source | ${out.episodes.total} |`,
+  `| Playable | ${out.episodes.working} (${pct(out.episodes.working, out.episodes.total)}) |`,
+  `| Playable from 2+ independent providers | ${out.episodes.twoProviders} |`,
+  `| Series with playable episodes | ${seriesPlayable} |`,
   '',
   '## Films with a working stream, by language',
   '',

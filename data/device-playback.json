@@ -1,0 +1,7 @@
+{
+ "about": "Playback confirmed by the user on a real device in Nuvio (not automated). Add an entry after each device test the user reports.",
+ "tests": [
+  { "date": "2026-11-17", "titleId": "God Calling", "provider": "FaithStream", "device": "user's device, private install", "result": "played (reported by user)" },
+  { "date": "2026-11-29", "titleId": "God Calling", "provider": "FaithStream", "device": "user's device, private install", "result": "played past the 60-minute token expiry on the fixed-quality stream (reported by user)" }
+ ]
+}

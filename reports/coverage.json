@@ -1,9 +1,13 @@
 {
- "generatedAt": "2026-11-29T13:01:24.100Z",
+ "generatedAt": "2026-11-29T13:14:31.534Z",
+ "catalogueFilms": 13963,
  "listedWithoutStream": 1610,
+ "noStreamExternalOnly": 1460,
+ "nuvioDeviceTested": 1,
  "films": {
   "total": 12353,
   "working": 12335,
+  "sameProviderMulti": 1321,
   "twoSources": 26,
   "twoProviders": 0,
   "stable": 12332,
@@ -12,6 +16,7 @@
  "episodes": {
   "total": 3643,
   "working": 3642,
+  "sameProviderMulti": 152,
   "twoSources": 0,
   "twoProviders": 0,
   "stable": 3642,
