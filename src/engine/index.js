@@ -98,7 +98,7 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
       match: (c) => report.matches.push(c),
     };
     try {
-      const results = await withTimeout(Promise.resolve(m.resolve(request, ctx)), engineCfg.providerTimeoutMs, m.key);
+      const results = await withTimeout(Promise.resolve(m.resolve(request, ctx)), verify ? Math.max(engineCfg.providerTimeoutMs, 30000) : engineCfg.providerTimeoutMs, m.key); // CLI checks start cold (sign-in, full catalogue)
       report.results = (results || []).filter((r) => r && r.url).map((r) => ({ ...r, provider: m.key, providerName: r.providerName || s.name || m.key }));
       for (const r of report.results) r.expiresAt = r.expiresAt || expiryOf(r.url);
       // Deep check (manifest → variant → segments, or container bytes) for the CLI and for providers whose links

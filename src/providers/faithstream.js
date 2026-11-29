@@ -153,7 +153,7 @@ module.exports = {
       // the best variant up to 1080p, plus a light ~480p one for slow connections. The master stays a fallback.
       let variants = [];
       try {
-        const res = await ctx.client.request(url, { headers: { Referer: `${SITE}/`, Origin: SITE } });
+        const res = await ctx.client.request(url, { headers: { Referer: `${SITE}/`, Origin: SITE }, timeoutMs: 2500, retries: 0 });
         variants = parsePlaylist(await res.text(), res.finalUrl || url).variants.filter((v) => v.height);
       } catch (err) { ctx.log(`${x.title}: could not read quality list (${err.message}); using the adaptive stream`); }
       const best = variants.filter((v) => v.height <= 1080).sort((a, b) => b.height - a.height || b.bandwidth - a.bandwidth)[0];
