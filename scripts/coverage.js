@@ -88,12 +88,34 @@ for (const [, t] of films) {
 }
 const seriesPlayable = new Set(eps.filter(([, t]) => working(t).length).map(([k]) => k.split(':')[0])).size;
 
+// By source, and what this phase added (reports/coverage-baseline.json = playable set at the start of the phase).
+const playableFilms = films.filter(([, t]) => working(t).length);
+const playableEps = eps.filter(([, t]) => working(t).length);
+const has = (t, p) => providersOf(t).has(p);
+const bySource = (list) => ({
+  youtube: list.filter(([, t]) => has(t, 'YouTube')).length,
+  youtubeOnly: list.filter(([, t]) => has(t, 'YouTube') && providersOf(t).size === 1).length,
+  independent: list.filter(([, t]) => [...providersOf(t)].some((p) => p !== 'YouTube')).length,
+  independentOnly: list.filter(([, t]) => ![...providersOf(t)].includes('YouTube')).length,
+  perProvider: Object.fromEntries([...new Set(list.flatMap(([, t]) => [...providersOf(t)]))].map((p) => [p, list.filter(([, t]) => has(t, p)).length])),
+});
+const basePath = path.join(root, 'reports', 'coverage-baseline.json');
+const base = fs.existsSync(basePath) ? JSON.parse(fs.readFileSync(basePath, 'utf8')) : null;
+const phase = base && (() => {
+  const bf = new Set(base.filmIds); const be = new Set(base.episodeIds);
+  const nf = playableFilms.filter(([k]) => !bf.has(k)); const ne = playableEps.filter(([k]) => !be.has(k));
+  const lostF = base.filmIds.filter((k) => !playableFilms.some(([j]) => j === k)).length;
+  return { since: base.commit, films: { before: base.films, now: playableFilms.length, added: nf.length, noLongerPlayable: lostF, addedBySource: bySource(nf) },
+    episodes: { before: base.episodes, now: playableEps.length, added: ne.length, addedBySource: bySource(ne) },
+    series: { before: base.series, now: seriesPlayable } };
+})();
+
 // Provider reliability: share of failed checks over the last 7 days.
 const fails = { YouTube: { checks: 0, failed: 0 }, };
 for (const h of Object.values(yt)) for (const c of h.checks || []) { fails.YouTube.checks += 1; if (c !== true) fails.YouTube.failed += 1; }
 for (const e of Object.values(live)) { const p = e.provider || 'live'; fails[p] = fails[p] || { checks: 0, failed: 0 }; for (const c of e.checks) if (now - Date.parse(c.at) <= 7 * DAY) { fails[p].checks += 1; if (c.result !== 'ok') fails[p].failed += 1; } }
 
-const out = { generatedAt: new Date(now).toISOString(), catalogueFilms: allFilms.length, listedWithoutStream, noStreamExternalOnly, nuvioDeviceTested: deviceTested, films: summarise(films), episodes: { ...summarise(eps), seriesWithPlayableEpisodes: seriesPlayable }, byLanguage: byLang, providerFailureRate7d: Object.fromEntries(Object.entries(fails).map(([k, v]) => [k, v.checks ? Number((v.failed / v.checks).toFixed(4)) : null])) };
+const out = { phase, filmsBySource: bySource(playableFilms), episodesBySource: bySource(playableEps), generatedAt: new Date(now).toISOString(), catalogueFilms: allFilms.length, listedWithoutStream, noStreamExternalOnly, nuvioDeviceTested: deviceTested, films: summarise(films), episodes: { ...summarise(eps), seriesWithPlayableEpisodes: seriesPlayable }, byLanguage: byLang, providerFailureRate7d: Object.fromEntries(Object.entries(fails).map(([k, v]) => [k, v.checks ? Number((v.failed / v.checks).toFixed(4)) : null])) };
 const pct = (a, b) => (b ? `${((100 * a) / b).toFixed(1)}%` : '–');
 const md = [
   `# Playable coverage — ${out.generatedAt.slice(0, 16).replace('T', ' ')} UTC`,
@@ -127,6 +149,32 @@ const md = [
   `| Playable from 2+ independent providers | ${out.episodes.twoProviders} |`,
   `| Series with playable episodes | ${seriesPlayable} |`,
   '',
+  '## Playable coverage by source',
+  '',
+  'YouTube channels count as one provider. Independent providers are streaming services other than YouTube (now: FaithStream).',
+  '',
+  '| | Films | Episodes |',
+  '| --- | --- | --- |',
+  `| Playable via YouTube | ${out.filmsBySource.youtube} | ${out.episodesBySource.youtube} |`,
+  `| …YouTube only | ${out.filmsBySource.youtubeOnly} | ${out.episodesBySource.youtubeOnly} |`,
+  `| Playable via an independent provider | ${out.filmsBySource.independent} | ${out.episodesBySource.independent} |`,
+  `| …independent provider only (not on YouTube) | ${out.filmsBySource.independentOnly} | ${out.episodesBySource.independentOnly} |`,
+  ...Object.entries(out.filmsBySource.perProvider).filter(([p]) => p !== 'YouTube').map(([p, n]) => `| …${p === 'faithstream' ? 'FaithStream' : p} | ${n} | ${out.episodesBySource.perProvider[p] || 0} |`),
+  `| Both YouTube and an independent provider | ${out.films.twoProviders} | ${out.episodes.twoProviders} |`,
+  '',
+  ...(phase ? [
+    `## This phase (since ${phase.since})`,
+    '',
+    '| | Films | Episodes | Series with playable episodes |',
+    '| --- | --- | --- | --- |',
+    `| At the start | ${phase.films.before} | ${phase.episodes.before} | ${phase.series.before} |`,
+    `| Now | ${phase.films.now} | ${phase.episodes.now} | ${phase.series.now} |`,
+    `| Newly playable | ${phase.films.added} | ${phase.episodes.added} | |`,
+    `| …via YouTube | ${phase.films.addedBySource.youtube} | ${phase.episodes.addedBySource.youtube} | |`,
+    `| …via an independent provider | ${phase.films.addedBySource.independent} | ${phase.episodes.addedBySource.independent} | |`,
+    `| Playable at the start, not now | ${phase.films.noLongerPlayable} | | |`,
+    '',
+  ] : []),
   '## Films with a working stream, by language',
   '',
   '| Language | Working | Listed |',
