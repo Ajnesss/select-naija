@@ -80,6 +80,9 @@ function toItems(list) {
       seriesId: v.seriesId || null,
       publisher: v.metadata?.publisherLabel || null,
       uploader: v.uploaderId || null,
+      // Credited cast (names only) and keywords: used to recognise Nigerian productions with thin descriptions.
+      cast: (Array.isArray(v.casts) ? v.casts : []).map((c) => (typeof c === 'string' ? c : c?.name || c?.fullName || c?.cast?.name || '')).filter(Boolean),
+      keywords: Array.isArray(v.keywords) ? v.keywords.map(String) : [],
     };
   }).filter((x) => x.id && x.title);
 }

@@ -61,7 +61,10 @@ function sameName(a, b) {
   return d[x.length][y.length] <= 2;
 }
 const known = (name) => [...KNOWN_NIGERIAN].some((k) => sameName(k, name));
-const isNigerian = (x, name) => known(name) || /mount zion/i.test(x.publisher || '') || NIGERIAN_TEXT.test(`${x.description} ${x.title}`);
+// Yoruba and Igbo given-name/surname stems that are distinctively Nigerian (used on credited cast only).
+const NIGERIAN_CAST = /\b(ade[a-z]+|olu[a-z]+|oluwa[a-z]*|ayo[a-z]+|bola[a-z]*|femi|tunde|kunle|yemi|toyin|funmi[a-z]*|bukola|damilola|temitope|chukwu[a-z]*|chi[a-z]{3,}|nnamdi|ngozi|nkechi|okafor|okonkwo|eze[a-z]*|nwa[a-z]+|uche[a-z]*|ifeanyi|emeka|obinna|bamiloye|ogunleye|odunlade|ajayi|adeyemi|okoro|ibe[a-z]+)\b/i;
+const isNigerian = (x, name) => known(name) || /mount zion/i.test(x.publisher || '') || NIGERIAN_TEXT.test(`${x.description} ${x.title} ${(x.keywords || []).join(' ')}`)
+  || (x.cast || []).filter((c) => NIGERIAN_CAST.test(c)).length >= 2;
 
 async function main() {
   const client = createClient({ timeoutMs: 15000, rateLimit: 4 });
@@ -71,7 +74,7 @@ async function main() {
   fs.mkdirSync(path.join(__dirname, '..', 'reports'), { recursive: true });
   fs.writeFileSync(path.join(__dirname, '..', 'reports', 'faithstream-catalogue.json'), `${JSON.stringify(items.map((x) => ({
     title: x.title, type: x.typeName || x.type, minutes: x.minutes, year: x.year, regions: x.regions, publisher: x.publisher,
-    series: x.seriesTitle, nigerian: isNigerian(x, x.title), description: String(x.description || '').slice(0, 240),
+    series: x.seriesTitle, cast: (x.cast || []).slice(0, 6), keywords: (x.keywords || []).slice(0, 6), nigerian: isNigerian(x, x.title), description: String(x.description || '').slice(0, 240),
   })), null, 1)}\n`);
   const episodic = (x) => /series|episode/i.test(`${x.type} ${x.typeName}`);
   const filmLike = (x) => /movie|film/i.test(`${x.type} ${x.typeName}`);

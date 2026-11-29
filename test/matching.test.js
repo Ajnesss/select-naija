@@ -103,3 +103,10 @@ test('Kannywood volume pairs ("Mela 1&2", "Mela 3&4") are the parts of one film'
   assert.equal(parseTitle('MELA 3&4 ORIGINAL').name, 'Mela');
   assert.equal(parseTitle('Tom & Jerry').part, null);
 });
+
+test('FaithStream: a thinly described film counts as Nigerian when two credited cast names are distinctively Nigerian', () => {
+  const { isNigerian } = faithDiscover;
+  assert.ok(isNigerian({ title: 'WOUNDED', description: 'WOUNDED', cast: ['Femi Adebayo', 'Chioma Okafor'] }, 'Wounded'));
+  assert.ok(!isNigerian({ title: 'Million Dollar Baby', description: 'An old coach trains a boxer', cast: ['Clint Eastwood', 'Hilary Swank'] }, 'Million Dollar Baby'));
+  assert.ok(!isNigerian({ title: 'X', description: '', cast: ['Chris Pratt', 'Chiwetel Ejiofor'] }, 'X'), 'one Nigerian-looking name is not enough');
+});
