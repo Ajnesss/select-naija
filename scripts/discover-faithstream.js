@@ -67,6 +67,12 @@ async function main() {
   const client = createClient({ timeoutMs: 15000, rateLimit: 4 });
   const ctx = { client, env: process.env, log: (m) => console.log(`  › ${m}`), match: () => {} };
   const items = await faithstream.loadCatalogue(ctx);
+  // Full catalogue listing (titles and metadata only, no stream addresses), so missed Nigerian titles can be reviewed.
+  fs.mkdirSync(path.join(__dirname, '..', 'reports'), { recursive: true });
+  fs.writeFileSync(path.join(__dirname, '..', 'reports', 'faithstream-catalogue.json'), `${JSON.stringify(items.map((x) => ({
+    title: x.title, type: x.typeName || x.type, minutes: x.minutes, year: x.year, regions: x.regions, publisher: x.publisher,
+    series: x.seriesTitle, nigerian: isNigerian(x, x.title), description: String(x.description || '').slice(0, 240),
+  })), null, 1)}\n`);
   const episodic = (x) => /series|episode/i.test(`${x.type} ${x.typeName}`);
   const filmLike = (x) => /movie|film/i.test(`${x.type} ${x.typeName}`);
 
