@@ -13,6 +13,7 @@ const LANGUAGES = {
   ig: 'Igbo',
   ha: 'Hausa',
   pcm: 'Pidgin',
+  bin: 'Edo',
 };
 
 function readJson(file, fallback) {
