@@ -50,8 +50,10 @@ function totalMinutes(t) {
  * keep the release-year rule.
  */
 function sameWork(a, b) {
-  const ma = totalMinutes(a);
-  const mb = totalMinutes(b);
+  // Running time: from the uploaded parts, or the catalogue's stated runtime ("75 min").
+  const mins = (t) => totalMinutes(t) || Number(String(t.runtime || '').match(/\d+/)?.[0]) || null;
+  const ma = mins(a);
+  const mb = mins(b);
   if (ma && mb) {
     const diff = Math.abs(ma - mb);
     const sharesCast = (a.cast || []).some((c) => (b.cast || []).includes(c));
@@ -63,7 +65,9 @@ function sameWork(a, b) {
     const matching = shared.filter((e) => Math.abs((len.get(`${e.season}:${e.episode}`) || 0) - (e.minutes || 0)) <= 2);
     return shared.length >= 2 && matching.length >= 0.6 * shared.length;
   }
-  return !a.year || !b.year || Math.abs(a.year - b.year) <= 1;
+  // Without running times, only matching release years confirm it. A missing year is not evidence: Nollywood reuses
+  // names so often that "same name, unknown year" merged different films (e.g. two unrelated "Stranded" films).
+  return Boolean(a.year && b.year && Math.abs(a.year - b.year) <= 1);
 }
 
 function loadData(
@@ -232,8 +236,22 @@ function loadData(
   const live = readJson(path.join(dataDir, 'faithstream.json'), { titles: [] });
   for (const lt of live.titles || []) {
     if (!lt?.id || !lt.name) continue;
-    const same = titles.find((t) => t.type === lt.type && normalizeName(t.name) === normalizeName(lt.name) && (!t.year || !lt.year || Math.abs(t.year - lt.year) <= 1));
-    if (same) { same.live = [...new Set([...(same.live || []), ...(lt.live || [])])]; continue; }
+    // Same name is not enough (Nollywood reuses names): the year or the running time must also agree.
+    const mins = (x) => Number(String(x.runtime || '').match(/\d+/)?.[0]) || null;
+    const confirmed = (t) => (t.year && lt.year && Math.abs(t.year - lt.year) <= 1)
+      || (mins(t) && mins(lt) && Math.abs(mins(t) - mins(lt)) <= Math.max(4, 0.05 * Math.max(mins(t), mins(lt))));
+    const same = titles.find((t) => t.type === lt.type && normalizeName(t.name) === normalizeName(lt.name) && confirmed(t));
+    if (same) {
+      // Keep the provider's own ids on the merged title, so play requests go straight to the right video.
+      same.live = [...new Set([...(same.live || []), ...(lt.live || [])])];
+      if (lt.fsIds) { same.fsIds = lt.fsIds; if (lt.fsParts) same.fsParts = true; }
+      if (lt.videos && same.type === 'series') {
+        const byKey = new Map((same.videos || []).map((v) => [`${v.season}:${v.episode}`, v]));
+        for (const v of lt.videos) byKey.set(`${v.season}:${v.episode}`, { ...(byKey.get(`${v.season}:${v.episode}`) || {}), ...v });
+        same.videos = [...byKey.values()].sort((a, b) => a.season - b.season || a.episode - b.episode);
+      }
+      continue;
+    }
     if (byId.has(lt.id)) continue;
     titles.push(lt);
     byId.set(lt.id, lt);
@@ -430,4 +448,4 @@ function loadData(
   };
 }
 
-module.exports = { loadData, LANGUAGES, readJson, sameWork };
+module.exports = { loadData, LANGUAGES, readJson, sameWork, totalMinutes };

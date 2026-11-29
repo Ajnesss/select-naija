@@ -17,6 +17,7 @@ const KEEP = 30;
   const data = loadData(path.join(__dirname, '..', 'data'));
   const prev = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, 'utf8')) : { items: {} };
   const engine = createEngine({});
+  await engine.warm();
   const at = new Date().toISOString();
   const targets = [];
   for (const t of data.titles.filter((x) => x.live?.length)) {
@@ -32,7 +33,7 @@ const KEEP = 30;
     const entry = prev.items[x.key] || { checks: [] };
     const result = good.length ? 'ok' : results.length ? `failed: ${results[0].v?.reason || 'unknown'}` : `no stream: ${reports.map((r) => r.error || r.status).join('; ')}`;
     entry.checks = [...entry.checks, { at, result, streams: results.length, working: good.length, maxHeight: Math.max(0, ...good.flatMap((y) => y.v.heights || [])) || null }].slice(-KEEP);
-    entry.provider = results[0]?.provider || entry.provider || null;
+    entry.provider = results[0]?.provider || entry.provider || data.byId.get(x.id.split(':')[0])?.live?.[0] || null;
     if (good.length) { entry.lastOkAt = at; entry.failingSince = null; ok += 1; } else entry.failingSince = entry.failingSince || at;
     prev.items[x.key] = entry;
     console.log(`${good.length ? 'OK  ' : 'FAIL'} ${x.key} ${good.length ? `${good.length}/${results.length} working${entry.checks.at(-1).maxHeight ? `, up to ${entry.checks.at(-1).maxHeight}p` : ''}` : result}`);

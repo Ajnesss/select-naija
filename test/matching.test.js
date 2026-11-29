@@ -55,3 +55,21 @@ test('YouTube uploads of the same film merge; same-named different films do not'
   assert.ok(sameWork(s1, { episodes: [{ season: 1, episode: 1, minutes: 22 }, { season: 1, episode: 2, minutes: 24 }] }));
   assert.ok(!sameWork(s1, { episodes: [{ season: 1, episode: 1, minutes: 45 }, { season: 1, episode: 2, minutes: 44 }] }));
 });
+
+test('live-provider titles merge into catalogue titles only when year or running time agrees', () => {
+  const fs = require('fs'); const os = require('os'); const path = require('path');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sn-'));
+  const src = path.join(__dirname, '..', 'data');
+  for (const f of fs.readdirSync(src)) if (f.endsWith('.json')) fs.copyFileSync(path.join(src, f), path.join(dir, f));
+  fs.writeFileSync(path.join(dir, 'faithstream.json'), JSON.stringify({ titles: [
+    { id: 'snaija-fs-stranded', type: 'movie', name: 'Stranded', live: ['faithstream'], fsIds: ['a'] }, // no year/runtime: must stay separate
+    { id: 'snaija-fs-x', type: 'movie', name: 'Stranded', runtime: '76 min', live: ['faithstream'], fsIds: ['b'] }, // runtime agrees with a 75-min catalogue film
+  ] }));
+  const { loadData } = require('../src/data');
+  const d = loadData(dir);
+  const catalogue = d.titles.filter((t) => t.name === 'Stranded' && t.year === 2022);
+  if (catalogue.length) {
+    assert.ok(d.byId.has('snaija-fs-stranded'), 'a FaithStream film with no year/runtime must not be merged by name');
+    assert.deepEqual(catalogue[0].fsIds, ['b']);
+  }
+});

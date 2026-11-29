@@ -50,6 +50,11 @@ function createServer(options = {}) {
   const engine = options.engine !== undefined ? options.engine : process.env.SELECT_NAIJA_LIVE_PROVIDERS === '0' ? null : createEngine({ fetchImpl });
   // Private installs (household use): the install URL carries the server's SELECT_NAIJA_PRIVATE_KEY.
   const privateKey = options.privateKey ?? process.env.SELECT_NAIJA_PRIVATE_KEY;
+  // Sign in / load catalogues of live providers now and every 5 hours (inside this process, no extra job).
+  if (engine && options.engine === undefined) {
+    engine.warm().catch(() => {});
+    setInterval(() => engine.warm().catch(() => {}), 5 * 3600 * 1000).unref();
+  }
   const isPrivateInstall = (cfg) => Boolean(privateKey && privateKey.length >= 16 && cfg.k === privateKey);
   let data = loadData(dataDir);
   let loadedAt = new Date().toISOString();

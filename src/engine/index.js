@@ -172,7 +172,16 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
     return out;
   }
 
-  return { run, runOne, streamsFor, status, coverage, providers: mods.map((m) => m.key), settings };
+  /** Prepares providers that need a session or catalogue (sign-in, listing) so play requests are fast. */
+  async function warm() {
+    await Promise.all(mods.filter((m) => typeof m.warm === 'function').map(async (m) => {
+      const missing = Object.values(settings[m.key]?.auth || {}).filter((name) => !env[name]);
+      if (missing.length) return;
+      try { await m.warm({ client: clientFor(m), config: settings[m.key] || {}, env, log: () => {}, match: () => {} }); } catch (err) { h(m.key).lastError = `warm-up: ${err.message}`; }
+    }));
+  }
+
+  return { run, runOne, streamsFor, status, coverage, warm, providers: mods.map((m) => m.key), settings };
 }
 
 module.exports = { createEngine, loadModules, settingsFor, withTimeout, PROVIDERS_DIR };

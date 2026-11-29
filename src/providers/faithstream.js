@@ -149,7 +149,7 @@ module.exports = {
       results.push({
         title: request.name,
         url,
-        quality: '720p',
+        quality: null, // taken from the stream check (FaithStream serves 144p–1080p)
         part: parts.length > 1 ? part : null,
         partCount: parts.length > 1 ? parts.length : null,
         season: request.season,
@@ -173,6 +173,8 @@ module.exports = {
   },
 
   loadCatalogue,
+  /** Signs in and loads the catalogue ahead of time, so the first play request is fast. */
+  async warm(ctx) { await loadCatalogue(ctx); },
   /** True when FaithStream issues a playback URL for this video (used by the nightly catalogue check). */
   async playable(ctx, id) {
     try { const p = await api(ctx, `/content/playback/url/${id}?region=GB`); return Boolean(p.data?.url || p.data?.cloudFrontUrl); } catch { return false; }
