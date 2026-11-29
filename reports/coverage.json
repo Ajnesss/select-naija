@@ -1,27 +1,27 @@
 {
- "generatedAt": "2026-11-29T11:50:31.686Z",
- "listedWithoutStream": 1636,
+ "generatedAt": "2026-11-29T11:58:30.257Z",
+ "listedWithoutStream": 1604,
  "films": {
-  "total": 12319,
-  "working": 12301,
-  "twoSources": 27,
-  "twoProviders": 0,
+  "total": 12351,
+  "working": 12332,
+  "twoSources": 28,
+  "twoProviders": 1,
   "stable": 12298,
   "recovered": 0
  },
  "episodes": {
-  "total": 3626,
-  "working": 3625,
+  "total": 3643,
+  "working": 3642,
   "twoSources": 0,
   "twoProviders": 0,
   "stable": 3625,
   "recovered": 0,
-  "seriesWithPlayableEpisodes": 207
+  "seriesWithPlayableEpisodes": 210
  },
  "byLanguage": {
   "en": {
-   "total": 11188,
-   "working": 11171
+   "total": 11220,
+   "working": 11202
   },
   "yo": {
    "total": 712,
@@ -37,6 +37,8 @@
   }
  },
  "providerFailureRate7d": {
-  "YouTube": 0.0016
+  "YouTube": 0.0016,
+  "live": 1,
+  "faithstream": 0
  }
 }
