@@ -1,4 +1,4 @@
-# Playable coverage — 2026-11-29 13:14 UTC
+# Playable coverage — 2026-11-29 13:29 UTC
 
 Definitions:
 - **Playable**: YouTube, the official API reports the video available (every 4 h; YouTube streams themselves are not fetched). Live providers (FaithStream), the full stream check passed in the latest nightly run (playlist, variant and video segments recognised).
@@ -7,38 +7,38 @@ Definitions:
 - **Independent providers**: playable streams from 2+ different providers (e.g. YouTube and FaithStream).
 - **Nuvio device-tested**: the user confirmed playback on a real device (data/device-playback.json). Automated checks are not device tests.
 
-Every film figure uses the same population: all 13963 films in the catalogue.
+Every film figure uses the same population: all 14377 films in the catalogue.
 
 | Films | Count | Share of catalogue |
 | --- | --- | --- |
-| In the catalogue | 13963 | 100% |
-| At least one playable stream | 12335 | 88.3% |
-| Several playable streams, same provider | 1321 | 9.5% |
+| In the catalogue | 14377 | 100% |
+| At least one playable stream | 12748 | 88.7% |
+| Several playable streams, same provider | 1359 | 9.5% |
 | …of which on several YouTube channels | 26 | 0.2% |
-| Playable from 2+ independent providers | 0 | 0.0% |
-| Stream listed, none playable at last check | 18 | 0.1% |
-| No in-app stream at all | 1610 | 11.5% |
+| Playable from 2+ independent providers | 12 | 0.1% |
+| Stream listed, none playable at last check | 19 | 0.1% |
+| No in-app stream at all | 1610 | 11.2% |
 | …of which only an outside-app link (Tubi, Prime, Netflix…) | 1460 | |
-| Stable (playable in ≥ 90% of checks over 14 days) | 12332 | 88.3% |
+| Stable (playable in ≥ 90% of checks over 14 days) | 12321 | 85.7% |
 | Nuvio device-tested (title + provider pairs) | 1 | |
 
 | Episodes | Count |
 | --- | --- |
-| With a stream source | 3643 |
-| Playable | 3642 (100.0%) |
+| With a stream source | 3780 |
+| Playable | 3779 (100.0%) |
 | Playable from 2+ independent providers | 0 |
-| Series with playable episodes | 210 |
+| Series with playable episodes | 287 |
 
 ## Films with a working stream, by language
 
 | Language | Working | Listed |
 | --- | --- | --- |
-| en | 11205 | 11222 |
+| en | 11617 | 11634 |
 | ig | 1330 | 1332 |
-| yo | 712 | 712 |
+| yo | 1136 | 1137 |
 | ha | 377 | 377 |
 
 ## Provider failure rate (share of failed checks: YouTube over its recent checks, live providers over 7 days)
 
-- YouTube: 0.16%
+- YouTube: 0.18%
 - faithstream: 0.00%
