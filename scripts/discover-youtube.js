@@ -163,7 +163,7 @@ async function main() {
       let info;
       if (reparse) {
         const id = channel.channelId || cache[channel.search]?.id
-          || Object.keys(videoCache).find((k) => channel.handle && videoCache[k].handle === channel.handle);
+          || Object.keys(videoCache).find((k) => channel.handle && String(videoCache[k].handle || '').toLowerCase() === channel.handle.toLowerCase());
         if (!id || !videoCache[id]) continue;
         info = { id, title: videoCache[id].title || channel.name, subscribers: videoCache[id].subscribers };
       } else info = await resolveChannel(channel, key, cache);
@@ -185,11 +185,18 @@ async function main() {
       result.titles.push(...titles);
       console.log(`${info.title}: ${videos.length} videos → ${titles.length} films`);
     } catch (err) {
-      const id = channel.channelId || cache[channel.search]?.id;
-      const kept = (previous?.titles || []).filter((t) => id && t.channel === id);
+      // API failure (e.g. daily quota): rebuild from the stored upload list with the current rules, so a quota
+      // error never drops a channel (channels added by @handle have no search-cache entry, so look them up by handle).
+      const id = channel.channelId || cache[channel.search]?.id
+        || Object.keys(videoCache).find((k) => channel.handle && String(videoCache[k].handle || '').toLowerCase() === channel.handle.toLowerCase());
+      let kept;
+      if (id && videoCache[id]?.videos) {
+        kept = buildTitles({ ...channel, user: id }, videoCache[id].videos, { idPrefix: 'snaija-yt' }).map((t) => ({ ...t, channelName: videoCache[id].title || channel.name }))
+          .filter((t) => !(channel.seriesOnly && t.type !== 'series') && !(t.type === 'series' && channel.minEpisodes && (t.episodes || []).length < channel.minEpisodes));
+      } else kept = (previous?.titles || []).filter((t) => id && t.channel === id);
       result.titles.push(...kept);
-      result.channels[channel.channelId || channel.handle] = { error: err.message, keptFromPreviousRun: kept.length };
-      console.error(`${channel.name}: ${err.message}; kept ${kept.length}`);
+      result.channels[id || channel.channelId || channel.handle] = { error: err.message, keptFromPreviousRun: kept.length };
+      console.error(`${channel.name}: ${err.message}; kept ${kept.length} (from stored uploads)`);
     }
   }
   // The same film on two channels: keep IDs unique (both stay, as alternative streams come later via matching).
