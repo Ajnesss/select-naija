@@ -1,0 +1,28 @@
+name: Research YouTube channels
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  lookup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Look up candidates
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node scripts/research-channels.js
+      - name: Save results
+        run: |
+          git config user.name "select-naija-research"
+          git config user.email "actions@users.noreply.github.com"
+          git add research/out/channels.json
+          git diff --cached --quiet || git commit -m "Research channel lookup $(date -u +%Y-%m-%dT%H:%M)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
