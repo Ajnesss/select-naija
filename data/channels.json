@@ -1063,7 +1063,8 @@
    ],
    "owner": "Hadiza Aliyu Gabon, Kannywood actress-producer; 'Hadiza Aliyu Gabon official YouTube channel'",
    "approved": true,
-   "handle": "@hadizagabonofficial"
+   "handle": "@hadizagabonofficial",
+   "skip": "^hadiza gabon\\s*:|\\bhira\\b|interview"
   },
   {
    "platform": "youtube",
@@ -1082,8 +1083,8 @@
    "languages": [
     "yo"
    ],
-   "owner": "Kunle Afod, Yoruba actor-producer; his named channel",
-   "approved": true,
+   "owner": "Kunle Afod, Yoruba actor-producer; his named channel — disabled after review: uploads are mostly interviews/gist",
+   "approved": false,
    "handle": "@kunleafodtv"
   },
   {
@@ -1104,8 +1105,8 @@
     "en",
     "ig"
    ],
-   "owner": "Kanayo O. Kanayo, actor-producer; his named channel",
-   "approved": true,
+   "owner": "Kanayo O. Kanayo, actor-producer; his named channel — disabled after review: uploads are mostly interviews/gist and unrelated videos (e.g. a clothing try-on), so ownership is doubtful",
+   "approved": false,
    "handle": "@kanayookanayotv"
   },
   {
