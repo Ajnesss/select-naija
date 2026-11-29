@@ -177,7 +177,10 @@ async function main() {
         videoCache[info.id] = { ...got, title: info.title, subscribers: info.subscribers, handle: channel.handle };
       }
       const videos = videoCache[info.id].videos;
-      const titles = buildTitles({ ...channel, user: info.id }, videos, { idPrefix: 'snaija-yt' }).map((t) => ({ ...t, channelName: info.title }));
+      const titles = buildTitles({ ...channel, user: info.id }, videos, { idPrefix: 'snaija-yt' }).map((t) => ({ ...t, channelName: info.title }))
+        // Channel rules (channels.json): seriesOnly for web-series channels whose other uploads are talk shows;
+        // minEpisodes drops one-off uploads that only look like a series.
+        .filter((t) => !(channel.seriesOnly && t.type !== 'series') && !(t.type === 'series' && channel.minEpisodes && (t.episodes || []).length < channel.minEpisodes));
       result.channels[info.id] = { name: info.title, handle: channel.handle, subscribers: info.subscribers, videos: videos.length, films: titles.length };
       result.titles.push(...titles);
       console.log(`${info.title}: ${videos.length} videos → ${titles.length} films`);

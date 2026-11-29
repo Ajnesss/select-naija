@@ -96,3 +96,10 @@ test('channel rules leave out event livestreams and talk shows, keep films and e
   ], { idPrefix: 'snaija-yt' });
   assert.deepEqual(titles.map((t) => t.name), ['Land of Fury']);
 });
+
+test('Kannywood volume pairs ("Mela 1&2", "Mela 3&4") are the parts of one film', () => {
+  const { parseTitle } = require('../scripts/discover-dailymotion');
+  assert.deepEqual([parseTitle('MELA 1&2 ORIGINAL').part, parseTitle('MELA 3&4 ORIGINAL').part], [1, 2]);
+  assert.equal(parseTitle('MELA 3&4 ORIGINAL').name, 'Mela');
+  assert.equal(parseTitle('Tom & Jerry').part, null);
+});

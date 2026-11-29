@@ -750,7 +750,8 @@
    ],
    "owner": "Ali Nuhu, Kannywood actor-director, co-chairman of FKD Productions; channel self-described as his own (472 uploads)",
    "approved": true,
-   "handle": "@alinuhu74"
+   "handle": "@alinuhu74",
+   "skip": "\\b(conversation|fans|interview|behind the scenes)\\b"
   },
   {
    "platform": "youtube",
@@ -865,7 +866,9 @@
    ],
    "owner": "NdaniTV (GTCO), producer of original web series (Skinny Girl in Transit, Rumour Has It)",
    "approved": true,
-   "handle": "@ndanitv"
+   "handle": "@ndanitv",
+   "seriesOnly": true,
+   "minEpisodes": 3
   }
  ]
 }

@@ -67,6 +67,8 @@ function parseTitle(raw) {
     return { ...base, part: null, season: Number(ha[2]), episode: Number(ha[3]) };
   }
   s = s.replace(/[\s|\-–:]*\bkashi\s+na\s+(\d{1,3})\b/i, ' part $1 | ');
+  // Kannywood uploads number the halves of a film as DVD volumes: "Mela 1&2", "Mela 3&4" = part 1, part 2.
+  s = s.replace(/\b(\d{1,2})\s*&\s*(\d{1,2})\b/, (m, a, b) => (Number(b) === Number(a) + 1 && Number(a) % 2 === 1 ? ` part ${Math.ceil(Number(b) / 2)} | ` : m));
   s = s.replace(/\bsaison\b/gi, 'season').replace(/\b[ée]pisode\b/gi, 'episode');
   // Series episodes: "Aiyetoro Town Season 2 Episode 19", "Best Friends in the World - S02E10".
   const ep = s.match(/^(.*?)[\s\-–:|]*\b(?:season|s)\s*(\d{1,2})\s*[-:,]?\s*(?:episode|ep\.?|e)\s*(\d{1,3})\b/i);
