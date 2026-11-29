@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-11-29T12:15:00.541Z",
- "listedWithoutStream": 1609,
+ "generatedAt": "2026-11-29T12:17:06.434Z",
+ "listedWithoutStream": 1610,
  "films": {
-  "total": 12354,
+  "total": 12353,
   "working": 12335,
-  "twoSources": 27,
-  "twoProviders": 1,
+  "twoSources": 26,
+  "twoProviders": 0,
   "stable": 12299,
   "recovered": 0
  },
@@ -20,7 +20,7 @@
  },
  "byLanguage": {
   "en": {
-   "total": 11223,
+   "total": 11222,
    "working": 11205
   },
   "yo": {
@@ -38,7 +38,6 @@
  },
  "providerFailureRate7d": {
   "YouTube": 0.0016,
-  "live": 1,
   "faithstream": 0
  }
 }

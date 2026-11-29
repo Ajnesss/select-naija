@@ -38,6 +38,9 @@ const KEEP = 30;
     prev.items[x.key] = entry;
     console.log(`${good.length ? 'OK  ' : 'FAIL'} ${x.key} ${good.length ? `${good.length}/${results.length} working${entry.checks.at(-1).maxHeight ? `, up to ${entry.checks.at(-1).maxHeight}p` : ''}` : result}`);
   }
+  // Titles no longer served by a live provider (renamed, merged differently, removed) leave the report.
+  const current = new Set(targets.map((x) => x.key));
+  for (const k of Object.keys(prev.items)) if (!current.has(k)) delete prev.items[k];
   prev.generatedAt = at;
   fs.writeFileSync(FILE, `${JSON.stringify(prev, null, 1)}\n`);
   console.log(`\nlive providers: ${ok}/${targets.length} films/episodes passed the stream check`);
