@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.0
+- Second independent provider for FaithStream films: the producer's own YouTube channel (Damilola Mike-Bamiloye, Mount Zion), with rules that leave out its livestreams, trailers and talk shows. 12 films now play from two independent providers.
+- FaithStream running times read from the playlists (the catalogue has none), so titles can be matched across providers; series match by episode lengths.
+- FaithStream fragments under 40 minutes are no longer offered as films.
+- Coverage report: one population (all catalogue films); same-provider vs several YouTube channels vs independent providers; Nuvio device tests recorded separately.
+
 ## 0.10.1
 - FaithStream: fixed-quality streams (≤1080p and ~480p) so films over an hour keep playing after the playlist token expires.
 - Stricter merge evidence (name + runtime or both years).
