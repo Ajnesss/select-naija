@@ -308,3 +308,23 @@ test('FaithStream discovery parses episodes, parts and typo variants', () => {
   assert.equal(m.pretty("CORPER'S LODGE"), "Corper's Lodge");
   assert.equal(m.pretty('DYING WITH THE KING'), 'Dying with the King');
 });
+
+test('faithstream: hands Nuvio fixed-quality variants (best ≤1080p and ~480p), not the adaptive master', async () => {
+  faithstream._reset();
+  const master = '#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=5000000,RESOLUTION=1920x1080\n1080/i.m3u8?playbackToken=t\n#EXT-X-STREAM-INF:BANDWIDTH=2500000,RESOLUTION=1280x720\n720/i.m3u8?playbackToken=t\n#EXT-X-STREAM-INF:BANDWIDTH=900000,RESOLUTION=854x480\n480/i.m3u8?playbackToken=t\n#EXT-X-STREAM-INF:BANDWIDTH=200000,RESOLUTION=256x144\n144/i.m3u8?playbackToken=t\n';
+  const fetchImpl = async (url, opts) => {
+    if (url.endsWith('/auth/login')) return res(200, { data: { accessToken: 'acct-token-0123456789abcdef' } });
+    if (url.includes('streaming-profiles')) return res(200, { data: [] });
+    if (url.includes('/content/series?')) return res(200, { data: { items: [] } });
+    if (url.includes('/content?limit=100&page=1')) return res(200, { data: { items: [{ id: 'f1', title: 'God Calling', type: 'movie' }] } });
+    if (url.includes('/content/playback/url/f1')) return res(200, { data: { url: 'https://gateway.thefaithstream.com/hls/f1/master.m3u8?playbackToken=t', expiresAt: '2026-11-29T13:00:00Z' } });
+    if (url.includes('/hls/f1/master.m3u8')) return res(200, master, { 'content-type': 'application/vnd.apple.mpegurl' });
+    return res(404, 'x');
+  };
+  const cfg = { engine: config.engine, providers: { faithstream: { name: 'FaithStream', enabled: true, auth: { email: 'FAITHSTREAM_EMAIL', password: 'FAITHSTREAM_PASSWORD' } } } };
+  const env = { FAITHSTREAM_EMAIL: 'me@example.com', FAITHSTREAM_PASSWORD: 'pw' };
+  const { streams } = await createEngine({ config: cfg, env, providers: [faithstream], fetchImpl }).run({ type: 'movie', name: 'God Calling', private: true, fsIds: ['f1'] });
+  assert.deepEqual(streams.map((s) => s.url.replace(/\?.*/, '')), ['https://gateway.thefaithstream.com/hls/f1/1080/i.m3u8', 'https://gateway.thefaithstream.com/hls/f1/480/i.m3u8']);
+  assert.match(streams[0].name, /1080p/);
+  assert.match(streams[1].title, /slow connections/);
+});

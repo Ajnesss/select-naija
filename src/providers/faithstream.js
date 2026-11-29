@@ -8,6 +8,7 @@
 // (install URLs carrying SELECT_NAIJA_PRIVATE_KEY); public installs never see it.
 
 const { scoreMatch, cleanTitle, detectPart } = require('../engine/matcher');
+const { parsePlaylist } = require('../engine/validate');
 
 const API = 'https://gateway.thefaithstream.com';
 const SITE = 'https://www.thefaithstream.com';
@@ -146,19 +147,33 @@ module.exports = {
       if (!url) { ctx.log(`${x.title}: no playback URL`); continue; }
       ctx.log(`${x.title}: playback URL issued, expires ${p.data.expiresAt || '?'}`);
       const part = request.fsParts ? hits.findIndex((h) => h.x.id === x.id) + 1 : detectPart(x.title).part;
-      results.push({
-        title: request.name,
-        url,
-        quality: null, // taken from the stream check (FaithStream serves 144p–1080p)
-        part: parts.length > 1 ? part : null,
-        partCount: parts.length > 1 ? parts.length : null,
-        season: request.season,
-        episode: request.episode,
-        headers: { Referer: `${SITE}/`, Origin: SITE },
-        expiresAt: p.data.expiresAt || null,
-        groupKey: parts.length > 1 ? 'parts' : x.id,
-        note: [request.fsIds?.length > 1 && !request.fsParts ? `upload ${request.fsIds.indexOf(x.id) + 1} of ${request.fsIds.length}` : '', 'free, no adverts (donation-funded)'].filter(Boolean).join(' · '),
-      });
+      // FaithStream's playlists stop answering when the one-hour token expires, but its video segments keep
+      // playing (tested 29 Nov 2026). An adaptive (master) stream would need a fresh playlist whenever the player
+      // changes quality, which fails after the first hour of a long film. So Nuvio gets fixed-quality streams:
+      // the best variant up to 1080p, plus a light ~480p one for slow connections. The master stays a fallback.
+      let variants = [];
+      try {
+        const res = await ctx.client.request(url, { headers: { Referer: `${SITE}/`, Origin: SITE } });
+        variants = parsePlaylist(await res.text(), res.finalUrl || url).variants.filter((v) => v.height);
+      } catch (err) { ctx.log(`${x.title}: could not read quality list (${err.message}); using the adaptive stream`); }
+      const best = variants.filter((v) => v.height <= 1080).sort((a, b) => b.height - a.height || b.bandwidth - a.bandwidth)[0];
+      const light = variants.filter((v) => v.height <= 540 && v.height >= 360).sort((a, b) => b.height - a.height)[0];
+      const choices = best ? [best, ...(light && light.height < best.height ? [light] : [])].map((v) => ({ url: v.url, quality: v.height, note: v === best ? 'fixed quality' : 'lighter, for slow connections' })) : [{ url, quality: null, note: 'adaptive quality' }];
+      for (const ch of choices) {
+        results.push({
+          title: request.name,
+          url: ch.url,
+          quality: ch.quality,
+          part: parts.length > 1 ? part : null,
+          partCount: parts.length > 1 ? parts.length : null,
+          season: request.season,
+          episode: request.episode,
+          headers: { Referer: `${SITE}/`, Origin: SITE },
+          expiresAt: p.data.expiresAt || null,
+          groupKey: `${parts.length > 1 ? 'parts' : x.id}|${ch.quality || 'auto'}`,
+          note: [request.fsIds?.length > 1 && !request.fsParts ? `upload ${request.fsIds.indexOf(x.id) + 1} of ${request.fsIds.length}` : '', ch.note, 'free, no adverts (donation-funded)'].filter(Boolean).join(' · '),
+        });
+      }
     }
     return results;
   },
