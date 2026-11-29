@@ -289,3 +289,10 @@ same name (running times differ), so they are not added as backups.
 | Flicks ON | theflickson.com parked/for sale | Defunct web |
 | KingsView, Fliika | Subscription | No (paid) |
 | Circuits FreeFlex (revisit) | Free tier exists but DRM (Widevine/FairPlay) + Google DAI | Still no |
+
+## Round 20 — 29 Nov 2026: playback reliability audit
+
+- **FaithStream token expiry (tested, faithstream-expiry workflow):** the playback token lasts 60 min. After expiry the master and variant playlists answer 401, but video segments still answer 206. A film played straight through survives; an adaptive stream that re-fetches a playlist to switch quality would fail after the first hour. **Decision:** Nuvio now gets fixed-quality variant playlists (best ≤1080p, plus ~480p for slow connections); the master is only a fallback. Cache TTL stays under token expiry − 20 min.
+- **Merge evidence tightened:** a title only merges into another when the names match AND runtime or both years confirm it. A missing year no longer counts. This removed 8 unsupported merges (incl. FaithStream *Stranded* wrongly joined to the 2022 IMDb *Stranded*).
+- **Checked, not viable:** NaijaStreams, TvNolly, Naijapals (no licensed, playable catalogue reachable without bypassing restrictions).
+- Regression after the change: nightly live check 50/50 passing; CLI shows PLAYABLE fixed-quality streams with tokens masked.

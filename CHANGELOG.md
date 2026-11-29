@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.1
+- FaithStream: fixed-quality streams (≤1080p and ~480p) so films over an hour keep playing after the playlist token expires.
+- Stricter merge evidence (name + runtime or both years).
+- CLI stream checks allow a cold start.
+
 ## 0.10.0 — 29 Nov 2026
 
 - Stream validation beyond HTTP 200 (`src/engine/validate.js`): HLS master → variant → first and middle segment
