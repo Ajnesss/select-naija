@@ -1,7 +1,11 @@
 name: Identity evidence (one-off, manual)
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'evidence (API metadata + candidate frames) or frames (all uploads of the AFOREVO channels, no API)'
+        default: evidence
 
 permissions:
   contents: write
@@ -19,11 +23,12 @@ jobs:
       - name: Fetch metadata and frame hashes
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-        run: python scripts/identity-evidence.py
+        run: |
+          if [ "${{ inputs.mode }}" = "frames" ]; then python scripts/hash-channel-frames.py; else python scripts/identity-evidence.py; fi
       - name: Save results
         run: |
           git config user.name "select-naija-research"
           git config user.email "actions@users.noreply.github.com"
-          git add research/identity/evidence.json
+          git add research/identity/
           git diff --cached --quiet || git commit -m "Identity evidence $(date -u +%Y-%m-%dT%H:%M)"
           for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
