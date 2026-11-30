@@ -1,4 +1,4 @@
-# Playable coverage — 2026-11-30 19:45 UTC
+# Playable coverage — 2026-11-30 19:54 UTC
 
 Definitions:
 - **Playable**: YouTube, the official API reports the video available (every 4 h; YouTube streams themselves are not fetched). Live providers (FaithStream), the full stream check passed in the latest nightly run (playlist, variant and video segments recognised).
@@ -7,16 +7,16 @@ Definitions:
 - **Independent providers**: playable streams from 2+ different providers (e.g. YouTube and FaithStream).
 - **Nuvio device-tested**: the user confirmed playback on a real device (data/device-playback.json). Automated checks are not device tests.
 
-Every film figure uses the same population: all 17493 films in the catalogue.
+Every film figure uses the same population: all 17497 films in the catalogue.
 
 | Films | Count | Share of catalogue |
 | --- | --- | --- |
-| In the catalogue | 17493 | 100% |
-| At least one playable stream | 15299 | 87.5% |
-| Several playable streams, same provider | 1406 | 8.0% |
+| In the catalogue | 17497 | 100% |
+| At least one playable stream | 15322 | 87.6% |
+| Several playable streams, same provider | 1413 | 8.1% |
 | …of which on several YouTube channels | 123 | 0.7% |
 | Playable from 2+ independent providers | 15 | 0.1% |
-| Stream listed, none playable at last check | 43 | 0.2% |
+| Stream listed, none playable at last check | 24 | 0.1% |
 | Incomplete: some parts never uploaded (not counted as playable) | 341 | 1.9% |
 | No in-app stream at all | 1810 | 10.3% |
 | …of which only an outside-app link (Tubi, Prime, Netflix…) | 1656 | |
@@ -26,9 +26,9 @@ Every film figure uses the same population: all 17493 films in the catalogue.
 | Episodes | Count |
 | --- | --- |
 | With a stream source | 5818 |
-| Playable | 5797 (99.6%) |
+| Playable | 5813 (99.9%) |
 | Playable from 2+ independent providers | 0 |
-| Series with playable episodes | 449 |
+| Series with playable episodes | 455 |
 
 ## Playable coverage by source
 
@@ -36,8 +36,8 @@ YouTube channels count as one provider. Independent providers are streaming serv
 
 | | Films | Episodes |
 | --- | --- | --- |
-| Playable via YouTube | 15284 | 5780 |
-| …YouTube only | 15269 | 5780 |
+| Playable via YouTube | 15307 | 5796 |
+| …YouTube only | 15292 | 5796 |
 | Playable via an independent provider | 30 | 17 |
 | …independent provider only (not on YouTube) | 15 | 17 |
 | …FaithStream | 30 | 17 |
@@ -48,11 +48,11 @@ YouTube channels count as one provider. Independent providers are streaming serv
 | | Films | Episodes | Series with playable episodes |
 | --- | --- | --- | --- |
 | At the start | 12535 | 3715 | 229 |
-| Now | 15299 | 5797 | 449 |
-| Newly playable | 3904 | 2438 | |
-| …via YouTube | 3904 | 2438 | |
+| Now | 15322 | 5813 | 455 |
+| Newly playable | 3925 | 2454 | |
+| …via YouTube | 3925 | 2454 | |
 | …via an independent provider | 1 | 0 | |
-| Playable at the start, not now | 1140 | | |
+| Playable at the start, not now | 1138 | | |
 
 ## Playable films by language
 
@@ -60,14 +60,14 @@ Primary language: one per film, so the rows add up to the playable total. Eviden
 
 | Language | Playable (primary language) | Playable (available in, overlapping) | Listed (available in) |
 | --- | --- | --- | --- |
-| en | 9776 | 11504 | 11543 |
-| yo | 2699 | 2964 | 2966 |
-| ig | 31 | 1426 | 1428 |
+| en | 9794 | 11524 | 11546 |
+| yo | 2700 | 2965 | 2967 |
+| ig | 31 | 1427 | 1429 |
 | ha | 854 | 881 | 881 |
-| bin | 237 | 258 | 261 |
+| bin | 239 | 261 | 261 |
 | several Nigerian languages | 3 | | |
-| unconfirmed (multi-language channel, no evidence) | 1699 | | |
-| **Total** | **15299** | | |
+| unconfirmed (multi-language channel, no evidence) | 1701 | | |
+| **Total** | **15322** | | |
 
 ## Provider failure rate (share of failed checks: YouTube over its recent checks, live providers over 7 days)
 

@@ -4,68 +4,68 @@
   "since": "b81b24b",
   "films": {
    "before": 12535,
-   "now": 15299,
-   "added": 3904,
-   "noLongerPlayable": 1140,
+   "now": 15322,
+   "added": 3925,
+   "noLongerPlayable": 1138,
    "addedBySource": {
-    "youtube": 3904,
-    "youtubeOnly": 3903,
+    "youtube": 3925,
+    "youtubeOnly": 3924,
     "independent": 1,
     "independentOnly": 0,
     "perProvider": {
-     "YouTube": 3904,
+     "YouTube": 3925,
      "faithstream": 1
     }
    }
   },
   "episodes": {
    "before": 3715,
-   "now": 5797,
-   "added": 2438,
+   "now": 5813,
+   "added": 2454,
    "addedBySource": {
-    "youtube": 2438,
-    "youtubeOnly": 2438,
+    "youtube": 2454,
+    "youtubeOnly": 2454,
     "independent": 0,
     "independentOnly": 0,
     "perProvider": {
-     "YouTube": 2438
+     "YouTube": 2454
     }
    }
   },
   "series": {
    "before": 229,
-   "now": 449
+   "now": 455
   }
  },
  "filmsBySource": {
-  "youtube": 15284,
-  "youtubeOnly": 15269,
+  "youtube": 15307,
+  "youtubeOnly": 15292,
   "independent": 30,
   "independentOnly": 15,
   "perProvider": {
-   "YouTube": 15284,
+   "YouTube": 15307,
    "faithstream": 30
   }
  },
  "episodesBySource": {
-  "youtube": 5780,
-  "youtubeOnly": 5780,
+  "youtube": 5796,
+  "youtubeOnly": 5796,
   "independent": 17,
   "independentOnly": 17,
   "perProvider": {
-   "YouTube": 5780,
+   "YouTube": 5796,
    "faithstream": 17
   }
  },
- "generatedAt": "2026-11-30T19:45:39.950Z",
- "catalogueFilms": 17493,
+ "generatedAt": "2026-11-30T19:54:40.787Z",
+ "catalogueFilms": 17497,
  "listedWithoutStream": 1810,
  "noStreamExternalOnly": 1656,
  "nuvioDeviceTested": 1,
  "films": {
-  "total": 15342,
-  "working": 15299,
-  "sameProviderMulti": 1406,
+  "total": 15346,
+  "working": 15322,
+  "sameProviderMulti": 1413,
   "twoSources": 138,
   "twoProviders": 15,
   "stable": 15297,
@@ -73,30 +73,30 @@
  },
  "episodes": {
   "total": 5818,
-  "working": 5797,
+  "working": 5813,
   "sameProviderMulti": 231,
   "twoSources": 41,
   "twoProviders": 0,
   "stable": 5797,
   "recovered": 0,
-  "seriesWithPlayableEpisodes": 449
+  "seriesWithPlayableEpisodes": 455
  },
  "byLanguage": {
   "en": {
-   "total": 11543,
-   "working": 11504
+   "total": 11546,
+   "working": 11524
   },
   "yo": {
-   "total": 2966,
-   "working": 2964
+   "total": 2967,
+   "working": 2965
   },
   "ig": {
-   "total": 1428,
-   "working": 1426
+   "total": 1429,
+   "working": 1427
   },
   "bin": {
    "total": 261,
-   "working": 258
+   "working": 261
   },
   "ha": {
    "total": 881,
@@ -104,11 +104,11 @@
   }
  },
  "byPrimaryLanguage": {
-  "en": 9776,
-  "yo": 2699,
-  "unconfirmed": 1699,
+  "en": 9794,
+  "yo": 2700,
+  "unconfirmed": 1701,
   "ig": 31,
-  "bin": 237,
+  "bin": 239,
   "ha": 854,
   "multiple": 3
  },
