@@ -28,4 +28,16 @@ function verdict(a, b, secondsA, secondsB) {
   const result = close >= 2 && runtimeOk ? 'same' : close >= 2 ? 'same-frames-runtime-differs' : close === 1 ? 'one-frame' : n.length >= 2 && far >= 2 ? 'frames-differ' : 'no-evidence';
   return { distances: d, close, far, measured: n.length, runtimeOk, result };
 }
-module.exports = { hamming, distances, verdict, CLOSE, FAR, FLAT };
+/**
+ * Cross-channel identity class for one entry pair. close: matching frames (≤10 bits); distinct: matching frames that
+ * are not generic (not close to frames of 4+ other films); runtimePct; castConflict; poster distance.
+ * Merged only when 2+ distinctive frames match and casts do not conflict: runtime ≤2% same film, 2–5% different cut.
+ */
+function crossChannelClass(p) {
+  if (p.distinct >= 2 && !p.castConflict) return p.runtimePct <= 2 ? 'same' : 'cut';
+  if (p.close >= 2) return 'unable';
+  if (p.castConflict) return 'different';
+  if (p.distinct >= 1 && p.poster != null && p.poster <= 6) return 'likely';
+  return 'unable';
+}
+module.exports = { hamming, distances, verdict, crossChannelClass, CLOSE, FAR, FLAT };

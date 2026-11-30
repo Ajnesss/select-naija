@@ -52,7 +52,15 @@ const pool = async (items, n, fn) => { const out = []; let i = 0; await Promise.
     const ids = (r.body?.streams || []).map((x) => x.ytId).filter(Boolean);
     return { id: e.home, status: r.status, exact: ids.length === e.expectedYt.length && ids.every((v) => e.expectedYt.includes(v)), found: (q.body?.metas || []).some((m) => m.id === e.home), ids };
   });
-  const allIds = [...new Set([...kept.flatMap((k) => k.ids), ...restored.flatMap((x) => x.ids), ...alts.flatMap((x) => x.ids), ...nmp.flatMap((x) => x.ids)])];
+  // Cross-channel re-uploads (0.20.0): each merged film returns exactly the expected streams.
+  const xPath = 'reports/xchannel-audit.json';
+  const xIn = fs.existsSync(xPath) ? JSON.parse(fs.readFileSync(xPath, 'utf8')).rows : [];
+  const xch = await pool(xIn, 4, async (e) => {
+    const r = await get(`${BASE}/stream/movie/${encodeURIComponent(e.keep)}.json`);
+    const ids = (r.body?.streams || []).map((x) => x.ytId).filter(Boolean);
+    return { id: e.keep, status: r.status, exact: ids.length === e.expectedYt.length && ids.every((v) => e.expectedYt.includes(v)), dup: ids.length - new Set(ids).size, ids };
+  });
+  const allIds = [...new Set([...kept.flatMap((k) => k.ids), ...restored.flatMap((x) => x.ids), ...alts.flatMap((x) => x.ids), ...nmp.flatMap((x) => x.ids), ...xch.flatMap((x) => x.ids)])];
   const oembed = await pool(allIds, 8, async (v) => { const r = await get(`https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${v}&format=json`); return { v, ok: r.status === 200, title: r.body?.title || null }; });
   const summary = {
     server: health.body, keptChecked: kept.length, keptHttpOk: kept.filter((k) => k.status === 200).length,
@@ -62,8 +70,9 @@ const pool = async (items, n, fn) => { const out = []; let i = 0; await Promise.
     restoredChecked: restored.length, restoredExactStreams: restored.filter((x) => x.exact).length, restoredFoundBySearch: restored.filter((x) => x.found).length,
     alternatesFilmsChecked: alts.length, alternatesExact: alts.filter((x) => x.exact).length, alternatesDuplicates: alts.filter((x) => x.dup).length, splitFoundBySearch: alts.filter((x) => x.found).length,
     nmpEntriesChecked: nmp.length, nmpExactStreams: nmp.filter((x) => x.exact).length, nmpFoundBySearch: nmp.filter((x) => x.found).length,
+    crossChannelChecked: xch.length, crossChannelExact: xch.filter((x) => x.exact && !x.dup).length,
     videosReturned: allIds.length, videosOembedOk: oembed.filter((o) => o.ok).length,
-    failures: { kept: kept.filter((k) => k.status !== 200 || k.missingAbsorbed.length).map((k) => k.home), oldId: old.filter((o) => !o.oldIdOk).map((o) => `${o.id} (HTTP ${o.streamStatus})`), search: old.filter((o) => !o.searchFindsKept).map((o) => `${o.id} (HTTP ${o.searchStatus})`), oembed: oembed.filter((o) => !o.ok).map((o) => o.v), restored: restored.filter((x) => !x.exact || !x.found).map((x) => `${x.id} (HTTP ${x.status})`), alternates: alts.filter((x) => !x.exact || x.dup || !x.found).map((x) => `${x.id} (HTTP ${x.status})`), nmp: nmp.filter((x) => !x.exact || !x.found).map((x) => `${x.id} (HTTP ${x.status})`) },
+    failures: { kept: kept.filter((k) => k.status !== 200 || k.missingAbsorbed.length).map((k) => k.home), oldId: old.filter((o) => !o.oldIdOk).map((o) => `${o.id} (HTTP ${o.streamStatus})`), search: old.filter((o) => !o.searchFindsKept).map((o) => `${o.id} (HTTP ${o.searchStatus})`), oembed: oembed.filter((o) => !o.ok).map((o) => o.v), restored: restored.filter((x) => !x.exact || !x.found).map((x) => `${x.id} (HTTP ${x.status})`), alternates: alts.filter((x) => !x.exact || x.dup || !x.found).map((x) => `${x.id} (HTTP ${x.status})`), nmp: nmp.filter((x) => !x.exact || !x.found).map((x) => `${x.id} (HTTP ${x.status})`), crossChannel: xch.filter((x) => !x.exact || x.dup).map((x) => `${x.id} (HTTP ${x.status})`) },
   };
   fs.writeFileSync('reports/live-merge-check.json', JSON.stringify({ checkedAt: new Date().toISOString(), summary, oembed }, null, 1));
   console.log(JSON.stringify(summary, null, 1));

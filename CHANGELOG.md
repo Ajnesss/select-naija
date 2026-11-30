@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.20.0
+- Cross-channel re-uploads between Nigerian Movies Plus and AFOREVO STAGE / AFOREVO MAX (same distributor): all three channels re-hashed with one frame method; 62 confirmed films consolidated (39 same film, 23 different cuts), 125 alternative streams added. Both matching frames must be distinctive (not generic footage).
+- The cross-channel class rule is in scripts/frames.js and tested.
+
 ## 0.19.0
 - Nigerian Movies Plus: films identified by short name + subtitle (channels.json subtitleIdentity); a part 2 with a new subtitle joins the part 1 uploaded closest in time; a "2" with no part 1 is a sequel. All 669 missing full-length uploads recovered; no incomplete entries left on the channel.
 - Re-titled uploads on the channel checked with frames, posters and credited casts; 14 confirmed duplicates merged as alternative streams.

@@ -180,3 +180,32 @@ test('old entry IDs replaced by a re-parse keep working (data/id-moves.json)', a
   assert.equal(metaFor('snaija-yt-who-owns-the-child-1-malik-milton-2020', data).id, 'max');
   assert.deepEqual((await buildStreams('movie', 'snaija-yt-who-owns-the-child-1-malik-milton-2020', data, { fallback: false })).map((s) => s.ytId).sort(), ['m1', 's1', 's1b']);
 });
+
+const { crossChannelClass } = require('../scripts/frames');
+
+test('cross-channel re-uploads: two distinctive frames are required; generic or single frames never merge', () => {
+  assert.equal(crossChannelClass({ close: 2, distinct: 2, runtimePct: 0.3, castConflict: false }), 'same');
+  assert.equal(crossChannelClass({ close: 3, distinct: 2, runtimePct: 4.1, castConflict: false }), 'cut');
+  assert.equal(crossChannelClass({ close: 2, distinct: 1, runtimePct: 0.2, castConflict: false }), 'unable', 'one of the two frames is generic footage');
+  assert.equal(crossChannelClass({ close: 2, distinct: 2, runtimePct: 0.2, castConflict: true }), 'unable', 'frames and credits disagree: left apart');
+  assert.equal(crossChannelClass({ close: 1, distinct: 1, runtimePct: 0.1, castConflict: true }), 'different');
+  assert.equal(crossChannelClass({ close: 1, distinct: 1, runtimePct: 0.1, castConflict: false, poster: 3 }), 'likely');
+  assert.equal(crossChannelClass({ close: 0, distinct: 0, runtimePct: 0.1, castConflict: false, poster: 0 }), 'unable', 'a matching poster alone proves nothing');
+});
+
+test('a cross-channel merge keeps the AFOREVO MAX title, every upload, and the Nigerian Movies Plus title as a search alias', async () => {
+  const b = base();
+  b.titles.push(
+    film('snaija-yt-nmp-zara', 'Zara: The Powerful Ghost of My Daughter Came to Save Me', 'Nigerian Movies Plus', ['z-nmp']),
+    film('snaija-yt-max-zara', 'The Maid Who Became a Bride', 'AFOREVO MAX TV', ['z-max']),
+    film('snaija-yt-nmp-zara-2', 'Zara 2: The Ghost Returns', 'Nigerian Movies Plus', ['z-seq']),
+  );
+  b.health['z-nmp'] = ok(); b.health['z-max'] = ok(); b.health['z-seq'] = ok();
+  b.groups.push({ keep: 'snaija-yt-max-zara', titles: ['snaija-yt-max-zara', 'snaija-yt-nmp-zara'], evidence: 'frames' });
+  const { data } = fixture(b);
+  assert.equal(data.alias.get('snaija-yt-nmp-zara'), 'snaija-yt-max-zara');
+  assert.deepEqual((await buildStreams('movie', 'snaija-yt-max-zara', data, { fallback: false })).map((s) => s.ytId).sort(), ['z-max', 'z-nmp']);
+  assert.equal(queryCatalog('movie', 'snaija-search', { search: 'Zara: The Powerful Ghost of My Daughter Came to Save Me' }, data)[0].id, 'snaija-yt-max-zara');
+  assert.ok(data.byId.get('snaija-yt-nmp-zara-2'), 'the sequel is not part of the group: stays its own film');
+  assert.deepEqual((await buildStreams('movie', 'snaija-yt-nmp-zara', data, { fallback: false })).map((s) => s.ytId).sort(), ['z-max', 'z-nmp'], 'old ID still works');
+});

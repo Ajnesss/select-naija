@@ -455,3 +455,10 @@ Independent providers: nothing new could be integrated; see rounds 1–21 for th
 - Channel rule: identity = short name + subtitle (case, punctuation and the channel's abbreviations "Wit", "D", "2", "4" normalised). "X 2|" is part 2 of the "X|" film uploaded closest in time (within 14 days); with none, a sequel. Same identity, clearly different length: separate entries.
 - Evidence for all 3,014 uploads (one-off manual workflow, 61 API units): frames, posters, descriptions. Entry pairs with a frame match: 65 — 11 same film, 3 different cuts (merged: 14 groups), 40 different films (one coincidental frame, casts conflict), 11 unable to determine (incl. one with two matching frames but conflicting casts and posters: left apart).
 - Not done: comparison with AFOREVO STAGE/MAX (same distributor) — their stored frames use the older fixed crop, not comparable with the trimmed frames; needs a re-hash.
+
+## Round 31 (30 Nov 2026): cross-channel re-uploads (Nigerian Movies Plus × AFOREVO STAGE / MAX)
+
+- Re-hash (one-off manual workflow, 79 API units): 3,936 AFOREVO STAGE/MAX uploads with the same method as Nigerian Movies Plus (automatic frames, black bars trimmed). Old fixed-crop hashes kept (research/identity/channel-frames.json); new in aforevo-evidence-v2.json. The new hashes reproduce all 422 earlier AFOREVO frame merges.
+- Calibration: 241,676 NMP×AFOREVO pairs that cannot be the same video (runtimes 10%+ apart): 0 two-frame matches, 0.02% one-frame.
+- Candidates by running time, not titles: 1,070,010 upload pairs within 5%, plus 16,567 complete-upload vs two-part comparisons. 799 entry pairs had a frame match: 39 same film, 23 different cuts (merged: 62 groups), 25 different films, 0 likely, 712 unable (361 cross-position only, 301 one frame, 50 two frames but one generic or casts conflicting).
+- Titles and descriptions of matched pairs describe unrelated plots: the distributor re-titles films with new clickbait; titles are not evidence either way. Of the 2 confirmed pairs where both credit a cast, both share an actor.
