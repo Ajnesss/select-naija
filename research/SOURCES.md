@@ -392,3 +392,14 @@ Independent providers: nothing new could be integrated; see rounds 1–21 for th
 - **Independent providers:** omonioboli.tv (Omoni Oboli's site) is a front-end for her YouTube uploads — not independent.
 - **Incident:** the day's YouTube API quota ran out during a rebuild; channels added by @handle were dropped from the run.
   Fixed: on an API error a channel is rebuilt from its stored uploads. Data restored from the last complete run.
+
+## Round 24 (30 Nov 2026): post-quota follow-up
+
+- The ~535 uploads added on 29 Nov were checked by the next run (all but 24 playable).
+- Added: Amart Entertainment Ltd (Abdul Amart's Kannywood company; 432 films, 20 series / 340 episodes), Okiki Tv+
+  (Okiki's Yoruba catalogue channel; 2,023 films, ~120 of them also on other channels), Lancelot Imasuen TV (veteran director).
+- Disabled after review: KAPTV (events, documentaries, promos — no films).
+- Not approved: Kannywood Exclusive TV (news/reviews/trailers, owner unclear), Nollywood Igbo Movies and Best Entertainment TV
+  (aggregators), Africa Magic official (clips), Faithia Balogun TV / FB NOLLY TV (ownership unclear), Maryam Yahaya Motion
+  Pictures (2 videos). Not found under any handle or search: Iyan-Tama Multimedia, Adam A Zango, Nkem Owoh, Ugezu J Ugezu,
+  Chinedu Ikedieze, Professor Johnbull, Amaka Igwe Studios.

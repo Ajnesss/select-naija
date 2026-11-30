@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.14.0
+- Amart Entertainment (Kannywood), Okiki Tv+ (Yoruba) and Lancelot Imasuen TV added; KAPTV disabled (no films).
+
 ## 0.13.0
 - Series recovery: 12–20 min episodes, slash-separated and 'Episode EP12' titles; talk shows filtered (wapTV, FAAN TV, NdaniTV, REDTV).
 - Films with parts never uploaded are flagged and labelled incomplete, not counted as playable.
