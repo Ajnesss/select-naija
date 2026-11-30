@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-11-30T20:55:39.952Z",
+ "generatedAt": "2026-11-30T21:15:29.963Z",
  "summary": {
   "absorbedEntries": 441,
   "categories": {
-   "preservedPlayable": 439,
-   "preservedUnavailable": 2,
+   "preservedPlayable": 441,
+   "preservedUnavailable": 0,
    "notReturned": 0,
    "lost": 0,
    "excluded": 0
   },
   "absorbedUploads": 754,
   "uploadsRetained": 754,
-  "uploadsAvailable": 752,
+  "uploadsAvailable": 754,
   "uploadsReturned": 754,
   "aliasesKept": 441,
   "oldTitleFindsKept": 441,
@@ -19,7 +19,7 @@
   "oldIdStillResolves": 441,
   "keptEntries": 380,
   "keptAllAvailableReturned": 380,
-  "keptUnavailableReturned": 5,
+  "keptUnavailableReturned": 0,
   "keptDuplicateStreams": 0,
   "keptTwoPlusReturned": 380,
   "preferredTitleFindsOnce": 380,
@@ -13382,8 +13382,8 @@
     {
      "v": "Y2PBziJiMaI",
      "inLinks": true,
-     "available": false,
-     "status": "unchecked",
+     "available": true,
+     "status": "ok",
      "returned": true
     }
    ],
@@ -13395,7 +13395,7 @@
    },
    "oldIdStreamsMatch": true,
    "metaResolves": true,
-   "category": 2
+   "category": 1
   },
   {
    "id": "snaija-yt-enike-2025",
@@ -13512,8 +13512,8 @@
     {
      "v": "nTho10bKCX4",
      "inLinks": true,
-     "available": false,
-     "status": "unchecked",
+     "available": true,
+     "status": "ok",
      "returned": true
     }
    ],
@@ -13525,7 +13525,7 @@
    },
    "oldIdStreamsMatch": true,
    "metaResolves": true,
-   "category": 2
+   "category": 1
   },
   {
    "id": "snaija-yt-my-wicked-uncle-wiped-out-my-family-but-i-will-bury-him-6ft-down-d-ground-2024",
@@ -18093,12 +18093,10 @@
    "home": "snaija-yt-my-revenge-my-wicked-wife-poisoned-me-to-death-but-my-ghost-will-give-her-no-peace-2023",
    "name": "My Revenge: My Wicked Wife Poisoned Me to Death but My Ghost Will Give Her No Peace",
    "links": 2,
-   "available": 1,
+   "available": 2,
    "returned": 2,
    "missingAvailable": [],
-   "unavailableReturned": [
-    "WwNCMwhsdFo"
-   ],
+   "unavailableReturned": [],
    "duplicates": 0,
    "searchPreferred": true,
    "duplicateEntries": 0
@@ -18107,12 +18105,10 @@
    "home": "snaija-yt-okita-2024",
    "name": "Okita: The Banished Maiden Came Wt Dark Magical Powers to Silence the Wicked Chief Priest",
    "links": 2,
-   "available": 1,
+   "available": 2,
    "returned": 2,
    "missingAvailable": [],
-   "unavailableReturned": [
-    "Y2PBziJiMaI"
-   ],
+   "unavailableReturned": [],
    "duplicates": 0,
    "searchPreferred": true,
    "duplicateEntries": 0
@@ -18169,13 +18165,10 @@
    "home": "snaija-yt-ojukwu-the-banished-orphan-came-with-powers-from-the-water-goddess-to-save-our-village-2025",
    "name": "Ojukwu: The Banished Orphan Came with Powers from the Water Goddess to Save Our Village",
    "links": 2,
-   "available": 0,
+   "available": 2,
    "returned": 2,
    "missingAvailable": [],
-   "unavailableReturned": [
-    "nTho10bKCX4",
-    "O2eSXnilLtQ"
-   ],
+   "unavailableReturned": [],
    "duplicates": 0,
    "searchPreferred": true,
    "duplicateEntries": 0
@@ -18196,12 +18189,10 @@
    "home": "snaija-yt-ugomma-the-ancient-old-witch-came-with-strange-powers-to-help-the-banished-maiden-2025",
    "name": "Ugomma: The Ancient Old Witch Came with Strange Powers to Help the Banished Maiden!",
    "links": 2,
-   "available": 1,
+   "available": 2,
    "returned": 2,
    "missingAvailable": [],
-   "unavailableReturned": [
-    "IiYdxnPNGGw"
-   ],
+   "unavailableReturned": [],
    "duplicates": 0,
    "searchPreferred": true,
    "duplicateEntries": 0
@@ -18222,12 +18213,10 @@
    "home": "snaija-yt-evil-king-the-powerful-messenger-of-the-gods-came-to-save-the-queen-from-evil-king-2026",
    "name": "Evil King: The Powerful Messenger of the Gods Came to Save the Queen from Evil King",
    "links": 2,
-   "available": 1,
+   "available": 2,
    "returned": 2,
    "missingAvailable": [],
-   "unavailableReturned": [
-    "oof2-22Rc8A"
-   ],
+   "unavailableReturned": [],
    "duplicates": 0,
    "searchPreferred": true,
    "duplicateEntries": 0
