@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'evidence (API metadata + candidate frames), frames (all AFOREVO uploads), legacy (uploads in same-name merges; no YouTube API)'
+        description: 'evidence (API metadata + candidate frames), frames (all AFOREVO uploads), legacy (uploads in same-name merges; no YouTube API), alternates (same-channel alternates: API metadata + posters)'
         default: evidence
 
 permissions:
@@ -24,7 +24,7 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
-          if [ "${{ inputs.mode }}" = "frames" ]; then python scripts/hash-channel-frames.py; elif [ "${{ inputs.mode }}" = "legacy" ]; then python scripts/hash-legacy-frames.py; else python scripts/identity-evidence.py; fi
+          if [ "${{ inputs.mode }}" = "frames" ]; then python scripts/hash-channel-frames.py; elif [ "${{ inputs.mode }}" = "legacy" ]; then python scripts/hash-legacy-frames.py; elif [ "${{ inputs.mode }}" = "alternates" ]; then python scripts/fetch-alternate-evidence.py; else python scripts/identity-evidence.py; fi
       - name: Save results
         run: |
           git config user.name "select-naija-research"
