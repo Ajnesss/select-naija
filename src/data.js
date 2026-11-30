@@ -73,12 +73,8 @@ function sameWork(a, b) {
   const mins = (t) => totalMinutes(t) || Number(String(t.runtime || '').match(/\d+/)?.[0]) || null;
   const ma = mins(a);
   const mb = mins(b);
-  // Two channels of one distributor or producer (channels.json "family", e.g. Okiki Premium TV and Okiki Tv+): one
-  // company does not release two different films under one name, so the same name is the same film — one channel
-  // often has it as a single upload, the other in two parts with intros, so running times differ more.
-  if (a.type === 'movie' && a.family && a.family === b.family && a.channel !== b.channel) {
-    return !(ma && mb) || (Math.max(ma, mb) / Math.min(ma, mb) <= 2);
-  }
+  // The same distributor is not evidence by itself: Okiki Tv+ and Okiki Premium both have an "Ajele", and they are
+  // different films. Re-titled or re-cut uploads confirmed by other evidence are listed in data/same-film.json.
   if (ma && mb) {
     const diff = Math.abs(ma - mb);
     const sharesCast = (a.cast || []).some((c) => (b.cast || []).includes(c));
@@ -181,8 +177,15 @@ function loadData(
     ...(dm.titles || []).map((t) => ({ t, platform: 'dailymotion', at: dm.generatedAt })),
     ...(yt.titles || []).map((t) => ({ t, platform: 'youtube', at: yt.generatedAt })),
   ];
+  // Language stated in a film's own description, or declared by the uploader (scripts/language-evidence.js).
+  // A language stated in the upload title always wins; evidence only fills in where the title is silent.
+  const langEvidence = readJson(path.join(dataDir, 'language-evidence.json'), {});
   for (const { t, platform, at } of videoTitles) {
     if (!t?.id || !t.name || byId.has(t.id)) continue;
+    if (t.type === 'movie' && t.languageFrom !== 'title') {
+      const e = (t.parts || []).map((p) => langEvidence[p.videoId]).find(Boolean);
+      if (e) Object.assign(t, { languages: [e.lang, ...(t.languages || []).filter((l) => l !== e.lang)], languageFrom: e.from });
+    }
     titles.push(t);
     byId.set(t.id, t);
     // Series episodes become per-episode links (stream id "<title>:<season>:<episode>").
@@ -366,6 +369,29 @@ function loadData(
   // years at most a year apart) becomes one title carrying every stream. The kept title is the best
   // described one: an IMDb title first, then TMDB, Tubi, hand-curated, then the source with most streams.
   const alias = new Map();
+  // Confirmed same film under different upload titles (data/same-film.json: frame-identical re-uploads, or cuts with
+  // the same credited cast and plot). The other entries become alternative streams of one kept entry, and their
+  // titles become search aliases. Kept entry: one from a channel that names the film properly (AFOREVO MAX names
+  // film and cast; AFOREVO STAGE uses plot-summary titles), else the one with most uploaded parts.
+  {
+    const sameFilm = readJson(path.join(dataDir, 'same-film.json'), { groups: [] }).groups || [];
+    const prefer = (t) => (/AFOREVO MAX|Okiki Premium/.test(t.channelName || '') ? 0 : 1);
+    const gone = new Set();
+    for (const g of sameFilm) {
+      const list = g.titles.map((id) => byId.get(id)).filter((t) => t && !gone.has(t.id));
+      if (list.length < 2) continue;
+      list.sort((a, b) => prefer(a) - prefer(b) || (b.parts || []).length - (a.parts || []).length || String(a.uploadedAt).localeCompare(String(b.uploadedAt)));
+      const [home, ...rest] = list;
+      for (const t of rest) {
+        alias.set(t.id, home.id);
+        gone.add(t.id);
+        home.aliases = [...new Set([...(home.aliases || []), t.name, ...(t.aliases || [])])].filter((n) => n !== home.name);
+        home.languages = [...new Set([...(home.languages || []), ...(t.languages || [])])];
+        if (!home.description && t.description) home.description = t.description;
+      }
+    }
+    if (gone.size) for (let i = titles.length - 1; i >= 0; i--) if (gone.has(titles[i].id)) titles.splice(i, 1);
+  }
   {
     const rank = (t) => (/^tt\d+$/.test(t.id) ? 0 : /^snaija-tmdb/.test(t.id) ? 1 : /^snaija-tubi/.test(t.id) ? 2 : /^snaija-(yt|dm)-/.test(t.id) ? 4 : 3);
     const size = (t) => (t.parts || t.episodes || []).length;
@@ -401,6 +427,8 @@ function loadData(
         }
       }
     }
+    // An entry absorbed above may point at one that was itself merged by name: follow to the final entry.
+    for (const [k] of alias) { let v = alias.get(k); const seen = new Set([k]); while (alias.has(v) && !seen.has(v)) { seen.add(v); v = alias.get(v); } alias.set(k, v); }
     if (alias.size) {
       for (let i = titles.length - 1; i >= 0; i--) if (alias.has(titles[i].id)) titles.splice(i, 1);
       for (const id of alias.keys()) byId.delete(id);

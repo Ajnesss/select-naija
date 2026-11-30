@@ -191,7 +191,7 @@
   },
   {
    "platform": "youtube",
-   "name": "Frederick Leonard TV",
+   "name": "Frederick Leonard TV", "skip": "\\b(moments from|vlog|tour|behind the scenes|interview)\\b",
    "languages": [
     "en"
    ],
@@ -1101,7 +1101,7 @@
    "owner": "Hadiza Aliyu Gabon, Kannywood actress-producer; 'Hadiza Aliyu Gabon official YouTube channel'",
    "approved": true,
    "handle": "@hadizagabonofficial",
-   "skip": "^hadiza gabon\\s*:|\\bhira\\b|interview|\\bq ?/ ?a\\b|kowa ya zama"
+   "skip": "^hadiza gabon\\s*:|\\bhira\\b|interview|\\bq ?/ ?a\\b|kowa ya zama|\\bcook with\\b|girkin"
   },
   {
    "platform": "youtube",

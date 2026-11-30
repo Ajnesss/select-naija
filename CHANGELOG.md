@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.16.0
+- Identity audit: re-titled AFOREVO STAGE / MAX re-uploads confirmed by identical video frames merged as alternative streams (data/same-film.json); different films with coincidental runtimes kept apart.
+- "Same distributor" is no longer merge evidence; Okiki Tv+ / Premium pairs decided individually (5 same film, Ajele different, 2 undetermined kept apart).
+- Main language from evidence only (title, the film's own description, declared Yoruba/Hausa/Igbo audio, single-language channel); otherwise "unconfirmed".
+- Short numbered parts (12–20 min) fill gaps in multi-part films; incomplete-film audit script (reports/incomplete.json).
+- Cooking show and a tour vlog removed.
+
 ## 0.15.0
 - Audit of the 0.13/0.14 channel additions (reports/audit.md): music, events, talk shows and leftover part numbers removed; typo and spacing duplicates merged.
 - Stricter matching across channels (runtime within 3 min/3% unless cast or synopsis agree); same-distributor re-uploads merged as alternative streams.

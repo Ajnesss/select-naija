@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T16:11:51.067Z",
+ "generatedAt": "2026-11-30T17:00:51.626Z",
  "channels": {
   "Okiki Tv+": {
    "entries": 2001,
@@ -12,7 +12,7 @@
    "incomplete": 5,
    "notFilm": 0,
    "mergedSameChannel": 0,
-   "mergedOtherChannel": 18,
+   "mergedOtherChannel": 15,
    "mergedCatalogue": 0,
    "sameNameUnmerged": 0,
    "uncertain": [],
@@ -80,7 +80,7 @@
    "shortFilms": 0,
    "incomplete": 2,
    "notFilm": 0,
-   "mergedSameChannel": 0,
+   "mergedSameChannel": 2,
    "mergedOtherChannel": 1,
    "mergedCatalogue": 0,
    "sameNameUnmerged": 0,
@@ -401,15 +401,6 @@
  "merges": [
   {
    "channel": "Okiki Tv+",
-   "upload": "Omo Abami",
-   "minutes": 168,
-   "into": "Omo Abami",
-   "intoChannel": "Okiki Premium TV",
-   "intoMinutes": 200,
-   "descOverlap": 0.11764705882352941
-  },
-  {
-   "channel": "Okiki Tv+",
    "upload": "Oba Aderinwale",
    "minutes": 240,
    "into": "Oba Aderinwale",
@@ -443,15 +434,6 @@
    "intoChannel": "Okiki Premium TV",
    "intoMinutes": 218,
    "descOverlap": 0.06666666666666667
-  },
-  {
-   "channel": "Okiki Tv+",
-   "upload": "Iwori Oyeku",
-   "minutes": 258,
-   "into": "Iwori Oyeku",
-   "intoChannel": "Okiki Premium TV",
-   "intoMinutes": 217,
-   "descOverlap": 0.07142857142857142
   },
   {
    "channel": "Okiki Tv+",
@@ -545,15 +527,6 @@
   },
   {
    "channel": "Okiki Tv+",
-   "upload": "Ajele",
-   "minutes": 123,
-   "into": "Ajele",
-   "intoChannel": "Okiki Premium TV",
-   "intoMinutes": 177,
-   "descOverlap": null
-  },
-  {
-   "channel": "Okiki Tv+",
    "upload": "Love and Sacrifice",
    "minutes": 117,
    "into": "Love and Sacrifice",
@@ -569,7 +542,25 @@
    "intoChannel": "Uchenna Mbunabo Tv",
    "intoMinutes": 127,
    "descOverlap": 0.058823529411764705
+  },
+  {
+   "channel": "AFOREVO MAX TV",
+   "upload": "Secret Girl, Bimbo Ademoye, Michael Dappa, 2026 Latest Nigerian Romance",
+   "minutes": 82,
+   "into": "The Triangle ; Bimbo Ademoye, Michael Dappa, 2026",
+   "intoChannel": "AFOREVO MAX TV",
+   "intoMinutes": 83,
+   "descOverlap": 1
+  },
+  {
+   "channel": "AFOREVO MAX TV",
+   "upload": "He Sacrificed His Daughter for Money. She Is Back for Vengance",
+   "minutes": 148,
+   "into": "He Sacrificed His Only Daughter for Money. Her Ghost Is Back!",
+   "intoChannel": "AFOREVO MAX TV",
+   "intoMinutes": 148,
+   "descOverlap": 1
   }
  ],
- "doubtfulMerges": 12
+ "doubtfulMerges": 10
 }

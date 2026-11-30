@@ -19,6 +19,7 @@ const MIN_SECONDS = 20 * 60;
 const MIN_EPISODE_SECONDS = 12 * 60;
 const EPISODE_MARK = /\b(?:episode|ep\.?\s*\d|s\d{1,2}\s*e\d{1,3}|s\d{1,2}\s*ep|season\s*\d+\s*(?:episode|ep))/i;
 const MIN_FILM_MINUTES = 30;
+const PART_MARK = /\b(?:part|pt\.?|season)\s*\d{1,2}\b/i;
 const SKIP = /\b(sceneone ?tv live|our view on|masterclass|campaign|birthday (?:party|celebration)|recap|highlights?|trailer|teaser|preview|remix|behind the scenes|bts|interview|music video|official video|skit|vlog|livestream|live stream|is live|live now|podcast|reaction|prank|unboxing|q ?& ?a|meet the cast|compilation|meditation|sermon|worship service|showing (?:tonight|now|soon)|coming soon|conference|fiesta|power night|crusade|convention|camp meeting|vigil|church service|(?:morning|afternoon|evening) session|grand finale|24\/7|(?:honest )?movie review|game show|true talk game|ggdm|drama ministers?'? (?:power )?night|minnister'?s power night)\b/i;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -253,7 +254,10 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
     if (v.private || (v.status && v.status !== 'published')) continue;
     // Sitcom/drama episodes run 12–20 minutes (Papa Ajasco, House Helps); films and anything unmarked need 20.
     const looksEpisode = EPISODE_MARK.test(v.title || '');
-    if ((v.duration || 0) < (looksEpisode ? MIN_EPISODE_SECONDS : MIN_SECONDS) || SKIP.test(v.title || '')) continue;
+    // A numbered part of a multi-part film can run 12–20 minutes ("The Engagement Season 2", 19 min). It is kept only
+    // when the same film has at least one full-length upload (checked after grouping), so lone short clips stay out.
+    const shortPart = !looksEpisode && !channel.episodic && !channel.seriesOnly && !(channel.languages || []).includes('ha') && (v.duration || 0) >= MIN_EPISODE_SECONDS && (v.duration || 0) < MIN_SECONDS && PART_MARK.test(v.title || '');
+    if (((v.duration || 0) < (looksEpisode ? MIN_EPISODE_SECONDS : MIN_SECONDS) && !shortPart) || SKIP.test(v.title || '')) continue;
     // Per-channel rules for channels that mix films with event livestreams (channels.json: skip, maxMinutes).
     if (channel.skip && new RegExp(channel.skip, 'i').test(v.title || '')) continue;
     if (channel.maxMinutes && (v.duration || 0) > channel.maxMinutes * 60) continue;
@@ -277,7 +281,7 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
     // Spaces ignored, so "Tafaru Takare" and "Tafaru Ta Kare 2" are one film.
     const key = `${series ? 'S|' : ''}${groupKey(parsed.name).replace(/ /g, '')}`;
     if (!groups.has(key)) groups.set(key, { parsed, series, videos: [] });
-    groups.get(key).videos.push({ ...v, part: parsed.part, season: parsed.season, episode: parsed.episode, year: parsed.year });
+    groups.get(key).videos.push({ ...v, shortPart, part: parsed.part, season: parsed.season, episode: parsed.episode, year: parsed.year });
   }
   // A show uploaded partly as "Aiyetoro Town 3" (no word Episode) and partly as "Season 2 Episode 19":
   // when a series exists under the same name and has no season 1, the numbered parts become season 1.
@@ -341,6 +345,12 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
         episodes,
       });
       continue;
+    }
+    // Short numbered parts only fill gaps in a film that also has full-length parts.
+    if (vids.every((v) => v.shortPart) || vids.filter((v) => !v.shortPart).every((v) => v.part == null)) {
+      const kept = vids.filter((v) => !v.shortPart);
+      if (!kept.length) continue;
+      vids.splice(0, vids.length, ...kept);
     }
     // One upload per part; when a part was uploaded twice keep the longest.
     // A complete upload whose length matches the numbered parts added together is the same film in one piece:

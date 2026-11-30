@@ -8,7 +8,7 @@
 // Writes reports/coverage.md and reports/coverage.json. Playback on devices in Nuvio is recorded separately.
 const fs = require('fs');
 const path = require('path');
-const { loadData } = require('../src/data');
+const { loadData, readJson } = require('../src/data');
 
 const DAY = 864e5;
 const root = path.join(__dirname, '..');
@@ -93,11 +93,24 @@ for (const [, t] of films) {
 // A channel's default label is not evidence of a film's language: a channel set to "English and Igbo" counts as
 // English unless the upload title names the language ("Igbo Movie"). A single-language channel (Okiki Tv+: Yoruba,
 // Amart: Hausa — confirmed by its upload titles) keeps its language.
+// Main language, one per film. Evidence in order: the upload title states it; the film's own description states
+// it, or the uploader declared Yoruba/Hausa/Igbo audio (data/language-evidence.json); the channel publishes in
+// one language only. A channel that publishes in several languages is not evidence: such films are "unconfirmed".
+const channelLangs = new Map(readJson(path.join(root, 'data', 'channels.json'), { channels: [] }).channels.map((c) => [c.name, c.languages || []]));
 const primaryOf = (t) => {
   const langs = t.languages || [];
+  if (['title', 'description', 'declared'].includes(t.languageFrom)) {
+    if (t.languageFrom !== 'title') return langs[0];
+    const ng = langs.filter((l) => l !== 'en');
+    return ng.length === 1 ? ng[0] : ng.length > 1 ? 'multiple' : langs[0] || 'unconfirmed';
+  }
+  if (t.languageFrom === 'channel') {
+    const ch = channelLangs.get(t.channelName) || langs;
+    return ch.length === 1 ? ch[0] : 'unconfirmed';
+  }
+  // Catalogue, TMDB, Tubi and FaithStream titles carry curated or published language metadata.
   const ng = langs.filter((l) => l !== 'en');
-  if (t.languageFrom === 'channel' && langs.includes('en')) return 'en';
-  return ng.length === 1 ? ng[0] : ng.length > 1 ? 'multiple' : langs.includes('en') ? 'en' : 'unknown';
+  return ng.length === 1 ? ng[0] : ng.length > 1 ? 'multiple' : langs.includes('en') ? 'en' : 'unconfirmed';
 };
 const byPrimary = {};
 for (const [, t] of films) if (working(t).length) { const l = primaryOf(t.title); byPrimary[l] = (byPrimary[l] || 0) + 1; }
@@ -193,12 +206,13 @@ const md = [
   ] : []),
   '## Playable films by language',
   '',
-  'Primary language: one per film, so the rows add up to the playable total; a channel\'s default label counts only for single-language channels, otherwise the upload title must name the language. Available in: a film labelled with two languages (e.g. Yoruba and English) counts in both rows, so those rows overlap.',
+  'Primary language: one per film, so the rows add up to the playable total. Evidence, strongest first: the upload title names the language; the film\'s own description states it, or the uploader declared Yoruba/Hausa/Igbo audio (a declared English is ignored: channels leave it as a default); the channel publishes in one language only. Films from channels that publish in several languages with none of this evidence are "unconfirmed", not guessed. Available in: catalogue labels, including channel defaults, so a film can count in several rows; these are browsing labels, not confirmed spoken language.',
   '',
   '| Language | Playable (primary language) | Playable (available in, overlapping) | Listed (available in) |',
   '| --- | --- | --- | --- |',
   ...Object.entries(byLang).sort((a, b) => b[1].working - a[1].working).map(([l, v]) => `| ${l} | ${byPrimary[l] || 0} | ${v.working} | ${v.total} |`),
   ...(byPrimary.multiple ? [`| several Nigerian languages | ${byPrimary.multiple} | | |`] : []),
+  ...(byPrimary.unconfirmed ? [`| unconfirmed (multi-language channel, no evidence) | ${byPrimary.unconfirmed} | | |`] : []),
   `| **Total** | **${Object.values(byPrimary).reduce((a, b) => a + b, 0)}** | | |`,
   '',
   '## Provider failure rate (share of failed checks: YouTube over its recent checks, live providers over 7 days)',

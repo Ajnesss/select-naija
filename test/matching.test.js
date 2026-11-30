@@ -146,14 +146,50 @@ test('language comes from what the upload title says, not just the channel ("igb
   assert.deepEqual(languagesFor('Benin City Love Story', { languages: ['en'] }), ['en']);
 });
 
-test('family channels (one distributor) merge the same name; unrelated channels need close running times or the same synopsis', () => {
+test('one distributor is not evidence: same-name films on sister channels need close running times, cast or synopsis', () => {
   const { sameWork } = require('../src/data');
   const a = { id: 'snaija-yt-a', type: 'movie', runtime: '168 min', family: 'okiki', channel: 'c1' };
   const b = { id: 'snaija-yt-b', type: 'movie', runtime: '200 min', family: 'okiki', channel: 'c2' };
-  assert.ok(sameWork(a, b));
-  assert.ok(!sameWork({ ...a, family: undefined }, { ...b, family: undefined }));
+  assert.ok(!sameWork(a, b), 'Okiki Tv+ and Okiki Premium both have an "Ajele"; they are different films');
   assert.ok(!sameWork({ id: 'snaija-yt-x', type: 'movie', runtime: '97 min' }, { id: 'snaija-yt-y', type: 'movie', runtime: '102 min' }), 'Baby Fever (Royal Arts) is not Baby Fever (Uche Nancy)');
   assert.ok(sameWork({ id: 'snaija-yt-x', type: 'movie', runtime: '130 min' }, { id: 'snaija-yt-y', type: 'movie', runtime: '127 min' }));
+});
+
+test('data/same-film.json: confirmed re-titled uploads become one entry with alternative streams and search aliases', () => {
+  const fs = require('fs'); const os = require('os'); const path = require('path');
+  const { loadData } = require('../src/data');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'snaija-'));
+  const w = (f, o) => fs.writeFileSync(path.join(dir, f), JSON.stringify(o));
+  w('catalogue.json', { titles: [] }); w('links.json', { links: [] }); w('providers.json', { providers: [{ id: 'youtube', name: 'YouTube', access: 'free' }] });
+  w('channels.json', { channels: [] });
+  const film = (id, name, ch, vid) => ({ id, type: 'movie', name, aliases: [], channelName: ch, channel: ch, languages: ['en'], parts: [{ part: 1, videoId: vid, minutes: 120 }] });
+  w('youtube.json', { titles: [
+    film('snaija-yt-stage-1', 'He Pretended to Be Broke to Test His Lover', 'AFOREVO STAGE', 'v1'),
+    film('snaija-yt-stage-2', 'He Lost Everything & Became Miserable', 'AFOREVO STAGE', 'v2'),
+    film('snaija-yt-max-1', 'The Test of Love', 'AFOREVO MAX TV', 'v3'),
+    film('snaija-yt-other', 'Something Else', 'AFOREVO STAGE', 'v4'),
+  ] });
+  w('same-film.json', { groups: [{ titles: ['snaija-yt-stage-1', 'snaija-yt-stage-2', 'snaija-yt-max-1'], evidence: 'frames' }] });
+  const d = loadData(dir, { inAppOnly: '0' });
+  const names = d.titles.filter((t) => t.type === 'movie').map((t) => t.name).sort();
+  assert.deepEqual(names, ['Something Else', 'The Test of Love']);
+  const kept = d.byId.get('snaija-yt-max-1');
+  assert.ok(kept.aliases.includes('He Lost Everything & Became Miserable'));
+  assert.deepEqual(d.allLinks.filter((l) => l.titleId === 'snaija-yt-max-1' && l.ytId).map((l) => l.ytId).sort(), ['v1', 'v2', 'v3']);
+});
+
+test('short numbered parts (12-20 min) fill gaps in a multi-part film but never stand alone', () => {
+  const { buildTitles } = require('../scripts/discover-dailymotion');
+  const v = (id, title, min) => ({ id, title, duration: min * 60, status: 'published', created_time: 1700000000 });
+  const t = buildTitles({ name: 'x', user: 'u', platform: 'youtube', languages: ['en'] }, [
+    v('a', 'The Engagement Season 1 - Latest Nollywood', 26), v('b', 'The Engagement Season 2 - Latest Nollywood', 19),
+    v('c', 'The Engagement Season 3 - Latest Nollywood', 23),
+    v('d', 'Lonely Clip Part 1 - Latest Nollywood', 15),
+  ], { idPrefix: 't' });
+  const e = t.find((x) => x.name === 'The Engagement');
+  assert.deepEqual(e.parts.map((p) => p.part), [1, 2, 3]);
+  assert.ok(!e.partsMissing);
+  assert.ok(!t.some((x) => x.name === 'Lonely Clip'));
 });
 
 test('a lone "part" of 7+ is part of the name; leftover show uploads are not offered as incomplete films', () => {
@@ -166,4 +202,18 @@ test('a lone "part" of 7+ is part of the name; leftover show uploads are not off
   const cloud = t.find((x) => x.name === 'Cloud 9');
   assert.ok(cloud && !cloud.partsMissing);
   assert.deepEqual(t.filter((x) => x.type === 'movie').map((x) => x.name), ['Cloud 9']);
+});
+
+test('language evidence: a language stated in the description fills in only where the upload title is silent', () => {
+  const fs = require('fs'); const os = require('os'); const path = require('path');
+  const { loadData } = require('../src/data');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'snaija-'));
+  const w = (f, o) => fs.writeFileSync(path.join(dir, f), JSON.stringify(o));
+  w('catalogue.json', { titles: [] }); w('links.json', { links: [] }); w('providers.json', { providers: [{ id: 'youtube', name: 'YouTube', access: 'free' }] });
+  const film = (id, vid, languages, languageFrom) => ({ id, type: 'movie', name: id, channelName: 'c', languages, languageFrom, parts: [{ part: 1, videoId: vid, minutes: 90 }] });
+  w('youtube.json', { titles: [film('a', 'v1', ['en', 'ig'], 'channel'), film('b', 'v2', ['yo'], 'title')] });
+  w('language-evidence.json', { v1: { lang: 'ig', from: 'description' }, v2: { lang: 'ha', from: 'declared' } });
+  const d = loadData(dir, { inAppOnly: '0' });
+  assert.equal(d.byId.get('a').languages[0], 'ig'); assert.equal(d.byId.get('a').languageFrom, 'description');
+  assert.deepEqual(d.byId.get('b').languages, ['yo'], 'a language named in the title is not overridden');
 });
