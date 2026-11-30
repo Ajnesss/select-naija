@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.15.0
+- Audit of the 0.13/0.14 channel additions (reports/audit.md): music, events, talk shows and leftover part numbers removed; typo and spacing duplicates merged.
+- Stricter matching across channels (runtime within 3 min/3% unless cast or synopsis agree); same-distributor re-uploads merged as alternative streams.
+- Language counted once per film (primary) from title phrases; overlapping "available in" counts shown separately.
+- Teco Benson TV added.
+
 ## 0.14.0
 - Amart Entertainment (Kannywood), Okiki Tv+ (Yoruba) and Lancelot Imasuen TV added; KAPTV disabled (no films).
 

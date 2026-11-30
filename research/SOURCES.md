@@ -403,3 +403,15 @@ Independent providers: nothing new could be integrated; see rounds 1–21 for th
   (aggregators), Africa Magic official (clips), Faithia Balogun TV / FB NOLLY TV (ownership unclear), Maryam Yahaya Motion
   Pictures (2 videos). Not found under any handle or search: Iyan-Tama Multimedia, Adam A Zango, Nkem Owoh, Ugezu J Ugezu,
   Chinedu Ikedieze, Professor Johnbull, Amaka Igwe Studios.
+
+## Round 25 (30 Nov 2026): audit of the 0.14.0 expansion
+
+- Per-channel audit in reports/audit.md (entries, availability, complete/short/incomplete films, series, merges).
+- Okiki Tv+: 3 Fuji music uploads removed; 18 titles merged with existing entries (8 with Okiki Premium TV as the same distributor's re-uploads). Okiki Premium and Okiki Tv+ titles all state Yoruba.
+- AFOREVO MAX TV: ~368 films match AFOREVO STAGE uploads to within seconds of runtime under different titles; none could be confirmed by cast or synopsis, so they are NOT merged. Likely re-titled copies (uncertainty; up to ~380 films may be duplicates).
+- AFOREVO TV: events and interviews only; disabled.
+- Amart: typo variants and halves joined (complete/complate, Episode typos, "pt N"); 11 films stay incomplete because part 1 is private or never uploaded.
+- Matching tightened: two unrelated uploads must agree within max(3 min, 3%) unless cast or synopsis overlap; ~18 earlier cross-channel merges undone (e.g. Baby Fever, Perfect Lie).
+- Language: detected from title phrases only; "igbo" (forest) in Yoruba titles and "Benin City" no longer count as language evidence. Primary language reported once per film.
+- Talk-like series removed: Ground Zero Reality Show, Ella & Dara Talk Show, AREWA24 culture/breakfast shows, Behind Nollywood.
+- Targeted discovery: Teco Benson TV (@realtecobenson, the director's own channel) added: 23 films. No new non-YouTube lead found; earlier ruled-out services not re-checked.

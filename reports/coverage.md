@@ -1,4 +1,4 @@
-# Playable coverage — 2026-11-30 16:14 UTC
+# Playable coverage — 2026-11-30 16:16 UTC
 
 Definitions:
 - **Playable**: YouTube, the official API reports the video available (every 4 h; YouTube streams themselves are not fetched). Live providers (FaithStream), the full stream check passed in the latest nightly run (playlist, variant and video segments recognised).
