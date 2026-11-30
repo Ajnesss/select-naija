@@ -1,0 +1,119 @@
+{
+ "incompleteFilms": 323,
+ "phase": {
+  "since": "b81b24b",
+  "films": {
+   "before": 12535,
+   "now": 15977,
+   "added": 4576,
+   "noLongerPlayable": 1134,
+   "addedBySource": {
+    "youtube": 4576,
+    "youtubeOnly": 4575,
+    "independent": 1,
+    "independentOnly": 0,
+    "perProvider": {
+     "YouTube": 4576,
+     "faithstream": 1
+    }
+   }
+  },
+  "episodes": {
+   "before": 3715,
+   "now": 5813,
+   "added": 2454,
+   "addedBySource": {
+    "youtube": 2454,
+    "youtubeOnly": 2454,
+    "independent": 0,
+    "independentOnly": 0,
+    "perProvider": {
+     "YouTube": 2454
+    }
+   }
+  },
+  "series": {
+   "before": 229,
+   "now": 455
+  }
+ },
+ "filmsBySource": {
+  "youtube": 15962,
+  "youtubeOnly": 15947,
+  "independent": 30,
+  "independentOnly": 15,
+  "perProvider": {
+   "YouTube": 15962,
+   "faithstream": 30
+  }
+ },
+ "episodesBySource": {
+  "youtube": 5796,
+  "youtubeOnly": 5796,
+  "independent": 17,
+  "independentOnly": 17,
+  "perProvider": {
+   "YouTube": 5796,
+   "faithstream": 17
+  }
+ },
+ "generatedAt": "2026-11-30T22:41:30.973Z",
+ "catalogueFilms": 18135,
+ "listedWithoutStream": 1811,
+ "noStreamExternalOnly": 1657,
+ "nuvioDeviceTested": 1,
+ "films": {
+  "total": 16001,
+  "working": 15977,
+  "sameProviderMulti": 1425,
+  "twoSources": 138,
+  "twoProviders": 15,
+  "stable": 15395,
+  "recovered": 0
+ },
+ "episodes": {
+  "total": 5818,
+  "working": 5813,
+  "sameProviderMulti": 231,
+  "twoSources": 41,
+  "twoProviders": 0,
+  "stable": 5797,
+  "recovered": 0,
+  "seriesWithPlayableEpisodes": 455
+ },
+ "byLanguage": {
+  "en": {
+   "total": 12202,
+   "working": 12180
+  },
+  "yo": {
+   "total": 2966,
+   "working": 2964
+  },
+  "ig": {
+   "total": 1429,
+   "working": 1427
+  },
+  "bin": {
+   "total": 261,
+   "working": 261
+  },
+  "ha": {
+   "total": 881,
+   "working": 881
+  }
+ },
+ "byPrimaryLanguage": {
+  "en": 10450,
+  "yo": 2699,
+  "unconfirmed": 1701,
+  "ig": 31,
+  "bin": 239,
+  "ha": 854,
+  "multiple": 3
+ },
+ "providerFailureRate7d": {
+  "YouTube": 0.0022,
+  "faithstream": 0
+ }
+}
