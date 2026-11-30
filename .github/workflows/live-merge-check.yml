@@ -1,0 +1,25 @@
+name: Live merge check (one-off, manual)
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/live-merge-check.js
+      - name: Save results
+        run: |
+          git config user.name "select-naija-research"
+          git config user.email "actions@users.noreply.github.com"
+          git add reports/live-merge-check.json
+          git diff --cached --quiet || git commit -m "Live merge check $(date -u +%Y-%m-%dT%H:%M)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
