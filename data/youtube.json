@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-11-30T17:00:04.056Z",
+ "generatedAt": "2026-11-30T17:10:39.836Z",
  "channels": {
   "UCbvdwZvZgdl-pPyomEmaEfg": {
    "name": "Omoni Oboli TV",
    "subscribers": 2120000,
-   "videos": 1377,
+   "videos": 1378,
    "films": 106
   },
   "UC83tx3zGcvQ_rXzsZigTnEA": {
    "name": "APATATV+",
    "subscribers": 2650000,
-   "videos": 2307,
+   "videos": 2309,
    "films": 341
   },
   "UCjcFNZE51DmSrGYBqixs0Ug": {
@@ -142,8 +142,8 @@
   "UCVsqair_RFTI1K5cuaLaNtg": {
    "name": "Nigerian Movies Plus",
    "subscribers": 1860000,
-   "videos": 3086,
-   "films": 2020
+   "videos": 3087,
+   "films": 2021
   },
   "UCJ1I13e9PN7u4iszJ6M0AXQ": {
    "name": "ROCKCELLY NOLLYWOOD FILMS TV",
@@ -184,7 +184,7 @@
   "UCzKrLr1ZD1uds-7c7vaSjVA": {
    "name": "Uche Nancy tv",
    "subscribers": 2380000,
-   "videos": 1718,
+   "videos": 1719,
    "films": 667
   },
   "UCB4TZvSKXjSx2pyJG-zIxsQ": {
@@ -254,6 +254,11 @@
    "videos": 111,
    "films": 7
   },
+  "UCuoDa0ZOF0h9doIaJIkr8yA": {
+   "name": "NOLLYWOOD STARS TV",
+   "wanted": "NollywoodLove",
+   "skipped": "name mismatch"
+  },
   "UCLgjn9SPLG7BxyuFB_uNfXQ": {
    "name": "BIODUNSTEPHEN TV",
    "subscribers": 475000,
@@ -275,7 +280,7 @@
   "UC9HDrOalDVN0Wv-Q7zTkQCg": {
    "name": "Okiki Premium TV",
    "subscribers": 355000,
-   "videos": 441,
+   "videos": 442,
    "films": 48
   },
   "UCdYgV-WJEog1H_PxN45cNWg": {
@@ -295,6 +300,15 @@
    "subscribers": 223000,
    "videos": 306,
    "films": 114
+  },
+  "UCA_cLbPgQBD9mOCVPdToE1Q": {
+   "name": "Mora Films",
+   "wanted": "Movie More",
+   "skipped": "name mismatch"
+  },
+  "undefined": {
+   "error": "no channel found for \"Nollyvids\"",
+   "keptFromPreviousRun": 0
   },
   "UCgk6r-2ebeVkwaEXMtmXkiw": {
    "name": "EL'S NOLLY TV ",
@@ -404,7 +418,7 @@
   "UC6mFYfnkOgDi4V7Puh266eg": {
    "name": "Muy Authentic Tv",
    "handle": "@muyauthentictv",
-   "subscribers": 78300,
+   "subscribers": 78400,
    "videos": 107,
    "films": 20
   },
@@ -468,7 +482,7 @@
    "name": "wapTVchannel",
    "handle": "@waptvchannel",
    "subscribers": 908000,
-   "videos": 6467,
+   "videos": 6468,
    "films": 42
   },
   "UCmaJwjJJkzMttK8L79g_8zA": {
@@ -552,8 +566,8 @@
    "name": "AFOREVO MAX TV",
    "handle": "@aforevomaxtv",
    "subscribers": 36100,
-   "videos": 527,
-   "films": 418
+   "videos": 528,
+   "films": 419
   },
   "UC8XL1XMlkMct3v5vwwKoQbA": {
    "name": "Sani Danja Tv",
@@ -299691,6 +299705,43 @@
     }
    ],
    "channelName": "Neptune3 Studios"
+  },
+  {
+   "id": "snaija-yt-you-piosoned-me-so-i-won-t-marry-your-brother-but-my-ghost-is-back-to-hunt-you-both-2026",
+   "type": "movie",
+   "name": "You Piosoned Me So I Won't Marry Your Brother But My Ghost Is Back to Hunt You Both",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance",
+    "Supernatural",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "123 min",
+   "description": "Betrayal, heartbreak, and shocking secrets collide in this emotional Nollywood drama! When trust is broken and hidden truths come to light, love turns into pain, and once-strong relationships begin to fall apart.",
+   "uploadedAt": "2026-11-30T17:00:14.000Z",
+   "poster": "https://i.ytimg.com/vi/cva3AcRd7fk/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nigerian Movies Plus (UCVsqair_RFTI1K5cuaLaNtg)"
+   },
+   "channel": "UCVsqair_RFTI1K5cuaLaNtg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "cva3AcRd7fk",
+     "minutes": 123,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nigerian Movies Plus"
   },
   {
    "id": "snaija-yt-my-angry-ghost-will-not-rest-until-i-silence-those-who-buried-my-parent-and-i-alive-2026",
@@ -643148,6 +643199,42 @@
     }
    ],
    "channelName": "Royal Arts TV"
+  },
+  {
+   "id": "snaija-yt-what-joshua-serves-2026",
+   "type": "movie",
+   "name": "What Joshua Serves",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance"
+   ],
+   "cast": [],
+   "runtime": "85 min",
+   "description": "WHAT JOSHUA SERVES - Latest 2026 Emotional & Romantic Nollywood Movie. She brought all her boardroom anger home to her kitchen... never expecting the man she hired to manage her house would disarm her heart!",
+   "uploadedAt": "2026-11-30T17:00:04.000Z",
+   "poster": "https://i.ytimg.com/vi/4tYfae6EgYQ/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel AFOREVO MAX TV (UC48-kDR7GRJgUw6o9KCiXFA)"
+   },
+   "channel": "UC48-kDR7GRJgUw6o9KCiXFA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "4tYfae6EgYQ",
+     "minutes": 85,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "AFOREVO MAX TV",
+   "family": "aforevo"
   },
   {
    "id": "snaija-yt-church-girl-and-the-bad-boy-2026",
