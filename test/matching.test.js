@@ -137,3 +137,33 @@ test('films whose earlier parts were never uploaded are flagged incomplete; "X" 
   assert.deepEqual(u.parts.map((p) => p.part), [1, 2]); assert.equal(u.partsMissing, undefined);
   assert.deepEqual(o.partsMissing, [1]);
 });
+
+test('language comes from what the upload title says, not just the channel ("igbo" in Yoruba means forest)', () => {
+  const { languagesFor } = require('../scripts/discover-dailymotion');
+  assert.deepEqual(languagesFor('ASIRI IGBO Latest Yoruba Movie 2026', { languages: ['yo'] }), ['yo']);
+  assert.deepEqual(languagesFor('Nneka Igbo Movie', { languages: ['en'] }), ['ig']);
+  assert.deepEqual(languagesFor('NOSAKAHRE [COMPLETE BENIN MOVIE]', { languages: ['bin', 'en'] }), ['bin']);
+  assert.deepEqual(languagesFor('Benin City Love Story', { languages: ['en'] }), ['en']);
+});
+
+test('family channels (one distributor) merge the same name; unrelated channels need close running times or the same synopsis', () => {
+  const { sameWork } = require('../src/data');
+  const a = { id: 'snaija-yt-a', type: 'movie', runtime: '168 min', family: 'okiki', channel: 'c1' };
+  const b = { id: 'snaija-yt-b', type: 'movie', runtime: '200 min', family: 'okiki', channel: 'c2' };
+  assert.ok(sameWork(a, b));
+  assert.ok(!sameWork({ ...a, family: undefined }, { ...b, family: undefined }));
+  assert.ok(!sameWork({ id: 'snaija-yt-x', type: 'movie', runtime: '97 min' }, { id: 'snaija-yt-y', type: 'movie', runtime: '102 min' }), 'Baby Fever (Royal Arts) is not Baby Fever (Uche Nancy)');
+  assert.ok(sameWork({ id: 'snaija-yt-x', type: 'movie', runtime: '130 min' }, { id: 'snaija-yt-y', type: 'movie', runtime: '127 min' }));
+});
+
+test('a lone "part" of 7+ is part of the name; leftover show uploads are not offered as incomplete films', () => {
+  const { buildTitles } = require('../scripts/discover-dailymotion');
+  const v = (id, title, min) => ({ id, title, duration: min * 60, status: 'published', created_time: 1700000000 });
+  const t = buildTitles({ name: 'x', user: 'u', platform: 'youtube' }, [
+    v('a', 'Cloud 9 - Latest Nollywood', 99),
+    v('b', 'ABEJOYE SEASON 9 || EPISODE ONE', 55), v('c', 'ABEJOYE SEASON 9 || EPISODE TWO', 57), v('d', 'ABEJOYE 3 || LATEST MOUNT ZION MOVIE', 80),
+  ], { idPrefix: 't' });
+  const cloud = t.find((x) => x.name === 'Cloud 9');
+  assert.ok(cloud && !cloud.partsMissing);
+  assert.deepEqual(t.filter((x) => x.type === 'movie').map((x) => x.name), ['Cloud 9']);
+});

@@ -88,6 +88,19 @@ for (const [, t] of films) {
     if (working(t).length) byLang[l].working += 1;
   }
 }
+// One language per film, so the rows add up to the total: the Nigerian language when one is listed (a Yoruba film
+// that also carries an English label is counted as Yoruba), else English; several Nigerian languages → "multiple".
+// A channel's default label is not evidence of a film's language: a channel set to "English and Igbo" counts as
+// English unless the upload title names the language ("Igbo Movie"). A single-language channel (Okiki Tv+: Yoruba,
+// Amart: Hausa — confirmed by its upload titles) keeps its language.
+const primaryOf = (t) => {
+  const langs = t.languages || [];
+  const ng = langs.filter((l) => l !== 'en');
+  if (t.languageFrom === 'channel' && langs.includes('en')) return 'en';
+  return ng.length === 1 ? ng[0] : ng.length > 1 ? 'multiple' : langs.includes('en') ? 'en' : 'unknown';
+};
+const byPrimary = {};
+for (const [, t] of films) if (working(t).length) { const l = primaryOf(t.title); byPrimary[l] = (byPrimary[l] || 0) + 1; }
 const seriesPlayable = new Set(eps.filter(([, t]) => working(t).length).map(([k]) => k.split(':')[0])).size;
 
 // By source, and what this phase added (reports/coverage-baseline.json = playable set at the start of the phase).
@@ -117,7 +130,7 @@ const fails = { YouTube: { checks: 0, failed: 0 }, };
 for (const h of Object.values(yt)) for (const c of h.checks || []) { fails.YouTube.checks += 1; if (c !== true) fails.YouTube.failed += 1; }
 for (const e of Object.values(live)) { const p = e.provider || 'live'; fails[p] = fails[p] || { checks: 0, failed: 0 }; for (const c of e.checks) if (now - Date.parse(c.at) <= 7 * DAY) { fails[p].checks += 1; if (c.result !== 'ok') fails[p].failed += 1; } }
 
-const out = { incompleteFilms: incompleteFilms.length, phase, filmsBySource: bySource(playableFilms), episodesBySource: bySource(playableEps), generatedAt: new Date(now).toISOString(), catalogueFilms: allFilms.length, listedWithoutStream, noStreamExternalOnly, nuvioDeviceTested: deviceTested, films: summarise(films), episodes: { ...summarise(eps), seriesWithPlayableEpisodes: seriesPlayable }, byLanguage: byLang, providerFailureRate7d: Object.fromEntries(Object.entries(fails).map(([k, v]) => [k, v.checks ? Number((v.failed / v.checks).toFixed(4)) : null])) };
+const out = { incompleteFilms: incompleteFilms.length, phase, filmsBySource: bySource(playableFilms), episodesBySource: bySource(playableEps), generatedAt: new Date(now).toISOString(), catalogueFilms: allFilms.length, listedWithoutStream, noStreamExternalOnly, nuvioDeviceTested: deviceTested, films: summarise(films), episodes: { ...summarise(eps), seriesWithPlayableEpisodes: seriesPlayable }, byLanguage: byLang, byPrimaryLanguage: byPrimary, providerFailureRate7d: Object.fromEntries(Object.entries(fails).map(([k, v]) => [k, v.checks ? Number((v.failed / v.checks).toFixed(4)) : null])) };
 const pct = (a, b) => (b ? `${((100 * a) / b).toFixed(1)}%` : '–');
 const md = [
   `# Playable coverage — ${out.generatedAt.slice(0, 16).replace('T', ' ')} UTC`,
@@ -178,11 +191,15 @@ const md = [
     `| Playable at the start, not now | ${phase.films.noLongerPlayable} | | |`,
     '',
   ] : []),
-  '## Films with a working stream, by language',
+  '## Playable films by language',
   '',
-  '| Language | Working | Listed |',
-  '| --- | --- | --- |',
-  ...Object.entries(byLang).sort((a, b) => b[1].working - a[1].working).map(([l, v]) => `| ${l} | ${v.working} | ${v.total} |`),
+  'Primary language: one per film, so the rows add up to the playable total; a channel\'s default label counts only for single-language channels, otherwise the upload title must name the language. Available in: a film labelled with two languages (e.g. Yoruba and English) counts in both rows, so those rows overlap.',
+  '',
+  '| Language | Playable (primary language) | Playable (available in, overlapping) | Listed (available in) |',
+  '| --- | --- | --- | --- |',
+  ...Object.entries(byLang).sort((a, b) => b[1].working - a[1].working).map(([l, v]) => `| ${l} | ${byPrimary[l] || 0} | ${v.working} | ${v.total} |`),
+  ...(byPrimary.multiple ? [`| several Nigerian languages | ${byPrimary.multiple} | | |`] : []),
+  `| **Total** | **${Object.values(byPrimary).reduce((a, b) => a + b, 0)}** | | |`,
   '',
   '## Provider failure rate (share of failed checks: YouTube over its recent checks, live providers over 7 days)',
   '',

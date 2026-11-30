@@ -177,7 +177,7 @@ async function main() {
         videoCache[info.id] = { ...got, title: info.title, subscribers: info.subscribers, handle: channel.handle };
       }
       const videos = videoCache[info.id].videos;
-      const titles = buildTitles({ ...channel, user: info.id }, videos, { idPrefix: 'snaija-yt' }).map((t) => ({ ...t, channelName: info.title }))
+      const titles = buildTitles({ ...channel, user: info.id }, videos, { idPrefix: 'snaija-yt' }).map((t) => ({ ...t, channelName: info.title, ...(channel.family ? { family: channel.family } : {}) }))
         // Channel rules (channels.json): seriesOnly for web-series channels whose other uploads are talk shows;
         // minEpisodes drops one-off uploads that only look like a series.
         .filter((t) => !(channel.seriesOnly && t.type !== 'series') && !(t.type === 'series' && channel.minEpisodes && (t.episodes || []).length < channel.minEpisodes));
@@ -191,7 +191,7 @@ async function main() {
         || Object.keys(videoCache).find((k) => channel.handle && String(videoCache[k].handle || '').toLowerCase() === channel.handle.toLowerCase());
       let kept;
       if (id && videoCache[id]?.videos) {
-        kept = buildTitles({ ...channel, user: id }, videoCache[id].videos, { idPrefix: 'snaija-yt' }).map((t) => ({ ...t, channelName: videoCache[id].title || channel.name }))
+        kept = buildTitles({ ...channel, user: id }, videoCache[id].videos, { idPrefix: 'snaija-yt' }).map((t) => ({ ...t, channelName: videoCache[id].title || channel.name, ...(channel.family ? { family: channel.family } : {}) }))
           .filter((t) => !(channel.seriesOnly && t.type !== 'series') && !(t.type === 'series' && channel.minEpisodes && (t.episodes || []).length < channel.minEpisodes));
       } else kept = (previous?.titles || []).filter((t) => id && t.channel === id);
       result.titles.push(...kept);

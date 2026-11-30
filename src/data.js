@@ -58,15 +58,35 @@ function totalMinutes(t) {
  * or within 15% when they also share a credited actor. Series need matching episode lengths. Catalogue/TMDB titles
  * keep the release-year rule.
  */
+/** Two synopses telling the same story: at least 8 distinctive words each, and ≥ 40% of the shorter one shared. */
+function sameStory(a, b) {
+  const words = (s) => new Set((String(s || '').toLowerCase().match(/[a-zà-ỹ']{5,}/g) || []).filter((w) => !STORY_STOP.has(w)));
+  const A = words(a); const B = words(b);
+  if (A.size < 8 || B.size < 8) return false;
+  let n = 0; for (const w of A) if (B.has(w)) n += 1;
+  return n / Math.min(A.size, B.size) >= 0.4;
+}
+const STORY_STOP = new Set(['please', 'watch', 'movie', 'movies', 'share', 'subscribe', 'channel', 'comment', 'comments', 'thoughts', 'opinions', 'nollywood', 'nigerian', 'latest', 'starring', 'youtube', 'video', 'videos', 'notification', 'click', 'enjoy', 'about', 'their', 'there', 'which', 'would', 'where', 'after', 'before', 'while', 'other']);
+
 function sameWork(a, b) {
   // Running time: from the uploaded parts, or the catalogue's stated runtime ("75 min").
   const mins = (t) => totalMinutes(t) || Number(String(t.runtime || '').match(/\d+/)?.[0]) || null;
   const ma = mins(a);
   const mb = mins(b);
+  // Two channels of one distributor or producer (channels.json "family", e.g. Okiki Premium TV and Okiki Tv+): one
+  // company does not release two different films under one name, so the same name is the same film — one channel
+  // often has it as a single upload, the other in two parts with intros, so running times differ more.
+  if (a.type === 'movie' && a.family && a.family === b.family && a.channel !== b.channel) {
+    return !(ma && mb) || (Math.max(ma, mb) / Math.min(ma, mb) <= 2);
+  }
   if (ma && mb) {
     const diff = Math.abs(ma - mb);
     const sharesCast = (a.cast || []).some((c) => (b.cast || []).includes(c));
-    return diff <= Math.max(4, 0.05 * Math.max(ma, mb)) || (sharesCast && diff <= 0.15 * Math.max(ma, mb));
+    // Uploads from two unrelated channels: generic Nollywood names ("True Love", "Baby Fever") recur, so be stricter.
+    const uploads = /^snaija-(yt|dm)-/.test(a.id || '') && /^snaija-(yt|dm)-/.test(b.id || '');
+    const tolerance = uploads ? Math.max(3, 0.03 * Math.max(ma, mb)) : Math.max(4, 0.05 * Math.max(ma, mb));
+    // The same synopsis (most distinctive words shared) is evidence too, e.g. a producer's upload and the distributor's.
+    return diff <= tolerance || ((sharesCast || sameStory(a.description, b.description)) && diff <= 0.15 * Math.max(ma, mb));
   }
   if (a.episodes?.length && b.episodes?.length) {
     const len = new Map(a.episodes.map((e) => [`${e.season}:${e.episode}`, e.minutes]));
@@ -352,7 +372,8 @@ function loadData(
     const groups = new Map();
     for (const t of titles) {
       if (t.category === 'test' || !t.name) continue;
-      const k = `${t.type}|${groupKey(t.name)}`;
+      // Spaces ignored: Yoruba titles are written both ways ("Iyawo Mi" / "Iyawomi", "Omo Iya Agba" / "Omoiya Agba").
+      const k = `${t.type}|${groupKey(t.name).replace(/ /g, '')}`;
       if (!groups.has(k)) groups.set(k, []);
       groups.get(k).push(t);
     }

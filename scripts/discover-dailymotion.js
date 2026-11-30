@@ -192,10 +192,23 @@ function sameLength(a, b) {
   return Math.abs(a - b) <= Math.max(240, 0.05 * Math.max(a, b));
 }
 
+// Language from the upload titles: "Yoruba Movie", "Latest Hausa Film", "Igbo Nollywood"… A bare word is weaker evidence
+// (in Yoruba "igbo" means forest: "Asiri Igbo" is a Yoruba film), so it counts only when no phrase says otherwise.
+const LANG_CODE = { yoruba: 'yo', igbo: 'ig', hausa: 'ha', benin: 'bin', edo: 'bin' };
+/** Does the upload title itself name the language ("Yoruba Movie", "latest Hausa")? */
+function languageStated(title) {
+  const t = normalize(title);
+  return Object.keys(LANG_CODE).some((l) => new RegExp(`\\b${l} (?:movie|movies|film|films|nollywood|drama|series|comedy|epic|language|version)|\\bin ${l}\\b|\\blatest ${l}\\b|\\bnew ${l}\\b`).test(t));
+}
+
 function languagesFor(title, channel) {
   const t = normalize(title);
-  const found = ['yoruba', 'igbo', 'hausa'].filter((l) => t.includes(l)).map((l) => ({ yoruba: 'yo', igbo: 'ig', hausa: 'ha' })[l]);
-  return found.length ? found : channel.languages;
+  const phrase = Object.keys(LANG_CODE).filter((l) => new RegExp(`\\b${l} (?:movie|movies|film|films|nollywood|drama|series|comedy|epic|language|version)|\\bin ${l}\\b|\\blatest ${l}\\b|\\bnew ${l}\\b`).test(t));
+  if (phrase.length) return phrase.map((l) => LANG_CODE[l]);
+  // Bare words only for the three big languages; "Benin"/"Edo" alone are usually places ("Benin City").
+  const bare = ['yoruba', 'igbo', 'hausa'].filter((l) => new RegExp(`\\b${l}\\b`).test(t));
+  const channelLang = (channel.languages || []).some((l) => ['yo', 'ig', 'ha', 'bin'].includes(l));
+  return bare.length === 1 && !channelLang ? [LANG_CODE[bare[0]]] : channel.languages;
 }
 
 // Dailymotion lists at most 1,000 videos per query, so walk back in time: newest first, then repeat the
@@ -231,7 +244,7 @@ async function channelVideos(channel, fetchImpl) {
 /** Groups a channel's videos into films. Pure, so it can be tested without the network. */
 /** "Mela 3&4 Original" → "Mela part 2 | Original" (Kannywood DVD-volume numbering). */
 function kannywoodVolumes(title) {
-  return String(title || '').replace(/\b(\d{1,2})\s*&\s*(\d{1,2})\b/, (m, a, b) => (Number(b) === Number(a) + 1 && Number(a) % 2 === 1 ? ` part ${Math.ceil(Number(b) / 2)} | ` : m));
+  return String(title || '').replace(/(?<=\D|^)(\d{1,2})\s*&\s*(\d{1,2})\b/, (m, a, b) => (Number(b) === Number(a) + 1 && Number(a) % 2 === 1 ? ` part ${Math.ceil(Number(b) / 2)} | ` : m));
 }
 
 function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
@@ -248,6 +261,8 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
     // Kannywood channels number the halves of a film as DVD volumes: "Mela 1&2", "Mela 3&4" = part 1, part 2.
     // (Elsewhere "Deep Lust 11&12" style uploads are kept as they were.)
     let raw = v.title || '';
+    // Channel spelling fixes (channels.json "replace": [[pattern, replacement]]), e.g. "Jenifa's Dairy" → "Jenifa's Diary".
+    for (const [pat, rep] of channel.replace || []) raw = raw.replace(new RegExp(pat, 'gi'), rep);
     if (channel.volumes || (channel.languages || []).includes('ha')) raw = kannywoodVolumes(raw);
     // Channel rules: "Sa Adai 1"/"Sa Adai 2" are the halves of one film (numberedParts); "Ukinebo" + "Ukinebo Final"
     // are part 1 and part 2 (finalIsPart).
@@ -259,7 +274,8 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
     if (channel.episodic && parsed.part != null && parsed.episode == null) Object.assign(parsed, { season: 1, episode: parsed.part, part: null });
     // "Anger of Immortal 3" and "Anger of Immortals 4" are the same film: ignore a plural s when grouping.
     const series = parsed.episode != null;
-    const key = `${series ? 'S|' : ''}${groupKey(parsed.name)}`;
+    // Spaces ignored, so "Tafaru Takare" and "Tafaru Ta Kare 2" are one film.
+    const key = `${series ? 'S|' : ''}${groupKey(parsed.name).replace(/ /g, '')}`;
     if (!groups.has(key)) groups.set(key, { parsed, series, videos: [] });
     groups.get(key).videos.push({ ...v, part: parsed.part, season: parsed.season, episode: parsed.episode, year: parsed.year });
   }
@@ -312,6 +328,7 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
         aliases: [],
         year,
         languages: languagesFor(vids.map((v) => v.title).join(' '), channel),
+      languageFrom: languageStated(vids.map((v) => v.title).join(' ')) ? 'title' : 'channel',
         category: 'series',
         genres: genresFor(`${parsed.name} ${first.description || ''}`),
         description: cleanDescription(first.description),
@@ -358,6 +375,7 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
       year,
       yearIsUpload: !vids.some((v) => v.year),
       languages: languagesFor(vids.map((v) => v.title).join(' '), channel),
+      languageFrom: languageStated(vids.map((v) => v.title).join(' ')) ? 'title' : 'channel',
       category: 'film',
       genres: genresFor(`${parsed.name} ${first.description || ''}`),
       cast: [...new Set(vids.flatMap((v) => parseTitle(v.title).cast))].slice(0, 8),
@@ -374,6 +392,18 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
       alternates: alternates.length ? alternates : undefined,
     });
   }
+  // A lone "part" of 7 or more is part of the name, not a part number: "Cloud 9", "House 45", "After 25".
+  for (const t of titles) {
+    if (t.type !== 'movie' || t.parts.length !== 1 || t.parts[0].part < 7 || !t.partsMissing) continue;
+    t.name = `${t.name} ${t.parts[0].part}`;
+    t.id = `${idPrefix}-${slugify(t.name)}-${t.year}`;
+    t.parts[0].part = 1;
+    delete t.partsMissing;
+  }
+  // Leftover uploads of a show ("Abejoye 3", "Abattoir 5" without the word Episode) next to the show itself on the
+  // same channel: not a film with missing parts, so they are not offered as one.
+  const showKeys = new Set(titles.filter((t) => t.type === 'series').map((t) => groupKey(t.name)));
+  for (let i = titles.length - 1; i >= 0; i -= 1) if (titles[i].type === 'movie' && titles[i].partsMissing && showKeys.has(groupKey(titles[i].name))) titles.splice(i, 1);
   // Two different films with the same name and year on one channel: keep the IDs unique.
   const seen = new Map();
   for (const t of titles) {
@@ -415,4 +445,4 @@ async function main() {
 
 if (require.main === module) main();
 
-module.exports = { parseTitle, kannywoodVolumes, buildTitles, ukAllowed, groupKey, cleanDescription, genresFor, tidyCast };
+module.exports = { parseTitle, kannywoodVolumes, languagesFor, buildTitles, ukAllowed, groupKey, cleanDescription, genresFor, tidyCast };

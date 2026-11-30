@@ -109,7 +109,14 @@
    ],
    "owner": "Funke Akindele (FAAN), producer",
    "approved": true,
-   "search": "FAAN TV"
+   "search": "FAAN TV",
+   "skip": "reality show|live premiere|behind the scenes?",
+   "replace": [
+    [
+     "jenifa'?s dairy",
+     "Jenifa's Diary"
+    ]
+   ]
   },
   {
    "platform": "youtube",
@@ -263,7 +270,8 @@
    ],
    "owner": "Murphy Ben International (Aforevo)",
    "approved": true,
-   "search": "AFOREVO STAGE"
+   "search": "AFOREVO STAGE",
+   "family": "aforevo"
   },
   {
    "platform": "youtube",
@@ -273,7 +281,8 @@
    ],
    "owner": "Nollymovies Entertainment Ltd",
    "approved": true,
-   "search": "Nollywoodpicturestv"
+   "search": "Nollywoodpicturestv",
+   "skip": "behind nollywood"
   },
   {
    "platform": "youtube",
@@ -385,7 +394,8 @@
    ],
    "owner": "Tunde Kelani, Mainframe Films",
    "approved": true,
-   "search": "TK OPOMULERO"
+   "search": "TK OPOMULERO",
+   "skip": "(?:ò|o)p(?:ó|o)m(?:ú|u)l(?:é|e)r(?:ó|o) ?tv episode"
   },
   {
    "platform": "youtube",
@@ -469,7 +479,8 @@
    ],
    "owner": "Mount Zion Faith Ministries (film ministry)",
    "approved": true,
-   "search": "Mount Zion Film Productions"
+   "search": "Mount Zion Film Productions",
+   "family": "mountzion"
   },
   {
    "platform": "youtube",
@@ -482,8 +493,9 @@
    "approved": true,
    "handle": "@damilolamike-bamiloye",
    "channelId": "UCGyPHwlkRV_Ai7aLRXpXJow",
-   "skip": "\\b(retreat|summit|seminar|thanksgiving|concert|festival|anniversary|celebrat\\w*|inauguration|empowerment|encounter|prayers?|worship|praise|missions|vision carriers|mziaif|icff|iaedm|day \\d+|\\d+ days to|powernight|singles|relationship|webinar|teaching|message|devotion\\w*|true talk|church wedding|wedding|interact show|tweets response|entertainment show)\\b",
-   "maxMinutes": 180
+   "skip": "\\b(retreat|summit|seminar|thanksgiving|concert|festival|anniversary|celebrat\\w*|inauguration|empowerment|encounter|prayers?|worship|praise|missions|vision carriers|mziaif|icff|iaedm|day \\d+|\\d+ days to|powernight|singles|relationship|webinar|teaching|message|devotion\\w*|true talk|church wedding|wedding|interact show|tweets response|entertainment show)\\b|talk show",
+   "maxMinutes": 180,
+   "family": "mountzion"
   },
   {
    "platform": "youtube",
@@ -564,7 +576,8 @@
    "owner": "AREWA24, Hausa TV network (Dadin Kowa, Kwana Casa'in)",
    "approved": true,
    "search": "AREWA24",
-   "episodic": true
+   "episodic": true,
+   "skip": "\\b(culture|kannywood|breakfast) show\\b"
   },
   {
    "platform": "youtube",
@@ -646,7 +659,8 @@
    ],
    "owner": "Okiki, licensed AVOD distributor",
    "approved": true,
-   "search": "Okiki Premium TV"
+   "search": "Okiki Premium TV",
+   "family": "okiki"
   },
   {
    "platform": "youtube",
@@ -916,7 +930,8 @@
    ],
    "owner": "Kolawole Ajeyemi, Yoruba actor-producer; his named channel",
    "approved": true,
-   "handle": "@kolawoleajeyemichannel"
+   "handle": "@kolawoleajeyemichannel",
+   "family": "ajeyemi"
   },
   {
    "platform": "youtube",
@@ -926,7 +941,8 @@
    ],
    "owner": "Toyin Kolawole Ajeyemi, actress-producer; 'Official YouTube Channel of Toyin Kolawole Ajeyemi'",
    "approved": true,
-   "handle": "@toyinajeyemitv"
+   "handle": "@toyinajeyemitv",
+   "family": "ajeyemi"
   },
   {
    "platform": "youtube",
@@ -1007,7 +1023,17 @@
    "handle": "@waptvchannel",
    "seriesOnly": true,
    "minEpisodes": 3,
-   "skip": "\\b(health matta|money matta|marry me|love battle|trends\\.com|workshop|tcoa|talk show|interview|review|brainpower|family talk|giveaway|waparazzi|festival|tutorial|learn a skill|property matta|one on one|walk for life)\\b"
+   "skip": "\\b(health matta|money matta|marry me|love battle|trends\\.com|workshop|tcoa|talk show|interview|review|brainpower|family talk|giveaway|waparazzi|festival|tutorial|learn a skill|property matta|one on one|walk for life)\\b",
+   "replace": [
+    [
+     "Papa Ajasco and Company Classic\\b",
+     "Papa Ajasco and Company Classics"
+    ],
+    [
+     "pepeiye",
+     "Pepeye"
+    ]
+   ]
   },
   {
    "platform": "youtube",
@@ -1119,7 +1145,8 @@
    ],
    "owner": "Kanayo O. Kanayo, actor-producer; his named channel — disabled after review: uploads are mostly interviews/gist and unrelated videos (e.g. a clothing try-on), so ownership is doubtful",
    "approved": false,
-   "handle": "@kanayookanayotv"
+   "handle": "@kanayookanayotv",
+   "family": "kok"
   },
   {
    "platform": "youtube",
@@ -1130,7 +1157,8 @@
    ],
    "owner": "Kanayo O. Kanayo; 'Hi, I'm Kanayo O. Kanayo. Welcome to my Youtube channel'",
    "approved": true,
-   "handle": "@kokmovieschannel"
+   "handle": "@kokmovieschannel",
+   "family": "kok"
   },
   {
    "platform": "youtube",
@@ -1151,7 +1179,8 @@
    ],
    "owner": "Royal Arts Academy, Emem Isong Misodi's production company ('Emem Isong Misodi ... Chief Executive Officer')",
    "approved": true,
-   "handle": "@royalartstv"
+   "handle": "@royalartstv",
+   "skip": "what you need to know about"
   },
   {
    "platform": "youtube",
@@ -1161,7 +1190,8 @@
    ],
    "owner": "AFOREVO (Murphy Ben International), distributor that licenses films from producers for its YouTube channels; sister of AFOREVO STAGE",
    "approved": true,
-   "handle": "@aforevomaxtv"
+   "handle": "@aforevomaxtv",
+   "family": "aforevo"
   },
   {
    "platform": "youtube",
@@ -1169,9 +1199,10 @@
    "languages": [
     "en"
    ],
-   "owner": "AFOREVO (Murphy Ben International) distributor channel",
-   "approved": true,
-   "handle": "@aforevotv1"
+   "owner": "AFOREVO (Murphy Ben International) distributor channel — disabled after audit: events, concerts, red carpets and interviews, no films",
+   "approved": false,
+   "handle": "@aforevotv1",
+   "family": "aforevo"
   },
   {
    "platform": "youtube",
@@ -1193,7 +1224,8 @@
    ],
    "owner": "Mount Zion Film Productions' own channel ('Clips of Movies and Jingles of Mount Zion Films Productions'); full films kept, clips filtered",
    "approved": true,
-   "handle": "@mountzionfilms"
+   "handle": "@mountzionfilms",
+   "family": "mountzion"
   },
   {
    "platform": "youtube",
@@ -1214,7 +1246,22 @@
    "owner": "Amart Entertainment Ltd, Abdul Amart Mai-Kwashewa's Kannywood production company ('Amart Entertainment Ltd Official YouTube channel')",
    "approved": true,
    "handle": "@amartentertainmentltd",
-   "skip": "\\b(interview|behind the scenes|trailer|promo|press|award|wedding|birthday)\\b"
+   "skip": "\\b(interview|behind the scenes|trailer|promo|press|award|wedding|birthday)\\b|\\b(award events?|songs?|best of)\\b",
+   "numberedParts": true,
+   "replace": [
+    [
+     "\\bcompl[ae]te\\b",
+     ""
+    ],
+    [
+     "\\b(episose|epsode|episde|eps)\\b",
+     "Episode"
+    ],
+    [
+     "\\bpt\\.?\\s*(\\d)",
+     "Part $1"
+    ]
+   ]
   },
   {
    "platform": "youtube",
@@ -1247,7 +1294,9 @@
    ],
    "owner": "Okiki (distributor of Okiki Premium TV, already approved); Yoruba catalogue channel",
    "approved": true,
-   "handle": "@okikitvpluss"
+   "handle": "@okikitvpluss",
+   "family": "okiki",
+   "skip": "\\b(pasuma|remi aluko|k1 de ultimate|wasiu ayinde|saheed osupa|fuji|juju music|live performance|album)\\b"
   }
  ]
 }
