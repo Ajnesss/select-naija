@@ -392,9 +392,12 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
       alternates: alternates.length ? alternates : undefined,
     });
   }
-  // A lone "part" of 7 or more is part of the name, not a part number: "Cloud 9", "House 45", "After 25".
+  // A lone high "part" number is part of the name, not a part number: "Cloud 9", "House 45", "After 25".
   for (const t of titles) {
-    if (t.type !== 'movie' || t.parts.length !== 1 || t.parts[0].part < 7 || !t.partsMissing) continue;
+    if (t.type !== 'movie' || t.parts.length !== 1 || !t.partsMissing) continue;
+    // Only where the number reads as part of the name: 20 or more, or after words like "at", "cloud", "top", "code"
+    // ("Circle of Immorality 7" stays part 7 of a saga whose earlier parts are missing).
+    if (!(t.parts[0].part >= 20 || (t.parts[0].part >= 7 && /\b(at|cloud|top|page|code|number|no|house|room|flat|plot|block|mile|day|days|hour|hours)$/i.test(t.name)))) continue;
     t.name = `${t.name} ${t.parts[0].part}`;
     t.id = `${idPrefix}-${slugify(t.name)}-${t.year}`;
     t.parts[0].part = 1;

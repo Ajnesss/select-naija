@@ -493,7 +493,7 @@
    "approved": true,
    "handle": "@damilolamike-bamiloye",
    "channelId": "UCGyPHwlkRV_Ai7aLRXpXJow",
-   "skip": "\\b(retreat|summit|seminar|thanksgiving|concert|festival|anniversary|celebrat\\w*|inauguration|empowerment|encounter|prayers?|worship|praise|missions|vision carriers|mziaif|icff|iaedm|day \\d+|\\d+ days to|powernight|singles|relationship|webinar|teaching|message|devotion\\w*|true talk|church wedding|wedding|interact show|tweets response|entertainment show)\\b|talk show",
+   "skip": "\\b(retreat|summit|seminar|thanksgiving|concert|festival|anniversary|celebrat\\w*|inauguration|empowerment|encounter|prayers?|worship|praise|missions|vision carriers|mziaif|icff|iaedm|day \\d+|\\d+ days to|powernight|singles|relationship|webinar|teaching|message|devotion\\w*|true talk|church wedding|wedding|interact show|tweets response|entertainment show)\\b|talk show|roundtable|round table",
    "maxMinutes": 180,
    "family": "mountzion"
   },
