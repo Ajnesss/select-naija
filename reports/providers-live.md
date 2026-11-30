@@ -1,23 +1,23 @@
-# Live providers — 2026-11-30T15:46:29.155Z
+# Live providers — 2026-11-30T16:03:07.161Z
 
 ## Coverage
 
 - **archive**: 200 title(s)
-  - ISE ALAGBEDE (2023) — CC BY-SA 4.0
-  - 2-6 News [Adamawa Television, 2020s] (?) — CC BY-ND 4.0
-  - Case Study: Return (?) — CC BY-NC-ND 3.0
-  - Christian Benimana: The next generation of African architects and designers (2017) — CC BY-NC-ND 4.0
-  - Chinua Achebe addresses the inaugural Palestine Festival of Literature (2009) — CC BY 3.0
-  - George W Bush 20060329_ (?) — Public domain
-  - Dj Milor Session 1996 Antinos discoteque Lagos de Moreno, Jal. (?) — CC BY-ND 3.0
-  - Ngozi Okonjo-Iweala: How Africa can keep rising (2016) — CC BY-NC-ND 3.0
-  - Cooking in Harmony: Mountains to Mountains - Black Life, Food, and Community Across Appalachia & VT (2026) — CC BY-NC-SA 4.0
-  - Vermont Council on World Affairs: New Media Delegation - Programme En Français (Program in French) (2025) — CC BY-NC-SA 4.0
-  - Countering Asymmetric Threats: Evaluating Nigeria’s Strategic Approaches to International Terrorism in the Boko Haram Era (2026) — CC0
-  - Other Minds Festival: OM 8: Djerassi Resident Artists Program Panel Discussions (2002) — CC BY-NC-ND 3.0
-  - Did You Know? Well You Should! (1988) — CC BY-NC-SA 3.0
-  - This Week In Terror (Mali, Pakistan, Nigeria, Philippines, United States) (David Wood) (2019) — Public domain
-  - sex show 17 Oct 2011 (?) — CC BY-ND 3.0
+  - Ise agbe (2023) — CC BY-SA 4.0
+  - The White Aryan ije - marun root ije yii (?) — Public domain
+  - нυмαɴ lιғe oɴ тrιαl: 👶 αмerιcαɴ αвorтιoɴ & мoderɴ cнιld ѕαcrιғιce 💀 (TruNews Streamcast) (2019) — CC BY-NC-ND 4.0
+  - Chris Abani on the stories of Africa (2007) — CC BY-NC-ND 3.0
+  - Strike 4 A Cure (?) — CC BY-NC-ND 2.0
+  - Country Roads and City Pavements with Roland L. Freeman (1983) — Public domain
+  - Should Museums Return Their Stolen Objects Empires Of Dirt (2020) — CC0
+  - How to Handle Complaints (CIAPS Lecture) (2024) — CC BY-NC-ND 4.0
+  - New Year’s Eve Sunday Service December 31st, 2023 (2024) — CC0
+  - EKEREAGWU/AGBOROGWỤ DANCE (2022) — CC BY-NC-ND 4.0
+  - EN-HB(MM) (?) — CC BY 3.0
+  - Stories From The Sacrifice Of The Companions Of The Prophet ( Itan Ifi Ẹmi Ji Iku Lọdọ Awọn Sahaabah) (?) — Public domain
+  - Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0
+  - DC TIMES Solar Induction Cookers (2026) — Public domain
+  - Katsina State Television Service Livestream [December 7, 2020] (2020) — CC BY-ND 4.0
 - **commons**: 0 title(s)
 - **faithstream**: 16 title(s) · types {"series_episode/null":10,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":25,"PrayerStreams/Prayer-room":27}
   - BREAKING POINT (61 min)
@@ -50,7 +50,7 @@
 | Lionheart (2018) | no-match | no-match | no-match |
 | Ajani Ogun (1976) | no-match | no-match | no-match |
 | Shaihu Umar (1976) | no-match | no-match | no-match |
-| Daybreak in Udi (1949) | no-match | no-match | no-match |
+| Daybreak in Udi (1949) | no-match | 2 link(s), 0 answered | no-match |
 | Kongi's Harvest (1970) | no-match | no-match | no-match |
 | Saworoide (1999) | no-match | no-match | no-match |
 | Thunderbolt (2000) | no-match | no-match | no-match |

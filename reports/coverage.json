@@ -1,107 +1,115 @@
 {
- "incompleteFilms": 375,
+ "incompleteFilms": 349,
  "phase": {
   "since": "b81b24b",
   "films": {
    "before": 12535,
-   "now": 15806,
-   "added": 3628,
-   "noLongerPlayable": 357,
+   "now": 15744,
+   "added": 3580,
+   "noLongerPlayable": 371,
    "addedBySource": {
-    "youtube": 3628,
-    "youtubeOnly": 3627,
+    "youtube": 3580,
+    "youtubeOnly": 3579,
     "independent": 1,
     "independentOnly": 0,
     "perProvider": {
-     "YouTube": 3628,
+     "YouTube": 3580,
      "faithstream": 1
     }
    }
   },
   "episodes": {
    "before": 3715,
-   "now": 5799,
-   "added": 2093,
+   "now": 5775,
+   "added": 2129,
    "addedBySource": {
-    "youtube": 2093,
-    "youtubeOnly": 2093,
+    "youtube": 2129,
+    "youtubeOnly": 2129,
     "independent": 0,
     "independentOnly": 0,
     "perProvider": {
-     "YouTube": 2093
+     "YouTube": 2129
     }
    }
   },
   "series": {
    "before": 229,
-   "now": 458
+   "now": 447
   }
  },
  "filmsBySource": {
-  "youtube": 15791,
-  "youtubeOnly": 15776,
+  "youtube": 15729,
+  "youtubeOnly": 15714,
   "independent": 30,
   "independentOnly": 15,
   "perProvider": {
-   "YouTube": 15791,
+   "YouTube": 15729,
    "faithstream": 30
   }
  },
  "episodesBySource": {
-  "youtube": 5782,
-  "youtubeOnly": 5782,
+  "youtube": 5758,
+  "youtubeOnly": 5758,
   "independent": 17,
   "independentOnly": 17,
   "perProvider": {
-   "YouTube": 5782,
+   "YouTube": 5758,
    "faithstream": 17
   }
  },
- "generatedAt": "2026-11-30T15:45:52.133Z",
- "catalogueFilms": 17808,
- "listedWithoutStream": 1603,
- "noStreamExternalOnly": 1453,
+ "generatedAt": "2026-11-30T16:02:34.501Z",
+ "catalogueFilms": 17721,
+ "listedWithoutStream": 1604,
+ "noStreamExternalOnly": 1455,
  "nuvioDeviceTested": 1,
  "films": {
-  "total": 15830,
-  "working": 15806,
-  "sameProviderMulti": 1400,
-  "twoSources": 51,
+  "total": 15768,
+  "working": 15744,
+  "sameProviderMulti": 1396,
+  "twoSources": 48,
   "twoProviders": 15,
-  "stable": 13323,
+  "stable": 13309,
   "recovered": 0
  },
  "episodes": {
-  "total": 5804,
-  "working": 5799,
-  "sameProviderMulti": 240,
+  "total": 5786,
+  "working": 5775,
+  "sameProviderMulti": 238,
   "twoSources": 41,
   "twoProviders": 0,
-  "stable": 5448,
+  "stable": 5420,
   "recovered": 0,
-  "seriesWithPlayableEpisodes": 458
+  "seriesWithPlayableEpisodes": 447
  },
  "byLanguage": {
   "en": {
-   "total": 12128,
-   "working": 12107
+   "total": 11979,
+   "working": 11957
   },
   "yo": {
-   "total": 2992,
-   "working": 2990
+   "total": 2952,
+   "working": 2950
   },
   "ig": {
-   "total": 1540,
-   "working": 1537
-  },
-  "ha": {
-   "total": 890,
-   "working": 890
+   "total": 1472,
+   "working": 1470
   },
   "bin": {
-   "total": 252,
-   "working": 252
+   "total": 263,
+   "working": 263
+  },
+  "ha": {
+   "total": 882,
+   "working": 882
   }
+ },
+ "byPrimaryLanguage": {
+  "en": 11954,
+  "yo": 2682,
+  "multiple": 4,
+  "ig": 28,
+  "bin": 226,
+  "ha": 850
  },
  "providerFailureRate7d": {
   "YouTube": 0.0025,
