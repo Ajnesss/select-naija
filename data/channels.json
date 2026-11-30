@@ -1204,6 +1204,50 @@
    "owner": "The Philm Republic Production, John Chizoba Vincent's company ('the Official Page for The Philm Republic Production')",
    "approved": true,
    "handle": "@thephilmrepublic"
+  },
+  {
+   "platform": "youtube",
+   "name": "Amart Entertainment",
+   "languages": [
+    "ha"
+   ],
+   "owner": "Amart Entertainment Ltd, Abdul Amart Mai-Kwashewa's Kannywood production company ('Amart Entertainment Ltd Official YouTube channel')",
+   "approved": true,
+   "handle": "@amartentertainmentltd",
+   "skip": "\\b(interview|behind the scenes|trailer|promo|press|award|wedding|birthday)\\b"
+  },
+  {
+   "platform": "youtube",
+   "name": "KAPTV",
+   "languages": [
+    "en",
+    "yo"
+   ],
+   "owner": "KAP (Kunle Afolayan Productions) channel; sister of KAP Stream",
+   "approved": true,
+   "handle": "@kapteevee",
+   "skip": "\\b(interview|behind the scenes|trailer|podcast)\\b"
+  },
+  {
+   "platform": "youtube",
+   "name": "Lancelot Imasuen TV",
+   "languages": [
+    "en",
+    "bin"
+   ],
+   "owner": "Lancelot Oduwa Imasuen, veteran director (Issakaba); 'Welcome to Lancelot Imasuen TV'",
+   "approved": true,
+   "handle": "@lancelotoduwatv"
+  },
+  {
+   "platform": "youtube",
+   "name": "Okiki Tv+",
+   "languages": [
+    "yo"
+   ],
+   "owner": "Okiki (distributor of Okiki Premium TV, already approved); Yoruba catalogue channel",
+   "approved": true,
+   "handle": "@okikitvpluss"
   }
  ]
 }
