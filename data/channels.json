@@ -1297,6 +1297,17 @@
    "handle": "@okikitvpluss",
    "family": "okiki",
    "skip": "\\b(pasuma|remi aluko|k1 de ultimate|wasiu ayinde|saheed osupa|fuji|juju music|live performance|album)\\b"
+  },
+  {
+   "platform": "youtube",
+   "name": "Teco Benson TV",
+   "languages": [
+    "en"
+   ],
+   "owner": "Teco Benson, veteran Nollywood director-producer (State of Emergency, Mission to Nowhere); his named channel",
+   "approved": true,
+   "handle": "@realtecobenson",
+   "skip": "\\b(interview|behind the scenes|trailer|podcast)\\b"
   }
  ]
 }
