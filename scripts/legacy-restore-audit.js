@@ -18,18 +18,21 @@ const L = new Map(JSON.parse(fs.readFileSync(path.join(root, 'research', 'identi
     const m = L.get(r.absorbed);
     for (const side of [m.home, m.absorbed]) {
       if (check.has(side.id)) continue;
-      const t = data.byId.get(side.id);
-      const mine = own(side);
-      const streams = t ? await buildStreams('movie', side.id, data, { fallback: false }) : [];
+      // Follow redirects (data/id-moves.json): an entry renamed by a later re-parse is still the same entry.
+      const homeId = data.alias.get(side.id) || side.id;
+      const t = data.byId.get(homeId);
+      const current = t ? data.allLinks.filter((l) => l.titleId === homeId && l.ytId).map((l) => l.ytId) : [];
+      const mine = [...new Set([...own(side), ...current])];
+      const streams = t ? await buildStreams('movie', homeId, data, { fallback: false }) : [];
       const yt = streams.map((s) => s.ytId).filter(Boolean);
       const other = r.absorbed === side.id ? own(m.home) : own(m.absorbed);
-      const search = t ? queryCatalog('movie', 'snaija-search', { search: side.name }, data).some((x) => x.id === side.id) : false;
-      check.set(side.id, { id: side.id, platform: side.platform, standalone: Boolean(t) && !data.alias.has(side.id), videos: mine.length,
-        videosLinked: mine.filter((v) => data.allLinks.some((l) => l.titleId === side.id && (l.ytId === v || (l.url || '').endsWith(`/${v}`)))).length,
+      const search = t ? queryCatalog('movie', 'snaija-search', { search: t.name }, data).some((x) => x.id === homeId) : false;
+      check.set(side.id, { id: side.id, platform: side.platform, standalone: Boolean(t) && (homeId === side.id || !L.has(homeId)), videos: mine.length,
+        videosLinked: own(side).filter((v) => data.allLinks.some((l) => l.titleId === homeId && (l.ytId === v || (l.url || '').endsWith(`/${v}`)))).length,
         playableYouTube: mine.filter((v) => health[v]?.api === 'ok').length, returnedYouTube: yt.length,
         returnsOnlyOwn: yt.every((v) => mine.includes(v)), returnsOtherSide: yt.filter((v) => other.includes(v)).length,
         allAvailableReturned: side.platform !== 'youtube' || mine.filter((v) => health[v]?.api === 'ok').every((v) => yt.includes(v)),
-        searchable: side.platform === 'youtube' ? search : null, cls: r.cls, name: side.name, expectedYt: yt });
+        searchable: side.platform === 'youtube' ? search : null, cls: r.cls, name: t ? t.name : side.name, home: homeId, expectedYt: yt });
     }
   }
   const all = [...check.values()];

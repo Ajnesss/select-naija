@@ -255,7 +255,7 @@ function loadData(
         extraLinks.push({
           id, titleId: t.id, provider: 'youtube', kind: 'youtube', ytId: part.videoId, url: `https://www.youtube.com/watch?v=${part.videoId}`,
           source, variant: `alt${i + 1}`,
-          label: alt.label === 'complete film' ? 'Complete film' : total > 1 ? `Part ${part.part} of ${total} (another upload)` : 'Another upload',
+          label: alt.label === 'complete film' ? 'Complete film' : alt.label === 'in parts' ? `Part ${part.part} (separate uploads)` : total > 1 ? `Part ${part.part} of ${total} (another upload)` : 'Another upload',
           order: part.part, minutes: part.minutes, quality: part.quality, synthetic: true,
         });
         discoveredStatus[id] = { lastOk: at, lastCheck: at, checks: [{ at, ok: true }], ukSignal: 'provider' };
@@ -448,6 +448,8 @@ function loadData(
         }
       }
     }
+    // Entries replaced by a re-parse (data/id-moves.json) keep their old IDs working.
+    for (const [from, to] of Object.entries(readJson(path.join(dataDir, 'id-moves.json'), {}))) if (!byId.has(from) && byId.has(to)) alias.set(from, to);
     // An entry absorbed above may point at one that was itself merged by name: follow to the final entry.
     for (const [k] of alias) { let v = alias.get(k); const seen = new Set([k]); while (alias.has(v) && !seen.has(v)) { seen.add(v); v = alias.get(v); } alias.set(k, v); }
     if (alias.size) {

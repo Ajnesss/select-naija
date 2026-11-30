@@ -171,3 +171,12 @@ test('different films with the same name from the same channel stay separate ent
   assert.ok(data.byId.get('snaija-yt-rs-1') && data.byId.get('snaija-yt-rs-2'));
   assert.equal(data.mergeLog.length, 0);
 });
+
+test('old entry IDs replaced by a re-parse keep working (data/id-moves.json)', async () => {
+  const b = base();
+  const { dir } = fixture(b);
+  fs.writeFileSync(path.join(dir, 'id-moves.json'), JSON.stringify({ 'snaija-yt-who-owns-the-child-1-malik-milton-2020': 'max' }));
+  const data = loadData(dir);
+  assert.equal(metaFor('snaija-yt-who-owns-the-child-1-malik-milton-2020', data).id, 'max');
+  assert.deepEqual((await buildStreams('movie', 'snaija-yt-who-owns-the-child-1-malik-milton-2020', data, { fallback: false })).map((s) => s.ytId).sort(), ['m1', 's1', 's1b']);
+});

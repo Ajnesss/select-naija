@@ -19,6 +19,10 @@ const MIN_SECONDS = 20 * 60;
 const MIN_EPISODE_SECONDS = 12 * 60;
 const EPISODE_MARK = /\b(?:episode|ep\.?\s*\d|s\d{1,2}\s*e\d{1,3}|s\d{1,2}\s*ep|season\s*\d+\s*(?:episode|ep))/i;
 const MIN_FILM_MINUTES = 30;
+// Uploads confirmed as different films from the one they were grouped with (scripts/classify-alternates.js).
+const DIFFERENT_UPLOADS = (() => {
+  try { return new Set(JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', 'data', 'different-uploads.json'), 'utf8')).uploads.map((u) => u.videoId)); } catch { return new Set(); }
+})();
 const PART_MARK = /\b(?:part|pt\.?|season)\s*\d{1,2}\b/i;
 const SKIP = /\b(sceneone ?tv live|our view on|masterclass|campaign|birthday (?:party|celebration)|recap|highlights?|trailer|teaser|preview|remix|behind the scenes|bts|interview|music video|official video|skit|vlog|livestream|live stream|is live|live now|podcast|reaction|prank|unboxing|q ?& ?a|meet the cast|compilation|meditation|sermon|worship service|showing (?:tonight|now|soon)|coming soon|conference|fiesta|power night|crusade|convention|camp meeting|vigil|church service|(?:morning|afternoon|evening) session|grand finale|24\/7|(?:honest )?movie review|game show|true talk game|ggdm|drama ministers?'? (?:power )?night|minnister'?s power night)\b/i;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -56,6 +60,11 @@ function parseTitle(raw) {
     .replace(/\s[–—](?=\S)/g, ' - ')
     .replace(/-(?:watch|starring|ft)\b/gi, ' | ')
     .replace(/\s*,\s*(?:latest|new|trending|nigerian|nollywood)\b.*$/i, ' ')
+    // A part, season or episode marker in braces or brackets is kept ("PRINCE DESIRE {SEASON 2}", "EYAN [EPISODE 2]",
+    // "GRAVE REVENGE (Full Season 3)"); anything else in braces/brackets is dropped.
+    // A season in brackets is a part of a film unless the title also names an episode.
+    .replace(/[{[(]\s*(?:full\s+)?(season|part|pt\.?|chapter|episode|ep\.?)\s*(\d{1,3})\s*[}\])]/gi, (m, k, n, off, all) => (/^(season|chapter)/i.test(k) && !/\b(?:episode|ep)\b/i.test(all) ? ` part ${n} ` : ` ${k} ${n} `))
+    .replace(/[{[(]\s*final\s+(?:chapter|part|season)\s*[}\])]/gi, ' final part ')
     .replace(/\{[^}]*\}?/g, ' ')
     .replace(/\[[^\]]*\]?/g, ' ')
     // Marketing in brackets ends the name: what follows is usually the cast ("Better Days (New Movie) Angel Unigwe, ...").
@@ -65,10 +74,12 @@ function parseTitle(raw) {
     .replace(/\s+/g, ' ')
     .trim();
   // Hausa: "Waiwaye | Zango Na 2 | Kashi Na 5" = season 2, episode 5; "Badariyya | Kashi Na 6" = part 6.
-  const ha = s.match(/^(.*?)[\s|\-–:]*\bzango\s+na\s+(\d{1,2})[\s|\-–:]*\bkashi\s+na\s+(\d{1,3})\b/i);
+  // "Zango Na 1B | Kashi Na 3": the second half of season 1, numbered again from 1. It continues season 1
+  // (buildTitles places it after the first half's last episode).
+  const ha = s.match(/^(.*?)[\s|\-–:]*\bzango\s+na\s+(\d{1,2})([ab])?[\s|\-–:]*\bkashi\s+na\s+(\d{1,3})\b/i);
   if (ha && ha[1].trim().length >= 2) {
     const base = parseTitle(ha[1]);
-    return { ...base, part: null, season: Number(ha[2]), episode: Number(ha[3]) };
+    return { ...base, part: null, season: Number(ha[2]), episode: Number(ha[4]), ...(ha[3] && ha[3].toLowerCase() === 'b' ? { half: 'b' } : {}) };
   }
   s = s.replace(/[\s|\-–:]*\bkashi\s+na\s+(\d{1,3})\b/i, ' part $1 | ');
   s = s.replace(/\bsaison\b/gi, 'season').replace(/\b[ée]pisode\b/gi, 'episode');
@@ -101,8 +112,17 @@ function parseTitle(raw) {
   const segments = s.split(/\s*(?:\|\||\||#)\s*/);
   const tail = segments.slice(1).join(' ');
   s = segments[0];
+  // A part number in a later "|" segment belongs to the name before it ("Badariyya | Kashi Na 6" → part 6).
+  const PART_RE = /\b(?:part|pt\.?)\s*(\d{1,2})\b/i;
+  const laterPart = !PART_RE.test(s) && segments.slice(1).map((x) => x.match(/^\s*(?:part|pt\.?)\s*(\d{1,2})\s*$/i)).find(Boolean);
+  if (laterPart) s = `${s} part ${laterPart[1]}`;
   const dash = s.split(/\s+[-–—]\s+/);
-  if (dash.length > 1 && dash[0].trim().length >= 3) s = dash[0];
+  // "EZE - NWANYI IN TROUBLE PT 5": when the part number comes after the dash, the dash is inside the name.
+  // A cast list after the dash ("AFTER 25 - (Almost 25 Part2) Uche Jombo/ Omeche Oko") is not part of the name.
+  if (dash.length > 1 && dash[0].trim().length >= 3) {
+    const pm = !PART_RE.test(dash[0]) && dash[1].match(PART_RE);
+    s = pm && !/[/,&(]/.test(dash[1]) ? `${dash[0]} - ${dash[1]}` : dash[0];
+  }
   s = s.replace(/[\s\-–—:.,]+$/, '');
   const castFromTail = /[,&]/.test(tail) && !starring
     ? tail.replace(/\b(19|20)\d\d\b/g, '').split(/\s*(?:,|&|\band\b)\s*/i).map((x) => x.trim()).filter((x) => /^[A-Z][a-z]+(?: [A-Z][a-z]+){1,2}$/.test(x))
@@ -147,10 +167,19 @@ function parseTitle(raw) {
       s = glued ? glued[1] : words.length >= 3 ? words.slice(0, -2).join(' ') : '';
     }
   }
+  s = s.replace(/\s+final\s+part\b.*$/i, '').trim() || s;
+  // An unclosed bracket ends the name: "IVBI-ERHA-EVBA (TWO BROTHERS [PART 1]" is "Ivbi-Erha-Evba".
+  s = s.replace(/\s*\([^)]*$/, '').trim() || s;
   const name = s
     .toLowerCase()
     .replace(/(^|[\s(\-])([a-zà-ÿ])/g, (m, pre, c) => pre + c.toUpperCase())
     .replace(/\b(Of|The|And|In|On|A|An|To|For)\b/g, (w, _x, i) => (i === 0 ? w : w.toLowerCase()));
+  // "WIFE MARKET 2 -(PART 2)", "GIRLS THREE - (season 3)": the number already in the name is the sequel number, not a part.
+  const WORDN = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
+  const tailN = name.match(/\s(\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten)$/i);
+  // (Not "Complete Sisi Season 2 Part 2": there the 2 in the name came from "Season 2".)
+  if (part != null && tailN && (WORDN[tailN[1].toLowerCase()] || Number(tailN[1])) === part
+    && (WORDN[tailN[1].toLowerCase()] || !new RegExp(`\\b(?:season|sn)\\s*${part}\\b`, 'i').test(String(raw)))) part = null;
   return { name, part, year, cast: tidyCast(cast.length ? cast : castFromTail) };
 }
 
@@ -248,7 +277,7 @@ function kannywoodVolumes(title) {
   return String(title || '').replace(/(?<=\D|^)(\d{1,2})\s*&\s*(\d{1,2})\b/, (m, a, b) => (Number(b) === Number(a) + 1 && Number(a) % 2 === 1 ? ` part ${Math.ceil(Number(b) / 2)} | ` : m));
 }
 
-function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
+function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFFERENT_UPLOADS } = {}) {
   const groups = new Map();
   for (const v of videos) {
     if (v.private || (v.status && v.status !== 'published')) continue;
@@ -274,14 +303,18 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
     if (channel.finalIsPart) raw = raw.replace(/^([^|(]+?)\s+final\b(?!\s*(?:episode|ep\b))/i, '$1 part 2 | ');
     const parsed = parseTitle(raw);
     if (!parsed.name || parsed.name.length < 2) continue;
+    // A behind-the-scenes upload ("ONLY SON (BEHIND THE SCENE 2)") is never a part of the film: kept apart, as before.
+    if (/\bbehind\s+the\s+scenes?\b/i.test(raw)) Object.assign(parsed, { name: `${parsed.name.replace(/\s*\(?behind the scenes?.*$/i, '')} (Behind the Scenes)`, part: null, season: undefined, episode: undefined });
     // TV drama channels (AREWA24) number episodes as parts.
     if (channel.episodic && parsed.part != null && parsed.episode == null) Object.assign(parsed, { season: 1, episode: parsed.part, part: null });
     // "Anger of Immortal 3" and "Anger of Immortals 4" are the same film: ignore a plural s when grouping.
     const series = parsed.episode != null;
     // Spaces ignored, so "Tafaru Takare" and "Tafaru Ta Kare 2" are one film.
-    const key = `${series ? 'S|' : ''}${groupKey(parsed.name).replace(/ /g, '')}`;
+    // "Final Coincidence" is the sequel to "Coincidence" (grouping ignores the word "final" for shows' finales).
+    const sequel = !series && /^final\s+\S/i.test(parsed.name) ? 'final|' : '';
+    const key = `${series ? 'S|' : ''}${sequel}${groupKey(parsed.name).replace(/ /g, '')}`;
     if (!groups.has(key)) groups.set(key, { parsed, series, videos: [] });
-    groups.get(key).videos.push({ ...v, shortPart, part: parsed.part, season: parsed.season, episode: parsed.episode, year: parsed.year });
+    groups.get(key).videos.push({ ...v, half: parsed.half, shortPart, finale: !series && parsed.part == null && /\b(?:season\s+)?finale\b|\bfinal\s+(?:part|chapter)\b/i.test(raw), part: parsed.part, season: parsed.season, episode: parsed.episode, year: parsed.year });
   }
   // A show uploaded partly as "Aiyetoro Town 3" (no word Episode) and partly as "Season 2 Episode 19":
   // when a series exists under the same name and has no season 1, the numbered parts become season 1.
@@ -305,10 +338,36 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
     groups.get(target).videos.push(...ga.videos);
     groups.delete(a);
   }
+  // Same-channel uploads confirmed as different films (data/different-uploads.json: credited casts do not overlap)
+  // are not "another upload" of one film. The flagged film is separated into its productions: by upload date when
+  // the productions were uploaded far apart ("Secret of Wealth" 2021 and 2024, each in parts), otherwise the
+  // conflicting uploads alone become their own entry. Split entries get a stable ID suffix from their first video.
+  for (const [key, g] of [...groups.entries()]) {
+    if (g.series || !g.videos.some((v) => different.has(v.id))) continue;
+    const sorted = [...g.videos].sort((a, b) => (a.created_time || 0) - (b.created_time || 0));
+    const clusters = [[sorted[0]]];
+    for (const v of sorted.slice(1)) { const last = clusters[clusters.length - 1]; if ((v.created_time || 0) - (last[last.length - 1].created_time || 0) > 180 * 86400) clusters.push([v]); else last.push(v); }
+    let pieces;
+    if (clusters.length >= 2) pieces = clusters;
+    else pieces = [g.videos.filter((v) => !different.has(v.id)), g.videos.filter((v) => different.has(v.id))].filter((x) => x.length);
+    if (pieces.length < 2) continue;
+    // The piece holding the most uploads keeps the original entry; the others become new entries.
+    pieces.sort((a, b) => b.length - a.length);
+    g.videos = pieces[0];
+    pieces.slice(1).forEach((videos, i) => {
+      const first = [...videos].sort((a, b) => (a.created_time || 0) - (b.created_time || 0))[0];
+      groups.set(`${key}#${i + 1}`, { parsed: { ...g.parsed }, series: false, videos, idSuffix: String(first.id).replace(/[^A-Za-z0-9]/g, '').slice(0, 6).toLowerCase() });
+    });
+  }
   const titles = [];
-  for (const { parsed, series, videos: vids } of groups.values()) {
+  for (const { parsed, series, videos: vids, idSuffix } of groups.values()) {
     const uploadedAt = new Date(Math.max(...vids.map((v) => v.created_time || 0)) * 1000).toISOString();
     if (series) {
+      // Second-half episodes ("Zango Na 1B") follow the first half's last episode of the same season.
+      for (const season of new Set(vids.filter((v) => v.half === 'b').map((v) => v.season))) {
+        const top = Math.max(0, ...vids.filter((v) => v.season === season && v.half !== 'b').map((v) => v.episode || 0));
+        for (const v of vids) if (v.season === season && v.half === 'b' && !v.shifted) Object.assign(v, { episode: v.episode + top, shifted: true });
+      }
       const byEp = new Map();
       for (const v of vids) {
         const k = `${v.season}:${v.episode}`;
@@ -352,13 +411,29 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
       if (!kept.length) continue;
       vids.splice(0, vids.length, ...kept);
     }
+    // "Royal Birth Right Season Finale" is the last part of the film, after the numbered ones (not another upload of part 1).
+    if (vids.some((v) => v.finale)) {
+      const others = vids.filter((v) => !v.finale);
+      const top = Math.max(0, ...others.map((v) => v.part || 0));
+      for (const v of vids) if (v.finale) v.part = top ? top + 1 : others.length ? 2 : null;
+      for (const v of others) if (v.part == null && top) v.part = 1;
+      if (!top && others.length) for (const v of others) if (v.part == null) v.part = 1;
+    }
     // One upload per part; when a part was uploaded twice keep the longest.
     // A complete upload whose length matches the numbered parts added together is the same film in one piece:
     // it becomes an alternative stream, not "part 1".
     const numbered = new Map();
     for (const v of vids) if (v.part != null && (!numbered.has(v.part) || v.duration > numbered.get(v.part).duration)) numbered.set(v.part, v);
     const partsTotal = [...numbered.values()].reduce((n, v) => n + v.duration, 0);
-    const complete = numbered.size >= 2 ? vids.filter((v) => v.part == null && sameLength(v.duration, partsTotal)) : [];
+    let complete = numbered.size >= 2 ? vids.filter((v) => v.part == null && sameLength(v.duration, partsTotal)) : [];
+    // One unnumbered upload as long as the numbered parts together (allowing for parts never uploaded: "ORINGO BUS"
+    // 308 min vs seasons 1–10 without 7) is the complete film; it is the film, the numbered set its alternative.
+    const longest = Math.max(0, ...[...numbered.values()].map((v) => v.duration));
+    const whole = numbered.size >= 2 && !complete.length && vids.filter((v) => v.part == null && v.duration >= 0.75 * partsTotal && v.duration >= 2 * longest);
+    // Also when the "complete film" upload exists and the numbered set has gaps: the complete upload is the film.
+    const gaps = numbered.size >= 2 && Math.max(...numbered.keys()) > numbered.size;
+    const wholeFilm = whole && whole.length ? whole[0] : gaps && complete.length ? complete[0] : null;
+    if (wholeFilm) complete = [wholeFilm];
     const pool = vids.filter((v) => !complete.includes(v));
     const byPart = new Map();
     for (const v of pool) {
@@ -373,12 +448,19 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm' } = {}) {
       for (const o of pool) if (o !== v && (o.part ?? 1) === part && sameLength(o.duration, v.duration)) alternates.push({ label: 'another upload', parts: [asPart(part, o)] });
     }
     for (const v of complete) alternates.push({ label: 'complete film', parts: [asPart(1, v)] });
+    if (wholeFilm) {
+      // The complete upload is the film; the numbered uploads (some never uploaded) are offered as an alternative.
+      alternates.splice(alternates.findIndex((a) => a.label === 'complete film'), 1);
+      alternates.unshift({ label: 'in parts', parts: parts.map((p) => ({ ...p })) });
+      parts.splice(0, parts.length, asPart(1, wholeFilm));
+      byPart.clear(); byPart.set(1, wholeFilm);
+    }
     // A single upload under half an hour is a clip, talk or recap, not a film.
     if (parts.length === 1 && parts[0].minutes < MIN_FILM_MINUTES && !vids.some((v) => v.part != null)) continue;
     const first = byPart.get(parts[0].part);
     const year = vids.map((v) => v.year).find(Boolean) || new Date(first.created_time * 1000).getUTCFullYear();
     titles.push({
-      id: `${idPrefix}-${slugify(parsed.name)}-${year}`,
+      id: `${idPrefix}-${slugify(parsed.name)}-${year}${idSuffix ? `-${idSuffix}` : ''}`,
       type: 'movie',
       name: parsed.name,
       aliases: [],

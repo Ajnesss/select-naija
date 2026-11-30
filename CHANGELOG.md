@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.18.0
+- Same-channel alternates (1,660) classified with frames, posters, credited casts and runtimes (scripts/classify-alternates.js).
+- Uploads confirmed as different films (credited casts do not overlap) separated; films mixing two productions rebuilt per production by upload date (Secret of Wealth, Game of Love, My Daughter's Love, Love and Betrayal).
+- Title parsing: part/season/episode markers in braces, brackets and "(Full Season N)", "Chapter N", Hausa "Kashi Na"/"Zango Na 1B", part numbers after a dash or "|", season finales as last parts, "Final ..." sequels, sequel numbers, behind-the-scenes uploads kept apart, complete uploads preferred over gapped part sets. 265 previously dropped uploads now in the catalogue; no video lost.
+- Old entry IDs replaced by the re-parse redirect to their new entry (data/id-moves.json).
+
 ## 0.17.0
 - Legacy same-name merges audited (232 film merges): none confirmed by frames; all reversed, every video ID kept, each restored film returns only its own streams (reports/legacy-restore.json).
 - Uploads are no longer merged by name, running time, synopsis or year: only confirmed groups in data/same-film.json merge them. Catalogue records (IMDb, TMDB, Tubi) still match each other as before.

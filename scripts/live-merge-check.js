@@ -31,9 +31,19 @@ const pool = async (items, n, fn) => { const out = []; let i = 0; await Promise.
     const r = await get(`${BASE}/stream/movie/${encodeURIComponent(e.id)}.json`);
     const q = await get(`${BASE}/catalog/movie/snaija-search/search=${encodeURIComponent(e.name)}.json`);
     const ids = (r.body?.streams || []).map((s) => s.ytId).filter(Boolean);
-    return { id: e.id, status: r.status, exact: ids.length === e.expectedYt.length && ids.every((v) => e.expectedYt.includes(v)), found: (q.body?.metas || []).some((m) => m.id === e.id), ids };
+    return { id: e.id, status: r.status, exact: ids.length === e.expectedYt.length && ids.every((v) => e.expectedYt.includes(v)), found: (q.body?.metas || []).some((m) => m.id === (e.home || e.id)), ids };
   });
-  const allIds = [...new Set([...kept.flatMap((k) => k.ids), ...restored.flatMap((x) => x.ids)])];
+  // Same-channel alternates (0.18.0): every film with alternates returns exactly what the code returns; split-off
+  // films are found by name.
+  const altPath = 'reports/alternates-audit.json';
+  const altIn = fs.existsSync(altPath) ? JSON.parse(fs.readFileSync(altPath, 'utf8')).rows : [];
+  const alts = await pool(altIn, 4, async (e) => {
+    const r = await get(`${BASE}/stream/movie/${encodeURIComponent(e.home)}.json`);
+    const ids = (r.body?.streams || []).map((x) => x.ytId).filter(Boolean);
+    const q = e.split ? await get(`${BASE}/catalog/movie/snaija-search/search=${encodeURIComponent(e.name)}.json`) : null;
+    return { id: e.home, status: r.status, exact: ids.length === e.expectedYt.length && ids.every((v) => e.expectedYt.includes(v)), dup: ids.length - new Set(ids).size, found: q ? (q.body?.metas || []).some((m) => m.id === e.home) : true, ids };
+  });
+  const allIds = [...new Set([...kept.flatMap((k) => k.ids), ...restored.flatMap((x) => x.ids), ...alts.flatMap((x) => x.ids)])];
   const oembed = await pool(allIds, 8, async (v) => { const r = await get(`https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${v}&format=json`); return { v, ok: r.status === 200, title: r.body?.title || null }; });
   const summary = {
     server: health.body, keptChecked: kept.length, keptHttpOk: kept.filter((k) => k.status === 200).length,
@@ -41,8 +51,9 @@ const pool = async (items, n, fn) => { const out = []; let i = 0; await Promise.
     keptDuplicateIds: kept.filter((k) => k.returned !== k.unique).length,
     absorbedChecked: old.length, oldIdReturnsKeptStreams: old.filter((o) => o.oldIdOk).length, oldTitleFindsKept: old.filter((o) => o.searchFindsKept).length, oldTitleTop: old.filter((o) => o.searchRank === 0).length,
     restoredChecked: restored.length, restoredExactStreams: restored.filter((x) => x.exact).length, restoredFoundBySearch: restored.filter((x) => x.found).length,
+    alternatesFilmsChecked: alts.length, alternatesExact: alts.filter((x) => x.exact).length, alternatesDuplicates: alts.filter((x) => x.dup).length, splitFoundBySearch: alts.filter((x) => x.found).length,
     videosReturned: allIds.length, videosOembedOk: oembed.filter((o) => o.ok).length,
-    failures: { kept: kept.filter((k) => k.status !== 200 || k.missingAbsorbed.length).map((k) => k.home), oldId: old.filter((o) => !o.oldIdOk).map((o) => `${o.id} (HTTP ${o.streamStatus})`), search: old.filter((o) => !o.searchFindsKept).map((o) => `${o.id} (HTTP ${o.searchStatus})`), oembed: oembed.filter((o) => !o.ok).map((o) => o.v), restored: restored.filter((x) => !x.exact || !x.found).map((x) => `${x.id} (HTTP ${x.status})`) },
+    failures: { kept: kept.filter((k) => k.status !== 200 || k.missingAbsorbed.length).map((k) => k.home), oldId: old.filter((o) => !o.oldIdOk).map((o) => `${o.id} (HTTP ${o.streamStatus})`), search: old.filter((o) => !o.searchFindsKept).map((o) => `${o.id} (HTTP ${o.searchStatus})`), oembed: oembed.filter((o) => !o.ok).map((o) => o.v), restored: restored.filter((x) => !x.exact || !x.found).map((x) => `${x.id} (HTTP ${x.status})`), alternates: alts.filter((x) => !x.exact || x.dup || !x.found).map((x) => `${x.id} (HTTP ${x.status})`) },
   };
   fs.writeFileSync('reports/live-merge-check.json', JSON.stringify({ checkedAt: new Date().toISOString(), summary, oembed }, null, 1));
   console.log(JSON.stringify(summary, null, 1));

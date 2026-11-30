@@ -191,7 +191,8 @@
   },
   {
    "platform": "youtube",
-   "name": "Frederick Leonard TV", "skip": "\\b(moments from|vlog|tour|behind the scenes|interview)\\b",
+   "name": "Frederick Leonard TV",
+   "skip": "\\b(moments from|vlog|tour|behind the scenes|interview)\\b",
    "languages": [
     "en"
    ],
@@ -323,7 +324,13 @@
    ],
    "owner": "Rockcelly TV (Anaele Ugochukwu Dominic)",
    "approved": true,
-   "search": "ROCKCELLY NOLLYWOOD FILMS TV"
+   "search": "ROCKCELLY NOLLYWOOD FILMS TV",
+   "replace": [
+    [
+     "\\bshoki\\b",
+     "Shocki"
+    ]
+   ]
   },
   {
    "platform": "youtube",
@@ -776,7 +783,8 @@
    "owner": "Dorayi Films Ltd, Kano producer (Gidan Badamasi); 'The Official YouTube channel of Dorayi Films Ltd'",
    "approved": true,
    "handle": "@dorayifilms",
-   "numberedParts": true
+   "numberedParts": true,
+   "skip": "\\b(bayan fage|the making|behind the scenes)\\b"
   },
   {
    "platform": "youtube",
