@@ -4,16 +4,16 @@
   "since": "b81b24b",
   "films": {
    "before": 12535,
-   "now": 15345,
-   "added": 3603,
+   "now": 15347,
+   "added": 3605,
    "noLongerPlayable": 793,
    "addedBySource": {
-    "youtube": 3603,
-    "youtubeOnly": 3602,
+    "youtube": 3605,
+    "youtubeOnly": 3604,
     "independent": 1,
     "independentOnly": 0,
     "perProvider": {
-     "YouTube": 3603,
+     "YouTube": 3605,
      "faithstream": 1
     }
    }
@@ -38,12 +38,12 @@
   }
  },
  "filmsBySource": {
-  "youtube": 15330,
-  "youtubeOnly": 15315,
+  "youtube": 15332,
+  "youtubeOnly": 15317,
   "independent": 30,
   "independentOnly": 15,
   "perProvider": {
-   "YouTube": 15330,
+   "YouTube": 15332,
    "faithstream": 30
   }
  },
@@ -57,18 +57,18 @@
    "faithstream": 17
   }
  },
- "generatedAt": "2026-11-30T17:00:49.449Z",
- "catalogueFilms": 17321,
+ "generatedAt": "2026-11-30T17:14:06.633Z",
+ "catalogueFilms": 17323,
  "listedWithoutStream": 1604,
  "noStreamExternalOnly": 1455,
  "nuvioDeviceTested": 1,
  "films": {
-  "total": 15369,
-  "working": 15345,
+  "total": 15371,
+  "working": 15347,
   "sameProviderMulti": 1401,
   "twoSources": 162,
   "twoProviders": 15,
-  "stable": 15323,
+  "stable": 15345,
   "recovered": 0
  },
  "episodes": {
@@ -77,14 +77,14 @@
   "sameProviderMulti": 238,
   "twoSources": 41,
   "twoProviders": 0,
-  "stable": 5771,
+  "stable": 5777,
   "recovered": 0,
   "seriesWithPlayableEpisodes": 445
  },
  "byLanguage": {
   "en": {
-   "total": 11576,
-   "working": 11554
+   "total": 11578,
+   "working": 11556
   },
   "yo": {
    "total": 2963,
@@ -104,7 +104,7 @@
   }
  },
  "byPrimaryLanguage": {
-  "en": 9781,
+  "en": 9783,
   "yo": 2691,
   "unconfirmed": 1741,
   "multiple": 4,
