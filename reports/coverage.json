@@ -1,19 +1,19 @@
 {
- "incompleteFilms": 348,
+ "incompleteFilms": 349,
  "phase": {
   "since": "b81b24b",
   "films": {
    "before": 12535,
-   "now": 15351,
-   "added": 3606,
-   "noLongerPlayable": 790,
+   "now": 15376,
+   "added": 3822,
+   "noLongerPlayable": 981,
    "addedBySource": {
-    "youtube": 3606,
-    "youtubeOnly": 3605,
+    "youtube": 3822,
+    "youtubeOnly": 3821,
     "independent": 1,
     "independentOnly": 0,
     "perProvider": {
-     "YouTube": 3606,
+     "YouTube": 3822,
      "faithstream": 1
     }
    }
@@ -38,12 +38,12 @@
   }
  },
  "filmsBySource": {
-  "youtube": 15336,
-  "youtubeOnly": 15321,
+  "youtube": 15361,
+  "youtubeOnly": 15346,
   "independent": 30,
   "independentOnly": 15,
   "perProvider": {
-   "YouTube": 15336,
+   "YouTube": 15361,
    "faithstream": 30
   }
  },
@@ -57,18 +57,18 @@
    "faithstream": 17
   }
  },
- "generatedAt": "2026-11-30T17:55:07.934Z",
- "catalogueFilms": 17327,
- "listedWithoutStream": 1604,
- "noStreamExternalOnly": 1455,
+ "generatedAt": "2026-11-30T18:42:47.737Z",
+ "catalogueFilms": 17559,
+ "listedWithoutStream": 1810,
+ "noStreamExternalOnly": 1656,
  "nuvioDeviceTested": 1,
  "films": {
-  "total": 15375,
-  "working": 15351,
-  "sameProviderMulti": 1404,
-  "twoSources": 162,
+  "total": 15400,
+  "working": 15376,
+  "sameProviderMulti": 1380,
+  "twoSources": 138,
   "twoProviders": 15,
-  "stable": 15349,
+  "stable": 15374,
   "recovered": 0
  },
  "episodes": {
@@ -83,12 +83,12 @@
  },
  "byLanguage": {
   "en": {
-   "total": 11582,
-   "working": 11560
+   "total": 11598,
+   "working": 11576
   },
   "yo": {
-   "total": 2963,
-   "working": 2961
+   "total": 2964,
+   "working": 2962
   },
   "ig": {
    "total": 1475,
@@ -104,13 +104,13 @@
   }
  },
  "byPrimaryLanguage": {
-  "en": 9787,
-  "yo": 2691,
-  "unconfirmed": 1741,
-  "multiple": 4,
+  "en": 9802,
+  "yo": 2698,
+  "unconfirmed": 1745,
   "ig": 31,
   "bin": 242,
-  "ha": 855
+  "ha": 855,
+  "multiple": 3
  },
  "providerFailureRate7d": {
   "YouTube": 0.0023,

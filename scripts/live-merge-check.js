@@ -24,15 +24,25 @@ const pool = async (items, n, fn) => { const out = []; let i = 0; await Promise.
     const ids = (s.body?.streams || []).map((x) => x.ytId).filter(Boolean);
     return { id: a.id, home: a.home, streamStatus: s.status, searchStatus: q.status, oldIdOk: s.status === 200 && k && ids.length === k.ids.length && ids.every((v) => k.ids.includes(v)), searchFindsKept: (q.body?.metas || []).some((m) => m.id === a.home), searchRank: (q.body?.metas || []).findIndex((m) => m.id === a.home) };
   });
-  const allIds = [...new Set(kept.flatMap((k) => k.ids))];
+  // Legacy same-name merges reversed in 0.17.0: each restored YouTube entry returns exactly its own streams.
+  const restoredPath = 'reports/legacy-restore.json';
+  const restoredIn = fs.existsSync(restoredPath) ? JSON.parse(fs.readFileSync(restoredPath, 'utf8')).entries.filter((e) => e.platform === 'youtube') : [];
+  const restored = await pool(restoredIn, 3, async (e) => {
+    const r = await get(`${BASE}/stream/movie/${encodeURIComponent(e.id)}.json`);
+    const q = await get(`${BASE}/catalog/movie/snaija-search/search=${encodeURIComponent(e.name)}.json`);
+    const ids = (r.body?.streams || []).map((s) => s.ytId).filter(Boolean);
+    return { id: e.id, status: r.status, exact: ids.length === e.expectedYt.length && ids.every((v) => e.expectedYt.includes(v)), found: (q.body?.metas || []).some((m) => m.id === e.id), ids };
+  });
+  const allIds = [...new Set([...kept.flatMap((k) => k.ids), ...restored.flatMap((x) => x.ids)])];
   const oembed = await pool(allIds, 8, async (v) => { const r = await get(`https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${v}&format=json`); return { v, ok: r.status === 200, title: r.body?.title || null }; });
   const summary = {
     server: health.body, keptChecked: kept.length, keptHttpOk: kept.filter((k) => k.status === 200).length,
     keptAllAbsorbedReturned: kept.filter((k) => !k.missingAbsorbed.length).length, keptTwoPlus: kept.filter((k) => k.unique >= 2).length,
     keptDuplicateIds: kept.filter((k) => k.returned !== k.unique).length,
     absorbedChecked: old.length, oldIdReturnsKeptStreams: old.filter((o) => o.oldIdOk).length, oldTitleFindsKept: old.filter((o) => o.searchFindsKept).length, oldTitleTop: old.filter((o) => o.searchRank === 0).length,
+    restoredChecked: restored.length, restoredExactStreams: restored.filter((x) => x.exact).length, restoredFoundBySearch: restored.filter((x) => x.found).length,
     videosReturned: allIds.length, videosOembedOk: oembed.filter((o) => o.ok).length,
-    failures: { kept: kept.filter((k) => k.status !== 200 || k.missingAbsorbed.length).map((k) => k.home), oldId: old.filter((o) => !o.oldIdOk).map((o) => `${o.id} (HTTP ${o.streamStatus})`), search: old.filter((o) => !o.searchFindsKept).map((o) => `${o.id} (HTTP ${o.searchStatus})`), oembed: oembed.filter((o) => !o.ok).map((o) => o.v) },
+    failures: { kept: kept.filter((k) => k.status !== 200 || k.missingAbsorbed.length).map((k) => k.home), oldId: old.filter((o) => !o.oldIdOk).map((o) => `${o.id} (HTTP ${o.streamStatus})`), search: old.filter((o) => !o.searchFindsKept).map((o) => `${o.id} (HTTP ${o.searchStatus})`), oembed: oembed.filter((o) => !o.ok).map((o) => o.v), restored: restored.filter((x) => !x.exact || !x.found).map((x) => `${x.id} (HTTP ${x.status})`) },
   };
   fs.writeFileSync('reports/live-merge-check.json', JSON.stringify({ checkedAt: new Date().toISOString(), summary, oembed }, null, 1));
   console.log(JSON.stringify(summary, null, 1));

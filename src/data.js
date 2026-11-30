@@ -68,13 +68,19 @@ function sameStory(a, b) {
 }
 const STORY_STOP = new Set(['please', 'watch', 'movie', 'movies', 'share', 'subscribe', 'channel', 'comment', 'comments', 'thoughts', 'opinions', 'nollywood', 'nigerian', 'latest', 'starring', 'youtube', 'video', 'videos', 'notification', 'click', 'enjoy', 'about', 'their', 'there', 'which', 'would', 'where', 'after', 'before', 'while', 'other']);
 
-function sameWork(a, b) {
+/** Why two same-name entries count as one work (null: they do not). Logged for every merge (data.mergeLog). */
+function mergeReason(a, b) {
   // Running time: from the uploaded parts, or the catalogue's stated runtime ("75 min").
   const mins = (t) => totalMinutes(t) || Number(String(t.runtime || '').match(/\d+/)?.[0]) || null;
   const ma = mins(a);
   const mb = mins(b);
   // The same distributor is not evidence by itself: Okiki Tv+ and Okiki Premium both have an "Ajele", and they are
   // different films. Re-titled or re-cut uploads confirmed by other evidence are listed in data/same-film.json.
+  // Uploads (YouTube, Dailymotion) are never merged by name, running time, synopsis or year alone: the 0.17.0 audit
+  // of the 232 merges that rule made confirmed none and found different films among them ("In Her Shoes", "Crazy
+  // Love", "The Man of God", "Turning Tables"). Same film under the same or another name: data/same-film.json only.
+  const isUpload = (t) => /^snaija-(yt|dm)-/.test(t.id || '');
+  if (a.type === 'movie' && (isUpload(a) || isUpload(b))) return null;
   if (ma && mb) {
     const diff = Math.abs(ma - mb);
     const sharesCast = (a.cast || []).some((c) => (b.cast || []).includes(c));
@@ -82,17 +88,23 @@ function sameWork(a, b) {
     const uploads = /^snaija-(yt|dm)-/.test(a.id || '') && /^snaija-(yt|dm)-/.test(b.id || '');
     const tolerance = uploads ? Math.max(3, 0.03 * Math.max(ma, mb)) : Math.max(4, 0.05 * Math.max(ma, mb));
     // The same synopsis (most distinctive words shared) is evidence too, e.g. a producer's upload and the distributor's.
-    return diff <= tolerance || ((sharesCast || sameStory(a.description, b.description)) && diff <= 0.15 * Math.max(ma, mb));
+    if (diff <= tolerance) return uploads ? 'runtime (uploads)' : 'runtime (catalogue)';
+    if (diff <= 0.15 * Math.max(ma, mb)) return sharesCast ? 'cast + runtime within 15%' : sameStory(a.description, b.description) ? 'synopsis + runtime within 15%' : null;
+    return null;
   }
   if (a.episodes?.length && b.episodes?.length) {
     const len = new Map(a.episodes.map((e) => [`${e.season}:${e.episode}`, e.minutes]));
     const shared = b.episodes.filter((e) => len.has(`${e.season}:${e.episode}`));
     const matching = shared.filter((e) => Math.abs((len.get(`${e.season}:${e.episode}`) || 0) - (e.minutes || 0)) <= 2);
-    return shared.length >= 2 && matching.length >= 0.6 * shared.length;
+    return shared.length >= 2 && matching.length >= 0.6 * shared.length ? 'episode lengths' : null;
   }
   // Without running times, only matching release years confirm it. A missing year is not evidence: Nollywood reuses
   // names so often that "same name, unknown year" merged different films (e.g. two unrelated "Stranded" films).
-  return Boolean(a.year && b.year && Math.abs(a.year - b.year) <= 1);
+  return a.year && b.year && Math.abs(a.year - b.year) <= 1 ? 'year' : null;
+}
+
+function sameWork(a, b) {
+  return Boolean(mergeReason(a, b));
 }
 
 function loadData(
@@ -369,6 +381,7 @@ function loadData(
   // years at most a year apart) becomes one title carrying every stream. The kept title is the best
   // described one: an IMDb title first, then TMDB, Tubi, hand-curated, then the source with most streams.
   const alias = new Map();
+  const mergeLog = []; // same-name merges, with the rule that allowed each
   // What a kept entry takes from an entry merged into it, so nothing useful is lost: other names (searchable),
   // languages, cast, synopsis, poster, genres where the kept entry has at most one, and the earlier year when the
   // kept entry's year is only its upload year (a re-upload is newer than the film).
@@ -424,6 +437,7 @@ function loadData(
           kept.push(t);
           continue;
         }
+        mergeLog.push({ home: home.id, absorbed: t.id, type: t.type, reason: mergeReason(home, t) });
         alias.set(t.id, home.id);
         absorbInto(home, t);
         if ((t.uploadedAt || '') > (home.uploadedAt || '')) home.uploadedAt = t.uploadedAt;
@@ -503,6 +517,7 @@ function loadData(
     linksByTitle,
     allLinks,
     alias,
+    mergeLog,
     freeOnly,
     inAppOnly,
     discoveredGeneratedAt: discovered.generatedAt || null,
@@ -515,4 +530,4 @@ function loadData(
   };
 }
 
-module.exports = { loadData, LANGUAGES, readJson, sameWork, sameEpisodes, totalMinutes };
+module.exports = { loadData, LANGUAGES, readJson, sameWork, mergeReason, sameEpisodes, totalMinutes };

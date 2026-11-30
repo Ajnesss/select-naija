@@ -24,6 +24,8 @@ function setup(health) {
     film('snaija-yt-gone', 'Gone Film', 'Channel One', ['g1'], hoursAgo(7)),
   ] }));
   fs.writeFileSync(path.join(dir, 'youtube-health.json'), JSON.stringify({ videos: health }));
+  // The two "Alpha" uploads are confirmed as one film (frames), as data/same-film.json records it in production.
+  fs.writeFileSync(path.join(dir, 'same-film.json'), JSON.stringify({ groups: [{ keep: 'snaija-yt-a', titles: ['snaija-yt-a', 'snaija-yt-a2'], evidence: 'frames' }] }));
   return loadData(dir, { now: NOW, freeOnly: false, inAppOnly: true });
 }
 
@@ -70,7 +72,7 @@ test('streams: confirmed-playing source first, its parts kept together; failed p
   assert.deepStrictEqual((await buildStreams('movie', 'snaija-yt-a', blocked, { now: NOW })).map((s) => s.ytId), ['a1', 'a2']);
 });
 
-test('same-named films merge only when their running times match', () => {
+test('same-named uploads never merge on running time, year or cast alone (Dark Secret: 162 = 162 min, different films)', () => {
   const d = baseData();
   d.providers.providers.push({ id: 'youtube', name: 'YouTube', access: 'free', unavailableMarkers: [] });
   const dir = writeData(d);
@@ -83,13 +85,9 @@ test('same-named films merge only when their running times match', () => {
     f('snaija-yt-x-eeeeeeeeeee', 'Omoni Oboli TV 2', 2026, 107, ['Ada Ameh']),
   ] }));
   const data = loadData(dir, { now: NOW, inAppOnly: true });
-  const rows = queryCatalog('movie', 'snaija-search', { search: 'dark secret' }, data, NOW);
-  // 102 ≈ 107 (within 5%) → one film; 162 = 162 across years → one film; 118 shares cast with 107 but is 10% off and
-  // 107 already belongs to the 102-minute film, so: {102,107,118?}. Expect at most 3 rows and never 102 with 162.
-  const merged = [...data.alias.entries()];
-  assert.ok(merged.every(([a, b]) => !((a.endsWith('bbbbbbbbbbb') || a.endsWith('ccccccccccc')) && b.endsWith('aaaaaaaaaaa'))));
-  assert.ok(merged.some(([a, b]) => [a, b].some((x) => x.endsWith('bbbbbbbbbbb')) && [a, b].some((x) => x.endsWith('ccccccccccc'))));
-  assert.ok(rows.length >= 2 && rows.length <= 3);
+  assert.equal(data.alias.size, 0);
+  assert.equal(data.mergeLog.length, 0);
+  assert.equal(data.titles.filter((t) => t.name === 'Dark Secret').length, 5);
 });
 
 test('YouTube-app setting and the always-present YouTube-app fallback', async () => {

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.17.0
+- Legacy same-name merges audited (232 film merges): none confirmed by frames; all reversed, every video ID kept, each restored film returns only its own streams (reports/legacy-restore.json).
+- Uploads are no longer merged by name, running time, synopsis or year: only confirmed groups in data/same-film.json merge them. Catalogue records (IMDb, TMDB, Tubi) still match each other as before.
+- The frame rule in one tested module (scripts/frames.js); merge reasons logged (data.mergeLog).
+
 ## 0.16.1
 - Merged films verified end to end (scripts/merge-audit.js; reports/merge-audit.json): every absorbed upload is kept and returned by the stream endpoint.
 - Each frame-matched entry must match the kept entry directly (5 entries linked only through a third upload are no longer merged that way; 422 merged).

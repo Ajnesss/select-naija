@@ -174,7 +174,7 @@ test('episodes without a season, name variants and numbered parts all land in on
   assert.equal(titles.length, 3);
 });
 
-test('the same film from several channels becomes one title with every stream; old IDs still work', async () => {
+test('the same film from several channels becomes one title with every stream only when confirmed; old IDs still work', async () => {
   const dir = writeData();
   const d = baseData();
   d.providers.providers.push({ id: 'youtube', name: 'YouTube', access: 'free' }, { id: 'dailymotion', name: 'Dailymotion', access: 'ads' });
@@ -185,16 +185,20 @@ test('the same film from several channels becomes one title with every stream; o
     film('snaija-yt-ikemba-2024', 'RealnollyTV', 2024, 'bbbbbbbbbbb'),
     film('snaija-yt-ikemba-2019', 'Old channel', 2019, 'ccccccccccc', 58),
   ] }));
-  const data = loadData(dir, { now: NOW, inAppOnly: true });
+  // Same name and running time is not enough: three entries.
+  let data = loadData(dir, { now: NOW, inAppOnly: true });
+  assert.equal(queryCatalog('movie', 'snaija-english', {}, data, NOW).filter((m) => m.name === 'Ikemba').length, 3);
+  // Confirmed (data/same-film.json): one entry with both streams.
+  fs.writeFileSync(path.join(dir, 'same-film.json'), JSON.stringify({ groups: [{ keep: 'snaija-yt-ikemba-2023', titles: ['snaija-yt-ikemba-2023', 'snaija-yt-ikemba-2024'], evidence: 'frames' }] }));
+  data = loadData(dir, { now: NOW, inAppOnly: true });
   const rows = queryCatalog('movie', 'snaija-english', {}, data, NOW).filter((m) => m.name === 'Ikemba');
-  assert.equal(rows.length, 2); // 2023+2024 merged (same running time), the 58-minute upload is a different film
-  const kept = rows.find((m) => m.id !== 'snaija-yt-ikemba-2019').id;
+  assert.equal(rows.length, 2);
+  const kept = 'snaija-yt-ikemba-2023';
   const streams = await buildStreams('movie', kept, data, { now: NOW });
   assert.equal(streams.length, 2);
   assert.ok(streams.some((s) => /BTAtv/.test(s.title)) && streams.some((s) => /RealnollyTV/.test(s.title)));
-  const other = kept === 'snaija-yt-ikemba-2023' ? 'snaija-yt-ikemba-2024' : 'snaija-yt-ikemba-2023';
-  assert.equal((await buildStreams('movie', other, data, { now: NOW })).length, 2);
-  assert.equal(metaFor(other, data).id, kept);
+  assert.equal((await buildStreams('movie', 'snaija-yt-ikemba-2024', data, { now: NOW })).length, 2);
+  assert.equal(metaFor('snaija-yt-ikemba-2024', data).id, kept);
 });
 
 test('TMDB matching accepts only the same Nigerian title in a fitting year', async () => {

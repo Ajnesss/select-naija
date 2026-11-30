@@ -152,7 +152,9 @@ test('one distributor is not evidence: same-name films on sister channels need c
   const b = { id: 'snaija-yt-b', type: 'movie', runtime: '200 min', family: 'okiki', channel: 'c2' };
   assert.ok(!sameWork(a, b), 'Okiki Tv+ and Okiki Premium both have an "Ajele"; they are different films');
   assert.ok(!sameWork({ id: 'snaija-yt-x', type: 'movie', runtime: '97 min' }, { id: 'snaija-yt-y', type: 'movie', runtime: '102 min' }), 'Baby Fever (Royal Arts) is not Baby Fever (Uche Nancy)');
-  assert.ok(sameWork({ id: 'snaija-yt-x', type: 'movie', runtime: '130 min' }, { id: 'snaija-yt-y', type: 'movie', runtime: '127 min' }));
+  assert.ok(!sameWork({ id: 'snaija-yt-x', type: 'movie', runtime: '130 min' }, { id: 'snaija-yt-y', type: 'movie', runtime: '127 min' }), 'In Her Shoes: 130 vs 127 min, different films');
+  // Two catalogue records (IMDb, Tubi) of one film still match by running time: no upload involved.
+  assert.ok(sameWork({ id: 'tt1234567', type: 'movie', runtime: '130 min' }, { id: 'snaija-tubi-1', type: 'movie', runtime: '127 min' }));
 });
 
 test('data/same-film.json: confirmed re-titled uploads become one entry with alternative streams and search aliases', () => {

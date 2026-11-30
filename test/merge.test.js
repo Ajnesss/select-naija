@@ -126,3 +126,48 @@ test('provider diversity: a FaithStream stream on the merged film makes two inde
   assert.equal(c.films.twoProviders, 1);
   assert.equal(c.films.working, 3, 'still three films: providers add streams, not entries');
 });
+
+const { verdict } = require('../scripts/frames');
+const fr = (h, sd = 40) => [h, sd];
+
+test('frame rule: two matching frames with runtimes within 2% are required; one frame is never enough', () => {
+  const a = [fr('ffff0000ffff0000'), fr('0f0f0f0f0f0f0f0f'), fr('00ff00ff00ff00ff')];
+  const twoMatch = [fr('ffff0000ffff0001'), fr('0f0f0f0f0f0f0f0e'), fr('ff00ff00ff00ff00')];
+  const oneMatch = [fr('ffff0000ffff0000'), fr('f0f0f0f0f0f0f0f0'), fr('ff00ff00ff00ff00')];
+  assert.equal(verdict(a, a, 7200, 7200).result, 'same');
+  assert.equal(verdict(a, twoMatch, 7200, 7250).result, 'same');
+  assert.equal(verdict(a, oneMatch, 7200, 7200).result, 'one-frame');
+  assert.equal(verdict(a, twoMatch, 7200, 7500).result, 'same-frames-runtime-differs', '4% apart: a different cut, investigated, not merged automatically');
+});
+
+test('frame rule: blank or flat frames are not evidence; missing frames give no verdict', () => {
+  const flat = [fr('0000000000000000', 2), fr('0000000000000000', 3), fr('0000000000000000', 1)];
+  assert.equal(verdict(flat, flat, 7200, 7200).result, 'no-evidence', 'two black screens are not the same film');
+  assert.equal(verdict([null, null, null], [fr('ffff0000ffff0000'), null, null], 7200, 7200).result, 'no-evidence');
+});
+
+test('a reversed false merge keeps every video: each restored film returns only its own streams, search finds both', async () => {
+  const b = base();
+  b.titles.push(
+    film('snaija-yt-ihs-uchenna', 'In Her Shoes', 'Uchenna Mbunabo Tv', ['u-ihs'], { year: 2023, parts: [{ part: 1, videoId: 'u-ihs', minutes: 127 }] }),
+    film('snaija-yt-ihs-max', 'In Her Shoes', 'AFOREVO MAX TV', ['m-ihs'], { year: 2026, parts: [{ part: 1, videoId: 'm-ihs', minutes: 130 }] }),
+  );
+  b.health['u-ihs'] = ok(7620); b.health['m-ihs'] = ok(7800);
+  const { data } = fixture(b);
+  assert.ok(data.byId.get('snaija-yt-ihs-uchenna') && data.byId.get('snaija-yt-ihs-max'), 'same name, 127 vs 130 min: two films');
+  assert.deepEqual((await buildStreams('movie', 'snaija-yt-ihs-uchenna', data, { fallback: false })).map((s) => s.ytId), ['u-ihs']);
+  assert.deepEqual((await buildStreams('movie', 'snaija-yt-ihs-max', data, { fallback: false })).map((s) => s.ytId), ['m-ihs']);
+  const ids = new Set(data.allLinks.map((l) => l.ytId));
+  assert.ok(ids.has('u-ihs') && ids.has('m-ihs'), 'no video ID lost');
+  const found = queryCatalog('movie', 'snaija-search', { search: 'In Her Shoes' }, data).map((m) => m.id).sort();
+  assert.deepEqual(found, ['snaija-yt-ihs-max', 'snaija-yt-ihs-uchenna']);
+});
+
+test('different films with the same name from the same channel stay separate entries', () => {
+  const b = base();
+  b.titles.push(film('snaija-yt-rs-1', 'Royal Storm', 'Nollywoodpicturestv', ['rs1'], { year: 2015 }), film('snaija-yt-rs-2', 'Royal Storm', 'Nollywoodpicturestv', ['rs2'], { year: 2016 }));
+  b.health.rs1 = ok(); b.health.rs2 = ok();
+  const { data } = fixture(b);
+  assert.ok(data.byId.get('snaija-yt-rs-1') && data.byId.get('snaija-yt-rs-2'));
+  assert.equal(data.mergeLog.length, 0);
+});

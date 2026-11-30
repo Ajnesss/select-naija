@@ -1,0 +1,4983 @@
+{
+ "tally": {
+  "confirmed same film": 0,
+  "likely same, not established": 4,
+  "different films": 4,
+  "different cuts of the same film": 0,
+  "unable to determine": 224
+ },
+ "rows": [
+  {
+   "home": "tt14990030",
+   "absorbed": "snaija-yt-the-man-of-god-2021",
+   "name": "The Man of God",
+   "channels": [
+    "TMDB",
+    "BTAtv"
+   ],
+   "cls": 3,
+   "why": "IMDb: 2022 Netflix film (Samuel, 111 min); the BTAtv upload is 98 min from 2021 with no synopsis: different films"
+  },
+  {
+   "home": "tt25573976",
+   "absorbed": "snaija-yt-to-freedom-2026",
+   "name": "To Freedom",
+   "channels": [
+    "TMDB",
+    "ChinneyLoveEze Tv"
+   ],
+   "cls": 5,
+   "why": "IMDb 2023 (93 min) vs a 2026 upload (95 min) with no synopsis: cannot tell"
+  },
+  {
+   "home": "snaija-tmdb-movie-1400530",
+   "absorbed": "snaija-yt-the-hidden-truth-2022",
+   "name": "The Hidden Truth",
+   "channels": [
+    "TMDB",
+    "Nollywood RealnollyTV"
+   ],
+   "cls": 2,
+   "why": "TMDB record carries the same channel boilerplate as the upload (probably made from it) but no runtime: likely, not established"
+  },
+  {
+   "home": "snaija-tmdb-movie-689793",
+   "absorbed": "snaija-yt-not-good-enough-2019",
+   "name": "Not Good Enough",
+   "channels": [
+    "TMDB",
+    "BTAtv"
+   ],
+   "cls": 5,
+   "why": "TMDB 2017 (108 min) vs a 2019 upload (109 min) with boilerplate only: cannot tell"
+  },
+  {
+   "home": "snaija-tmdb-movie-686023",
+   "absorbed": "snaija-yt-the-wrecker-2020",
+   "name": "The Wrecker",
+   "channels": [
+    "TMDB",
+    "nollynetwork"
+   ],
+   "cls": 5,
+   "why": "TMDB 2019 (100 min) vs a 2020 upload (100 min), no synopsis: cannot tell"
+  },
+  {
+   "home": "snaija-dm-bianca-my-wife-2018",
+   "absorbed": "snaija-yt-bianca-my-wife-2018",
+   "name": "Bianca My Wife",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 6,
+    "allWithin2s": true,
+    "partsWithin2s": 6
+   }
+  },
+  {
+   "home": "snaija-dm-ezinna-the-brave-heart-2018",
+   "absorbed": "snaija-yt-ezinna-the-brave-heart-2018",
+   "name": "Ezinna the Brave Heart",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-blood-is-money-behind-the-scene-2018",
+   "absorbed": "snaija-yt-blood-is-money-behind-the-scene-2018",
+   "name": "Blood Is Money (Behind the Scene)",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-immortal-vow-2018",
+   "absorbed": "snaija-yt-immortal-vow-2018",
+   "name": "Immortal Vow",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-money-oracle-2018",
+   "absorbed": "snaija-yt-money-oracle-2018",
+   "name": "Money Oracle",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-mayor-of-money-behind-the-scene-2018",
+   "absorbed": "snaija-yt-mayor-of-money-behind-the-scene-2018",
+   "name": "Mayor of Money (Behind the Scene)",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-sochi-the-royal-blood-behind-the-scene-2018",
+   "absorbed": "snaija-yt-sochi-the-royal-blood-behind-the-scene-2018",
+   "name": "Sochi the Royal Blood (Behind the Scene)",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-anointed-kids-2018",
+   "absorbed": "snaija-yt-anointed-kids-2018",
+   "name": "Anointed Kids",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-mad-tailor-2018",
+   "absorbed": "snaija-yt-mad-tailor-2018",
+   "name": "Mad Tailor",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-bianca-my-wife-behind-the-scene-2018",
+   "absorbed": "snaija-yt-bianca-my-wife-behind-the-scene-2018",
+   "name": "Bianca My Wife (Behind the Scene)",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-husband-man-2018",
+   "absorbed": "snaija-yt-husband-man-2018",
+   "name": "Husband Man",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-village-liars-2018",
+   "absorbed": "snaija-yt-village-liars-2018",
+   "name": "Village Liars",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 6,
+    "allWithin2s": true,
+    "partsWithin2s": 6
+   }
+  },
+  {
+   "home": "snaija-dm-wicked-mother-2018",
+   "absorbed": "snaija-yt-wicked-mother-2018",
+   "name": "Wicked Mother",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-caged-marriage-2018",
+   "absorbed": "snaija-yt-caged-marriage-2018",
+   "name": "Caged Marriage",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-battle-of-blood-sisters-2018",
+   "absorbed": "snaija-yt-battle-of-blood-sisters-2018",
+   "name": "Battle of Blood Sisters",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-the-lost-kingdom-behind-the-scene-2018",
+   "absorbed": "snaija-yt-the-lost-kingdom-behind-the-scene-2018",
+   "name": "The Lost Kingdom (Behind the Scene)",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-mad-couple-2018",
+   "absorbed": "snaija-yt-mad-couple-2018",
+   "name": "Mad Couple",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 8,
+    "allWithin2s": true,
+    "partsWithin2s": 8
+   }
+  },
+  {
+   "home": "snaija-dm-alice-the-fighter-2018",
+   "absorbed": "snaija-yt-alice-the-fighter-2018",
+   "name": "Alice the Fighter",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 6,
+    "allWithin2s": true,
+    "partsWithin2s": 6
+   }
+  },
+  {
+   "home": "snaija-yt-my-wife-my-enemy-2018",
+   "absorbed": "snaija-yt-my-wife-my-enemy-2025",
+   "name": "My Wife My Enemy",
+   "channels": [
+    "Nollywood RealnollyTV",
+    "Okiki Tv+"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": 0,
+   "cls": 5,
+   "pairs": []
+  },
+  {
+   "home": "snaija-dm-the-battle-of-blood-behind-the-scene-2018",
+   "absorbed": "snaija-yt-the-battle-of-blood-behind-the-scene-2018",
+   "name": "The Battle of Blood (Behind the Scene)",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-street-life-2018",
+   "absorbed": "snaija-yt-street-life-2018",
+   "name": "Street Life",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 3,
+    "allWithin2s": true,
+    "partsWithin2s": 3
+   }
+  },
+  {
+   "home": "snaija-dm-love-and-riches-2018",
+   "absorbed": "snaija-yt-love-and-riches-2018",
+   "name": "Love and Riches",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-kachi-my-village-love-behind-the-scene-2018",
+   "absorbed": "snaija-yt-kachi-my-village-love-behind-the-scene-2018",
+   "name": "Kachi My Village Love (Behind the Scene)",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-youngest-wife-2018",
+   "absorbed": "snaija-yt-youngest-wife-2018",
+   "name": "Youngest Wife",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 6,
+    "allWithin2s": true,
+    "partsWithin2s": 6
+   }
+  },
+  {
+   "home": "snaija-yt-wife-material-2020",
+   "absorbed": "snaija-yt-wife-material-2026-2",
+   "name": "Wife Material",
+   "channels": [
+    "Nollywood RealnollyTV",
+    "Okiki Tv+"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": null,
+   "cls": 5,
+   "pairs": []
+  },
+  {
+   "home": "snaija-dm-cross-of-crime-2018",
+   "absorbed": "snaija-yt-cross-of-crime-2018",
+   "name": "Cross of Crime",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-sabina-and-nathaniel-2018",
+   "absorbed": "snaija-yt-sabina-and-nathaniel-2018",
+   "name": "Sabina and Nathaniel",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-moment-of-pain-2018",
+   "absorbed": "snaija-yt-moment-of-pain-2015",
+   "name": "Moment of Pain",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywoodpicturestv"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": false,
+    "partsWithin2s": 0
+   }
+  },
+  {
+   "home": "snaija-dm-chisom-the-wife-material-2018",
+   "absorbed": "snaija-yt-chisom-the-wife-material-2018",
+   "name": "Chisom the Wife Material",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 6,
+    "allWithin2s": true,
+    "partsWithin2s": 6
+   }
+  },
+  {
+   "home": "snaija-dm-forever-in-me-2018",
+   "absorbed": "snaija-yt-forever-in-me-2018",
+   "name": "Forever in Me",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 6,
+    "allWithin2s": true,
+    "partsWithin2s": 6
+   }
+  },
+  {
+   "home": "snaija-dm-who-am-i-2018",
+   "absorbed": "snaija-yt-who-am-i-2018",
+   "name": "Who Am I",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-oracle-of-money-2018",
+   "absorbed": "snaija-yt-oracle-of-money-2018",
+   "name": "Oracle of Money",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-chidera-2012",
+   "absorbed": "snaija-yt-chidera-2012",
+   "name": "Chidera",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-weeping-king-2018",
+   "absorbed": "snaija-yt-weeping-king-2018",
+   "name": "Weeping King",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-chisom-the-wife-material-behind-the-scene-2018",
+   "absorbed": "snaija-yt-chisom-the-wife-material-behind-the-scene-2018",
+   "name": "Chisom the Wife Material (Behind the Scene)",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-kingdom-of-sorrow-2018",
+   "absorbed": "snaija-yt-kingdom-of-sorrow-2018",
+   "name": "Kingdom of Sorrow",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-dangerous-love-2018",
+   "absorbed": "snaija-yt-dangerous-love-2020",
+   "name": "Dangerous Love",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": false,
+    "partsWithin2s": 0
+   }
+  },
+  {
+   "home": "snaija-dm-secret-king-2017",
+   "absorbed": "snaija-yt-secret-king-2017",
+   "name": "Secret King",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-rosy-my-tailor-2017",
+   "absorbed": "snaija-yt-rosy-my-tailor-2017",
+   "name": "Rosy My Tailor",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 6,
+    "allWithin2s": true,
+    "partsWithin2s": 6
+   }
+  },
+  {
+   "home": "snaija-dm-the-lonely-days-2017",
+   "absorbed": "snaija-yt-the-lonely-days-2017",
+   "name": "The Lonely Days",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-cecilia-my-love-2017",
+   "absorbed": "snaija-yt-cecilia-my-love-2017",
+   "name": "Cecilia My Love",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-okada-woman-2017",
+   "absorbed": "snaija-yt-okada-woman-2017",
+   "name": "Okada Woman",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-the-poor-dancer-2017",
+   "absorbed": "snaija-yt-the-poor-dancer-2017",
+   "name": "The Poor Dancer",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-classless-love-2017",
+   "absorbed": "snaija-yt-classless-love-2017",
+   "name": "Classless Love",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-one-corner-dance-2017",
+   "absorbed": "snaija-yt-one-corner-dance-2017",
+   "name": "One Corner Dance",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-love-for-money-2017",
+   "absorbed": "snaija-yt-love-for-money-2017",
+   "name": "Love for Money",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-my-bag-of-rice-2017",
+   "absorbed": "snaija-yt-my-bag-of-rice-2017",
+   "name": "My Bag of Rice",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-ezege-queen-2017",
+   "absorbed": "snaija-yt-ezege-queen-2017",
+   "name": "Ezege Queen",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-vigilante-squad-2018",
+   "absorbed": "snaija-yt-vigilante-squad-2017",
+   "name": "Vigilante Squad",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-village-tiger-2017",
+   "absorbed": "snaija-yt-village-tiger-2017",
+   "name": "Village Tiger",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-dying-rose-2018",
+   "absorbed": "snaija-yt-dying-rose-2017",
+   "name": "Dying Rose",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-game-of-thrones-2017",
+   "absorbed": "snaija-yt-game-of-thrones-2017",
+   "name": "Game of Thrones",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-wicked-nurse-2018",
+   "absorbed": "snaija-yt-wicked-nurse-2017",
+   "name": "Wicked Nurse",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-my-wedlock-2017",
+   "absorbed": "snaija-yt-my-wedlock-2017",
+   "name": "My Wedlock",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-the-cripple-girl-2017",
+   "absorbed": "snaija-yt-the-cripple-girl-2017",
+   "name": "The Cripple Girl",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-portiphar-s-wife-2017",
+   "absorbed": "snaija-yt-portiphar-s-wife-2017",
+   "name": "Portiphar's Wife",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-throne-war-2017",
+   "absorbed": "snaija-yt-throne-war-2017",
+   "name": "Throne War",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-evil-culture-2017",
+   "absorbed": "snaija-yt-evil-culture-2017",
+   "name": "Evil Culture",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-the-village-deity-2017",
+   "absorbed": "snaija-yt-the-village-deity-2017",
+   "name": "The Village Deity",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-yt-battle-for-the-throne-2018",
+   "absorbed": "snaija-yt-battle-for-the-throne-2021",
+   "name": "Battle for the Throne",
+   "channels": [
+    "BTAtv",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": null,
+   "cls": 5,
+   "pairs": []
+  },
+  {
+   "home": "snaija-dm-keke-woman-2018",
+   "absorbed": "snaija-yt-keke-woman-2017",
+   "name": "Keke Woman",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-osuofia-the-ghost-2017",
+   "absorbed": "snaija-yt-osuofia-the-ghost-2017",
+   "name": "Osuofia the Ghost",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-battle-of-the-bastards-2017",
+   "absorbed": "snaija-yt-battle-of-the-bastards-2017",
+   "name": "Battle of the Bastards",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-let-my-people-go-2-osuofia-2018",
+   "absorbed": "snaija-yt-let-my-people-go-2-osuofia-2017",
+   "name": "Let My People Go 2 (Osuofia)",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-let-my-people-go-1-osuofia-2018",
+   "absorbed": "snaija-yt-let-my-people-go-1-osuofia-2017",
+   "name": "Let My People Go 1 (Osuofia)",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-the-house-maid-2017",
+   "absorbed": "snaija-yt-the-house-maid-2017",
+   "name": "The House Maid",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-divided-family-2017",
+   "absorbed": "snaija-yt-divided-family-2017",
+   "name": "Divided Family",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-nkem-the-ghost-2017",
+   "absorbed": "snaija-yt-nkem-the-ghost-2017",
+   "name": "Nkem the Ghost",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-first-class-student-2018",
+   "absorbed": "snaija-yt-first-class-student-2017",
+   "name": "First Class Student",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-game-of-lies-2017",
+   "absorbed": "snaija-yt-game-of-lies-2017",
+   "name": "Game of Lies",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 6,
+    "allWithin2s": true,
+    "partsWithin2s": 6
+   }
+  },
+  {
+   "home": "snaija-dm-break-my-heart-2018",
+   "absorbed": "snaija-yt-break-my-heart-2017",
+   "name": "Break My Heart",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-helpless-orphan-1-latest-2017-2017",
+   "absorbed": "snaija-yt-helpless-orphan-1-latest-2017-2017",
+   "name": "Helpless Orphan 1  Latest 2017",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-tears-in-the-sun-2017",
+   "absorbed": "snaija-yt-tears-in-the-sun-2017",
+   "name": "Tears in the Sun",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-love-entangle-2018",
+   "absorbed": "snaija-yt-love-entangle-2017",
+   "name": "Love Entangle",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-kill-mercy-2018",
+   "absorbed": "snaija-yt-kill-mercy-2017",
+   "name": "Kill Mercy",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-palace-affair-2018",
+   "absorbed": "snaija-yt-palace-affair-2017",
+   "name": "Palace Affair",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-no-pain-no-gain-2018",
+   "absorbed": "snaija-yt-no-pain-no-gain-2017",
+   "name": "No Pain No Gain",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-the-expert-2018",
+   "absorbed": "snaija-yt-the-expert-2017",
+   "name": "The Expert",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-city-hustler-2017",
+   "absorbed": "snaija-yt-city-hustler-2017",
+   "name": "City Hustler",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-to-live-a-lie-2017",
+   "absorbed": "snaija-yt-to-live-a-lie-2017",
+   "name": "To Live a Lie",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 6,
+    "allWithin2s": true,
+    "partsWithin2s": 6
+   }
+  },
+  {
+   "home": "snaija-dm-mr-arrogant-2017",
+   "absorbed": "snaija-yt-mr-arrogant-2017",
+   "name": "Mr Arrogant",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-2017-latest-nigeran-2017",
+   "absorbed": "snaija-yt-2017-latest-nigeran-2017",
+   "name": "2017 Latest Nigeran",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-compound-games-2018",
+   "absorbed": "snaija-yt-compound-games-2017",
+   "name": "Compound Games",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-2016-latest-nigerian-nolywood-movies-2016",
+   "absorbed": "snaija-yt-2016-latest-nigerian-nolywood-movies-2016",
+   "name": "2016 Latest Nigerian Nolywood Movies",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-2016-nigerian-2016",
+   "absorbed": "snaija-yt-2016-nigerian-2016",
+   "name": "2016 Nigerian",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-the-final-burial-rites-of-dede-one-day-2018",
+   "absorbed": "snaija-yt-the-final-burial-rites-of-dede-one-day-2016",
+   "name": "The Final Burial Rites of Dede One Day",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-2015-2015",
+   "absorbed": "snaija-yt-2015-2015",
+   "name": "2015",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-nigerian-nollywood-moviesn-2018",
+   "absorbed": "snaija-yt-nigerian-nollywood-moviesn-2015",
+   "name": "Nigerian Nollywood Moviesn",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-friendly-scorpion-2018",
+   "absorbed": "snaija-yt-friendly-scorpion-2015",
+   "name": "Friendly Scorpion",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-eno-my-calabar-love-2015",
+   "absorbed": "snaija-yt-eno-my-calabar-love-2015",
+   "name": "Eno My Calabar Love",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-sorrow-of-the-blind-2018",
+   "absorbed": "snaija-yt-sorrow-of-the-blind-2015",
+   "name": "Sorrow of the Blind",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 6,
+    "allWithin2s": true,
+    "partsWithin2s": 6
+   }
+  },
+  {
+   "home": "snaija-dm-house-of-trouble-2015",
+   "absorbed": "snaija-yt-house-of-trouble-2015",
+   "name": "House of Trouble",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-no-more-peace-2018",
+   "absorbed": "snaija-yt-no-more-peace-2015",
+   "name": "No More Peace",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-last-bus-stop-2018",
+   "absorbed": "snaija-yt-last-bus-stop-2015",
+   "name": "Last Bus Stop",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-sweet-mango-from-dumebi-the-dirty-girl-2018",
+   "absorbed": "snaija-yt-sweet-mango-from-dumebi-the-dirty-girl-2015",
+   "name": "Sweet Mango (From Dumebi the Dirty Girl)",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-the-maid-from-dumebi-the-dirty-girl-2018",
+   "absorbed": "snaija-yt-the-maid-from-dumebi-the-dirty-girl-2015",
+   "name": "The Maid (From Dumebi the Dirty Girl)",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-family-sacrifice-2018",
+   "absorbed": "snaija-yt-family-sacrifice-2015",
+   "name": "Family Sacrifice",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-deliverance-hour-with-rev-fr-emmanuel-obimma-2018",
+   "absorbed": "snaija-yt-deliverance-hour-with-rev-fr-emmanuel-obimma-2015",
+   "name": "Deliverance Hour With Rev Fr Emmanuel Obimma",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-how-to-handle-hard-times-with-rev-fr-emmanuel-obimma-2018",
+   "absorbed": "snaija-yt-how-to-handle-hard-times-with-rev-fr-emmanuel-obimma-2015",
+   "name": "How to Handle Hard Times With Rev Fr Emmanuel Obimma",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-the-importance-of-prayer-2018",
+   "absorbed": "snaija-yt-the-importance-of-prayer-2015",
+   "name": "The Importance of Prayer",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-so-called-school-life-2015",
+   "absorbed": "snaija-yt-so-called-school-life-2015",
+   "name": "So Called School Life",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-adoration-prayers-2018",
+   "absorbed": "snaija-yt-adoration-prayers-2015",
+   "name": "Adoration Prayers",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-the-consuming-fire-2018",
+   "absorbed": "snaija-yt-the-consuming-fire-2015",
+   "name": "The Consuming Fire",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-xtra-demand-2018",
+   "absorbed": "snaija-yt-xtra-demand-2015",
+   "name": "Xtra Demand",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-adoration-power-2018",
+   "absorbed": "snaija-yt-adoration-power-2015",
+   "name": "Adoration Power",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-pinging-babe-2015",
+   "absorbed": "snaija-yt-pinging-babe-2015",
+   "name": "Pinging Babe",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-deliverance-service-with-rev-fr-emmanuel-obimma-2018",
+   "absorbed": "snaija-yt-deliverance-service-with-rev-fr-emmanuel-obimma-2015",
+   "name": "Deliverance Service With Rev Fr Emmanuel Obimma",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-the-throne-is-mine-2018",
+   "absorbed": "snaija-yt-the-throne-is-mine-2015",
+   "name": "The Throne Is Mine",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 6,
+    "allWithin2s": true,
+    "partsWithin2s": 6
+   }
+  },
+  {
+   "home": "snaija-dm-compound-fools-2015",
+   "absorbed": "snaija-yt-compound-fools-2015",
+   "name": "Compound Fools",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-onyeoma-the-wise-lover-2018",
+   "absorbed": "snaija-yt-onyeoma-the-wise-lover-2015",
+   "name": "Onyeoma the Wise Lover",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-the-cross-roads-2018",
+   "absorbed": "snaija-yt-the-cross-roads-2015",
+   "name": "The Cross Roads",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-the-hijack-2015",
+   "absorbed": "snaija-yt-the-hijack-2015",
+   "name": "The Hijack",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-drug-and-romance-2018",
+   "absorbed": "snaija-yt-drug-and-romance-2015",
+   "name": "Drug and Romance",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-the-vision-2018",
+   "absorbed": "snaija-yt-the-vision-2015",
+   "name": "The Vision",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-thursday-adoration-prayer-with-rev-fr-emmanuel-obimma-2018",
+   "absorbed": "snaija-yt-thursday-adoration-prayer-with-rev-fr-emmanuel-obimma-2015",
+   "name": "Thursday Adoration Prayer With Rev Fr Emmanuel Obimma",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-thursday-adoration-prayers-2018",
+   "absorbed": "snaija-yt-thursday-adoration-prayers-2015",
+   "name": "Thursday Adoration Prayers",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-ladies-cult-2018",
+   "absorbed": "snaija-yt-ladies-cult-2015",
+   "name": "Ladies Cult",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-beautiful-one-2018",
+   "absorbed": "snaija-yt-beautiful-one-2015",
+   "name": "Beautiful One",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-confronting-your-mountain-with-rev-fr-emmanuel-obimma-2018",
+   "absorbed": "snaija-yt-confronting-your-mountain-with-rev-fr-emmanuel-obimma-2015",
+   "name": "Confronting Your Mountain With Rev Fr Emmanuel Obimma",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-cross-carpet-2015",
+   "absorbed": "snaija-yt-cross-carpet-2015",
+   "name": "Cross Carpet",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-soul-of-the-poor-2015",
+   "absorbed": "snaija-yt-soul-of-the-poor-2015",
+   "name": "Soul of the Poor",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-the-initiation-2015",
+   "absorbed": "snaija-yt-the-initiation-2015",
+   "name": "The Initiation",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-ekwueme-and-his-investment-2015",
+   "absorbed": "snaija-yt-ekwueme-and-his-investment-2015",
+   "name": "Ekwueme and His Investment",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 6,
+    "allWithin2s": true,
+    "partsWithin2s": 6
+   }
+  },
+  {
+   "home": "snaija-dm-somaga-and-frank-2015",
+   "absorbed": "snaija-yt-somaga-and-frank-2015",
+   "name": "Somaga and Frank",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-anulika-the-smelling-princess-2015",
+   "absorbed": "snaija-yt-anulika-the-smelling-princess-2015",
+   "name": "Anulika the Smelling Princess",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-ebube-the-beast-2015",
+   "absorbed": "snaija-yt-ebube-the-beast-2015",
+   "name": "Ebube the Beast",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-aja-ikpeazu-2015",
+   "absorbed": "snaija-yt-aja-ikpeazu-2015",
+   "name": "Aja Ikpeazu",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 4,
+    "allWithin2s": true,
+    "partsWithin2s": 4
+   }
+  },
+  {
+   "home": "snaija-dm-lost-empire-2018",
+   "absorbed": "snaija-yt-lost-empire-2015",
+   "name": "Lost Empire",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-double-assassinator-2018",
+   "absorbed": "snaija-yt-double-assassinator-2015",
+   "name": "Double Assassinator",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-ghost-love-2018",
+   "absorbed": "snaija-yt-ghost-love-2015",
+   "name": "Ghost Love",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-ukwu-salam-bala-2018",
+   "absorbed": "snaija-yt-ukwu-salam-bala-2015",
+   "name": "Ukwu Salam Bala",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-the-conqueror-2015",
+   "absorbed": "snaija-yt-the-conqueror-2015",
+   "name": "The Conqueror",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-the-highjack-2015",
+   "absorbed": "snaija-yt-the-highjack-2015",
+   "name": "The Highjack",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-dumebi-s-sister-2015",
+   "absorbed": "snaija-yt-dumebi-s-sister-2015",
+   "name": "Dumebi's Sister",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-xenophobia-2015",
+   "absorbed": "snaija-yt-xenophobia-2015",
+   "name": "Xenophobia",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-odera-the-thief-2018",
+   "absorbed": "snaija-yt-odera-the-thief-2015",
+   "name": "Odera the Thief",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-tom-and-jerry-2018",
+   "absorbed": "snaija-yt-tom-and-jerry-2015",
+   "name": "Tom and Jerry",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-5-secret-of-a-bachelor-2018",
+   "absorbed": "snaija-yt-5-secret-of-a-bachelor-2015",
+   "name": "5 Secret of a Bachelor",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-ngerian-2018",
+   "absorbed": "snaija-yt-ngerian-2015",
+   "name": "Ngerian",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-54th-anniversary-celebration-of-nigeria-independence-with-nkem-owoh-2018",
+   "absorbed": "snaija-yt-54th-anniversary-celebration-of-nigeria-independence-with-nkem-owoh-2015",
+   "name": "54th Anniversary Celebration of Nigeria Independence With Nkem Owoh",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-54th-anniversary-celebration-of-nigerian-independence-with-mama-g-2018",
+   "absorbed": "snaija-yt-54th-anniversary-celebration-of-nigerian-independence-with-mama-g-2015",
+   "name": "54th Anniversary Celebration of Nigerian Independence With Mama .g",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-2014-2014",
+   "absorbed": "snaija-yt-2014-2014",
+   "name": "2014",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": false,
+    "partsWithin2s": 0
+   }
+  },
+  {
+   "home": "snaija-dm-caro-s-workshop-2014",
+   "absorbed": "snaija-yt-caro-s-workshop-2014",
+   "name": "Caro's Workshop",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-caro-the-shoe-maker-2014",
+   "absorbed": "snaija-yt-caro-the-shoe-maker-2014",
+   "name": "Caro the Shoe Maker",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-mercy-j-goes-to-school-2018",
+   "absorbed": "snaija-yt-mercy-j-goes-to-school-2014",
+   "name": "Mercy J Goes to School",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-sacrifice-of-hope-2014",
+   "absorbed": "snaija-yt-sacrifice-of-hope-2014",
+   "name": "Sacrifice of Hope",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-clash-of-fate-2014",
+   "absorbed": "snaija-yt-clash-of-fate-2014",
+   "name": "Clash of Fate",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-sacrifice-of-tears-2014",
+   "absorbed": "snaija-yt-sacrifice-of-tears-2014",
+   "name": "Sacrifice of Tears",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-forest-king-2014",
+   "absorbed": "snaija-yt-forest-king-2014",
+   "name": "Forest King",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-royal-guard-2014",
+   "absorbed": "snaija-yt-royal-guard-2014",
+   "name": "Royal Guard",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-my-american-dream-2014",
+   "absorbed": "snaija-yt-my-american-dream-2014",
+   "name": "My American Dream",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-ifunanya-and-the-keke-driver-2014",
+   "absorbed": "snaija-yt-ifunanya-and-the-keke-driver-2014",
+   "name": "Ifunanya and the Keke Driver",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-ifunanya-the-american-nurse-2014",
+   "absorbed": "snaija-yt-ifunanya-the-american-nurse-2014",
+   "name": "Ifunanya the American Nurse",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-the-village-servant-2018",
+   "absorbed": "snaija-yt-the-village-servant-2014",
+   "name": "The Village Servant",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-ojebe-the-servant-2018",
+   "absorbed": "snaija-yt-ojebe-the-servant-2014",
+   "name": "Ojebe the Servant",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-saint-ossai-2018",
+   "absorbed": "snaija-yt-saint-ossai-2014",
+   "name": "Saint Ossai",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-oso-ossia-2018",
+   "absorbed": "snaija-yt-oso-ossia-2014",
+   "name": "Oso Ossia",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-diamond-ossai-2018",
+   "absorbed": "snaija-yt-diamond-ossai-2014",
+   "name": "Diamond Ossai",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-sins-of-yesterday-2018",
+   "absorbed": "snaija-yt-sins-of-yesterday-2014",
+   "name": "Sins of Yesterday",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-gift-from-the-river-2018",
+   "absorbed": "snaija-yt-gift-from-the-river-2014",
+   "name": "Gift From the River",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-divided-oath-2018",
+   "absorbed": "snaija-yt-divided-oath-2014",
+   "name": "Divided Oath",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-liquid-black-gold-2018",
+   "absorbed": "snaija-yt-liquid-black-gold-2014",
+   "name": "Liquid Black Gold",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-the-royal-guard-2014",
+   "absorbed": "snaija-yt-the-royal-guard-2014",
+   "name": "The Royal Guard",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-boyz-of-amageddon-2014",
+   "absorbed": "snaija-yt-boyz-of-amageddon-2014",
+   "name": "Boyz of Amageddon",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-boys-of-armageddon-2014",
+   "absorbed": "snaija-yt-boys-of-armageddon-2014",
+   "name": "Boys of Armageddon",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-james-town-2014",
+   "absorbed": "snaija-yt-james-town-2014",
+   "name": "James Town",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-agbomma-2018",
+   "absorbed": "snaija-yt-agbomma-2025",
+   "name": "Agbomma",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nigerian Movies Plus"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": false,
+    "partsWithin2s": 0
+   }
+  },
+  {
+   "home": "snaija-dm-royal-joy-2014",
+   "absorbed": "snaija-yt-royal-joy-2014",
+   "name": "Royal Joy",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-the-princess-and-the-taxi-driver-2018",
+   "absorbed": "snaija-yt-the-princess-and-the-taxi-driver-2014",
+   "name": "The Princess and the Taxi Driver",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-emenike-my-love-2014",
+   "absorbed": "snaija-yt-emenike-my-love-2014",
+   "name": "Emenike My Love",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-limpopo-babes-2018",
+   "absorbed": "snaija-dm-limpo-po-babes-2018",
+   "name": "Limpopo Babes",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)"
+   ],
+   "platforms": [
+    "dailymotion",
+    "dailymotion"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 0,
+    "allWithin2s": false,
+    "partsWithin2s": 0
+   }
+  },
+  {
+   "home": "snaija-dm-ahunna-the-keke-rider-2014",
+   "absorbed": "snaija-yt-ahunna-the-keke-rider-2014",
+   "name": "Ahunna the Keke Rider",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-native-warriors-2014",
+   "absorbed": "snaija-yt-native-warriors-2014",
+   "name": "Native Warriors",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-ogbanje-kingdom-2018",
+   "absorbed": "snaija-yt-ogbanje-kingdom-2014",
+   "name": "Ogbanje Kingdom",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-in-love-with-the-ghost-2018",
+   "absorbed": "snaija-yt-in-love-with-the-ghost-2014",
+   "name": "In Love With the Ghost",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-forbidden-twins-2018",
+   "absorbed": "snaija-yt-forbidden-twins-2014",
+   "name": "Forbidden Twins",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-beautiful-liars-2014",
+   "absorbed": "snaija-yt-beautiful-liars-2014",
+   "name": "Beautiful Liars",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-unbeatable-liars-2014",
+   "absorbed": "snaija-yt-unbeatable-liars-2014",
+   "name": "Unbeatable Liars",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-pretty-liars-2014",
+   "absorbed": "snaija-yt-pretty-liars-2014",
+   "name": "Pretty Liars",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-beware-2018",
+   "absorbed": "snaija-yt-beware-2014",
+   "name": "Beware",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-family-fire-2014",
+   "absorbed": "snaija-yt-family-fire-2014",
+   "name": "Family Fire",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-family-trouble-2014",
+   "absorbed": "snaija-yt-family-trouble-2014",
+   "name": "Family Trouble",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-falling-a-2018",
+   "absorbed": "snaija-yt-falling-a-2014",
+   "name": "Falling a",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-osuofia-return-from-brazil-2018",
+   "absorbed": "snaija-yt-osuofia-return-from-brazil-2014",
+   "name": "Osuofia Return From Brazil",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-osuofia-in-brazil-2018",
+   "absorbed": "snaija-yt-osuofia-in-brazil-2014",
+   "name": "Osuofia in Brazil",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-the-village-boy-i-love-2018",
+   "absorbed": "snaija-yt-the-village-boy-i-love-2014",
+   "name": "The Village Boy I Love",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-the-defender-2018",
+   "absorbed": "snaija-yt-the-defender-2013",
+   "name": "The Defender",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-end-game-2018",
+   "absorbed": "snaija-yt-end-game-2013",
+   "name": "End Game",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-the-necklace-2018",
+   "absorbed": "snaija-yt-the-necklace-2013",
+   "name": "The Necklace",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-mid-wife-2018",
+   "absorbed": "snaija-yt-mid-wife-2013",
+   "name": "Mid Wife",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-columbia-connection-2018",
+   "absorbed": "snaija-yt-columbia-connection-2013",
+   "name": "Columbia Connection",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-ladies-men-2018",
+   "absorbed": "snaija-yt-ladies-men-2013",
+   "name": "Ladies Men",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-kiss-me-quick-2018",
+   "absorbed": "snaija-yt-kiss-me-quick-2013",
+   "name": "Kiss Me Quick",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-dream-lover-2018",
+   "absorbed": "snaija-yt-dream-lover-2013",
+   "name": "Dream Lover",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-sometime-in-august-2018",
+   "absorbed": "snaija-yt-sometime-in-august-2012",
+   "name": "Sometime in August",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-to-love-a-stranger-2018",
+   "absorbed": "snaija-yt-to-love-a-stranger-2012",
+   "name": "To Love a Stranger",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": false,
+    "partsWithin2s": 0
+   }
+  },
+  {
+   "home": "snaija-dm-secret-adventure-2018",
+   "absorbed": "snaija-yt-secret-adventure-2012",
+   "name": "Secret Adventure",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-ezekudene-2018",
+   "absorbed": "snaija-yt-ezekudene-2012",
+   "name": "Ezekudene",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": true,
+    "partsWithin2s": 1
+   }
+  },
+  {
+   "home": "snaija-dm-pay-to-serve-2018",
+   "absorbed": "snaija-yt-pay-to-serve-2012",
+   "name": "Pay to Serve",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-after-the-wedding-2012",
+   "absorbed": "snaija-yt-after-the-wedding-2012",
+   "name": "After the Wedding",
+   "channels": [
+    "Dailymotion channel Extra Nolly TV (realnollywoodmovies)",
+    "Nollywood RealnollyTV"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 2,
+    "allWithin2s": true,
+    "partsWithin2s": 2
+   }
+  },
+  {
+   "home": "snaija-dm-ayanmo-2018",
+   "absorbed": "snaija-yt-ayanmo-2026",
+   "name": "Ayanmo",
+   "channels": [
+    "Dailymotion channel YORUBAWOOD (iBAKATV) (yorubaplay)",
+    "Okiki Tv+"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": false,
+    "partsWithin2s": 0
+   }
+  },
+  {
+   "home": "snaija-dm-ojo-kan-2018",
+   "absorbed": "snaija-yt-ojo-kan-2026",
+   "name": "Ojo Kan",
+   "channels": [
+    "Dailymotion channel YORUBAWOOD (iBAKATV) (yorubaplay)",
+    "Okiki Tv+"
+   ],
+   "platforms": [
+    "dailymotion",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "cls": 5,
+   "why": "no comparable frames (Dailymotion filmstrip vs YouTube frames do not align in time)",
+   "durationFingerprint": {
+    "partsCompared": 1,
+    "allWithin2s": false,
+    "partsWithin2s": 0
+   }
+  },
+  {
+   "home": "snaija-yt-dark-secret-2025",
+   "absorbed": "snaija-yt-dark-secrets-2023",
+   "name": "Dark Secret",
+   "channels": [
+    "Nigerian Movies Plus",
+    "ROCKCELLY NOLLYWOOD FILMS TV"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": null,
+   "cls": 5,
+   "pairs": [
+    {
+     "a": "62-ftILrW2c",
+     "b": "OTeoEo8l15Q",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 0.3,
+     "frames": [
+      31,
+      29,
+      36
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ]
+  },
+  {
+   "home": "snaija-yt-ounje-agba-2017",
+   "absorbed": "snaija-yt-ounje-agba-2025",
+   "name": "Ounje Agba",
+   "channels": [
+    "APATATV+",
+    "Okiki Tv+"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": null,
+   "cls": 2,
+   "pairs": [
+    {
+     "a": "dpjDwkln_e4",
+     "b": "NHQXxRBO6hk",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 0.8,
+     "frames": [
+      19,
+      33,
+      5
+     ],
+     "close": 1,
+     "far": 1,
+     "measured": 3
+    }
+   ]
+  },
+  {
+   "home": "snaija-yt-lagos-big-girls-2024",
+   "absorbed": "snaija-yt-lagos-big-girls-2026",
+   "name": "Lagos Big Girls",
+   "channels": [
+    "RuthKadiri247",
+    "Uduak Isong TV"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": null,
+   "cls": 5,
+   "pairs": [
+    {
+     "a": "6l7CKSO9sEc",
+     "b": "EbhUEJdXJ_U",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 1.3,
+     "frames": [
+      33,
+      35,
+      38
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ]
+  },
+  {
+   "home": "snaija-yt-to-love-again-2026",
+   "absorbed": "snaija-yt-to-love-again-2023",
+   "name": "To Love Again",
+   "channels": [
+    "Uchenna Mbunabo Tv",
+    "OrjiTv"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": 0.13,
+   "cls": 5,
+   "pairs": [
+    {
+     "a": "hSLtcnP52Jg",
+     "b": "S0UhmWTCyYw",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 2.8,
+     "frames": [
+      38,
+      38,
+      25
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ]
+  },
+  {
+   "home": "snaija-yt-in-her-shoes-2023",
+   "absorbed": "snaija-yt-in-her-shoes-2026-2",
+   "name": "In Her Shoes",
+   "channels": [
+    "Uchenna Mbunabo Tv",
+    "AFOREVO MAX TV"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": 0.08,
+   "cls": 3,
+   "pairs": [
+    {
+     "a": "_imEplm-5dI",
+     "b": "xYHT9d-NQ4U",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 1.9,
+     "frames": [
+      31,
+      36,
+      37
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ],
+   "why": "plots conflict: Uchenna Mbunabo's is about Ini, only child of a working-class couple (Dera Osadebe, Majid Michel, Ego Nwosu); AFOREVO MAX's about a woman mistreated in the mansion her father built"
+  },
+  {
+   "home": "snaija-yt-love-and-sacrifice-2025",
+   "absorbed": "snaija-yt-love-and-sacrifice-2025-2",
+   "name": "Love and Sacrifice",
+   "channels": [
+    "Maurice Sam TV",
+    "Okiki Tv+"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": null,
+   "cls": 5,
+   "pairs": [
+    {
+     "a": "9TdtUwcwVpQ",
+     "b": "9nbAggfmrPE",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 3,
+     "frames": [
+      37,
+      30,
+      29
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ]
+  },
+  {
+   "home": "snaija-yt-flashback-2020",
+   "absorbed": "snaija-yt-flashback-2025",
+   "name": "Flashback",
+   "channels": [
+    "FAAN TV",
+    "ROCKCELLY NOLLYWOOD FILMS TV"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": null,
+   "cls": 5,
+   "pairs": [
+    {
+     "a": "skFNxPmrBXw",
+     "b": "bqiAmmyHd1M",
+     "partA": 1,
+     "partB": 2,
+     "dRuntimePct": 1.7,
+     "frames": [
+      35,
+      30,
+      31
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ]
+  },
+  {
+   "home": "snaija-yt-where-love-lives-2025",
+   "absorbed": "snaija-yt-where-loves-lives-2026",
+   "name": "Where Love Lives",
+   "channels": [
+    "Bimbo Ademoye TV",
+    "BTAtv"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": null,
+   "cls": 5,
+   "pairs": [
+    {
+     "a": "we7pr8gDCn8",
+     "b": "nlpKnpHH0Lo",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 2.3,
+     "frames": [
+      27,
+      35,
+      34
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ]
+  },
+  {
+   "home": "snaija-yt-heartless-wife-2024",
+   "absorbed": "snaija-yt-heartless-wife-2024-2",
+   "name": "Heartless Wife",
+   "channels": [
+    "Nollywood RealnollyTV",
+    "Nigerian Movies Plus"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": 0,
+   "cls": 5,
+   "pairs": []
+  },
+  {
+   "home": "snaija-yt-family-matters-2020",
+   "absorbed": "snaija-yt-family-matters-2023",
+   "name": "Family Matters",
+   "channels": [
+    "Nollywood RealnollyTV",
+    "ROCKCELLY NOLLYWOOD FILMS TV"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": null,
+   "cls": 5,
+   "pairs": []
+  },
+  {
+   "home": "snaija-yt-eni-ibi-2026",
+   "absorbed": "snaija-yt-eni-ibi-2026-2",
+   "name": "Eni Ibi",
+   "channels": [
+    "LibraTv",
+    "Okiki Tv+"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": 0.09,
+   "cls": 5,
+   "pairs": [
+    {
+     "a": "GJIpNaOG7Ek",
+     "b": "-dpkg7JrPCM",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 0.7,
+     "frames": [
+      27,
+      23,
+      30
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ]
+  },
+  {
+   "home": "snaija-yt-the-call-2025",
+   "absorbed": "snaija-yt-the-call-2025-2",
+   "name": "The Call",
+   "channels": [
+    "Nollywoodpicturestv",
+    "ROCKCELLY NOLLYWOOD FILMS TV"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": null,
+   "cls": 5,
+   "pairs": []
+  },
+  {
+   "home": "snaija-yt-evil-twins-2016",
+   "absorbed": "snaija-yt-evil-twins-2025",
+   "name": "Evil Twins",
+   "channels": [
+    "Nollywoodpicturestv",
+    "Okiki Tv+"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": 0.08,
+   "cls": 5,
+   "pairs": []
+  },
+  {
+   "home": "snaija-yt-royal-storm-2015",
+   "absorbed": "snaija-yt-royal-storm-2025",
+   "name": "Royal Storm",
+   "channels": [
+    "Nollywoodpicturestv",
+    "Nigerian Movies Plus"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": 0.14,
+   "cls": 5,
+   "pairs": []
+  },
+  {
+   "home": "snaija-yt-treasure-2018",
+   "absorbed": "snaija-yt-treasure-2025",
+   "name": "Treasure",
+   "channels": [
+    "BTAtv",
+    "Nigerian Movies Plus"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "synopsis + runtime within 15%",
+   "descriptionOverlap": null,
+   "cls": 5,
+   "pairs": []
+  },
+  {
+   "home": "snaija-yt-crazy-love-2022",
+   "absorbed": "snaija-yt-crazy-love-2025",
+   "name": "Crazy Love",
+   "channels": [
+    "BTAtv",
+    "Uche Nancy tv"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": 0,
+   "cls": 3,
+   "pairs": [
+    {
+     "a": "Qz36j4UbD94",
+     "b": "e4b_Mk_bzbo",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 0.2,
+     "frames": [
+      37,
+      36,
+      34
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ],
+   "why": "BTAtv uploaded its Crazy Love in Feb 2022; the other is a 2025 production (Chinenye Nnebe, Victory Michael): a film cannot be uploaded before it was made"
+  },
+  {
+   "home": "snaija-yt-lover-boy-2024",
+   "absorbed": "snaija-yt-lover-boy-2022",
+   "name": "Lover Boy",
+   "channels": [
+    "ROCKCELLY NOLLYWOOD FILMS TV",
+    "Uche Nancy tv"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": null,
+   "cls": 5,
+   "pairs": [
+    {
+     "a": "6sY7JMq63mo",
+     "b": "5ArZ2vaHd2k",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 3,
+     "frames": [
+      42,
+      47,
+      20
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ]
+  },
+  {
+   "home": "snaija-yt-blood-brothers-2022",
+   "absorbed": "snaija-yt-blood-brothers-2026",
+   "name": "Blood Brothers",
+   "channels": [
+    "ROCKCELLY NOLLYWOOD FILMS TV",
+    "Okiki Tv+"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": null,
+   "cls": 5,
+   "pairs": [
+    {
+     "a": "k1ouBUHv8Kc",
+     "b": "EljdCPaYd6Y",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 2.4,
+     "frames": [
+      32,
+      20,
+      37
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ]
+  },
+  {
+   "home": "snaija-yt-broken-minds-2026",
+   "absorbed": "snaija-yt-broken-mind-2022",
+   "name": "Broken Minds",
+   "channels": [
+    "BTAtv",
+    "Uche Nancy tv"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": null,
+   "cls": 5,
+   "pairs": [
+    {
+     "a": "tTij8BYpwDE",
+     "b": "06zj_zdle7s",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 2.7,
+     "frames": [
+      34,
+      31,
+      36
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ]
+  },
+  {
+   "home": "snaija-yt-pained-2025",
+   "absorbed": "snaija-yt-pained-2025-2",
+   "name": "Pained",
+   "channels": [
+    "BTAtv",
+    "nollynetwork"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": 0.95,
+   "cls": 2,
+   "pairs": [
+    {
+     "a": "exyRWtAKs2I",
+     "b": "ol_VjJ0T6V8",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 1,
+     "frames": [
+      1,
+      11,
+      42
+     ],
+     "close": 1,
+     "far": 1,
+     "measured": 3
+    }
+   ]
+  },
+  {
+   "home": "snaija-yt-deception-2025",
+   "absorbed": "snaija-yt-deceptions-2024",
+   "name": "Deception",
+   "channels": [
+    "BTAtv",
+    "nollynetwork"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": 0,
+   "cls": 5,
+   "pairs": [
+    {
+     "a": "b4o3Jgpn_io",
+     "b": "NYv3qq8-8ms",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 0.4,
+     "frames": [
+      29,
+      30,
+      33
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ]
+  },
+  {
+   "home": "snaija-tubi-100050326",
+   "absorbed": "snaija-yt-rose-s-capsule-2025",
+   "name": "Roses Capsule",
+   "channels": [
+    "Tubi UK title page",
+    "BTAtv"
+   ],
+   "cls": 2,
+   "why": "Same title and 152 min on both, no frames or cast on the upload: likely, not established"
+  },
+  {
+   "home": "snaija-yt-three-hearts-2024",
+   "absorbed": "snaija-yt-three-hearts-2026",
+   "name": "Three Hearts",
+   "channels": [
+    "Uche Nancy tv",
+    "NollyReel"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": null,
+   "cls": 5,
+   "pairs": [
+    {
+     "a": "8DufSNXIynI",
+     "b": "Zgyp__NGHcA",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 2.4,
+     "frames": [
+      33,
+      31,
+      28
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ]
+  },
+  {
+   "home": "snaija-tubi-100064942",
+   "absorbed": "snaija-yt-turning-tables-2022",
+   "name": "Turning Tables",
+   "channels": [
+    "Tubi UK title page",
+    "Uche Nancy tv"
+   ],
+   "cls": 3,
+   "why": "Tubi credits Temitope Adeeko, Uche Montana (122 min); the upload credits Chinenye Nnebe, Ray Emodi, Sonia Uche (113 min): different films"
+  },
+  {
+   "home": "snaija-yt-iya-ni-wura-2026",
+   "absorbed": "snaija-yt-iya-ni-wura-2026-2",
+   "name": "Iya Ni Wura",
+   "channels": [
+    "KAP STREAM",
+    "Okiki Tv+"
+   ],
+   "platforms": [
+    "youtube",
+    "youtube"
+   ],
+   "reason": "runtime (uploads)",
+   "descriptionOverlap": 0.07,
+   "cls": 5,
+   "pairs": [
+    {
+     "a": "xUdoUoMidVg",
+     "b": "pjCvVoGHFXQ",
+     "partA": 1,
+     "partB": 1,
+     "dRuntimePct": 1.4,
+     "frames": [
+      26,
+      34,
+      42
+     ],
+     "close": 0,
+     "far": 3,
+     "measured": 3
+    }
+   ]
+  }
+ ]
+}

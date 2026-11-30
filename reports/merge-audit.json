@@ -1,29 +1,29 @@
 {
- "generatedAt": "2026-11-30T17:55:06.806Z",
+ "generatedAt": "2026-11-30T18:37:15.710Z",
  "summary": {
-  "absorbedEntries": 428,
+  "absorbedEntries": 427,
   "categories": {
-   "preservedPlayable": 428,
+   "preservedPlayable": 427,
    "preservedUnavailable": 0,
    "notReturned": 0,
    "lost": 0,
    "excluded": 0
   },
-  "absorbedUploads": 741,
-  "uploadsRetained": 741,
-  "uploadsAvailable": 741,
-  "uploadsReturned": 741,
-  "aliasesKept": 428,
-  "oldTitleFindsKept": 428,
+  "absorbedUploads": 740,
+  "uploadsRetained": 740,
+  "uploadsAvailable": 740,
+  "uploadsReturned": 740,
+  "aliasesKept": 427,
+  "oldTitleFindsKept": 427,
   "oldTitleTopResult": 427,
-  "oldIdStillResolves": 428,
+  "oldIdStillResolves": 427,
   "keptEntries": 366,
   "keptAllAvailableReturned": 366,
   "keptUnavailableReturned": 0,
   "keptDuplicateStreams": 0,
   "keptTwoPlusReturned": 366,
   "preferredTitleFindsOnce": 366,
-  "duplicateEntriesInSearch": 2
+  "duplicateEntriesInSearch": 3
  },
  "absorbed": [
   {
@@ -9036,36 +9036,10 @@
    "category": 1
   },
   {
-   "id": "snaija-yt-in-her-shoes-2026-2",
-   "name": "In Her Shoes",
-   "channel": "AFOREVO MAX TV",
-   "home": "snaija-yt-in-her-shoes-2023",
-   "homeName": "In Her Shoes",
-   "evidence": "frames",
-   "videos": [
-    {
-     "v": "xYHT9d-NQ4U",
-     "inLinks": true,
-     "available": true,
-     "status": "ok",
-     "returned": true
-    }
-   ],
-   "aliasKept": true,
-   "search": {
-    "rank": 1,
-    "top": false,
-    "results": 3
-   },
-   "oldIdStreamsMatch": true,
-   "metaResolves": true,
-   "category": 1
-  },
-  {
    "id": "snaija-yt-drop-everything-you-intend-to-do-and-and-watch-this-mindblowing-family-2026",
    "name": "Drop Everything You Intend to Do and and Watch This Mindblowing Family",
    "channel": "AFOREVO STAGE",
-   "home": "snaija-yt-in-her-shoes-2023",
+   "home": "snaija-yt-in-her-shoes-2026-2",
    "homeName": "In Her Shoes",
    "evidence": "frames",
    "videos": [
@@ -16312,16 +16286,16 @@
    "duplicateEntries": 0
   },
   {
-   "home": "snaija-yt-in-her-shoes-2023",
+   "home": "snaija-yt-in-her-shoes-2026-2",
    "name": "In Her Shoes",
-   "links": 3,
-   "available": 3,
-   "returned": 3,
+   "links": 2,
+   "available": 2,
+   "returned": 2,
    "missingAvailable": [],
    "unavailableReturned": [],
    "duplicates": 0,
    "searchPreferred": true,
-   "duplicateEntries": 2
+   "duplicateEntries": 3
   },
   {
    "home": "snaija-yt-maid-fell-in-love-with-the-gate-man-but-was-shocked-to-see-he-is-a-billionaire-searching-for-a-wife-2025",
