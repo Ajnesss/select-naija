@@ -277,6 +277,74 @@ function kannywoodVolumes(title) {
   return String(title || '').replace(/(?<=\D|^)(\d{1,2})\s*&\s*(\d{1,2})\b/, (m, a, b) => (Number(b) === Number(a) + 1 && Number(a) % 2 === 1 ? ` part ${Math.ceil(Number(b) / 2)} | ` : m));
 }
 
+// Channels that reuse a short name for different films and tell them apart by the rest of the title
+// (channels.json "subtitleIdentity", e.g. Nigerian Movies Plus: "NNEOMA| The Poor ORPHAN Came With…",
+// "NNEOMA| I Killed My Boyfriend To Marry…" are two films; "NNEOMA 2| …" is part 2 of one of them).
+const SUB_ABBR = [[/\bwit\b/g, 'with'], [/\bd\b/g, 'the'], [/\bfrm\b/g, 'from'], [/\bu\b/g, 'you'], [/\b2(?=[a-z])/g, 'to '], [/(?<=\s)2(?=\s)/g, 'to'], [/(?<=\s)4(?=\s)/g, 'for']];
+function subtitleTitle(raw) {
+  const text = String(raw).replace(/\p{Extended_Pictographic}|\uFE0F/gu, ' ').replace(/\s+/g, ' ').trim();
+  const bar = text.indexOf('|');
+  let short = bar >= 0 ? text.slice(0, bar).trim() : '';
+  let sub = (bar >= 0 ? text.slice(bar + 1) : text).replace(/\s*[-–]+\s*(?:afri\w*|african\s+mo\w*)(?:\s+mo\w*)?\s*$/i, '').replace(/\s*[-–]\s*$/, '').trim();
+  let part = null;
+  // "NNEOMA 2| …" or "NKECHI | 2| …": part 2 of a film by that name.
+  const m = short.match(/^(.*?\S)\s+(\d{1,2})$/);
+  if (m && Number(m[2]) <= 9) { short = m[1]; part = Number(m[2]); }
+  const lead = sub.match(/^(\d{1,2})\s*\|\s*(.*)$/);
+  if (lead && Number(lead[1]) <= 9) { part = Number(lead[1]); sub = lead[2]; }
+  if (!short) { const pm = sub.match(/^(.*?)\s+(?:part|pt)\s*(\d{1,2})\s*$/i); if (pm) { sub = pm[1]; part = Number(pm[2]); } }
+  const norm = (x) => SUB_ABBR.reduce((acc, [re, rep]) => acc.replace(re, rep), normalize(x)).replace(/\s+/g, ' ').trim();
+  const cap = (x) => x.toLowerCase().replace(/(^|[\s(\-])([a-zà-ÿ])/g, (q, pre, c) => pre + c.toUpperCase()).replace(/\b(Of|The|And|In|On|A|An|To|For|With|From|By|At|But)\b/g, (w, _x, i) => (i === 0 ? w : w.toLowerCase())).replace(/\s+([!?.,])/g, '$1');
+  const nice = cap(sub.replace(/\bWit\b/gi, 'With').replace(/\bD\b/g, 'The').replace(/\bFrm\b/gi, 'From').replace(/(?<=\s)2(?=\s+[a-z])/gi, 'to').replace(/(?<=\s)4(?=\s+[a-z])/gi, 'for').replace(/\b2(?=[a-z]{3,})/gi, 'to '));
+  // "A Plea For Help| - African Movies": no subtitle, the short name is the whole title.
+  if (!nice && short) return { short: cap(short), subtitle: '', part, key: `${norm(short)}|`, name: cap(short) };
+  return { short: short ? cap(short) : '', subtitle: nice, part, key: `${norm(short)}|${norm(sub)}`, name: short ? `${cap(short)}: ${nice}` : nice };
+}
+
+/**
+ * Subtitle-identity channels: "NNEOMA 2| Everyone Rejected Me…" (a new subtitle) is part 2 of the "NNEOMA| …" film
+ * uploaded closest in time (within 14 days, the same day as a rule). Without one it stays alone (incomplete).
+ * Uploads with the same name but a different running time are not dropped: each becomes its own entry until frame
+ * evidence says otherwise (data/same-film.json).
+ */
+function linkSubtitleParts(groups) {
+  const DAY = 86400;
+  const firsts = [...groups.entries()].filter(([, g]) => g.videos.some((v) => v.part == null || v.part === 1));
+  for (const [key, g] of [...groups.entries()]) {
+    const later = g.videos.filter((v) => v.part >= 2);
+    if (!later.length || g.videos.some((v) => v.part == null || v.part === 1)) continue;
+    for (const v of later) {
+      const cands = firsts.filter(([k, h]) => k !== key && h.parsed.short && h.parsed.short === v.short && !h.videos.some((x) => x.part === v.part))
+        .map(([k, h]) => ({ k, h, gap: Math.min(...h.videos.filter((x) => x.part == null || x.part === 1).map((x) => Math.abs((x.created_time || 0) - (v.created_time || 0)))) }))
+        .filter((c) => c.gap <= 14 * DAY).sort((a, b) => a.gap - b.gap);
+      if (!cands.length) { v.sequel = v.part; continue; }
+      cands[0].h.videos.push(v);
+      g.videos = g.videos.filter((x) => x !== v);
+    }
+    if (!g.videos.length) { groups.delete(key); continue; }
+    // No part 1 anywhere near: the number is a sequel number ("VIPERS 2| …" with no "VIPERS| …"): a complete film.
+    if (g.videos.every((x) => x.sequel)) {
+      const n = g.videos[0].sequel;
+      for (const x of g.videos) x.part = null;
+      if (g.parsed.short && !/\s\d+:/.test(g.parsed.name)) g.parsed = { ...g.parsed, name: g.parsed.name.replace(`${g.parsed.short}:`, `${g.parsed.short} ${n}:`) };
+    }
+  }
+  for (const [key, g] of [...groups.entries()]) {
+    if (!key.startsWith('nmp|')) continue;
+    for (const v of g.videos) if (v.part == null && g.videos.some((x) => x.part >= 2)) v.part = 1;
+    // Uploads of the same part with clearly different running times: separate entries (stable ID suffix).
+    const byPart = new Map();
+    for (const v of g.videos) { const p = v.part ?? 1; if (!byPart.has(p)) byPart.set(p, []); byPart.get(p).push(v); }
+    if ([...byPart.keys()].length > 1) continue; // a multi-part film: parts stay together
+    const list = byPart.get(1) || [];
+    const clusters = [];
+    for (const v of list.sort((a, b) => b.duration - a.duration)) { const c = clusters.find((cl) => sameLength(cl[0].duration, v.duration)); if (c) c.push(v); else clusters.push([v]); }
+    if (clusters.length < 2) continue;
+    g.videos = clusters[0];
+    clusters.slice(1).forEach((videos, i) => groups.set(`${key}#${i + 1}`, { parsed: { ...g.parsed }, series: false, videos, idSuffix: String(videos[0].id).replace(/[^A-Za-z0-9]/g, '').slice(0, 6).toLowerCase() }));
+  }
+}
+
 function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFFERENT_UPLOADS } = {}) {
   const groups = new Map();
   for (const v of videos) {
@@ -301,6 +369,14 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
     // are part 1 and part 2 (finalIsPart).
     if (channel.numberedParts && !EPISODE_MARK.test(raw) && !/\bpart\s*\d/i.test(raw)) raw = raw.replace(/^([^|\-–(]+?)\s+([1-9])\b(?!\s*(?:&|st\b|nd\b|rd\b|th\b|\d))/i, '$1 part $2 | ');
     if (channel.finalIsPart) raw = raw.replace(/^([^|(]+?)\s+final\b(?!\s*(?:episode|ep\b))/i, '$1 part 2 | ');
+    if (channel.subtitleIdentity) {
+      const st = subtitleTitle(raw);
+      if (st.name.length < 3) continue;
+      const k = `nmp|${st.key}`;
+      if (!groups.has(k)) groups.set(k, { parsed: { name: st.name, short: st.short, part: null, year: null, cast: [] }, series: false, videos: [] });
+      groups.get(k).videos.push({ ...v, part: st.part, short: st.short, subKey: st.key });
+      continue;
+    }
     const parsed = parseTitle(raw);
     if (!parsed.name || parsed.name.length < 2) continue;
     // A behind-the-scenes upload ("ONLY SON (BEHIND THE SCENE 2)") is never a part of the film: kept apart, as before.
@@ -316,6 +392,7 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
     if (!groups.has(key)) groups.set(key, { parsed, series, videos: [] });
     groups.get(key).videos.push({ ...v, half: parsed.half, shortPart, finale: !series && parsed.part == null && /\b(?:season\s+)?finale\b|\bfinal\s+(?:part|chapter)\b/i.test(raw), part: parsed.part, season: parsed.season, episode: parsed.episode, year: parsed.year });
   }
+  if (channel.subtitleIdentity) linkSubtitleParts(groups);
   // A show uploaded partly as "Aiyetoro Town 3" (no word Episode) and partly as "Season 2 Episode 19":
   // when a series exists under the same name and has no season 1, the numbered parts become season 1.
   for (const [key, g] of groups) {
@@ -326,7 +403,13 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
     if (numbered.length < 2) continue;
     for (const v of numbered) show.videos.push({ ...v, season: 1, episode: v.part, part: null });
     g.videos = g.videos.filter((v) => v.part == null);
-    if (!g.videos.length) groups.delete(key);
+    if (!g.videos.length) { groups.delete(key); continue; }
+    // No part 1 anywhere near: the number is a sequel number ("VIPERS 2| …" with no "VIPERS| …"): a complete film.
+    if (g.videos.every((x) => x.sequel)) {
+      const n = g.videos[0].sequel;
+      for (const x of g.videos) x.part = null;
+      if (g.parsed.short && !/\s\d+:/.test(g.parsed.name)) g.parsed = { ...g.parsed, name: g.parsed.name.replace(`${g.parsed.short}:`, `${g.parsed.short} ${n}:`) };
+    }
   }
   // "Aiyetoro" (a few episodes) and "Aiyetoro Town" (most of them) on one channel are the same show.
   const seriesKeys = [...groups.keys()].filter((k) => k.startsWith('S|'));
@@ -343,7 +426,8 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
   // the productions were uploaded far apart ("Secret of Wealth" 2021 and 2024, each in parts), otherwise the
   // conflicting uploads alone become their own entry. Split entries get a stable ID suffix from their first video.
   for (const [key, g] of [...groups.entries()]) {
-    if (g.series || !g.videos.some((v) => different.has(v.id))) continue;
+    // Subtitle-identity channels: the flags were made under the old short-name grouping and do not apply.
+    if (g.series || channel.subtitleIdentity || !g.videos.some((v) => different.has(v.id))) continue;
     const sorted = [...g.videos].sort((a, b) => (a.created_time || 0) - (b.created_time || 0));
     const clusters = [[sorted[0]]];
     for (const v of sorted.slice(1)) { const last = clusters[clusters.length - 1]; if ((v.created_time || 0) - (last[last.length - 1].created_time || 0) > 180 * 86400) clusters.push([v]); else last.push(v); }
@@ -540,4 +624,4 @@ async function main() {
 
 if (require.main === module) main();
 
-module.exports = { parseTitle, kannywoodVolumes, languagesFor, buildTitles, ukAllowed, groupKey, cleanDescription, genresFor, tidyCast };
+module.exports = { subtitleTitle, parseTitle, kannywoodVolumes, languagesFor, buildTitles, ukAllowed, groupKey, cleanDescription, genresFor, tidyCast };

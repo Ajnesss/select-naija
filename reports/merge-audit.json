@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-11-30T19:57:09.171Z",
+ "generatedAt": "2026-11-30T20:55:39.952Z",
  "summary": {
-  "absorbedEntries": 427,
+  "absorbedEntries": 441,
   "categories": {
-   "preservedPlayable": 427,
-   "preservedUnavailable": 0,
+   "preservedPlayable": 439,
+   "preservedUnavailable": 2,
    "notReturned": 0,
    "lost": 0,
    "excluded": 0
   },
-  "absorbedUploads": 740,
-  "uploadsRetained": 740,
-  "uploadsAvailable": 740,
-  "uploadsReturned": 740,
-  "aliasesKept": 427,
-  "oldTitleFindsKept": 427,
-  "oldTitleTopResult": 427,
-  "oldIdStillResolves": 427,
-  "keptEntries": 366,
-  "keptAllAvailableReturned": 366,
-  "keptUnavailableReturned": 0,
+  "absorbedUploads": 754,
+  "uploadsRetained": 754,
+  "uploadsAvailable": 752,
+  "uploadsReturned": 754,
+  "aliasesKept": 441,
+  "oldTitleFindsKept": 441,
+  "oldTitleTopResult": 441,
+  "oldIdStillResolves": 441,
+  "keptEntries": 380,
+  "keptAllAvailableReturned": 380,
+  "keptUnavailableReturned": 5,
   "keptDuplicateStreams": 0,
-  "keptTwoPlusReturned": 366,
-  "preferredTitleFindsOnce": 366,
+  "keptTwoPlusReturned": 380,
+  "preferredTitleFindsOnce": 380,
   "duplicateEntriesInSearch": 3
  },
  "absorbed": [
@@ -13318,6 +13318,370 @@
    "oldIdStreamsMatch": true,
    "metaResolves": true,
    "category": 1
+  },
+  {
+   "id": "snaija-yt-ekeme-2024",
+   "name": "Ekeme: The Banished Maiden Came with Powers from the River Goddess to Save Our Kingdom",
+   "channel": "Nigerian Movies Plus",
+   "home": "snaija-yt-okemiri-2025",
+   "homeName": "Okemiri: The Powerful Old Witch Came to Save the Poor Widow from Her Wicked Village",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "Ook7KvCsfwA",
+     "inLinks": true,
+     "available": true,
+     "status": "ok",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 1
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 1
+  },
+  {
+   "id": "snaija-yt-scary-player-2023",
+   "name": "Scary Player: My Ghost Will Not Rest Until I Silence Those Who Poisoned Me to Death",
+   "channel": "Nigerian Movies Plus",
+   "home": "snaija-yt-my-revenge-my-wicked-wife-poisoned-me-to-death-but-my-ghost-will-give-her-no-peace-2023",
+   "homeName": "My Revenge: My Wicked Wife Poisoned Me to Death but My Ghost Will Give Her No Peace",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "khSOuVe9s1c",
+     "inLinks": true,
+     "available": true,
+     "status": "ok",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 1
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 1
+  },
+  {
+   "id": "snaija-yt-the-shrine-the-banished-river-goddess-came-with-powers-to-stop-the-wicked-chief-priest-2024",
+   "name": "The Shrine: The Banished River Goddess Came with Powers to Stop the Wicked Chief Priest",
+   "channel": "Nigerian Movies Plus",
+   "home": "snaija-yt-okita-2024",
+   "homeName": "Okita: The Banished Maiden Came Wt Dark Magical Powers to Silence the Wicked Chief Priest",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "Y2PBziJiMaI",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 1
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-enike-2025",
+   "name": "Enike: She Buried Me So I Won't Marry Her Daughter but My Ghost Is Back for Revenge",
+   "channel": "Nigerian Movies Plus",
+   "home": "snaija-yt-payback-2024",
+   "homeName": "Payback: She Killed Me So I Won't Marry Her Daughter but My Ghost Will Send Her 6ft",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "SexpA4RA5y4",
+     "inLinks": true,
+     "available": true,
+     "status": "ok",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 1
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 1
+  },
+  {
+   "id": "snaija-yt-strange-convenant-2024",
+   "name": "Strange Convenant: Nobody Will Marry You Until U Confess What U Did to Me in the River",
+   "channel": "Nigerian Movies Plus",
+   "home": "snaija-yt-strange-marriage-2024",
+   "homeName": "Strange Marriage: Nobody Will Marry You Until U Confess What U Did to Me in the River",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "9-ZdRmy-V2c",
+     "inLinks": true,
+     "available": true,
+     "status": "ok",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 1
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 1
+  },
+  {
+   "id": "snaija-yt-love-and-tears-2025",
+   "name": "Love and Tears: The Powerful Ghost of My Sister Came to Save Me from My Wicked Wife",
+   "channel": "Nigerian Movies Plus",
+   "home": "snaija-yt-wicked-curse-2024",
+   "homeName": "Wicked Curse: No Man Will Marry You Until You Confess What You Did Me in My Shrine",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "oyIniSLXI20",
+     "inLinks": true,
+     "available": true,
+     "status": "ok",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 1
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 1
+  },
+  {
+   "id": "snaija-yt-the-witch-2025",
+   "name": "The Witch: The Banished Maiden Came with Magical Powers to Stop the Evil Chief Priest",
+   "channel": "Nigerian Movies Plus",
+   "home": "snaija-yt-blind-oracle-2025",
+   "homeName": "Blind Oracle: The Banished Blind Witch Came with Special Powers to Save Our Kingdom",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "wu99Jo4oUKM",
+     "inLinks": true,
+     "available": true,
+     "status": "ok",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 1
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 1
+  },
+  {
+   "id": "snaija-yt-azuka-the-banished-old-witch-came-with-powers-to-help-the-blind-rejected-orphan-2025",
+   "name": "Azuka: The Banished Old Witch Came with Powers to Help the Blind Rejected Orphan",
+   "channel": "Nigerian Movies Plus",
+   "home": "snaija-yt-ojukwu-the-banished-orphan-came-with-powers-from-the-water-goddess-to-save-our-village-2025",
+   "homeName": "Ojukwu: The Banished Orphan Came with Powers from the Water Goddess to Save Our Village",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "nTho10bKCX4",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 1
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-my-wicked-uncle-wiped-out-my-family-but-i-will-bury-him-6ft-down-d-ground-2024",
+   "name": "My Wicked Uncle Wiped Out My Family but I Will Bury Him 6ft Down the Ground",
+   "channel": "Nigerian Movies Plus",
+   "home": "snaija-yt-chikodiri-2025",
+   "homeName": "Chikodiri: My Wicked Uncle Wiped Out My Family but I Will Bury Him 6ft Down the Ground",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "JbV7Jl2LLuo",
+     "inLinks": true,
+     "available": true,
+     "status": "ok",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 1
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 1
+  },
+  {
+   "id": "snaija-yt-evil-warriors-2026",
+   "name": "Evil Warriors: The Maiden Goddess Came with Powers of the Gods to Stop the Evil Warriors",
+   "channel": "Nigerian Movies Plus",
+   "home": "snaija-yt-ugomma-the-ancient-old-witch-came-with-strange-powers-to-help-the-banished-maiden-2025",
+   "homeName": "Ugomma: The Ancient Old Witch Came with Strange Powers to Help the Banished Maiden!",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "TrsCGK2SEW4",
+     "inLinks": true,
+     "available": true,
+     "status": "ok",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 1
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 1
+  },
+  {
+   "id": "snaija-yt-the-banished-maiden-with-strange-magical-powers-came-to-stop-the-wicked-goddess-2026",
+   "name": "The Banished Maiden with Strange Magical Powers Came to Stop the Wicked Goddess!",
+   "channel": "Nigerian Movies Plus",
+   "home": "snaija-yt-azenathi-2025",
+   "homeName": "Azenathi: The Banished Princess Came with Special Magical Powers to Save Our Kingdom",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "HERq0P9kja4",
+     "inLinks": true,
+     "available": true,
+     "status": "ok",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 3
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 1
+  },
+  {
+   "id": "snaija-yt-my-angry-ghost-will-give-my-evil-king-no-peace-until-he-confess-what-he-did-to-me-2026",
+   "name": "My Angry Ghost Will Give My Evil King No Peace Until He Confess What He Did to Me!",
+   "channel": "Nigerian Movies Plus",
+   "home": "snaija-yt-evil-king-the-powerful-messenger-of-the-gods-came-to-save-the-queen-from-evil-king-2026",
+   "homeName": "Evil King: The Powerful Messenger of the Gods Came to Save the Queen from Evil King",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "88U6sL46AkU",
+     "inLinks": true,
+     "available": true,
+     "status": "ok",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 1
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 1
+  },
+  {
+   "id": "snaija-yt-i-silence-my-sister-and-got-pregnant-for-her-husband-but-her-ghost-is-back-to-hunt-2026",
+   "name": "I Silence My Sister and Got Pregnant for Her Husband but Her Ghost Is Back to Hunt!",
+   "channel": "Nigerian Movies Plus",
+   "home": "snaija-yt-darasi-2026",
+   "homeName": "Darasi: My Bestie Killed Me and Married My Man but My Ghost Will Give Her No Peace!",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "GdItxzcsn0U",
+     "inLinks": true,
+     "available": true,
+     "status": "ok",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 1
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 1
+  },
+  {
+   "id": "snaija-yt-jealousy-made-me-kill-my-sister-and-married-her-rich-husband-but-her-ghost-is-back-2026",
+   "name": "Jealousy Made Me Kill My Sister and Married Her Rich Husband but Her Ghost Is Back!",
+   "channel": "Nigerian Movies Plus",
+   "home": "snaija-yt-my-wicked-sister-killed-me-and-married-my-husband-but-my-spirit-is-back-to-hunt-2026",
+   "homeName": "My Wicked Sister Killed Me and Married My Husband but My Spirit Is Back to Hunt!",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "RoLdzy-6Tho",
+     "inLinks": true,
+     "available": true,
+     "status": "ok",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 1
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 1
   }
  ],
  "kept": [
@@ -17704,6 +18068,185 @@
   {
    "home": "snaija-yt-she-was-a-poor-orphan-humiliated-maltreated-but-a-kind-billionaire-prince-made-her-his-queen-2025",
    "name": "She Was a Poor Orphan Humiliated & Maltreated But a Kind Billionaire Prince Made Her His Queen",
+   "links": 2,
+   "available": 2,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-okemiri-2025",
+   "name": "Okemiri: The Powerful Old Witch Came to Save the Poor Widow from Her Wicked Village",
+   "links": 3,
+   "available": 3,
+   "returned": 3,
+   "missingAvailable": [],
+   "unavailableReturned": [],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-my-revenge-my-wicked-wife-poisoned-me-to-death-but-my-ghost-will-give-her-no-peace-2023",
+   "name": "My Revenge: My Wicked Wife Poisoned Me to Death but My Ghost Will Give Her No Peace",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "WwNCMwhsdFo"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-okita-2024",
+   "name": "Okita: The Banished Maiden Came Wt Dark Magical Powers to Silence the Wicked Chief Priest",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "Y2PBziJiMaI"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-payback-2024",
+   "name": "Payback: She Killed Me So I Won't Marry Her Daughter but My Ghost Will Send Her 6ft",
+   "links": 2,
+   "available": 2,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-strange-marriage-2024",
+   "name": "Strange Marriage: Nobody Will Marry You Until U Confess What U Did to Me in the River",
+   "links": 2,
+   "available": 2,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-wicked-curse-2024",
+   "name": "Wicked Curse: No Man Will Marry You Until You Confess What You Did Me in My Shrine",
+   "links": 2,
+   "available": 2,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-blind-oracle-2025",
+   "name": "Blind Oracle: The Banished Blind Witch Came with Special Powers to Save Our Kingdom",
+   "links": 2,
+   "available": 2,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-ojukwu-the-banished-orphan-came-with-powers-from-the-water-goddess-to-save-our-village-2025",
+   "name": "Ojukwu: The Banished Orphan Came with Powers from the Water Goddess to Save Our Village",
+   "links": 2,
+   "available": 0,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "nTho10bKCX4",
+    "O2eSXnilLtQ"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-chikodiri-2025",
+   "name": "Chikodiri: My Wicked Uncle Wiped Out My Family but I Will Bury Him 6ft Down the Ground",
+   "links": 2,
+   "available": 2,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-ugomma-the-ancient-old-witch-came-with-strange-powers-to-help-the-banished-maiden-2025",
+   "name": "Ugomma: The Ancient Old Witch Came with Strange Powers to Help the Banished Maiden!",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "IiYdxnPNGGw"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-azenathi-2025",
+   "name": "Azenathi: The Banished Princess Came with Special Magical Powers to Save Our Kingdom",
+   "links": 2,
+   "available": 2,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-evil-king-the-powerful-messenger-of-the-gods-came-to-save-the-queen-from-evil-king-2026",
+   "name": "Evil King: The Powerful Messenger of the Gods Came to Save the Queen from Evil King",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "oof2-22Rc8A"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-darasi-2026",
+   "name": "Darasi: My Bestie Killed Me and Married My Man but My Ghost Will Give Her No Peace!",
+   "links": 2,
+   "available": 2,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-my-wicked-sister-killed-me-and-married-my-husband-but-my-spirit-is-back-to-hunt-2026",
+   "name": "My Wicked Sister Killed Me and Married My Husband but My Spirit Is Back to Hunt!",
    "links": 2,
    "available": 2,
    "returned": 2,

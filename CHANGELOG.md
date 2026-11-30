@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.19.0
+- Nigerian Movies Plus: films identified by short name + subtitle (channels.json subtitleIdentity); a part 2 with a new subtitle joins the part 1 uploaded closest in time; a "2" with no part 1 is a sequel. All 669 missing full-length uploads recovered; no incomplete entries left on the channel.
+- Re-titled uploads on the channel checked with frames, posters and credited casts; 14 confirmed duplicates merged as alternative streams.
+- Renamed entries keep their previous IDs when their first upload is the same; the 4 that change redirect.
+
 ## 0.18.0
 - Same-channel alternates (1,660) classified with frames, posters, credited casts and runtimes (scripts/classify-alternates.js).
 - Uploads confirmed as different films (credited casts do not overlap) separated; films mixing two productions rebuilt per production by upload date (Secret of Wealth, Game of Love, My Daughter's Love, Love and Betrayal).

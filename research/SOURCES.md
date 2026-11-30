@@ -448,3 +448,10 @@ Independent providers: nothing new could be integrated; see rounds 1–21 for th
 - Classes for the 1,660: 38 were different parts/episodes mis-parsed as alternates (now parts/episodes), 1,043 confirmed same (700 frames; 343 identical poster + a distinctive frame), 344 likely same, 47 confirmed different (credited casts), 15 different cuts, 173 unable to determine.
 - One-frame matches: the matching frame is spread evenly over 25/50/75% (not credits); 102 of 511 are generic (close to frames of 2+ other films).
 - Found: Nigerian Movies Plus reuses short titles ("NKECHI", "NNEOMA") for different films told apart only by the subtitle after "|": 433 short names over 1,354 subtitles; 669 of its 3,013 full-length uploads never reach the catalogue. Needs subtitle-aware grouping plus frame dedupe (next round).
+
+## Round 30 (30 Nov 2026): Nigerian Movies Plus
+
+- Inventory (reports/nmp-inventory-0.18.0.json): 3,088 uploads, 3,014 of 30+ min, 2,345 in the catalogue; 668 of the 669 missing were dropped because another upload had the same short name (not the same length, not a numbered part); 1 was a lone "VIPERS 2|" re-upload. 74 uploads under 20 min (clips) stay out.
+- Channel rule: identity = short name + subtitle (case, punctuation and the channel's abbreviations "Wit", "D", "2", "4" normalised). "X 2|" is part 2 of the "X|" film uploaded closest in time (within 14 days); with none, a sequel. Same identity, clearly different length: separate entries.
+- Evidence for all 3,014 uploads (one-off manual workflow, 61 API units): frames, posters, descriptions. Entry pairs with a frame match: 65 — 11 same film, 3 different cuts (merged: 14 groups), 40 different films (one coincidental frame, casts conflict), 11 unable to determine (incl. one with two matching frames but conflicting casts and posters: left apart).
+- Not done: comparison with AFOREVO STAGE/MAX (same distributor) — their stored frames use the older fixed crop, not comparable with the trimmed frames; needs a re-hash.

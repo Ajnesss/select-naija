@@ -1,19 +1,19 @@
 {
- "incompleteFilms": 341,
+ "incompleteFilms": 323,
  "phase": {
   "since": "b81b24b",
   "films": {
    "before": 12535,
-   "now": 15322,
-   "added": 3925,
-   "noLongerPlayable": 1138,
+   "now": 15418,
+   "added": 4017,
+   "noLongerPlayable": 1134,
    "addedBySource": {
-    "youtube": 3925,
-    "youtubeOnly": 3924,
+    "youtube": 4017,
+    "youtubeOnly": 4016,
     "independent": 1,
     "independentOnly": 0,
     "perProvider": {
-     "YouTube": 3925,
+     "YouTube": 4017,
      "faithstream": 1
     }
    }
@@ -38,12 +38,12 @@
   }
  },
  "filmsBySource": {
-  "youtube": 15307,
-  "youtubeOnly": 15292,
+  "youtube": 15403,
+  "youtubeOnly": 15388,
   "independent": 30,
   "independentOnly": 15,
   "perProvider": {
-   "YouTube": 15307,
+   "YouTube": 15403,
    "faithstream": 30
   }
  },
@@ -57,18 +57,18 @@
    "faithstream": 17
   }
  },
- "generatedAt": "2026-11-30T19:54:40.787Z",
- "catalogueFilms": 17497,
- "listedWithoutStream": 1810,
- "noStreamExternalOnly": 1656,
+ "generatedAt": "2026-11-30T20:57:08.974Z",
+ "catalogueFilms": 18135,
+ "listedWithoutStream": 1811,
+ "noStreamExternalOnly": 1657,
  "nuvioDeviceTested": 1,
  "films": {
-  "total": 15346,
-  "working": 15322,
-  "sameProviderMulti": 1413,
+  "total": 16001,
+  "working": 15418,
+  "sameProviderMulti": 1419,
   "twoSources": 138,
   "twoProviders": 15,
-  "stable": 15297,
+  "stable": 15393,
   "recovered": 0
  },
  "episodes": {
@@ -83,12 +83,12 @@
  },
  "byLanguage": {
   "en": {
-   "total": 11546,
-   "working": 11524
+   "total": 12202,
+   "working": 11621
   },
   "yo": {
-   "total": 2967,
-   "working": 2965
+   "total": 2966,
+   "working": 2964
   },
   "ig": {
    "total": 1429,
@@ -104,8 +104,8 @@
   }
  },
  "byPrimaryLanguage": {
-  "en": 9794,
-  "yo": 2700,
+  "en": 9891,
+  "yo": 2699,
   "unconfirmed": 1701,
   "ig": 31,
   "bin": 239,
