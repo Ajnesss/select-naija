@@ -37,19 +37,37 @@ for (const c of cand) {
   rows.push({ cls, max: { id: a, title: c.max.title }, stage: { id: best.s.id, title: best.s.title }, dSeconds: Math.abs(best.s.duration - c.max.duration), frames: best.f, synopsisOverlap: syn(ma.description, mb.description) });
 }
 const tally = [1, 2, 3, 4].map((k) => rows.filter((r) => r.cls === k).length);
-// merges: every catalogue entry in a confirmed cluster other than one kept entry
+// Merges. Each group is a star around one kept entry: an entry is merged only if one of its uploads matches one of
+// the kept entry's uploads directly (2+ frames). Entries connected only through a third entry are not merged with
+// it; they are grouped again among themselves by the same rule, or stay separate.
+const entryVids = (t) => [...(t.parts || []).map((p) => p.videoId), ...(t.alternates || []).flatMap((a) => a.parts.map((p) => p.videoId))].filter((v) => F[v]);
+const direct = (a, b) => entryVids(a).some((v) => entryVids(b).some((w) => verdict(v, w).close >= 2));
+const prefer = (t) => (/AFOREVO MAX/.test(t.channelName) ? 0 : 1);
+const order = (a, b) => prefer(a) - prefer(b) || (b.parts || []).length - (a.parts || []).length || String(a.uploadedAt).localeCompare(String(b.uploadedAt));
 const sameFilm = [];
-let absorbed = 0, crossChannel = 0, withinStage = 0, withinMax = 0;
+let absorbed = 0, crossChannel = 0, withinStage = 0, withinMax = 0, leftApart = 0;
 for (const c of multi) {
-  const ts = [...new Map(c.map((v) => titleOf.get(v)).filter(Boolean).map((t) => [t.id, t])).values()];
-  if (ts.length < 2) continue;
-  const chans = new Set(ts.map((t) => t.channelName));
-  absorbed += ts.length - 1;
-  if (chans.size > 1) crossChannel += 1; else if (chans.has('AFOREVO STAGE')) withinStage += 1; else withinMax += 1;
-  sameFilm.push({ videos: c, titles: ts.map((t) => t.id), names: ts.map((t) => t.name), evidence: 'frames' });
+  let pending = [...new Map(c.map((v) => titleOf.get(v)).filter(Boolean).map((t) => [t.id, t])).values()].sort(order);
+  while (pending.length >= 2) {
+    const [keep, ...rest] = pending;
+    const members = rest.filter((t) => direct(keep, t));
+    pending = rest.filter((t) => !members.includes(t));
+    if (!members.length) { leftApart += 1; continue; }
+    const ts = [keep, ...members]; const chans = new Set(ts.map((t) => t.channelName));
+    absorbed += members.length;
+    if (chans.size > 1) crossChannel += 1; else if (chans.has('AFOREVO STAGE')) withinStage += 1; else withinMax += 1;
+    sameFilm.push({ keep: keep.id, titles: ts.map((t) => t.id), names: ts.map((t) => t.name), evidence: 'frames' });
+  }
+  if (pending.length === 1 && pending[0]) leftApart += 0;
 }
 fs.writeFileSync('research/identity/aforevo-classified.json', JSON.stringify({ tally: { confirmed: tally[0], likely: tally[1], different: tally[2], undetermined: tally[3] }, rows }, null, 1));
 fs.writeFileSync('research/identity/aforevo-clusters.json', JSON.stringify(sameFilm, null, 1));
-console.log({ uploads: ids.length, frameLinks: links, clustersWith2plus: multi.length, catalogueClusters: sameFilm.length, entriesAbsorbed: absorbed, crossChannel, withinStage, withinMax });
+// data/same-film.json: hand-checked groups (non-frame evidence) kept as they are; frame groups regenerated.
+{
+  const file = 'data/same-film.json'; const cur = JSON.parse(fs.readFileSync(file, 'utf8'));
+  cur.groups = [...cur.groups.filter((g) => g.evidence !== 'frames'), ...sameFilm.map((g) => ({ keep: g.keep, titles: g.titles, evidence: 'frames', note: '2+ of 3 automatic frames match the kept entry directly, runtime within 2%' }))];
+  fs.writeFileSync(file, JSON.stringify(cur, null, 1));
+}
+console.log({ uploads: ids.length, frameLinks: links, clustersWith2plus: multi.length, mergeGroups: sameFilm.length, entriesAbsorbed: absorbed, crossChannel, withinStage, withinMax, entriesWithoutDirectMatchToKept: leftApart });
 console.log('MAX candidates', rows.length, { confirmed: tally[0], likely: tally[1], different: tally[2], undetermined: tally[3] });
 const conf = rows.filter((r) => r.cls === 1); console.log('confirmed: dSeconds max', Math.max(...conf.map((r) => r.dSeconds)), '| synopsis overlap ≥0.3:', conf.filter((r) => r.synopsisOverlap >= 0.3).length);

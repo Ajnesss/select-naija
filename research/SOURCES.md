@@ -427,3 +427,9 @@ Independent providers: nothing new could be integrated; see rounds 1–21 for th
 - Incomplete films: cross-channel "missing parts" are different splits (Kingdom of Sacrifice: six ~35-min parts on Nollywoodpicturestv vs ~100-min parts on ROCKCELLY), not candidates. 12–20 min numbered parts now fill gaps in a film that has full-length parts (The Engagement, Made in South, Linda's Wedding completed; 11 films gained a short final part).
 - Removed: Hadiza Gabon cooking show (was 2 series and 1 incomplete "film"); Frederick Leonard tour vlog.
 - Igbo discovery: no new free, legitimate Igbo-language provider found; Obidike (Igbo epic) is on Tubi (outside-app link only).
+
+## Round 27 (30 Nov 2026): merge verification (no discovery)
+
+- Every absorbed entry traced through the server's own stream and search code (reports/merge-audit.json) and against the live server (reports/live-merge-check.json, one-off manual workflow; YouTube oEmbed used to confirm each returned video, no API quota).
+- Frame-rule validation (scripts/validate-frames.js): 312,088 AFOREVO pairs that cannot be the same video (runtimes 10%+ apart): 0 matched on two frames, 75 on one. Merges: 281 on three frames, 141 on two. Matching frames: median 1 bit apart. Flat frames ignored (3 of 11,802). No merged upload under 73 minutes. 28 pairs share frames but differ in runtime by 2–10% (likely different cuts): not merged.
+- 5 entries were connected to their kept entry only through a third upload; groups are now stars around the kept entry with direct matches only.

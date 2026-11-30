@@ -11,18 +11,18 @@ const get = async (url, tries = 3) => { for (let i = 0; i < tries; i++) { try { 
 const pool = async (items, n, fn) => { const out = []; let i = 0; await Promise.all(Array.from({ length: n }, async () => { while (i < items.length) { const k = i++; out[k] = await fn(items[k]); } })); return out; };
 (async () => {
   const health = await get(`${BASE}/health`);
-  const kept = await pool(audit.kept, 6, async (k) => {
+  const kept = await pool(audit.kept, 3, async (k) => {
     const r = await get(`${BASE}/stream/movie/${encodeURIComponent(k.home)}.json`);
     const ids = (r.body?.streams || []).map((s) => s.ytId).filter(Boolean);
     const expected = audit.absorbed.filter((a) => a.home === k.home).flatMap((a) => a.videos.filter((v) => v.available).map((v) => v.v));
     return { home: k.home, status: r.status, returned: ids.length, unique: new Set(ids).size, missingAbsorbed: expected.filter((v) => !ids.includes(v)), ids };
   });
-  const old = await pool(audit.absorbed, 6, async (a) => {
+  const old = await pool(audit.absorbed, 3, async (a) => {
     const s = await get(`${BASE}/stream/movie/${encodeURIComponent(a.id)}.json`);
     const q = await get(`${BASE}/catalog/movie/snaija-search/search=${encodeURIComponent(a.name)}.json`);
     const k = kept.find((x) => x.home === a.home);
     const ids = (s.body?.streams || []).map((x) => x.ytId).filter(Boolean);
-    return { id: a.id, home: a.home, oldIdOk: s.status === 200 && k && ids.length === k.ids.length && ids.every((v) => k.ids.includes(v)), searchFindsKept: (q.body?.metas || []).some((m) => m.id === a.home), searchRank: (q.body?.metas || []).findIndex((m) => m.id === a.home) };
+    return { id: a.id, home: a.home, streamStatus: s.status, searchStatus: q.status, oldIdOk: s.status === 200 && k && ids.length === k.ids.length && ids.every((v) => k.ids.includes(v)), searchFindsKept: (q.body?.metas || []).some((m) => m.id === a.home), searchRank: (q.body?.metas || []).findIndex((m) => m.id === a.home) };
   });
   const allIds = [...new Set(kept.flatMap((k) => k.ids))];
   const oembed = await pool(allIds, 8, async (v) => { const r = await get(`https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${v}&format=json`); return { v, ok: r.status === 200, title: r.body?.title || null }; });
@@ -32,7 +32,7 @@ const pool = async (items, n, fn) => { const out = []; let i = 0; await Promise.
     keptDuplicateIds: kept.filter((k) => k.returned !== k.unique).length,
     absorbedChecked: old.length, oldIdReturnsKeptStreams: old.filter((o) => o.oldIdOk).length, oldTitleFindsKept: old.filter((o) => o.searchFindsKept).length, oldTitleTop: old.filter((o) => o.searchRank === 0).length,
     videosReturned: allIds.length, videosOembedOk: oembed.filter((o) => o.ok).length,
-    failures: { kept: kept.filter((k) => k.status !== 200 || k.missingAbsorbed.length).map((k) => k.home), oldId: old.filter((o) => !o.oldIdOk).map((o) => o.id), search: old.filter((o) => !o.searchFindsKept).map((o) => o.id), oembed: oembed.filter((o) => !o.ok).map((o) => o.v) },
+    failures: { kept: kept.filter((k) => k.status !== 200 || k.missingAbsorbed.length).map((k) => k.home), oldId: old.filter((o) => !o.oldIdOk).map((o) => `${o.id} (HTTP ${o.streamStatus})`), search: old.filter((o) => !o.searchFindsKept).map((o) => `${o.id} (HTTP ${o.searchStatus})`), oembed: oembed.filter((o) => !o.ok).map((o) => o.v) },
   };
   fs.writeFileSync('reports/live-merge-check.json', JSON.stringify({ checkedAt: new Date().toISOString(), summary, oembed }, null, 1));
   console.log(JSON.stringify(summary, null, 1));

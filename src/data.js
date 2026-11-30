@@ -369,6 +369,18 @@ function loadData(
   // years at most a year apart) becomes one title carrying every stream. The kept title is the best
   // described one: an IMDb title first, then TMDB, Tubi, hand-curated, then the source with most streams.
   const alias = new Map();
+  // What a kept entry takes from an entry merged into it, so nothing useful is lost: other names (searchable),
+  // languages, cast, synopsis, poster, genres where the kept entry has at most one, and the earlier year when the
+  // kept entry's year is only its upload year (a re-upload is newer than the film).
+  const absorbInto = (home, t) => {
+    home.aliases = [...new Set([...(home.aliases || []), t.name, ...(t.aliases || [])])].filter((n) => n && n !== home.name);
+    home.languages = [...new Set([...(home.languages || []), ...(t.languages || [])])];
+    home.cast = [...new Set([...(home.cast || []), ...(t.cast || [])])].slice(0, 10);
+    if (!home.description && t.description) home.description = t.description;
+    if (!home.poster && t.poster) home.poster = t.poster;
+    if ((home.genres || []).length <= 1 && t.genres?.length) home.genres = [...new Set([...(home.genres || []), ...t.genres])].slice(0, 3);
+    if (t.year && (!home.year || (home.yearIsUpload && t.year < home.year))) Object.assign(home, { year: t.year, yearIsUpload: Boolean(t.yearIsUpload) });
+  };
   // Confirmed same film under different upload titles (data/same-film.json: frame-identical re-uploads, or cuts with
   // the same credited cast and plot). The other entries become alternative streams of one kept entry, and their
   // titles become search aliases. Kept entry: one from a channel that names the film properly (AFOREVO MAX names
@@ -380,14 +392,13 @@ function loadData(
     for (const g of sameFilm) {
       const list = g.titles.map((id) => byId.get(id)).filter((t) => t && !gone.has(t.id));
       if (list.length < 2) continue;
-      list.sort((a, b) => prefer(a) - prefer(b) || (b.parts || []).length - (a.parts || []).length || String(a.uploadedAt).localeCompare(String(b.uploadedAt)));
+      // A group names its kept entry when every other member was matched to that entry directly (frames).
+      list.sort((a, b) => (b.id === g.keep) - (a.id === g.keep) || prefer(a) - prefer(b) || (b.parts || []).length - (a.parts || []).length || String(a.uploadedAt).localeCompare(String(b.uploadedAt)));
       const [home, ...rest] = list;
       for (const t of rest) {
         alias.set(t.id, home.id);
         gone.add(t.id);
-        home.aliases = [...new Set([...(home.aliases || []), t.name, ...(t.aliases || [])])].filter((n) => n !== home.name);
-        home.languages = [...new Set([...(home.languages || []), ...(t.languages || [])])];
-        if (!home.description && t.description) home.description = t.description;
+        absorbInto(home, t);
       }
     }
     if (gone.size) for (let i = titles.length - 1; i >= 0; i--) if (gone.has(titles[i].id)) titles.splice(i, 1);
@@ -414,12 +425,8 @@ function loadData(
           continue;
         }
         alias.set(t.id, home.id);
-        home.languages = [...new Set([...(home.languages || []), ...(t.languages || [])])];
-        home.cast = [...new Set([...(home.cast || []), ...(t.cast || [])])].slice(0, 10);
-        if (!home.poster && t.poster) home.poster = t.poster;
-        if (!home.description && t.description) home.description = t.description;
+        absorbInto(home, t);
         if ((t.uploadedAt || '') > (home.uploadedAt || '')) home.uploadedAt = t.uploadedAt;
-        if ((!home.genres?.length || (home.genres.length === 1 && home.genres[0] === 'Drama')) && t.genres?.length) home.genres = t.genres;
         if (home.type === 'series') {
           const have = new Set((home.videos || []).map((v) => `${v.season}:${v.episode}`));
           for (const v of t.videos || []) if (!have.has(`${v.season}:${v.episode}`)) (home.videos = home.videos || []).push(v);

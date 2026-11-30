@@ -10,6 +10,21 @@ const { createEngine } = require('./engine');
 const pkg = require('../package.json');
 
 const RELOAD_MS = 10 * 60 * 1000;
+// The git commit the server is running (code and data ship together), read at each data reload so /health shows
+// exactly what is deployed. Reads .git directly: no shell, no git binary needed.
+function deployedCommit() {
+  try {
+    const fs = require('fs');
+    const git = path.join(__dirname, '..', '.git');
+    const head = fs.readFileSync(path.join(git, 'HEAD'), 'utf8').trim();
+    if (!head.startsWith('ref: ')) return head.slice(0, 12);
+    const ref = head.slice(5);
+    const loose = path.join(git, ref);
+    if (fs.existsSync(loose)) return fs.readFileSync(loose, 'utf8').trim().slice(0, 12);
+    const packed = fs.readFileSync(path.join(git, 'packed-refs'), 'utf8').split('\n').find((l) => l.endsWith(` ${ref}`));
+    return packed ? packed.slice(0, 12) : null;
+  } catch { return null; }
+}
 const { PAGE: PLAYTEST_PAGE } = require('../scripts/check-youtube-playback');
 
 function buildManifest(data, { diagnostics, config = DEFAULT }) {
@@ -109,6 +124,7 @@ function createServer(options = {}) {
         return send(res, 200, {
           ok: true,
           version: pkg.version,
+          commit: deployedCommit(),
           titles: data.titles.length,
           links: data.allLinks.length,
           statusGeneratedAt: data.statusGeneratedAt,

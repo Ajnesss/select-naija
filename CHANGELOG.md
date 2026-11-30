@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.16.1
+- Merged films verified end to end (scripts/merge-audit.js; reports/merge-audit.json): every absorbed upload is kept and returned by the stream endpoint.
+- Each frame-matched entry must match the kept entry directly (5 entries linked only through a third upload are no longer merged that way; 422 merged).
+- Merging carries aliases, cast, genres and the earlier year through chained merges (an old title was unsearchable after a name merge).
+- /health reports the deployed git commit.
+- Regression tests for merged films (tests/merge.test.js).
+
 ## 0.16.0
 - Identity audit: re-titled AFOREVO STAGE / MAX re-uploads confirmed by identical video frames merged as alternative streams (data/same-film.json); different films with coincidental runtimes kept apart.
 - "Same distributor" is no longer merge evidence; Okiki Tv+ / Premium pairs decided individually (5 same film, Ajele different, 2 undetermined kept apart).

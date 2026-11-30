@@ -11,7 +11,7 @@ const path = require('path');
 const { loadData, readJson } = require('../src/data');
 
 const DAY = 864e5;
-const root = path.join(__dirname, '..');
+const root = process.env.SNAIJA_ROOT || path.join(__dirname, '..'); // SNAIJA_ROOT: tests run it on a fixture
 const data = loadData(path.join(root, 'data'), { inAppOnly: '0' });
 const yt = JSON.parse(fs.readFileSync(path.join(root, 'data', 'youtube-health.json'), 'utf8')).videos || {};
 const live = fs.existsSync(path.join(root, 'data', 'live-health.json')) ? JSON.parse(fs.readFileSync(path.join(root, 'data', 'live-health.json'), 'utf8')).items : {};
