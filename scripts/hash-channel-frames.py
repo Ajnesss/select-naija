@@ -9,7 +9,12 @@ names = [n.strip() for n in (os.environ.get('HASH_CHANNELS') or os.environ.get('
 videos = json.load(open('data/youtube-videos.json'))
 if os.path.exists('research/out/inventory.json'):
     for k, c in json.load(open('research/out/inventory.json')).items(): videos.setdefault(k, c)
-todo = [(c['title'], v['id'], v['duration']) for c in videos.values() if c['title'].strip() in names for v in c['videos']
+# "ids:<file>" instead of channel names: hash exactly the video IDs listed in that JSON file (research candidates).
+if names and names[0].startswith('ids:'):
+    want = set(json.load(open(names[0][4:])))
+    todo = [(c['title'], v['id'], v['duration']) for c in videos.values() for v in c['videos'] if v['id'] in want]
+else:
+    todo = [(c['title'], v['id'], v['duration']) for c in videos.values() if c['title'].strip() in names for v in c['videos']
         if not v.get('private') and v.get('status', 'published') == 'published' and (v.get('duration') or 0) >= 1200]
 def dhash(img):
     g = img.convert('L').resize((9, 8), Image.LANCZOS); px = list(g.getdata()); bits = 0
