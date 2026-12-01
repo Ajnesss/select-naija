@@ -1,49 +1,41 @@
 {
- "checkedAt": "2026-12-01T22:20:23.429Z",
+ "checkedAt": "2026-12-01T23:41:09.830Z",
  "summary": {
   "server": {
    "ok": true,
-   "version": "0.21.1",
-   "commit": "4167bf5e9d28",
-   "titles": 18734,
-   "links": 39403,
+   "version": "0.22.0",
+   "commit": "b9edf162da72",
+   "titles": 18368,
+   "links": 38098,
    "statusGeneratedAt": "2026-11-30T23:04:34.238Z",
-   "dataLoadedAt": "2026-12-01T20:50:37.434Z"
+   "dataLoadedAt": "2026-12-01T22:15:39.113Z"
   },
   "keptChecked": 432,
-  "keptHttpOk": 429,
-  "keptAllAbsorbedReturned": 429,
-  "keptTwoPlus": 421,
+  "keptHttpOk": 432,
+  "keptAllAbsorbedReturned": 432,
+  "keptTwoPlus": 424,
   "keptDuplicateIds": 0,
   "absorbedChecked": 528,
-  "oldIdReturnsKeptStreams": 525,
+  "oldIdReturnsKeptStreams": 528,
   "oldTitleFindsKept": 520,
   "oldTitleTop": 520,
   "restoredChecked": 257,
-  "restoredExactStreams": 257,
-  "restoredFoundBySearch": 257,
+  "restoredExactStreams": 255,
+  "restoredFoundBySearch": 256,
   "alternatesFilmsChecked": 1372,
-  "alternatesExact": 1368,
+  "alternatesExact": 1372,
   "alternatesDuplicates": 0,
   "splitFoundBySearch": 1370,
   "nmpEntriesChecked": 2636,
-  "nmpExactStreams": 2636,
-  "nmpFoundBySearch": 2636,
+  "nmpExactStreams": 2633,
+  "nmpFoundBySearch": 2635,
   "crossChannelChecked": 62,
   "crossChannelExact": 62,
-  "videosReturned": 7000,
-  "videosOembedOk": 7000,
+  "videosReturned": 7002,
+  "videosOembedOk": 7002,
   "failures": {
-   "kept": [
-    "snaija-yt-how-the-billionaire-s-son-found-his-dream-girl-in-the-hardworking-humble-maid-his-father-employed-2026",
-    "snaija-yt-ruth-kadiri-s-husband-thought-he-was-playing-her-until-she-showed-him-pepper-2026",
-    "snaija-yt-he-said-he-can-t-marry-a-crippled-abandoned-me-but-god-sent-me-a-kind-man-that-showed-me-true-love-2025"
-   ],
-   "oldId": [
-    "snaija-yt-she-was-only-employed-as-a-maid-but-she-won-the-heart-of-the-billionaire-s-son-with-her-character-2026 (HTTP 200)",
-    "snaija-yt-how-the-smart-wife-made-her-husband-s-side-chicks-take-care-of-him-when-he-had-stroke-2026 (HTTP 200)",
-    "snaija-yt-she-hired-him-to-act-as-her-husband-but-was-shocked-to-see-him-fall-deeply-in-love-with-her-2025 (HTTP 200)"
-   ],
+   "kept": [],
+   "oldId": [],
    "search": [
     "snaija-yt-billionaire-looked-down-on-the-street-girl-but-fell-in-love-with-her-after-she-fixed-his-faulty-car-2025 (HTTP 200)",
     "snaija-yt-he-returned-from-america-in-search-of-a-good-wife-but-fell-deeply-in-love-with-his-mother-maid-2026 (HTTP 200)",
@@ -55,16 +47,21 @@
     "snaija-yt-he-maltreated-a-poor-single-mother-thinking-no-one-would-save-her-but-god-sent-a-kind-billionaire-2026 (HTTP 200)"
    ],
    "oembed": [],
-   "restored": [],
+   "restored": [
+    "snaija-yt-street-life-2018 (HTTP 200)",
+    "snaija-yt-love-and-riches-2018 (HTTP error)",
+    "snaija-yt-kachi-my-village-love-behind-the-scene-2018 (HTTP error)"
+   ],
    "alternates": [
-    "snaija-yt-she-hated-men-after-many-heartbreaks-but-the-kind-new-staff-gave-her-reason-to-believe-in-love-again-2026 (HTTP error)",
-    "snaija-yt-my-husband-abandoned-me-for-another-lady-because-i-m-pregnant-fat-but-god-changed-my-story-2026 (HTTP error)",
-    "snaija-yt-he-cheated-on-me-with-my-best-friend-but-was-shocked-when-i-dumped-him-for-my-caring-driver-2026 (HTTP error)",
-    "snaija-yt-my-friend-i-welcomed-into-my-home-poisoned-my-drink-because-she-wanted-my-billionaire-husband-2026 (HTTP error)",
     "snaija-yt-eve-2025-7vmc8t (HTTP 200)",
     "snaija-yt-blind-evil-2024-vdvzq5 (HTTP 200)"
    ],
-   "nmp": [],
+   "nmp": [
+    "snaija-yt-this-kingdom-will-know-no-peace-until-i-silence-the-evil-chief-priest-who-killed-me-2026 (HTTP 200)",
+    "snaija-yt-the-banished-maiden-came-with-special-powers-to-silence-all-those-who-killed-her-2026 (HTTP error)",
+    "snaija-yt-my-angry-ghost-will-give-this-village-no-peace-until-i-silence-d-evil-occultic-king-2026 (HTTP error)",
+    "snaija-yt-dis-kingdom-will-know-no-peace-until-i-get-my-vengeance-on-my-wicked-kingdom-2026 (HTTP error)"
+   ],
    "crossChannel": []
   }
  },
@@ -1735,6 +1732,21 @@
    "title": "MR & MRS MARK; ANGEL UNIGWE, CHIOMA NWOSU, Enitan Oluwole, 2026 Latest Nollywood Movie"
   },
   {
+   "v": "P58lvg47pE0",
+   "ok": true,
+   "title": "She Was Only Employed As A Maid But She Won The Heart Of The Billionaire's Son With Her Character"
+  },
+  {
+   "v": "ZRU5uYPxNdw",
+   "ok": true,
+   "title": "How The Billionaire's Son Found His Dream Girl In The Hardworking Humble Maid His Father Employed"
+  },
+  {
+   "v": "m-6VI2c-eKg",
+   "ok": true,
+   "title": "How The Billionaire's Son Found His Dream Girl In The Hardworking Humble Maid His Father Employed"
+  },
+  {
    "v": "LLHT3fdBntI",
    "ok": true,
    "title": "He Abandoned Me After Impregnating Me But I Ran Into A Kind Billionaire That Changed My Story"
@@ -1753,6 +1765,36 @@
    "v": "_SOxVqsBg98",
    "ok": true,
    "title": "He Abandoned Me After Impregnating Me But I Ran Into A Kind Billionaire That Changed My Story"
+  },
+  {
+   "v": "a4c2xDwW9eQ",
+   "ok": true,
+   "title": "How The Smart Wife Made Her Husband's Side-Chicks Take Care Of Him When He Had Stroke"
+  },
+  {
+   "v": "iNVqi0_FuGY",
+   "ok": true,
+   "title": "How The Smart Wife Made Her Husband's Side-Chicks Take Care Of Him When He Had Stroke"
+  },
+  {
+   "v": "Vs0OvgVWiZs",
+   "ok": true,
+   "title": "RUTH KADIRI's Husband Thought He Was Playing her Until She Showed Him Pepper — SWEET REVENGE"
+  },
+  {
+   "v": "lvn67yrBu04",
+   "ok": true,
+   "title": "She Hired Him To Act As Her Husband But Was Shocked To See Him Fall Deeply In Love With Her"
+  },
+  {
+   "v": "aHQUpzOlh0k",
+   "ok": true,
+   "title": "He Said He Can't Marry A Crippled & Abandoned Me But God Sent Me A Kind Man That Showed Me True Love"
+  },
+  {
+   "v": "ioJtnxBMfmA",
+   "ok": true,
+   "title": "She Hired Him To Act As Her Husband But Was Shocked To See Him Fall Deeply In Love With Her"
   },
   {
    "v": "5Xqbj1LfeGU",
@@ -7115,21 +7157,6 @@
    "title": "STREET LIFE 3 - 2018 LATEST NIGERIAN NOLLYWOOD MOVIES || TRENDING NIGERIAN MOVIES"
   },
   {
-   "v": "E23yKGnahmI",
-   "ok": true,
-   "title": "LOVE AND RICHES 1 - 2018 LATEST NIGERIAN NOLLYWOOD MOVIES || TRENDING NIGERIAN MOVIES"
-  },
-  {
-   "v": "pl9NkAf8Mpw",
-   "ok": true,
-   "title": "LOVE AND RICHES 2 - 2018 LATEST NIGERIAN NOLLYWOOD MOVIES || TRENDING NIGERIAN MOVIES"
-  },
-  {
-   "v": "JjtdSlcPMGo",
-   "ok": true,
-   "title": "KACHI MY VILLAGE LOVE (BEHIND THE SCENE) - 2018 LATEST NIGERIAN NOLLYWOOD MOVIES"
-  },
-  {
    "v": "WK_S5y6r6NA",
    "ok": true,
    "title": "YOUNGEST WIFE 1 - 2018 LATEST NIGERIAN NOLLYWOOD MOVIES"
@@ -10260,6 +10287,46 @@
    "title": "He Was Kind To A Strange Lady That Took Him Home But Never Knew He's The Lost Son Of A Billionaire"
   },
   {
+   "v": "6AUw40gYfc0",
+   "ok": true,
+   "title": "She Hated Men After Many HeartBreaks But The Kind New Staff Gave Her Reason To Believe In Love Again"
+  },
+  {
+   "v": "HGHBl4RW4G8",
+   "ok": true,
+   "title": "She Hated Men After Many HeartBreaks But The Kind New Staff Gave Her Reason To Believe In Love Again"
+  },
+  {
+   "v": "8i9t17COwHo",
+   "ok": true,
+   "title": "My Husband Abandoned Me For Another Lady Because I'm Pregnant & Fat But God Changed My Story"
+  },
+  {
+   "v": "BfgauE19he4",
+   "ok": true,
+   "title": "My Husband Abandoned Me For Another Lady Because I'm Pregnant & Fat But God Changed My Story"
+  },
+  {
+   "v": "y6Q0YZ5_HEc",
+   "ok": true,
+   "title": "He Cheated On Me With My Best Friend But Was Shocked When I Dumped Him For My Caring Driver"
+  },
+  {
+   "v": "qGmJTcASJEM",
+   "ok": true,
+   "title": "He Cheated On Me With My Best Friend But Was Shocked When I Dumped Him For My Caring Driver"
+  },
+  {
+   "v": "iAmVoA17jk4",
+   "ok": true,
+   "title": "My Friend I Welcomed Into My Home Poisoned My Drink Because She Wanted My Billionaire Husband"
+  },
+  {
+   "v": "5twySGEwmvU",
+   "ok": true,
+   "title": "My Friend I Welcomed Into My Home Poisoned My Drink Because She Wanted My Billionaire Husband"
+  },
+  {
    "v": "bcWA9zgiS3M",
    "ok": true,
    "title": "I Thought Loving Him Will Make Him Choice Me But Was Shattered To See Him Choice His Ex Again"
@@ -12073,21 +12140,6 @@
    "v": "g93m4BNWQZ0",
    "ok": true,
    "title": "Arrogant Rich Lady Was Furious To See BoyFriend Dump Her For A Humble Village Lady"
-  },
-  {
-   "v": "a4c2xDwW9eQ",
-   "ok": true,
-   "title": "How The Smart Wife Made Her Husband's Side-Chicks Take Care Of Him When He Had Stroke"
-  },
-  {
-   "v": "iNVqi0_FuGY",
-   "ok": true,
-   "title": "How The Smart Wife Made Her Husband's Side-Chicks Take Care Of Him When He Had Stroke"
-  },
-  {
-   "v": "Vs0OvgVWiZs",
-   "ok": true,
-   "title": "RUTH KADIRI's Husband Thought He Was Playing her Until She Showed Him Pepper — SWEET REVENGE"
   },
   {
    "v": "C5JiZhSpMlQ",
@@ -14920,21 +14972,6 @@
    "title": "He Only Came For His New Baby I Adopted But Never Imagined He Would Fall In Love With Me"
   },
   {
-   "v": "P58lvg47pE0",
-   "ok": true,
-   "title": "She Was Only Employed As A Maid But She Won The Heart Of The Billionaire's Son With Her Character"
-  },
-  {
-   "v": "ZRU5uYPxNdw",
-   "ok": true,
-   "title": "How The Billionaire's Son Found His Dream Girl In The Hardworking Humble Maid His Father Employed"
-  },
-  {
-   "v": "m-6VI2c-eKg",
-   "ok": true,
-   "title": "How The Billionaire's Son Found His Dream Girl In The Hardworking Humble Maid His Father Employed"
-  },
-  {
    "v": "xmVjU4OlUfU",
    "ok": true,
    "title": "His Sister Humiliated Me Believing I'm Barren But Shocked To Know Her Brother Was The Problem"
@@ -16728,21 +16765,6 @@
    "v": "7fPDK1WEZO4",
    "ok": true,
    "title": "He Humiliated & Abused His Humble Wife But Was Miserable When She Handed Him Her Divorce Papers"
-  },
-  {
-   "v": "lvn67yrBu04",
-   "ok": true,
-   "title": "She Hired Him To Act As Her Husband But Was Shocked To See Him Fall Deeply In Love With Her"
-  },
-  {
-   "v": "aHQUpzOlh0k",
-   "ok": true,
-   "title": "He Said He Can't Marry A Crippled & Abandoned Me But God Sent Me A Kind Man That Showed Me True Love"
-  },
-  {
-   "v": "ioJtnxBMfmA",
-   "ok": true,
-   "title": "She Hired Him To Act As Her Husband But Was Shocked To See Him Fall Deeply In Love With Her"
   },
   {
    "v": "gFSsRNU5sPQ",
@@ -22353,21 +22375,6 @@
    "v": "EVO1_0keL14",
    "ok": true,
    "title": "This Kingdom Will Know No Peace Until I Silence The Evil Chief Priest Who Killed Me!- African Movies"
-  },
-  {
-   "v": "nuElCct8wP8",
-   "ok": true,
-   "title": "The Banished Maiden Came With Special Powers To Silence All Those Who Killed Her! - African Movies"
-  },
-  {
-   "v": "Tmn7Z1ZmBUQ",
-   "ok": true,
-   "title": "My ANGRY Ghost Will Give This Village No Peace Until I Silence D EVIL Occultic King!- African Movies"
-  },
-  {
-   "v": "zb_JUujC1l4",
-   "ok": true,
-   "title": "Dis Kingdom Will Know No Peace Until I Get My Vengeance On My Wicked Kingdom! - African Movies"
   },
   {
    "v": "RV_fJF9mr2g",
