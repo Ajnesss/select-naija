@@ -240,7 +240,8 @@ function languagesFor(title, channel) {
   const phrase = Object.keys(LANG_CODE).filter((l) => new RegExp(`\\b${l} (?:movie|movies|film|films|nollywood|drama|series|comedy|epic|language|version)|\\bin ${l}\\b|\\blatest ${l}\\b|\\bnew ${l}\\b`).test(t));
   if (phrase.length) return phrase.map((l) => LANG_CODE[l]);
   // Bare words only for the three big languages; "Benin"/"Edo" alone are usually places ("Benin City").
-  const bare = ['yoruba', 'igbo', 'hausa'].filter((l) => new RegExp(`\\b${l}\\b`).test(t));
+  // (not "Ozo N'Igbo" — in Igboland — or "a boy speaking Igbo": the film is about the language, not in it).
+  const bare = ['yoruba', 'igbo', 'hausa'].filter((l) => new RegExp(`\\b${l}\\b`).test(t) && !new RegExp(`(?:\\bn ?'? ?|\\bspeak(?:s|ing)? )${l}\\b`).test(t));
   const channelLang = (channel.languages || []).some((l) => ['yo', 'ig', 'ha', 'bin'].includes(l));
   return bare.length === 1 && !channelLang ? [LANG_CODE[bare[0]]] : channel.languages;
 }
