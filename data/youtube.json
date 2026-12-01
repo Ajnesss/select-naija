@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T13:53:10.454Z",
+ "generatedAt": "2026-12-01T14:12:37.714Z",
  "channels": {
   "UCbvdwZvZgdl-pPyomEmaEfg": {
    "name": "Omoni Oboli TV",
@@ -10,7 +10,7 @@
   "UC83tx3zGcvQ_rXzsZigTnEA": {
    "name": "APATATV+",
    "subscribers": 2650000,
-   "videos": 2309,
+   "videos": 2310,
    "films": 341
   },
   "UCjcFNZE51DmSrGYBqixs0Ug": {
@@ -22,7 +22,7 @@
   "UCypAoMCRQuNL2RBwy-x4oQg": {
    "name": "Uchenna Mbunabo Tv",
    "subscribers": 3980000,
-   "videos": 272,
+   "videos": 273,
    "films": 165
   },
   "UCThviXLHvH8VwqxQEa4vZaw": {
@@ -46,7 +46,7 @@
   "UCf6hnTFeMiX6FCwLEGDIjOw": {
    "name": "SANDRA OKUNZUWA TV",
    "subscribers": 1170000,
-   "videos": 940,
+   "videos": 941,
    "films": 43
   },
   "UCHY9J0IWIWht6GqIBiLidBA": {
@@ -75,7 +75,7 @@
   },
   "UCnZ28GESUBXyZSIvzcs1RXA": {
    "name": "ChinneyLoveEze Tv",
-   "subscribers": 837000,
+   "subscribers": 838000,
    "videos": 163,
    "films": 66
   },
@@ -88,7 +88,7 @@
   "UCRpVhC2Mv9B-CIhYXGb0IdA": {
    "name": "Nollywood RealnollyTV",
    "subscribers": 1920000,
-   "videos": 6236,
+   "videos": 6237,
    "films": 663
   },
   "UCm6NRZvIcYwpj79CIa1Lj9g": {
@@ -124,7 +124,7 @@
   "UCi8vPG6uMxIjoZMhLLX2BkQ": {
    "name": "Nollywoodpicturestv",
    "subscribers": 3010000,
-   "videos": 10685,
+   "videos": 10687,
    "films": 1665
   },
   "UCNq7_TKmIc8J6j-qUcyxNFA": {
@@ -142,8 +142,8 @@
   "UCVsqair_RFTI1K5cuaLaNtg": {
    "name": "Nigerian Movies Plus",
    "subscribers": 1860000,
-   "videos": 3089,
-   "films": 2710
+   "videos": 3091,
+   "films": 2712
   },
   "UCJ1I13e9PN7u4iszJ6M0AXQ": {
    "name": "ROCKCELLY NOLLYWOOD FILMS TV",
@@ -178,7 +178,7 @@
   "UCvI40C0yn2mE0bRB2RjzHyA": {
    "name": "EDDIE WATSON TV",
    "subscribers": 458000,
-   "videos": 95,
+   "videos": 96,
    "films": 30
   },
   "UCzKrLr1ZD1uds-7c7vaSjVA": {
@@ -190,7 +190,7 @@
   "UCB4TZvSKXjSx2pyJG-zIxsQ": {
    "name": "TK ÒPÓMÚLÉRÓ",
    "subscribers": 116000,
-   "videos": 591,
+   "videos": 592,
    "films": 57
   },
   "UCGyPHwlkRV_Ai7aLRXpXJow": {
@@ -239,12 +239,12 @@
   "UCJyFkDxxIgPVz-x_0UZPqfg": {
    "name": "AREWA24",
    "subscribers": 922000,
-   "videos": 5920,
+   "videos": 5922,
    "films": 403
   },
   "UClU5QkUqFL4a7AdxScHa2Vg": {
    "name": "Lilin Baba",
-   "subscribers": 946000,
+   "subscribers": 947000,
    "videos": 329,
    "films": 1
   },
@@ -254,10 +254,15 @@
    "videos": 111,
    "films": 7
   },
+  "UCuoDa0ZOF0h9doIaJIkr8yA": {
+   "name": "NOLLYWOOD STARS TV",
+   "wanted": "NollywoodLove",
+   "skipped": "name mismatch"
+  },
   "UCLgjn9SPLG7BxyuFB_uNfXQ": {
    "name": "BIODUNSTEPHEN TV",
    "subscribers": 475000,
-   "videos": 957,
+   "videos": 958,
    "films": 48
   },
   "UCiZWyHYEvZO-1MFIxy1ojQg": {
@@ -275,7 +280,7 @@
   "UC9HDrOalDVN0Wv-Q7zTkQCg": {
    "name": "Okiki Premium TV",
    "subscribers": 355000,
-   "videos": 443,
+   "videos": 445,
    "films": 48
   },
   "UCdYgV-WJEog1H_PxN45cNWg": {
@@ -293,8 +298,17 @@
   "UCjS6UnmKjrBX3krk8oVZocg": {
    "name": "nollynetwork",
    "subscribers": 223000,
-   "videos": 306,
+   "videos": 307,
    "films": 114
+  },
+  "UCA_cLbPgQBD9mOCVPdToE1Q": {
+   "name": "Mora Films",
+   "wanted": "Movie More",
+   "skipped": "name mismatch"
+  },
+  "undefined": {
+   "error": "no channel found for \"Nollyvids\"",
+   "keptFromPreviousRun": 0
   },
   "UCgk6r-2ebeVkwaEXMtmXkiw": {
    "name": "EL'S NOLLY TV ",
@@ -313,7 +327,7 @@
   "UCJ1sz8vDjvbBh0trUOUX0lw": {
    "name": "Dorayi Films TV",
    "handle": "@dorayifilms",
-   "subscribers": 683000,
+   "subscribers": 684000,
    "videos": 573,
    "films": 25
   },
@@ -404,7 +418,7 @@
   "UC6mFYfnkOgDi4V7Puh266eg": {
    "name": "Muy Authentic Tv",
    "handle": "@muyauthentictv",
-   "subscribers": 78500,
+   "subscribers": 78700,
    "videos": 107,
    "films": 20
   },
@@ -468,7 +482,7 @@
    "name": "wapTVchannel",
    "handle": "@waptvchannel",
    "subscribers": 908000,
-   "videos": 6469,
+   "videos": 6471,
    "films": 47
   },
   "UCmaJwjJJkzMttK8L79g_8zA": {
@@ -488,7 +502,7 @@
   "UCciWvKXX29u-BUq8obrHs-A": {
    "name": "FAUZIYYA D SULAIMAN",
    "handle": "@fauziyadsulaiman",
-   "subscribers": 219000,
+   "subscribers": 221000,
    "videos": 143,
    "films": 15
   },
@@ -509,7 +523,7 @@
   "UCyj07Et77YV__JfrCLfmZIw": {
    "name": "HADIZA GABON OFFICIAL",
    "handle": "@hadizagabonofficial",
-   "subscribers": 432000,
+   "subscribers": 433000,
    "videos": 660,
    "films": 1
   },
@@ -551,9 +565,9 @@
   "UC48-kDR7GRJgUw6o9KCiXFA": {
    "name": "AFOREVO MAX TV",
    "handle": "@aforevomaxtv",
-   "subscribers": 36200,
-   "videos": 528,
-   "films": 419
+   "subscribers": 36300,
+   "videos": 529,
+   "films": 420
   },
   "UC8XL1XMlkMct3v5vwwKoQbA": {
    "name": "Sani Danja Tv",
@@ -594,8 +608,8 @@
    "name": "Okiki Tv+",
    "handle": "@okikitvpluss",
    "subscribers": 149000,
-   "videos": 2289,
-   "films": 2003
+   "videos": 2290,
+   "films": 2004
   },
   "UCyDpJVZQmQG7S-othJYN1AA": {
    "name": "TECO BENSON TV",
@@ -201923,6 +201937,71 @@
    "family": "aforevo"
   },
   {
+   "id": "snaija-yt-black-vow-2026",
+   "type": "movie",
+   "name": "Black Vow",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "238 min",
+   "description": "Black Vow- New Nollywood Movie is a 2026 Nigerian film. Kanayo, Ella Idu - And More actors and actresses. - Black Vow (New Movie) - 2026 Latest New Nigerian Nollywood Movie",
+   "uploadedAt": "2026-12-01T12:23:10.000Z",
+   "poster": "https://i.ytimg.com/vi/VR9IUMyZIKY/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
+   },
+   "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "VR9IUMyZIKY",
+     "minutes": 40,
+     "quality": "hd"
+    },
+    {
+     "part": 2,
+     "videoId": "_G1bDgauy8Q",
+     "minutes": 41,
+     "quality": "hd"
+    },
+    {
+     "part": 3,
+     "videoId": "vXj60BJppk0",
+     "minutes": 40,
+     "quality": "hd"
+    },
+    {
+     "part": 4,
+     "videoId": "E16qDfyc-B4",
+     "minutes": 38,
+     "quality": "hd"
+    },
+    {
+     "part": 5,
+     "videoId": "PbIoep4YH2g",
+     "minutes": 45,
+     "quality": "hd"
+    },
+    {
+     "part": 6,
+     "videoId": "HwGODRBmSaQ",
+     "minutes": 34,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nollywoodpicturestv"
+  },
+  {
    "id": "snaija-yt-the-visitation-2026",
    "type": "movie",
    "name": "The Visitation",
@@ -201970,59 +202049,6 @@
      "part": 4,
      "videoId": "EKhBFZdEq0Y",
      "minutes": 31,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Nollywoodpicturestv"
-  },
-  {
-   "id": "snaija-yt-black-vow-2026",
-   "type": "movie",
-   "name": "Black Vow",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "159 min",
-   "description": "Black Vow- New Nollywood Movie is a 2026 Nigerian film. Kanayo, Ella Idu - And More actors and actresses. - Black Vow (New Movie) - 2026 Latest New Nigerian Nollywood Movie",
-   "uploadedAt": "2026-11-28T11:43:16.000Z",
-   "poster": "https://i.ytimg.com/vi/VR9IUMyZIKY/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
-   },
-   "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "VR9IUMyZIKY",
-     "minutes": 40,
-     "quality": "hd"
-    },
-    {
-     "part": 2,
-     "videoId": "_G1bDgauy8Q",
-     "minutes": 41,
-     "quality": "hd"
-    },
-    {
-     "part": 3,
-     "videoId": "vXj60BJppk0",
-     "minutes": 40,
-     "quality": "hd"
-    },
-    {
-     "part": 4,
-     "videoId": "E16qDfyc-B4",
-     "minutes": 38,
      "quality": "hd"
     }
    ],
@@ -300030,6 +300056,79 @@
     }
    ],
    "channelName": "Neptune3 Studios"
+  },
+  {
+   "id": "snaija-yt-my-ghost-will-not-rest-until-i-silence-my-evil-mother-who-married-me-to-a-ritualist-2026",
+   "type": "movie",
+   "name": "My Ghost Will Not Rest Until I Silence My Evil Mother Who Married Me to a Ritualist",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance",
+    "Supernatural",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "197 min",
+   "uploadedAt": "2026-12-01T11:42:38.000Z",
+   "poster": "https://i.ytimg.com/vi/QPFOLD1P6CU/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nigerian Movies Plus (UCVsqair_RFTI1K5cuaLaNtg)"
+   },
+   "channel": "UCVsqair_RFTI1K5cuaLaNtg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "QPFOLD1P6CU",
+     "minutes": 197,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nigerian Movies Plus"
+  },
+  {
+   "id": "snaija-yt-the-powerful-ghost-of-my-mother-came-to-save-me-from-my-evil-hearted-wife-to-be-2026",
+   "type": "movie",
+   "name": "The Powerful Ghost of My Mother Came to Save Me from My Evil Hearted Wife to Be!",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance",
+    "Supernatural",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "86 min",
+   "description": "For years, she lived with the painful memories of sexual assault, struggling to heal from a traumatic past. Just when she thought she could finally move on, fate brought her face-to-face with the man who destroyed h",
+   "uploadedAt": "2026-12-01T11:00:33.000Z",
+   "poster": "https://i.ytimg.com/vi/n20N9jUj_K0/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nigerian Movies Plus (UCVsqair_RFTI1K5cuaLaNtg)"
+   },
+   "channel": "UCVsqair_RFTI1K5cuaLaNtg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "n20N9jUj_K0",
+     "minutes": 86,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nigerian Movies Plus"
   },
   {
    "id": "snaija-yt-the-strange-goddess-with-magical-powers-came-to-save-me-from-my-ritualist-husband-2026",
@@ -673474,6 +673573,43 @@
    "channelName": "Royal Arts TV"
   },
   {
+   "id": "snaija-yt-naughty-nannies-2026",
+   "type": "movie",
+   "name": "Naughty Nannies",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "189 min",
+   "description": "NAUGHTY NANNIES - Latest 2026 Comedy & Family Drama Nollywood Movie. Desperate for a paycheck, they promised they were experienced nannies... five minutes on the job proved they had no idea what they signed up for!",
+   "uploadedAt": "2026-12-01T11:30:09.000Z",
+   "poster": "https://i.ytimg.com/vi/jekWqJUVyLQ/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel AFOREVO MAX TV (UC48-kDR7GRJgUw6o9KCiXFA)"
+   },
+   "channel": "UC48-kDR7GRJgUw6o9KCiXFA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "jekWqJUVyLQ",
+     "minutes": 189,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "AFOREVO MAX TV",
+   "family": "aforevo"
+  },
+  {
    "id": "snaija-yt-what-joshua-serves-2026",
    "type": "movie",
    "name": "What Joshua Serves",
@@ -713052,6 +713188,42 @@
     }
    ],
    "channelName": "LANCELOT IMASUEN TV (LITV)"
+  },
+  {
+   "id": "snaija-yt-woli-titi-2026",
+   "type": "movie",
+   "name": "Woli Titi",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "88 min",
+   "description": "Please watch this wonderful movie and share your opinions and thoughts in the comment section we will reply every comment. ❤️",
+   "uploadedAt": "2026-12-01T12:00:20.000Z",
+   "poster": "https://i.ytimg.com/vi/2Jo61NXyFao/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Okiki Tv+ (UCYd0cCP962voPp7xUY1P-xw)"
+   },
+   "channel": "UCYd0cCP962voPp7xUY1P-xw",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "2Jo61NXyFao",
+     "minutes": 88,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Okiki Tv+",
+   "family": "okiki"
   },
   {
    "id": "snaija-yt-majemu-mi-the-oath-2026",
