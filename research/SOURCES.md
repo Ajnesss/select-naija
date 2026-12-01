@@ -495,3 +495,28 @@ Independent providers: nothing new could be integrated; see rounds 1–21 for th
 | OptimalVid | Documentary platform, paid | No |
 | CC / public-domain Nollywood | No Nigerian feature films under open licences beyond the Wikimedia item already logged | No |
 Result: no new source passes. Remaining free, legitimate catalogues with clean native streams (Fawesome, Tubi UK) are ad-funded with their own players and need the service's authorisation for in-app playback (same rule as the 12 Nov authorisation check).
+
+## Round 34 (1 Dec 2026): rights-holder catalogues (0.21.0)
+- **wapTV** (Wale Adenuga Productions, already approved since round 22) was only partly read: 354 of ~2,000 uploads of 12+ min.
+  New channel rules: story-titled sitcom episodes ("Akpan and Oduma 'Fake NGO'", "Papa Ajasco and Company Classics
+  'Two Bad Apples' 2", "Chief Olododo 'Pressure'") become titled episodes of one show (`shows`; seasons by upload year
+  for the current shows); Superstory episodes with teaser text before the title, "Season Finale (13)", "Part 7" and the
+  "PLAVA" spelling are read. Excluded: event coverage, talk shows (D'Beat Zone, Superstory Plus), ASMR, street
+  challenges, "Best of" compilations. Result: 47 entries, 696 episodes (was 42 / 354) and 3 complete films (`keepFilms`).
+  Three wapTV IDs changed and redirect (data/id-moves.json).
+- **Added** (official channels; ownership from channel descriptions and press): Toyin Abraham TV (@toyinabrahamtv1,
+  family "ajeyemi" with Toyin Ajeyemi TV; 18 films), Itelediconstudio (Ibrahim Yekini; 10 films incl. Koleoso 1–15,
+  1 series), AdaKirikiriTv (116 films), Adakirikiri Studios (27 films, same owner), Bimbo Oshin Studios (7 films),
+  Accelerate TV (Access Bank-backed; scripted web series only: Visa on Arrival S1–S9, The Olive, Third Avenue, Corper
+  Shun Reloaded, Clinically Speaking, Big Book of Lies, Just Friends; 177 episodes; talk, food and reality shows excluded).
+  `episodeTitles` rule: "Visa on Arrival S4: Feminist (EP4)" is S4E4 "Feminist" of "Visa on Arrival".
+- **Not added:** Jide Kosoko TV (3.4k subscribers, ownership unclear), Ibrahim Chatta (no full films), aggregators
+  (MagicNollyTV, NollywoodMoviesTV, Nolly Express, Sunyrichy, Trending Nollywood Movies: rights unconfirmed), Rahama
+  Sadau (uploads playlist not found), AdaKirikiritv Française (French dubs).
+- **Same film on two channels:** AdaKirikiriTv × Adakirikiri Studios, 12 same-name pairs hashed: 5 confirmed by frames
+  (2 of 3 distinctive frames, runtime ≤1.5%), 3 by credited cast (3 names) + 1 distinctive frame + runtime ≤3%; merged as
+  backup streams (data/same-film.json). Love on a Budget, The Lady in My Dream, Silent Ink: one frame only, kept apart.
+  Brotherly Love (AdaKirikiriTv × NollyReel): frames differ, runtime 3.6% apart, kept apart. Koleoso (Itelediconstudio,
+  15 parts) and Okiki Tv+'s "Koleoso" (390 min) are not compared yet and stay separate entries.
+- Inventories were read with the manual research workflow (full upload lists in discovery's cache format,
+  research/out/inventory.json); frames with the manual identity workflow (research/identity/ada-*.json).

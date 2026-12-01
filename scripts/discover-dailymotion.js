@@ -462,6 +462,17 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
     if (/\bbehind\s+the\s+scenes?\b/i.test(raw)) Object.assign(parsed, { name: `${parsed.name.replace(/\s*\(?behind the scenes?.*$/i, '')} (Behind the Scenes)`, part: null, season: undefined, episode: undefined });
     // TV drama channels (AREWA24) number episodes as parts.
     if (channel.episodic && parsed.part != null && parsed.episode == null) Object.assign(parsed, { season: 1, episode: parsed.part, part: null });
+    // Web-series channels (channels.json "episodeTitles"): "Visa on Arrival S4: Feminist (EP4)" is episode 4 of season 4
+    // of "Visa on Arrival", titled "Feminist" (not a show called "Visa on Arrival S4: Feminist").
+    if (channel.episodeTitles && /:/.test(parsed.name) && (parsed.episode != null || /\b(?:episode|ep)\s*\d/i.test(raw))) {
+      const [head, ...rest] = parsed.name.split(':');
+      const sm = head.match(/\s+(?:s|season\s*)(\d{1,2})\s*$/i);
+      const epTitle = rest.join(':').trim();
+      const n = parsed.episode != null ? parsed.episode : parsed.part;
+      if (head.trim().length >= 3 && n != null) {
+        Object.assign(parsed, { name: head.replace(/\s+(?:s|season\s*)\d{1,2}\s*$/i, '').trim(), season: sm ? Number(sm[1]) : parsed.season || 1, episode: n, part: null, epTitle: epTitle ? epTitle.charAt(0).toUpperCase() + epTitle.slice(1) : undefined });
+      }
+    }
     // "Anger of Immortal 3" and "Anger of Immortals 4" are the same film: ignore a plural s when grouping.
     const series = parsed.episode != null;
     // Spaces ignored, so "Tafaru Takare" and "Tafaru Ta Kare 2" are one film.
@@ -469,7 +480,7 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
     const sequel = !series && /^final\s+\S/i.test(parsed.name) ? 'final|' : '';
     const key = `${series ? 'S|' : ''}${sequel}${groupKey(parsed.name).replace(/ /g, '')}`;
     if (!groups.has(key)) groups.set(key, { parsed, series, videos: [] });
-    groups.get(key).videos.push({ ...v, half: parsed.half, shortPart, finale: !series && parsed.part == null && /\b(?:season\s+)?finale\b|\bfinal\s+(?:part|chapter)\b/i.test(raw), part: parsed.part, season: parsed.season, episode: parsed.episode, year: parsed.year });
+    groups.get(key).videos.push({ ...v, ...(parsed.epTitle ? { epTitle: parsed.epTitle } : {}), half: parsed.half, shortPart, finale: !series && parsed.part == null && /\b(?:season\s+)?finale\b|\bfinal\s+(?:part|chapter)\b/i.test(raw), part: parsed.part, season: parsed.season, episode: parsed.episode, year: parsed.year });
   }
   if (channel.subtitleIdentity) linkSubtitleParts(groups);
   // A show uploaded partly as "Aiyetoro Town 3" (no word Episode) and partly as "Season 2 Episode 19":

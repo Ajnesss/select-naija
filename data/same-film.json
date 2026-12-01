@@ -1,5 +1,5 @@
 {
- "about": "Different upload titles confirmed as the same film. evidence=frames: YouTube automatic frames at 25/50/75% match (scripts/identity-aforevo.js). evidence=cast+synopsis: credited cast and plot agree (research/SOURCES.md round 26). Okiki Tv+/Premium pairs NOT listed (Ajele: different films; Omo Abami, Iwori Oyeku: undetermined) stay separate.",
+ "about": "Different upload titles confirmed as the same film. evidence=frames: YouTube automatic frames at 25/50/75% match (scripts/identity-aforevo.js). evidence=cast+synopsis: credited cast and plot agree (research/SOURCES.md round 26). evidence=cast+frame: the same owner's uploads on two channels with three credited actors in common, one distinctive matching frame and runtimes within 3% (round 34). Okiki Tv+/Premium pairs NOT listed (Ajele: different films; Omo Abami, Iwori Oyeku: undetermined) stay separate.",
  "groups": [
   {
    "titles": [
@@ -4034,6 +4034,78 @@
    ],
    "evidence": "frames",
    "note": "cross-channel re-upload (cut, upload, 3 frames, runtime 4.8%)"
+  },
+  {
+   "keep": "snaija-yt-gray-line-2026",
+   "titles": [
+    "snaija-yt-gray-line-2026",
+    "snaija-yt-gray-line-2026-2"
+   ],
+   "evidence": "frames",
+   "note": "Same owner (Uchechi Treasure Okonkwo): AdaKirikiriTv and Adakirikiri Studios uploads of one film; frames 2 of 3 (0 and 9 bits), runtime 1.5%. Round 34."
+  },
+  {
+   "keep": "snaija-yt-when-truth-came-2026",
+   "titles": [
+    "snaija-yt-when-truth-came-2026",
+    "snaija-yt-when-truth-came-2026-2"
+   ],
+   "evidence": "frames",
+   "note": "Same owner (Uchechi Treasure Okonkwo): AdaKirikiriTv and Adakirikiri Studios uploads of one film; frames 2 of 3 (1 and 2 bits), runtime 1.0%. Round 34."
+  },
+  {
+   "keep": "snaija-yt-split-frame-2026",
+   "titles": [
+    "snaija-yt-split-frame-2026",
+    "snaija-yt-split-frame-2025"
+   ],
+   "evidence": "frames",
+   "note": "Same owner (Uchechi Treasure Okonkwo): AdaKirikiriTv and Adakirikiri Studios uploads of one film; frames 2 of 3 (1 and 0 bits), runtime 0.5%. Round 34."
+  },
+  {
+   "keep": "snaija-yt-the-other-half-2026",
+   "titles": [
+    "snaija-yt-the-other-half-2026",
+    "snaija-yt-the-other-half-2025"
+   ],
+   "evidence": "frames",
+   "note": "Same owner (Uchechi Treasure Okonkwo): AdaKirikiriTv and Adakirikiri Studios uploads of one film; frames 2 of 3 (3 and 10 bits), runtime 0.1%. Round 34."
+  },
+  {
+   "keep": "snaija-yt-fragment-of-her-2026",
+   "titles": [
+    "snaija-yt-fragment-of-her-2026",
+    "snaija-yt-fragment-of-her-2025"
+   ],
+   "evidence": "frames",
+   "note": "Same owner (Uchechi Treasure Okonkwo): AdaKirikiriTv and Adakirikiri Studios uploads of one film; frames 2 of 3 (4 and 2 bits), runtime 0.0%. Round 34."
+  },
+  {
+   "keep": "snaija-yt-in-her-head-2026",
+   "titles": [
+    "snaija-yt-in-her-head-2026",
+    "snaija-yt-in-her-head-2026-2"
+   ],
+   "evidence": "cast+frame",
+   "note": "Same owner (Uchechi Treasure Okonkwo): AdaKirikiriTv and Adakirikiri Studios uploads of one film; credited cast agrees (Faith Duke, Too Sweet Annan, Uchechi Treasure Okonkwo); 1 distinctive frame; runtime 2.9%. Round 34."
+  },
+  {
+   "keep": "snaija-yt-perfect-match-2026",
+   "titles": [
+    "snaija-yt-perfect-match-2026",
+    "snaija-yt-perfect-match-2026-2"
+   ],
+   "evidence": "cast+frame",
+   "note": "Same owner (Uchechi Treasure Okonkwo): AdaKirikiriTv and Adakirikiri Studios uploads of one film; credited cast agrees (Deza the Great, Cynthia Clarke, Uchechi Treasure Okonkwo); 1 distinctive frame; runtime 1.4%. Round 34."
+  },
+  {
+   "keep": "snaija-yt-partial-blindness-2026",
+   "titles": [
+    "snaija-yt-partial-blindness-2026",
+    "snaija-yt-partial-blindness-2026-2"
+   ],
+   "evidence": "cast+frame",
+   "note": "Same owner (Uchechi Treasure Okonkwo): AdaKirikiriTv and Adakirikiri Studios uploads of one film; credited cast agrees (Maleek Milton, Benita Onyiuke, Uchechi Treasure Okonkwo); 1 distinctive frame; runtime 1.6%. Round 34."
   }
  ]
 }

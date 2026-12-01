@@ -1389,7 +1389,8 @@
    "owner": "Toyin Abraham Ajeyemi, actress-producer; Legit.ng (27 Jul 2026): her films premiere on her channel Toyin Abraham TV (Alabosi 2)",
    "approved": true,
    "handle": "@toyinabrahamtv1",
-   "skip": "\\b(concert|live stream|livestream)\\b"
+   "skip": "\\b(concert|live stream|livestream)\\b",
+   "family": "ajeyemi"
   },
   {
    "platform": "youtube",
@@ -1445,7 +1446,19 @@
    "approved": true,
    "handle": "@accelerate_tv",
    "seriesOnly": true,
-   "minEpisodes": 3
+   "minEpisodes": 3,
+   "episodeTitles": true,
+   "skip": "^(?!.*\\b(?:visa on arrival|third avenue|corper shun|the olive|clinically speaking|unbrided|big books? of lies|just friends)\\b)|\\b(?:compilation|best of|special|behind the scenes|bts|trailer|teaser|recap|cast of)\\b",
+   "replace": [
+    [
+     "^BBL:\\s*UNBRIDED\\b",
+     "Big Book of Lies - Unbrided"
+    ],
+    [
+     "^(The Olive)\\s*S(\\d+)\\s*~\\s*",
+     "$1 Season $2 "
+    ]
+   ]
   }
  ]
 }
