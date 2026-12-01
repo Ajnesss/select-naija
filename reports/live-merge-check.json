@@ -1,41 +1,49 @@
 {
- "checkedAt": "2026-12-01T19:08:25.591Z",
+ "checkedAt": "2026-12-01T22:20:23.429Z",
  "summary": {
   "server": {
    "ok": true,
    "version": "0.21.1",
-   "commit": "f7e7a462b6f3",
+   "commit": "4167bf5e9d28",
    "titles": 18734,
    "links": 39403,
    "statusGeneratedAt": "2026-11-30T23:04:34.238Z",
-   "dataLoadedAt": "2026-12-01T17:45:32.701Z"
+   "dataLoadedAt": "2026-12-01T20:50:37.434Z"
   },
   "keptChecked": 432,
-  "keptHttpOk": 432,
-  "keptAllAbsorbedReturned": 432,
-  "keptTwoPlus": 424,
+  "keptHttpOk": 429,
+  "keptAllAbsorbedReturned": 429,
+  "keptTwoPlus": 421,
   "keptDuplicateIds": 0,
   "absorbedChecked": 528,
-  "oldIdReturnsKeptStreams": 528,
+  "oldIdReturnsKeptStreams": 525,
   "oldTitleFindsKept": 520,
   "oldTitleTop": 520,
   "restoredChecked": 257,
-  "restoredExactStreams": 255,
-  "restoredFoundBySearch": 256,
-  "alternatesFilmsChecked": 1375,
-  "alternatesExact": 1375,
+  "restoredExactStreams": 257,
+  "restoredFoundBySearch": 257,
+  "alternatesFilmsChecked": 1372,
+  "alternatesExact": 1368,
   "alternatesDuplicates": 0,
-  "splitFoundBySearch": 1373,
-  "nmpEntriesChecked": 2635,
-  "nmpExactStreams": 2635,
-  "nmpFoundBySearch": 2635,
+  "splitFoundBySearch": 1370,
+  "nmpEntriesChecked": 2636,
+  "nmpExactStreams": 2636,
+  "nmpFoundBySearch": 2636,
   "crossChannelChecked": 62,
   "crossChannelExact": 62,
-  "videosReturned": 7029,
-  "videosOembedOk": 7029,
+  "videosReturned": 7000,
+  "videosOembedOk": 7000,
   "failures": {
-   "kept": [],
-   "oldId": [],
+   "kept": [
+    "snaija-yt-how-the-billionaire-s-son-found-his-dream-girl-in-the-hardworking-humble-maid-his-father-employed-2026",
+    "snaija-yt-ruth-kadiri-s-husband-thought-he-was-playing-her-until-she-showed-him-pepper-2026",
+    "snaija-yt-he-said-he-can-t-marry-a-crippled-abandoned-me-but-god-sent-me-a-kind-man-that-showed-me-true-love-2025"
+   ],
+   "oldId": [
+    "snaija-yt-she-was-only-employed-as-a-maid-but-she-won-the-heart-of-the-billionaire-s-son-with-her-character-2026 (HTTP 200)",
+    "snaija-yt-how-the-smart-wife-made-her-husband-s-side-chicks-take-care-of-him-when-he-had-stroke-2026 (HTTP 200)",
+    "snaija-yt-she-hired-him-to-act-as-her-husband-but-was-shocked-to-see-him-fall-deeply-in-love-with-her-2025 (HTTP 200)"
+   ],
    "search": [
     "snaija-yt-billionaire-looked-down-on-the-street-girl-but-fell-in-love-with-her-after-she-fixed-his-faulty-car-2025 (HTTP 200)",
     "snaija-yt-he-returned-from-america-in-search-of-a-good-wife-but-fell-deeply-in-love-with-his-mother-maid-2026 (HTTP 200)",
@@ -47,12 +55,12 @@
     "snaija-yt-he-maltreated-a-poor-single-mother-thinking-no-one-would-save-her-but-god-sent-a-kind-billionaire-2026 (HTTP 200)"
    ],
    "oembed": [],
-   "restored": [
-    "snaija-yt-beware-2014 (HTTP 200)",
-    "snaija-yt-family-fire-2014 (HTTP error)",
-    "snaija-yt-family-trouble-2014 (HTTP error)"
-   ],
+   "restored": [],
    "alternates": [
+    "snaija-yt-she-hated-men-after-many-heartbreaks-but-the-kind-new-staff-gave-her-reason-to-believe-in-love-again-2026 (HTTP error)",
+    "snaija-yt-my-husband-abandoned-me-for-another-lady-because-i-m-pregnant-fat-but-god-changed-my-story-2026 (HTTP error)",
+    "snaija-yt-he-cheated-on-me-with-my-best-friend-but-was-shocked-when-i-dumped-him-for-my-caring-driver-2026 (HTTP error)",
+    "snaija-yt-my-friend-i-welcomed-into-my-home-poisoned-my-drink-because-she-wanted-my-billionaire-husband-2026 (HTTP error)",
     "snaija-yt-eve-2025-7vmc8t (HTTP 200)",
     "snaija-yt-blind-evil-2024-vdvzq5 (HTTP 200)"
    ],
@@ -1727,21 +1735,6 @@
    "title": "MR & MRS MARK; ANGEL UNIGWE, CHIOMA NWOSU, Enitan Oluwole, 2026 Latest Nollywood Movie"
   },
   {
-   "v": "P58lvg47pE0",
-   "ok": true,
-   "title": "She Was Only Employed As A Maid But She Won The Heart Of The Billionaire's Son With Her Character"
-  },
-  {
-   "v": "ZRU5uYPxNdw",
-   "ok": true,
-   "title": "How The Billionaire's Son Found His Dream Girl In The Hardworking Humble Maid His Father Employed"
-  },
-  {
-   "v": "m-6VI2c-eKg",
-   "ok": true,
-   "title": "How The Billionaire's Son Found His Dream Girl In The Hardworking Humble Maid His Father Employed"
-  },
-  {
    "v": "LLHT3fdBntI",
    "ok": true,
    "title": "He Abandoned Me After Impregnating Me But I Ran Into A Kind Billionaire That Changed My Story"
@@ -1760,36 +1753,6 @@
    "v": "_SOxVqsBg98",
    "ok": true,
    "title": "He Abandoned Me After Impregnating Me But I Ran Into A Kind Billionaire That Changed My Story"
-  },
-  {
-   "v": "a4c2xDwW9eQ",
-   "ok": true,
-   "title": "How The Smart Wife Made Her Husband's Side-Chicks Take Care Of Him When He Had Stroke"
-  },
-  {
-   "v": "iNVqi0_FuGY",
-   "ok": true,
-   "title": "How The Smart Wife Made Her Husband's Side-Chicks Take Care Of Him When He Had Stroke"
-  },
-  {
-   "v": "Vs0OvgVWiZs",
-   "ok": true,
-   "title": "RUTH KADIRI's Husband Thought He Was Playing her Until She Showed Him Pepper — SWEET REVENGE"
-  },
-  {
-   "v": "lvn67yrBu04",
-   "ok": true,
-   "title": "She Hired Him To Act As Her Husband But Was Shocked To See Him Fall Deeply In Love With Her"
-  },
-  {
-   "v": "aHQUpzOlh0k",
-   "ok": true,
-   "title": "He Said He Can't Marry A Crippled & Abandoned Me But God Sent Me A Kind Man That Showed Me True Love"
-  },
-  {
-   "v": "ioJtnxBMfmA",
-   "ok": true,
-   "title": "She Hired Him To Act As Her Husband But Was Shocked To See Him Fall Deeply In Love With Her"
   },
   {
    "v": "5Xqbj1LfeGU",
@@ -8977,6 +8940,21 @@
    "title": "Beware 2"
   },
   {
+   "v": "CMPdjO_B3zo",
+   "ok": true,
+   "title": "Family Fire 1 - (2014) Nigeria Nollywood Movie"
+  },
+  {
+   "v": "n2XWl37Rko4",
+   "ok": true,
+   "title": "Family Fire 2 - (2014) Nigeria Nollywood Movie"
+  },
+  {
+   "v": "eebewzRRIOY",
+   "ok": true,
+   "title": "Family Trouble 2 - (2014) Nigeria Nollywood Movie"
+  },
+  {
    "v": "bxAF6pVpNv0",
    "ok": true,
    "title": "Falling Apart 1"
@@ -10280,46 +10258,6 @@
    "v": "voDJ8iVKbjo",
    "ok": true,
    "title": "He Was Kind To A Strange Lady That Took Him Home But Never Knew He's The Lost Son Of A Billionaire"
-  },
-  {
-   "v": "6AUw40gYfc0",
-   "ok": true,
-   "title": "She Hated Men After Many HeartBreaks But The Kind New Staff Gave Her Reason To Believe In Love Again"
-  },
-  {
-   "v": "HGHBl4RW4G8",
-   "ok": true,
-   "title": "She Hated Men After Many HeartBreaks But The Kind New Staff Gave Her Reason To Believe In Love Again"
-  },
-  {
-   "v": "8i9t17COwHo",
-   "ok": true,
-   "title": "My Husband Abandoned Me For Another Lady Because I'm Pregnant & Fat But God Changed My Story"
-  },
-  {
-   "v": "BfgauE19he4",
-   "ok": true,
-   "title": "My Husband Abandoned Me For Another Lady Because I'm Pregnant & Fat But God Changed My Story"
-  },
-  {
-   "v": "y6Q0YZ5_HEc",
-   "ok": true,
-   "title": "He Cheated On Me With My Best Friend But Was Shocked When I Dumped Him For My Caring Driver"
-  },
-  {
-   "v": "qGmJTcASJEM",
-   "ok": true,
-   "title": "He Cheated On Me With My Best Friend But Was Shocked When I Dumped Him For My Caring Driver"
-  },
-  {
-   "v": "iAmVoA17jk4",
-   "ok": true,
-   "title": "My Friend I Welcomed Into My Home Poisoned My Drink Because She Wanted My Billionaire Husband"
-  },
-  {
-   "v": "5twySGEwmvU",
-   "ok": true,
-   "title": "My Friend I Welcomed Into My Home Poisoned My Drink Because She Wanted My Billionaire Husband"
   },
   {
    "v": "bcWA9zgiS3M",
@@ -12135,6 +12073,21 @@
    "v": "g93m4BNWQZ0",
    "ok": true,
    "title": "Arrogant Rich Lady Was Furious To See BoyFriend Dump Her For A Humble Village Lady"
+  },
+  {
+   "v": "a4c2xDwW9eQ",
+   "ok": true,
+   "title": "How The Smart Wife Made Her Husband's Side-Chicks Take Care Of Him When He Had Stroke"
+  },
+  {
+   "v": "iNVqi0_FuGY",
+   "ok": true,
+   "title": "How The Smart Wife Made Her Husband's Side-Chicks Take Care Of Him When He Had Stroke"
+  },
+  {
+   "v": "Vs0OvgVWiZs",
+   "ok": true,
+   "title": "RUTH KADIRI's Husband Thought He Was Playing her Until She Showed Him Pepper — SWEET REVENGE"
   },
   {
    "v": "C5JiZhSpMlQ",
@@ -14967,6 +14920,21 @@
    "title": "He Only Came For His New Baby I Adopted But Never Imagined He Would Fall In Love With Me"
   },
   {
+   "v": "P58lvg47pE0",
+   "ok": true,
+   "title": "She Was Only Employed As A Maid But She Won The Heart Of The Billionaire's Son With Her Character"
+  },
+  {
+   "v": "ZRU5uYPxNdw",
+   "ok": true,
+   "title": "How The Billionaire's Son Found His Dream Girl In The Hardworking Humble Maid His Father Employed"
+  },
+  {
+   "v": "m-6VI2c-eKg",
+   "ok": true,
+   "title": "How The Billionaire's Son Found His Dream Girl In The Hardworking Humble Maid His Father Employed"
+  },
+  {
    "v": "xmVjU4OlUfU",
    "ok": true,
    "title": "His Sister Humiliated Me Believing I'm Barren But Shocked To Know Her Brother Was The Problem"
@@ -16760,6 +16728,21 @@
    "v": "7fPDK1WEZO4",
    "ok": true,
    "title": "He Humiliated & Abused His Humble Wife But Was Miserable When She Handed Him Her Divorce Papers"
+  },
+  {
+   "v": "lvn67yrBu04",
+   "ok": true,
+   "title": "She Hired Him To Act As Her Husband But Was Shocked To See Him Fall Deeply In Love With Her"
+  },
+  {
+   "v": "aHQUpzOlh0k",
+   "ok": true,
+   "title": "He Said He Can't Marry A Crippled & Abandoned Me But God Sent Me A Kind Man That Showed Me True Love"
+  },
+  {
+   "v": "ioJtnxBMfmA",
+   "ok": true,
+   "title": "She Hired Him To Act As Her Husband But Was Shocked To See Him Fall Deeply In Love With Her"
   },
   {
    "v": "gFSsRNU5sPQ",
@@ -20432,36 +20415,6 @@
    "title": "EXEMPLARY (Latest movie)"
   },
   {
-   "v": "mqpOscwPTpQ",
-   "ok": true,
-   "title": "MATA A YAU | Kashi Na 29B  | AREWA24"
-  },
-  {
-   "v": "ejr_1Y-6KIY",
-   "ok": true,
-   "title": "Mata A Yau | Rashin Ido Mutuwar Tsaye | Kashi Na 153 | AREWA24"
-  },
-  {
-   "v": "ZyjRnCvJ7nQ",
-   "ok": true,
-   "title": "MATA A YAU | Ado da Kwalliyar Mata | KASHI NA 59 | AREWA24"
-  },
-  {
-   "v": "nOBHGDrPq8s",
-   "ok": true,
-   "title": "MATA A YAU | Kashi Na 32A  | AREWA24"
-  },
-  {
-   "v": "eF7AcHwAvRU",
-   "ok": true,
-   "title": "Akushi Da Rufi | | Kashi Na 130 | Percely Rice | AREWA24"
-  },
-  {
-   "v": "u_n5UDokNL8",
-   "ok": true,
-   "title": "Akushi Da Rufi | Kashi Na 130 | Mango Lassi | AREWA24"
-  },
-  {
    "v": "4hPWdv8ZMpM",
    "ok": true,
    "title": "Dadin Kowa | Wasa Farin Girki | Kashi Na Uku (3) | AREWA24"
@@ -20475,101 +20428,6 @@
    "v": "Ol8fIWlYWr8",
    "ok": true,
    "title": "Dadin Kowa | Wasa Farin Girki | Kashi Na 1 | AREWA24"
-  },
-  {
-   "v": "d_HnpMBsQEc",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1071 | AREWA24"
-  },
-  {
-   "v": "GMgtumh2Dmc",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1101 | AREWA24"
-  },
-  {
-   "v": "QXVX4X-Kt5c",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1097 | AREWA24"
-  },
-  {
-   "v": "EyeJ6mwVOqA",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1096 | AREWA24"
-  },
-  {
-   "v": "W6q-jqFqNmc",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1094 | AREWA24"
-  },
-  {
-   "v": "lfc2-d25wIE",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1093 | AREWA24"
-  },
-  {
-   "v": "d152PccqlTc",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1092 | AREWA24"
-  },
-  {
-   "v": "DfjlPRSCdCg",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1091 | AREWA24"
-  },
-  {
-   "v": "Bva6nx4uwCE",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1090 | AREWA24"
-  },
-  {
-   "v": "XkbkeUlQHUQ",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1089 | AREWA24"
-  },
-  {
-   "v": "7sKlOlv5Qmg",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1087 | AREWA24"
-  },
-  {
-   "v": "WGn8XExA31c",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1086 | AREWA24"
-  },
-  {
-   "v": "gHsdwMaiCnU",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1084 | AREWA24"
-  },
-  {
-   "v": "pBMil_-B0e4",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1081 | AREWA24"
-  },
-  {
-   "v": "8fwNz9IOmCI",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1079 | AREWA24"
-  },
-  {
-   "v": "Dsect6kzQbs",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1077 | AREWA24"
-  },
-  {
-   "v": "A4yTWnaKbLE",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1076 | AREWA24"
-  },
-  {
-   "v": "mGP1IDY5E2s",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1074 | AREWA24"
-  },
-  {
-   "v": "JHDmCqlDXto",
-   "ok": true,
-   "title": "Gariya Waye | Kashi Na 1072 | AREWA24"
   },
   {
    "v": "XyQHgjrKJ_0",
@@ -21145,6 +21003,11 @@
    "v": "DBWKwjAYkOA",
    "ok": true,
    "title": "REGARDLESS"
+  },
+  {
+   "v": "RhdV5kTTMOk",
+   "ok": true,
+   "title": "My EVIL Teacher KILLED To Hide The Truth Of My Pregnancy But My Ghost Is Back 2 HUNT- African Movies"
   },
   {
    "v": "dAlo2gOSy-Q",
