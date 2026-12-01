@@ -560,3 +560,41 @@ Result: no new source passes. Remaining free, legitimate catalogues with clean n
   approved channels. Same-name candidates only for The Defender (Realnolly: a different film, Hanks Anuku/Alex Usifo) and
   In Her Shoes (three uploads with different casts and runtimes). No same production found.
 - Result: 0 films recovered; 158 unavailable. No catalogue change, no deploy. Report: reports/removed-2026-12-01.md.
+
+## Round 37 (1 Dec 2026): Hausa/Kannywood and Igbo coverage (0.22.0)
+
+Audit of the 103 approved channels before any change (playable = official YouTube status "available"):
+- Hausa as catalogued: 854 films, 3,518 episodes, 179 series. Of these, 302 "films" and 1,503 episodes (77 series) were
+  AREWA24 talk, magazine, cooking, music, sports, kids and education programmes (Gari Ya Waye — the morning show,
+  Mata A Yau, Akushi Da Rufi, 77%, Kundin Kannywood, H Hip Hop, Taka Leda, Alawar Yara, Waiwaye, Zamantakewa…, many
+  listed as "Part N" films). Hausa drama: 552 films, 2,015 episodes; plus Ali Nuhu's 27 FKD Hausa films and 99 episodes
+  counted as "unconfirmed" because the channel was labelled Hausa+English (English subtitles).
+- Igbo: 1,428 playable films carried an Igbo label, almost all from 18 channels labelled "English and Igbo" by default;
+  1,342 of 1,507 such uploads declare English audio (round 26). Igbo-language films with their own evidence: 31
+  (Nollywoodpicturestv 25, BTAtv 5, Nollywood RealnollyTV 1). Igbo-language episodes: 0.
+- Inventories: every approved Hausa/Igbo channel's upload list is complete (stored = channel total). Unused long uploads
+  on Hausa channels are interviews, livestreams, songs, recaps and talk shows (Hadiza Gabon 195: interviews; AREWA24 301:
+  podcasts, studio shows) — not missing films. Exceptions fixed below: Dadin Kowa's early episodes uploaded in pieces.
+
+Research (web, then YouTube API: handle lookups and 14 name searches, ~1,500 units; manual workflow, no schedule):
+- Approved (all Hausa; owner and evidence in data/channels.json): Dan Hajiya Films Production (@nazir_danhajiya; Naziru
+  Dan Hajiya, producer of Mai Unguwa — Daily Trust 2023), Zinariya Hausa TV (@zinariyahausatv; A Duniya's home channel
+  since 2018 — Daily Reality; series only), Muryar Hausa TV (@muryarhausatv; Al Hayat International, Kano; Wata Shida
+  only — its episodes credit the company; the channel's other films come from many producers without stated rights, the
+  reason it was not approved in round 22), Mansurah Isah TV (@mansurahisahtv; her named channel), M. Soja Concept
+  (@msojaconcept; "M. Soja Concept Nig. Ltd, a professional film production company"), Bakan Gizo TV (@bakangizotv-x9s;
+  "Managing and Authorized by Bakan Gizo Media Nigeria Limited"), El-Mustapha TV (@el-mustaphatv4065; Abba El-Mustapha's
+  JAGA WORLD films, 2003–2008 classics).
+- Not approved: Matar Waye TV (Hausa audio novels, not films), Kamal International (6 uploads, incomplete series),
+  Hausa Series Hub, Yako TV, Misau TV, Hausa Netflix (aggregators/near-empty), Zango TV and Rahama Sadau (uploads
+  list not readable through the API), Sadiq Shanawa/Darasi, Alhaji Sheshe, Jikokin Maigari's own channel (not found
+  apart from M. Soja Concept). Igbo: Uche Nnanna TV (3 films, English-language), Nollywood Igbo Movies and IGBOUKWU TV
+  (aggregators/re-uploads), Igbo Relish/Okwu Igbo (cooking, education), Africa Magic (clips). No legitimate free source of
+  Igbo-language films or series was found; earlier rounds (16, 26, 33) reached the same result.
+- AREWA24 drama on YouTube: Dadin Kowa (+ Sabon Salo), Kwana Casa'in, Zabi Biyu, Littafi, So Sanadi, Badariyya, Duniyar
+  Nan, Tashe. Prefects is a Kenyan-Ugandan series dubbed into Hausa (Monitor, Kampala Edge Times): left out.
+
+Changes (0.22.0): seven channels added; AREWA24 drama only; episodes uploaded in numbered pieces become one episode with
+parts (Dadin Kowa: 31 episodes, 110 in all; Bimbo Ademoye's Sibe E1); channels labelled "English and Igbo" relabelled
+English (Igbo only on a film's own evidence; a title about Igbo — "Ozo N'Igbo", "speaking Igbo" — is not evidence);
+Ali Nuhu relabelled Hausa and his three making-of uploads left out.
