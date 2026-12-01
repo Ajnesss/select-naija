@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.0
+- Hausa/Kannywood: seven official channels added (Dan Hajiya Films Production, Zinariya Hausa TV, Muryar Hausa TV for Wata Shida, Mansurah Isah TV, M. Soja Concept, Bakan Gizo TV, El-Mustapha TV); channel-specific parsing for their numbering (Kashi/Zango, Hausa number words, "2.0" seasons, compilations and excerpts left out).
+- AREWA24: drama series only (Dadin Kowa, Kwana Casa'in, Zabi Biyu, Littafi, So Sanadi, Badariyya, Duniyar Nan, Tashe). Talk, magazine, cooking, music, sports, kids and education programmes are not films or series and are no longer listed; Prefects (a Kenyan-Ugandan series dubbed into Hausa) is left out.
+- Episodes uploaded in numbered pieces ("Dadin Kowa EPSD 10 Prt 1/2/3") are one episode streamed as "Part 1 of 3", … instead of one piece with the others shown as "Another upload"; Dadin Kowa's early season is complete again.
+- Language labels: channels of English-language Igbo-region producers are English (their uploads declare English audio); Igbo is listed only where a film's own title, description or declared audio says so. Ali Nuhu (FKD Production) is Hausa. Making-of uploads left out.
+
 ## 0.20.0
 - Cross-channel re-uploads between Nigerian Movies Plus and AFOREVO STAGE / AFOREVO MAX (same distributor): all three channels re-hashed with one frame method; 62 confirmed films consolidated (39 same film, 23 different cuts), 125 alternative streams added. Both matching frames must be distinctive (not generic footage).
 - The cross-channel class rule is in scripts/frames.js and tested.

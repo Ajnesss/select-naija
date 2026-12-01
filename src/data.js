@@ -203,22 +203,28 @@ function loadData(
     // Series episodes become per-episode links (stream id "<title>:<season>:<episode>").
     for (const e of t.episodes || []) {
       const isYt = platform === 'youtube';
-      const id = `${isYt ? 'yt' : 'dm'}:${e.videoId}`;
-      extraLinks.push({
-        id,
-        titleId: t.id,
-        season: e.season,
-        episode: e.episode,
-        provider: platform,
-        kind: isYt ? 'youtube' : 'external',
-        ytId: isYt ? e.videoId : undefined,
-        url: isYt ? `https://www.youtube.com/watch?v=${e.videoId}` : `https://www.dailymotion.com/video/${e.videoId}`,
-        source: t.channelName || channelNames.get(t.channel),
-        minutes: e.minutes,
-        quality: e.quality,
-        synthetic: true,
-      });
-      discoveredStatus[id] = { lastOk: at, lastCheck: at, checks: [{ at, ok: true }], ukSignal: 'provider' };
+      // An episode uploaded in pieces streams as "Part 1 of 3", "Part 2 of 3", … (like a film in parts).
+      const pieces = e.parts?.length ? e.parts : [{ videoId: e.videoId, minutes: e.minutes, quality: e.quality }];
+      const total = Math.max(...pieces.map((p) => p.part || 1));
+      for (const piece of pieces) {
+        const id = `${isYt ? 'yt' : 'dm'}:${piece.videoId}`;
+        extraLinks.push({
+          id,
+          titleId: t.id,
+          season: e.season,
+          episode: e.episode,
+          provider: platform,
+          kind: isYt ? 'youtube' : 'external',
+          ytId: isYt ? piece.videoId : undefined,
+          url: isYt ? `https://www.youtube.com/watch?v=${piece.videoId}` : `https://www.dailymotion.com/video/${piece.videoId}`,
+          source: t.channelName || channelNames.get(t.channel),
+          ...(e.parts?.length ? { label: `Part ${piece.part} of ${total}`, order: piece.part } : {}),
+          minutes: piece.minutes,
+          quality: piece.quality,
+          synthetic: true,
+        });
+        discoveredStatus[id] = { lastOk: at, lastCheck: at, checks: [{ at, ok: true }], ukSignal: 'provider' };
+      }
     }
     const total = (t.parts || []).length;
     for (const part of t.parts || []) {

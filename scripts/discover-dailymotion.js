@@ -465,7 +465,10 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
   for (const v of videos) {
     if (v.private || (v.status && v.status !== 'published')) continue;
     // Sitcom/drama episodes run 12–20 minutes (Papa Ajasco, House Helps); films and anything unmarked need 20.
-    const looksEpisode = EPISODE_MARK.test(v.title || '');
+    // (also after the channel's spelling rules, which can spell out an episode: "Dadin Kowa EPSD 10 Prt 1" → "… Episode 10 Part 1").
+    let respelled = v.title || '';
+    for (const [pat, rep] of channel.replace || []) respelled = respelled.replace(new RegExp(pat, 'gi'), rep);
+    const looksEpisode = EPISODE_MARK.test(v.title || '') || EPISODE_MARK.test(respelled);
     // Sitcoms whose weekly episodes are named by story, not numbered (channels.json "shows"): "Akpan and Oduma 'Fake NGO'",
     // "Papa Ajasco and Company Classics 'Two Bad Apples' 2". These are episodes of one show, so the global film rules
     // (20-minute floor, the word "skit") do not apply; the channel's own skip list still does.
@@ -488,7 +491,9 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
     // rule can turn "Superstory 'Donaldo' Ep 34 - The Grand Finale" into a plain episode.
     let fixed = v.title || '';
     for (const [pat, rep] of channel.replace || []) fixed = fixed.replace(new RegExp(pat, 'gi'), rep);
-    if (((v.duration || 0) < (looksEpisode ? MIN_EPISODE_SECONDS : MIN_SECONDS) && !shortPart) || SKIP.test(fixed)) continue;
+    // A numbered piece of an episode ("Episode 17 Part 3") may be shorter: the last piece of a 30-minute episode.
+    const episodePiece = /\b(?:episode|epsd?|eps|ep)\.?\s*\d+\s*(?:[-–|,:]\s*)?(?:pt|prt|part)\.?\s*\d/i.test(respelled);
+    if (((v.duration || 0) < (looksEpisode ? (episodePiece ? 8 * 60 : MIN_EPISODE_SECONDS) : MIN_SECONDS) && !shortPart) || SKIP.test(fixed)) continue;
     // Per-channel rules for channels that mix films with event livestreams (channels.json: skip, maxMinutes).
     if (channel.skip && new RegExp(channel.skip, 'i').test(v.title || '')) continue;
     if (channel.maxMinutes && (v.duration || 0) > channel.maxMinutes * 60) continue;
@@ -543,7 +548,9 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
     const sequel = !series && /^final\s+\S/i.test(parsed.name) ? 'final|' : '';
     const key = `${series ? 'S|' : ''}${sequel}${groupKey(parsed.name).replace(/ /g, '')}`;
     if (!groups.has(key)) groups.set(key, { parsed, series, videos: [] });
-    groups.get(key).videos.push({ ...v, ...(parsed.epTitle ? { epTitle: parsed.epTitle } : {}), half: parsed.half, shortPart, finale: !series && parsed.part == null && /\b(?:season\s+)?finale\b|\bfinal\s+(?:part|chapter)\b/i.test(raw), part: parsed.part, season: parsed.season, episode: parsed.episode, year: parsed.year });
+    // An episode uploaded in pieces ("Dadin Kowa EP 17 Part 1/2/3"): the part number after the episode number.
+    const epPartM = series && raw.match(/\b(?:episode|epsd?|eps|ep)\.?\s*\d+\s*(?:[-–|,:]\s*)?(?:pt|prt|part)\.?\s*(\d{1,2})\b/i);
+    groups.get(key).videos.push({ ...v, ...(parsed.epTitle ? { epTitle: parsed.epTitle } : {}), ...(epPartM ? { epPart: Number(epPartM[1]) } : {}), half: parsed.half, shortPart, finale: !series && parsed.part == null && /\b(?:season\s+)?finale\b|\bfinal\s+(?:part|chapter)\b/i.test(raw), part: parsed.part, season: parsed.season, episode: parsed.episode, year: parsed.year });
   }
   if (channel.subtitleIdentity) linkSubtitleParts(groups);
   // A show uploaded partly as "Aiyetoro Town 3" (no word Episode) and partly as "Season 2 Episode 19":
@@ -613,15 +620,29 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
         const k = `${v.season}:${v.episode}`;
         if (!byEp.has(k) || v.duration > byEp.get(k).duration) byEp.set(k, v);
       }
+      // Episodes uploaded in numbered pieces become one episode with parts (part 1 first), instead of one piece
+      // standing in for the episode and the other pieces passing as "another upload".
+      const piecesOf = (v) => {
+        const same = vids.filter((o) => o.season === v.season && o.episode === v.episode && o.epPart != null);
+        const nums = [...new Set(same.map((o) => o.epPart))].sort((a, b) => a - b);
+        if (nums.length < 2) return null;
+        return nums.map((n) => same.filter((o) => o.epPart === n).sort((a, b) => b.duration - a.duration)[0]);
+      };
       const episodes = [...byEp.values()]
         .sort((a, b) => a.season - b.season || a.episode - b.episode)
-        .map((v) => ({
-          season: v.season, episode: v.episode, ...(v.epTitle ? { title: v.epTitle } : {}), videoId: v.id, minutes: Math.round(v.duration / 60), quality: v.definition || undefined,
-          released: new Date(v.created_time * 1000).toISOString(),
-          // Other uploads of the same episode (same length) are backup streams.
-          alternates: vids.filter((o) => o.id !== v.id && o.season === v.season && o.episode === v.episode && sameLength(o.duration, v.duration))
-            .map((o) => ({ videoId: o.id, minutes: Math.round(o.duration / 60), quality: o.definition || undefined })),
-        }));
+        .map((longest) => {
+          const pieces = piecesOf(longest);
+          const v = pieces ? pieces[0] : longest;
+          const inPieces = new Set((pieces || []).map((o) => o.id));
+          return {
+            season: v.season, episode: v.episode, ...(v.epTitle ? { title: v.epTitle } : {}), videoId: v.id, minutes: Math.round((pieces || [v]).reduce((n, o) => n + o.duration, 0) / 60), quality: v.definition || undefined,
+            released: new Date(v.created_time * 1000).toISOString(),
+            ...(pieces ? { parts: pieces.map((o) => ({ part: o.epPart, videoId: o.id, minutes: Math.round(o.duration / 60), quality: o.definition || undefined })) } : {}),
+            // Other uploads of the same episode (same length, same piece) are backup streams.
+            alternates: vids.filter((o) => o.id !== v.id && !inPieces.has(o.id) && o.season === v.season && o.episode === v.episode && sameLength(o.duration, v.duration) && (!pieces || o.epPart === v.epPart))
+              .map((o) => ({ videoId: o.id, minutes: Math.round(o.duration / 60), quality: o.definition || undefined })),
+          };
+        });
       const first = vids.find((v) => v.id === episodes[0].videoId);
       const year = Math.min(...vids.map((v) => v.year || new Date(v.created_time * 1000).getUTCFullYear()));
       titles.push({

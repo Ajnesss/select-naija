@@ -83,12 +83,12 @@
    "platform": "youtube",
    "name": "Uchenna Mbunabo TV",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Uchenna Mbunabo, producer",
    "approved": true,
-   "search": "Uchenna Mbunabo TV"
+   "search": "Uchenna Mbunabo TV",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
@@ -235,23 +235,23 @@
    "platform": "youtube",
    "name": "OrjiTv",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Kingsley Okereke, filmmaker",
    "approved": true,
-   "search": "OrjiTv"
+   "search": "OrjiTv",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
    "name": "Ken Erics TV",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Ken Erics Ugo, producer — the channel the name search found is not the owner's (tiny audience: 20-8,860 subscribers); disabled until the real channel is identified",
    "approved": false,
-   "search": "Ken Erics TV"
+   "search": "Ken Erics TV",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
@@ -320,8 +320,7 @@
    "platform": "youtube",
    "name": "ROCKCELLY TV-NOLLYWOOD",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Rockcelly TV (Anaele Ugochukwu Dominic)",
    "approved": true,
@@ -331,7 +330,8 @@
      "\\bshoki\\b",
      "Shocki"
     ]
-   ]
+   ],
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
@@ -347,12 +347,12 @@
    "platform": "youtube",
    "name": "Global Update Movies Nollywood",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Kenneth Okonkwo, Global Update Movies",
    "approved": true,
-   "search": "Global Update Movies Nollywood"
+   "search": "Global Update Movies Nollywood",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
@@ -409,13 +409,13 @@
    "platform": "youtube",
    "name": "CHINENYE NNEBE MOVIES",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Chinenye Nnebe, actress-producer",
    "approved": false,
    "search": "CHINENYE NNEBE MOVIES",
-   "rejected": "name search matched the actress's personal vlog channel, not her movies channel"
+   "rejected": "name search matched the actress's personal vlog channel, not her movies channel",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
@@ -581,11 +581,50 @@
    "languages": [
     "ha"
    ],
-   "owner": "AREWA24, Hausa TV network (Dadin Kowa, Kwana Casa'in)",
+   "owner": "AREWA24, Hausa TV network and production studio (Dadin Kowa, Kwana Casa'in, Zabi Biyu)",
    "approved": true,
    "search": "AREWA24",
    "episodic": true,
-   "skip": "\\b(culture|kannywood|breakfast) show\\b"
+   "skip": "^(?!.*\\b(?:dadin\\s*kowa|dk\\s+eps\\w*|dandin\\s*kowa|kwana\\s*casa'?\\s*in|zabi\\s*biyu|littafi|so\\s*sanadi|badariyya|duniyar\\s*nan|tashe)\\b)|\\b(culture|kannywood|breakfast) show\\b|\\b(tattaunawa|sharhin|kundin|gabatar\\s+da|tsokaci|trailer|teaser|promo|jinjina)\\b",
+   "note": "Drama series only (round 37): talk, magazine, cooking, music, sports, kids and education programmes (Gari Ya Waye, Mata A Yau, Akushi Da Rufi, 77%, Kundin Kannywood, H Hip Hop, Taka Leda, Alawar Yara, Waiwaye, Zamantakewa, Matasa, Arewa Gen-Z, Climate Change Africa...) are not films or series; Prefects is a Kenyan-Ugandan series dubbed into Hausa (not Nigerian).",
+   "replace": [
+    [
+     "\\b(Kashi|Zango) Na\\s+[A-Za-z' ]+?\\s*\\((\\d+)\\)",
+     "$1 Na $2"
+    ],
+    [
+     "\\bKashi Na Daya\\b",
+     "Kashi Na 1"
+    ],
+    [
+     "\\bKashi Na Hudu\\b",
+     "Kashi Na 4"
+    ],
+    [
+     "\\bKashi Na (\\d+)\\.0\\b",
+     "Kashi Na $1"
+    ],
+    [
+     "\\bEpiseod\\b",
+     "Episode"
+    ],
+    [
+     "^Dandin Kowa\\b",
+     "Dadin Kowa"
+    ],
+    [
+     "^(Kwana Casa'in) Kashi Na (\\d+) AREWA24$",
+     "$1 | Kashi Na $2 | AREWA24"
+    ],
+    [
+     "^(?:DK|Dadin\\s+Kowa)\\s+(?:EPSD?|EPS|EPD|EP)?\\s*(\\d+)\\s*(?:PRT|PART|PT)\\s*(\\d)\\s*$",
+     "Dadin Kowa Episode $1 Part $2"
+    ],
+    [
+     "^(Dadin\\s+Kowa)\\s+(?:EPSD?|EPS|EP)\\s*(\\d+)\\s*$",
+     "$1 Episode $2"
+    ]
+   ]
   },
   {
    "platform": "youtube",
@@ -642,12 +681,12 @@
    "platform": "youtube",
    "name": "Chioma Chukwuka TV",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Chioma Chukwuka Akpotha, actress-producer",
    "approved": true,
-   "search": "Chioma Chukwuka TV"
+   "search": "Chioma Chukwuka TV",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
@@ -767,13 +806,13 @@
    "platform": "youtube",
    "name": "Ali Nuhu",
    "languages": [
-    "ha",
-    "en"
+    "ha"
    ],
    "owner": "Ali Nuhu, Kannywood actor-director, co-chairman of FKD Productions; channel self-described as his own (472 uploads)",
    "approved": true,
    "handle": "@alinuhu74",
-   "skip": "\\b(conversation|fans|interview|behind the scenes)\\b"
+   "skip": "\\b(conversation|fans|interview|behind the scenes)\\b|\\bmaking of\\b|^sirrin (madubin dubawa|ni da ?ke mun dace|sai wata rana)\\b",
+   "languageNote": "Hausa (round 37): FKD Production Hausa films and series; 'English' meant English subtitles"
   },
   {
    "platform": "youtube",
@@ -791,48 +830,48 @@
    "platform": "youtube",
    "name": "Mercy Johnson Okojie TV",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Mercy Johnson Okojie, actress-producer; 'Official home of Mercy Johnson Okojie movies'",
    "approved": true,
-   "handle": "@mercyjohnsonokojietv"
+   "handle": "@mercyjohnsonokojietv",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
    "name": "Destiny Etiko TV",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Destiny Etiko, actress-producer; channel describes itself as her official channel",
    "approved": true,
    "handle": "@destinyetikotv",
    "volumes": true,
    "episodic": true,
-   "skip": "\\b(funeral|burial|reception|birthday|vlog)\\b"
+   "skip": "\\b(funeral|burial|reception|birthday|vlog)\\b",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
    "name": "Yul Edochie TV",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Yul Edochie, actor-director; 'Official Youtube Channel of ... YUL EDOCHIE'",
    "approved": true,
-   "handle": "@yuledochietv"
+   "handle": "@yuledochietv",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
    "name": "Uju Okoli TV",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Uju Okoli, actress-producer; her named channel",
    "approved": true,
-   "handle": "@ujuokolitv"
+   "handle": "@ujuokolitv",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
@@ -967,24 +1006,24 @@
    "platform": "youtube",
    "name": "Mike Ezuruonye TV",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Mike Ezuruonye, actor-director-producer; his named channel",
    "approved": true,
-   "handle": "@mike_ezuruonye"
+   "handle": "@mike_ezuruonye",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
    "name": "Ebele Okaro TV",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Ebele Okaro Onyiuke; 'a video company owned by ... EBELE OKARO ONYIUKE'",
    "approved": true,
    "handle": "@ebeleokarotv",
-   "skip": "\\b(burial|funeral|tribute)\\b"
+   "skip": "\\b(burial|funeral|tribute)\\b",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
@@ -1000,24 +1039,24 @@
    "platform": "youtube",
    "name": "Ekene Umenwa Ogbodo TV",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Ekene Umenwa, actress-producer; her named channel",
    "approved": true,
    "handle": "@ekeneumenwatv",
-   "skip": "\\bofficial (?:traditional |white )?wedding video\\b"
+   "skip": "\\bofficial (?:traditional |white )?wedding video\\b",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
    "name": "LizzyGold TV",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Lizzy Gold, Nollywood actress-producer; her own channel",
    "approved": true,
-   "handle": "@lizzygoldtv"
+   "handle": "@lizzygoldtv",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
@@ -1219,36 +1258,36 @@
    "platform": "youtube",
    "name": "Patience Ozokwo TV",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Patience Ozokwor (Mama G); 'I am Patience Ozokwo Mama G'",
    "approved": true,
-   "handle": "@patienceozokwotv"
+   "handle": "@patienceozokwotv",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
    "name": "Kanayo O Kanayo TV",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Kanayo O. Kanayo, actor-producer; his named channel — disabled after review: uploads are mostly interviews/gist and unrelated videos (e.g. a clothing try-on), so ownership is doubtful",
    "approved": false,
    "handle": "@kanayookanayotv",
-   "family": "kok"
+   "family": "kok",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
    "name": "KOK TV",
    "languages": [
-    "en",
-    "ig"
+    "en"
    ],
    "owner": "Kanayo O. Kanayo; 'Hi, I'm Kanayo O. Kanayo. Welcome to my Youtube channel'",
    "approved": true,
    "handle": "@kokmovieschannel",
-   "family": "kok"
+   "family": "kok",
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
   },
   {
    "platform": "youtube",
@@ -1513,6 +1552,228 @@
     [
      "^(The Olive)\\s*S(\\d+)\\s*~\\s*",
      "$1 Season $2 "
+    ]
+   ]
+  },
+  {
+   "platform": "youtube",
+   "name": "Dan Hajiya Films Production",
+   "languages": [
+    "ha"
+   ],
+   "owner": "Dan Hajiya Films Production, Naziru Dan Hajiya's Kannywood company (Mai Unguwa, Umarni, Mijin Yarinya, Mijina); channel self-described as the company's own",
+   "approved": true,
+   "handle": "@nazir_danhajiya",
+   "numberedParts": true,
+   "skip": "\\b(bayan fage|behind the scenes?|trailer|teaser|promo)\\b",
+   "replace": [
+    [
+     "\\bepisode\\s*\\((\\d+)\\)",
+     "episode $1"
+    ],
+    [
+     "^MIJI NA\\b",
+     "MIJINA"
+    ]
+   ]
+  },
+  {
+   "platform": "youtube",
+   "name": "Zinariya Hausa TV",
+   "languages": [
+    "ha"
+   ],
+   "owner": "Zinariya Hausa TV, producer-broadcaster of the A Duniya series (A Duniya's home channel since 2018, Daily Reality 2022); channel states it produces and broadcasts its series. Series only: older film uploads (other producers' films, often in fragments) are not included",
+   "approved": true,
+   "handle": "@zinariyahausatv",
+   "seriesOnly": true,
+   "minEpisodes": 3,
+   "skip": "^(?!.*\\b(?:a\\s*duniya|aduniya|bayan ta mutu|katangg?a|hakkin rai)\\b)|\\b(kadan daga|anniversery|anniversary|series ss01|trailer|teaser)\\b|^A DUNIYA SERIES",
+   "replace": [
+    [
+     "^A\\s*DUNIYA\\b[^0-9]*?(?:ZANGO NA \\w+\\W*)?(?:NA\\s+)?KASHI(?:\\s+NA)?\\s+(\\d+).*$",
+     "A Duniya Episode $1"
+    ],
+    [
+     "^ADUNIYA\\s+KASHI(?:\\s+NA)?\\s+(\\d+).*$",
+     "A Duniya Episode $1"
+    ],
+    [
+     "^A DUNIYA KASHI NA DAYA$",
+     "A Duniya Episode 1"
+    ],
+    [
+     "^A DUNIYA KASHI NA BIYU$",
+     "A Duniya Episode 2"
+    ],
+    [
+     "^A DUNIYA KASHI NA UKU$",
+     "A Duniya Episode 3"
+    ],
+    [
+     "^A DUNIYA KASHI NA HUDU$",
+     "A Duniya Episode 4"
+    ],
+    [
+     "^A DUNIYA KASHI NA BIYAR$",
+     "A Duniya Episode 5"
+    ],
+    [
+     "^HAKKIN RAI\\s+KASHI(?:\\s+NA)?\\s+0*(\\d+).*$",
+     "Hakkin Rai Episode $1"
+    ],
+    [
+     "^(?:WHO IS BEHIND IT\\? \\| )?KATANGG?A\\s+EPISODE\\s+0*(\\d+).*$",
+     "Katanga Episode $1"
+    ],
+    [
+     "^BAYAN TA MUTU\\s+(?:2\\.0|2)\\s*[\\u2014|\\-]+\\s*EPISODE\\s+0*(\\d+).*$",
+     "Bayan Ta Mutu Season 2 Episode $1"
+    ],
+    [
+     "^BAYAN TA MUTU\\s+(?:\\|\\s*)?EPISODE\\s+0*(\\d+).*$",
+     "Bayan Ta Mutu Episode $1"
+    ],
+    [
+     "^BAYAN TA MUTU\\s+SEASON\\s+2\\s+EPISODE\\s+(\\d+).*$",
+     "Bayan Ta Mutu Season 2 Episode $1"
+    ]
+   ]
+  },
+  {
+   "platform": "youtube",
+   "name": "Muryar Hausa TV",
+   "languages": [
+    "ha"
+   ],
+   "owner": "Muryar Hausa TV, channel of Al Hayat International (Kano; uploads 'Published & Managed by MBR Media Solutions'); official release channel of the series Wata Shida (2025-26, seasons 1-4, premieres and trailers), whose episodes credit Al Hayat International. Wata Shida only: its other films come from many producers without stated rights",
+   "approved": true,
+   "handle": "@muryarhausatv",
+   "seriesOnly": true,
+   "minEpisodes": 3,
+   "skip": "^(?!.*\\bwata shida season\\b)|\\b(kadan daga|trailer|teaser|official trailer)\\b",
+   "replace": [
+    [
+     "\\s*-\\s*Muryar Hausa Tv\\s*$",
+     ""
+    ],
+    [
+     "\\s+20\\d\\d\\s*$",
+     ""
+    ]
+   ]
+  },
+  {
+   "platform": "youtube",
+   "name": "Mansurah Isah TV",
+   "languages": [
+    "ha"
+   ],
+   "owner": "Mansurah Isah, Kannywood actress-producer; her named channel (Bakandamiya, Jodah, Faliha & Falisha, Fanan)",
+   "approved": true,
+   "handle": "@mansurahisahtv",
+   "skip": "\\b(chef mansy|recipe|rayuwa a yau|vlog|girki|trailer|teaser)\\b|yarinyar da tasha"
+  },
+  {
+   "platform": "youtube",
+   "name": "M Soja Concept",
+   "languages": [
+    "ha"
+   ],
+   "owner": "M. Soja Concept Nig. Ltd, Kannywood film production company (Jikokin Mai Gari, Laila, Yan Tiktok Sabon Salo); 'A Professional Film Production Company'",
+   "approved": true,
+   "handle": "@msojaconcept",
+   "skip": "\\b(tattaunawa|hira da|trailer|teaser|bayan fage)\\b",
+   "replace": [
+    [
+     "\\bfull\\s+episode\\b",
+     "Episode"
+    ],
+    [
+     "\\bSEASON\\s*1\\s*\\(",
+     "Season 1 ("
+    ],
+    [
+     "\\bSEASON1\\b",
+     "Season 1"
+    ],
+    [
+     "^(Jikokin Mai gari)\\s+episode\\s+(\\d+)\\s+season\\s+(\\d+)",
+     "$1 Season $3 Episode $2"
+    ],
+    [
+     "^(LAILA)\\s+EPISODE\\s+(\\d+)\\s+SEASON\\s*(\\d+)",
+     "$1 Season $3 Episode $2"
+    ]
+   ]
+  },
+  {
+   "platform": "youtube",
+   "name": "Bakan Gizo TV",
+   "languages": [
+    "ha"
+   ],
+   "owner": "Bakan Gizo TV, 'Managing and Authorized by Bakan Gizo Media Nigeria Limited' (Laure, Musaya, Baiwa Ko Cuta)",
+   "approved": true,
+   "handle": "@bakangizotv-x9s",
+   "skip": "(?:\\bto|&)\\s*\\d+\\b|\\bcomplete\\b|tuna baya|^musaya part 1$|^laure\\W*$|^laure$|'yar maye|kilishin|bleaching|^laure season \\d+$|^laure season 5 episode$|\\b(trailer|teaser)\\b|^baiwa ko cuta$|^ba zama \\d",
+   "replace": [
+    [
+     "^ĹAURE",
+     "LAURE"
+    ],
+    [
+     "^SEASON (\\d+) LAURE EPISODE (\\d+)",
+     "LAURE SEASON $1 EPISODE $2"
+    ],
+    [
+     "^LAURE SEASON (\\d+) LAURE EPISODE",
+     "LAURE SEASON $1 EPISODE"
+    ],
+    [
+     "\\s+ORG\\s*$",
+     ""
+    ]
+   ]
+  },
+  {
+   "platform": "youtube",
+   "name": "El-Mustapha TV",
+   "languages": [
+    "ha"
+   ],
+   "owner": "Abba El-Mustapha, Kannywood actor-producer; channel opened to publish his company JAGA WORLD's films and series ('Shirye Shiryenmu': our productions)",
+   "approved": true,
+   "handle": "@el-mustaphatv4065",
+   "skip": "\\b(hira da|abba gida|gida gida|waka|wakar|trailer|teaser|live)\\b",
+   "replace": [
+    [
+     "^SARAKI FILM ORG \\(EPISODE (\\d+)\\).*$",
+     "Saraki part $1"
+    ],
+    [
+     "^EL-MUSTAPHA(?: FILM)? \\(EP (\\d+)\\).*$",
+     "El-Mustapha part $1"
+    ],
+    [
+     "^'YAN AFRIKA DA TURAWA \\(part (\\d)\\).*$",
+     "'Yan Afrika Da Turawa part $1"
+    ],
+    [
+     "\\s*ORG\\b\\.?",
+     ""
+    ],
+    [
+     "\\bBILONIYA \\(UBAN MASU KUDI\\)",
+     "BILONIYA UBAN MASU KUDI"
+    ],
+    [
+     "^(SAWUN GIWA|QAMSHI|GIRMA) FILM (?:(\\d{4}) )?DAGA KAMFANIN JAGA WORLD\\.?(?:\\s*(\\d{4}))?.*$",
+     "$1 | $2$3"
+    ],
+    [
+     "\\s*\\|\\s*$",
+     ""
     ]
    ]
   }
