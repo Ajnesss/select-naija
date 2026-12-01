@@ -3,8 +3,12 @@ of the named channels (env HASH_CHANNELS, comma-separated). No API calls; only h
 import io, json, os, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageStat
-names = [n.strip() for n in os.environ.get('HASH_CHANNELS', 'AFOREVO STAGE,AFOREVO MAX TV').split(',')]
+# Channels: HASH_CHANNELS, else the workflow's "channels" input (EVIDENCE_CHANNELS). Candidate channels not yet approved
+# are read from the research inventory (research/out/inventory.json) as well as the stored upload lists.
+names = [n.strip() for n in (os.environ.get('HASH_CHANNELS') or os.environ.get('EVIDENCE_CHANNELS') or 'AFOREVO STAGE,AFOREVO MAX TV').split(',')]
 videos = json.load(open('data/youtube-videos.json'))
+if os.path.exists('research/out/inventory.json'):
+    for k, c in json.load(open('research/out/inventory.json')).items(): videos.setdefault(k, c)
 todo = [(c['title'], v['id'], v['duration']) for c in videos.values() if c['title'] in names for v in c['videos']
         if not v.get('private') and v.get('status', 'published') == 'published' and (v.get('duration') or 0) >= 1200]
 def dhash(img):
@@ -23,4 +27,4 @@ def one(item):
     return vid, out
 with ThreadPoolExecutor(24) as ex: res = dict(ex.map(one, todo))
 print('hashed', sum(1 for v in res.values() if v.get('hq2')), 'of', len(todo))
-json.dump(res, open('research/identity/channel-frames.json', 'w'), separators=(',', ':'))
+json.dump(res, open(os.environ.get('EVIDENCE_OUT') or 'research/identity/channel-frames.json', 'w'), separators=(',', ':'))
