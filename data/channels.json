@@ -1032,7 +1032,7 @@
    "handle": "@waptvchannel",
    "seriesOnly": true,
    "minEpisodes": 3,
-   "skip": "\\b(health matta|money matta|marry me|love battle|trends\\.com|workshop|tcoa|talk show|interview|review|brainpower|family talk|giveaway|waparazzi|festival|tutorial|learn a skill|property matta|one on one|walk for life)\\b",
+   "skip": "\\b(health matta|money matta|marry me|love battle|trends\\.com|workshop|tcoa|talk show|interview|review|brainpower|family talk|giveaway|waparazzi|festival|tutorial|learn a skill|property matta|one on one|walk for life|d'?beat ?zone|superstory plus|reloaded plus|asmr|mukbang|on trends\\.com|special coverage|exclusive coverage|premiere|street challenge|wedding show|the price is right|best of \\d{4})\\b",
    "replace": [
     [
      "Papa Ajasco and Company Classic\\b",
@@ -1041,8 +1041,69 @@
     [
      "pepeiye",
      "Pepeye"
+    ],
+    [
+     "^[^|]*\\|\\s*(?=superstory\\b)",
+     ""
+    ],
+    [
+     "^.*?\\s[-–]\\s(?=superstory\\b)",
+     ""
+    ],
+    [
+     "\\s*[-–]\\s*the grand finale\\b",
+     ""
+    ],
+    [
+     "^(?!.*\\b(?:superstory|papa ajasco|akpan|olododo)\\b).*?('[^']+'\\s*ep\\.?\\s*\\d)",
+     "Superstory $1"
+    ],
+    [
+     "(superstory classics?\\b.*?)\\s+part\\s+(\\d+)",
+     "$1 Episode $2"
+    ],
+    [
+     "season finale \\((\\d+)\\)",
+     "Episode $1"
+    ],
+    [
+     "^papa ajasco (?:and|&) company\\s+(?:class\\w*\\s*)?(?=['\"].*\\bepisode\\b)",
+     "Papa Ajasco and Company Classics "
+    ],
+    [
+     "\\bplava\\b",
+     "Palava"
+    ],
+    [
+     "'{2,}",
+     "'"
+    ],
+    [
+     "^'(?=superstory)",
+     ""
+    ],
+    [
+     "(classics )(?!['\"])([^'\"|]+)'(\\s*episode)",
+     "$1'$2'$3"
     ]
-   ]
+   ],
+   "shows": [
+    {
+     "match": "^akpan (?:and|&) oduma\\b(?!\\s+movies?\\b)",
+     "name": "Akpan and Oduma",
+     "seasons": "year"
+    },
+    {
+     "match": "^chief olododo\\b",
+     "name": "Chief Olododo",
+     "seasons": "year"
+    },
+    {
+     "match": "^papa ajasco(?: (?:and|&) company)?(?: company)?(?: family)?\\s*(?:classics?|classcis)?\\s*[:'\"‘“]",
+     "name": "Papa Ajasco and Company Classics"
+    }
+   ],
+   "keepFilms": "\\b(?:akpan and oduma movies?|latest (?:nollywood|nigerian) movie)\\b"
   },
   {
    "platform": "youtube",
@@ -1317,6 +1378,74 @@
    "approved": true,
    "handle": "@realtecobenson",
    "skip": "\\b(interview|behind the scenes|trailer|podcast)\\b"
+  },
+  {
+   "platform": "youtube",
+   "name": "Toyin Abraham TV",
+   "languages": [
+    "yo",
+    "en"
+   ],
+   "owner": "Toyin Abraham Ajeyemi, actress-producer; Legit.ng (27 Jul 2026): her films premiere on her channel Toyin Abraham TV (Alabosi 2)",
+   "approved": true,
+   "handle": "@toyinabrahamtv1",
+   "skip": "\\b(concert|live stream|livestream)\\b"
+  },
+  {
+   "platform": "youtube",
+   "name": "Itelediconstudio",
+   "languages": [
+    "yo"
+   ],
+   "owner": "Ibrahim Yekini Bakare (Itele D Icon), Yoruba actor-director; producer of Koleoso (first Nollywood title past 100M YouTube views, Premium Times)",
+   "approved": true,
+   "handle": "@itelediconstudio"
+  },
+  {
+   "platform": "youtube",
+   "name": "AdaKirikiriTv",
+   "languages": [
+    "en"
+   ],
+   "owner": "Uchechi Treasure Okonkwo (Ada Kirikiri), actress-producer; 'Official YouTube Channel of Uchechi Treasure Okonkwo'",
+   "approved": true,
+   "handle": "@adakirikiri",
+   "family": "adakirikiri"
+  },
+  {
+   "platform": "youtube",
+   "name": "Adakirikiri Studios",
+   "languages": [
+    "en"
+   ],
+   "owner": "Adakirikiri Studios, Uchechi Treasure Okonkwo's production label (her films, credited cast)",
+   "approved": true,
+   "handle": "@adakirikiristudios",
+   "family": "adakirikiri",
+   "skip": "\\b(mentioned you|is live)\\b"
+  },
+  {
+   "platform": "youtube",
+   "name": "Bimbo Oshin Studios",
+   "languages": [
+    "yo"
+   ],
+   "owner": "Bimbo Oshin, Yoruba actress-producer; 'Experience the best of Nollywood Contents by Bimbo Oshin'",
+   "approved": true,
+   "handle": "@bimbooshinstudios"
+  },
+  {
+   "platform": "youtube",
+   "name": "Accelerate TV",
+   "languages": [
+    "en",
+    "pcm"
+   ],
+   "owner": "Accelerate TV (Access Bank-backed media company); original web series Visa on Arrival, The Olive, Corper Shun, Third Avenue, Clinically Speaking",
+   "approved": true,
+   "handle": "@accelerate_tv",
+   "seriesOnly": true,
+   "minEpisodes": 3
   }
  ]
 }

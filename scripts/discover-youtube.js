@@ -129,6 +129,18 @@ async function channelVideos(uploads, key, cached) {
   return { fullAt: cached.fullAt, videos: [...fresh, ...cached.videos] };
 }
 
+// Channel rules (channels.json): seriesOnly for web-series channels whose other uploads are talk shows (keepFilms lets
+// the channel's own complete films through); minEpisodes drops one-off uploads that only look like a series.
+function keepTitle(channel, t, videos = []) {
+  if (channel.seriesOnly && t.type !== 'series') {
+    if (!channel.keepFilms) return false;
+    const ids = new Set((t.parts || []).map((p) => p.videoId));
+    const titles = videos.filter((v) => ids.has(v.id)).map((v) => v.title || '');
+    if (!titles.length || !titles.every((x) => new RegExp(channel.keepFilms, 'i').test(x))) return false;
+  }
+  return !(t.type === 'series' && channel.minEpisodes && (t.episodes || []).length < channel.minEpisodes);
+}
+
 async function main() {
   const key = process.env.YOUTUBE_API_KEY;
   const reparse = process.argv.includes('--reparse'); // rebuild films from the stored lists, no API calls
@@ -180,7 +192,7 @@ async function main() {
       const titles = buildTitles({ ...channel, user: info.id }, videos, { idPrefix: 'snaija-yt' }).map((t) => ({ ...t, channelName: info.title, ...(channel.family ? { family: channel.family } : {}) }))
         // Channel rules (channels.json): seriesOnly for web-series channels whose other uploads are talk shows;
         // minEpisodes drops one-off uploads that only look like a series.
-        .filter((t) => !(channel.seriesOnly && t.type !== 'series') && !(t.type === 'series' && channel.minEpisodes && (t.episodes || []).length < channel.minEpisodes));
+        .filter((t) => keepTitle(channel, t, videos));
       result.channels[info.id] = { name: info.title, handle: channel.handle, subscribers: info.subscribers, videos: videos.length, films: titles.length };
       result.titles.push(...titles);
       console.log(`${info.title}: ${videos.length} videos → ${titles.length} films`);
@@ -192,7 +204,7 @@ async function main() {
       let kept;
       if (id && videoCache[id]?.videos) {
         kept = buildTitles({ ...channel, user: id }, videoCache[id].videos, { idPrefix: 'snaija-yt' }).map((t) => ({ ...t, channelName: videoCache[id].title || channel.name, ...(channel.family ? { family: channel.family } : {}) }))
-          .filter((t) => !(channel.seriesOnly && t.type !== 'series') && !(t.type === 'series' && channel.minEpisodes && (t.episodes || []).length < channel.minEpisodes));
+          .filter((t) => keepTitle(channel, t, videoCache[id].videos));
       } else kept = (previous?.titles || []).filter((t) => id && t.channel === id);
       result.titles.push(...kept);
       result.channels[id || channel.channelId || channel.handle] = { error: err.message, keptFromPreviousRun: kept.length };
@@ -227,4 +239,4 @@ async function main() {
 
 if (require.main === module) main();
 
-module.exports = { seconds, geoblocking, resolveChannel, channelVideos };
+module.exports = { seconds, geoblocking, keepTitle, resolveChannel, channelVideos };

@@ -172,8 +172,9 @@ function parseTitle(raw) {
   s = s.replace(/\s*\([^)]*$/, '').trim() || s;
   const name = s
     .toLowerCase()
-    .replace(/(^|[\s(\-])([a-zà-ÿ])/g, (m, pre, c) => pre + c.toUpperCase())
-    .replace(/\b(Of|The|And|In|On|A|An|To|For)\b/g, (w, _x, i) => (i === 0 ? w : w.toLowerCase()));
+    // A word opening a quote is capitalised too: "Superstory 'Money Palava'" (not 'money Palava').
+    .replace(/(^['"‘“]?|[\s(\-]['"‘“]?)([a-zà-ÿ])/g, (m, pre, c) => pre + c.toUpperCase())
+    .replace(/\b(Of|The|And|In|On|A|An|To|For)\b/g, (w, _x, i, str) => (i === 0 || /['"‘“]/.test(str[i - 1]) ? w : w.toLowerCase()));
   // "WIFE MARKET 2 -(PART 2)", "GIRLS THREE - (season 3)": the number already in the name is the sequel number, not a part.
   const WORDN = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
   const tailN = name.match(/\s(\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten)$/i);
@@ -345,12 +346,90 @@ function linkSubtitleParts(groups) {
   }
 }
 
+/** The channel "shows" rule (if any) an upload belongs to. Uploads numbered as episodes keep the normal series parsing. */
+function showFor(channel, title) {
+  if (!channel.shows) return null;
+  let raw = title;
+  for (const [pat, rep] of channel.replace || []) raw = raw.replace(new RegExp(pat, 'gi'), rep);
+  if (EPISODE_MARK.test(raw)) return null;
+  const rule = channel.shows.find((r) => new RegExp(r.match, 'i').test(raw));
+  return rule ? { rule, raw } : null;
+}
+
+const smallWords = (w, i) => (i === 0 ? w : w.toLowerCase());
+/** Story name and part of a show upload: "Akpan and Oduma Season 12 'Rent Saga' | Latest…" → { name: "Rent Saga", part: null }. */
+function showStory(raw, rule) {
+  let s = raw.replace(new RegExp(rule.match, 'i'), '');
+  s = s.split('|')[0].replace(/\s*[-–]\s*remastered\b.*$/i, '');
+  s = s.replace(/^\s*(?:season\s*\d+|s\d+)\b/i, '').replace(/^[\s:–-]+/, '');
+  let part = null;
+  s = s.replace(/[\s'"’”.]+$/, '');
+  const pm = s.match(/\s*(?:\(\s*)?(?:pt\.?|part)\s*(\d+)\s*\)?\s*['"’]*\s*$/i) || s.match(/['"’]+\s*(\d{1,2})\s*$/) || s.match(/\s*\((\d{1,2})\)\s*$/)
+    || (/[a-z]{3}/i.test(s.replace(/\s\d{1,2}\s*$/, '')) ? s.match(/\s(\d{1,2})\s*$/) : null);
+  if (pm) { part = Number(pm[1]); s = s.slice(0, pm.index) + (pm[0].match(/['"’]/) && !/^\s*(?:pt|part|\()/i.test(pm[0]) ? "'" : ''); }
+  s = s.replace(/\s*(?:pt\.?|part)\s*\d+\s*['"’]*\s*$/i, '');
+  s = s.replace(/^[\s'"‘’“”]+|[\s'"‘’“”.]+$/g, '').replace(/\s{2,}/g, ' ').trim();
+  if (s.length < 2) return null;
+  const name = s.toLowerCase().replace(/(^|[\s(\-/])([a-zà-ÿ0-9])/g, (m, pre, c) => pre + c.toUpperCase())
+    .split(' ').map((w, i) => (/^(Of|The|And|In|On|A|An|To|For|With|From|By|At|Vs)$/.test(w) ? smallWords(w, i) : w)).join(' ');
+  return { name, part };
+}
+
+/** Number the episodes of each "shows" group: by season (upload year, or 1), stories in upload order, parts in order.
+ *  Two uploads of the same story part share an episode number (the longer one plays; one of the same length is a backup).
+ *  Stories that already form their own numbered series on the channel ("… 'Mischief Maker' Episode 2") are left out. */
+function numberShowEpisodes(groups) {
+  for (const g of groups.values()) {
+    if (!g.show) continue;
+    const prefix = groupKey(g.show.name).replace(/ /g, '');
+    const own = g.videos.filter((v) => v.show);
+    const others = g.videos.filter((v) => !v.show);
+    const kept = own.filter((v) => !groups.has(`S|${prefix}${v.storyKey}`));
+    const year = (v) => new Date((v.created_time || 0) * 1000).getUTCFullYear();
+    const seasonOf = (v) => (g.show.seasons === 'year' ? year(v) : 1);
+    // A story belongs to the season of its first upload (a later "Remastered" re-upload stays with it).
+    const allStories = new Map();
+    for (const v of kept) { if (!allStories.has(v.storyKey)) allStories.set(v.storyKey, []); allStories.get(v.storyKey).push(v); }
+    const first = (list) => list.reduce((a, b) => ((a.created_time || 0) <= (b.created_time || 0) ? a : b));
+    const bySeason = new Map();
+    for (const list of allStories.values()) { const s = seasonOf(first(list)); if (!bySeason.has(s)) bySeason.set(s, []); bySeason.get(s).push(list); }
+    for (const [season, storyLists] of bySeason) {
+      const order = storyLists.sort((a, b) => Math.min(...a.map((v) => v.created_time || 0)) - Math.min(...b.map((v) => v.created_time || 0)));
+      let n = Math.max(0, ...others.filter((v) => v.season === season).map((v) => v.episode || 0));
+      for (const story of order) {
+        const parts = [...new Set(story.map((v) => v.storyPart || 0))].sort((a, b) => a - b);
+        for (const p of parts) {
+          n += 1;
+          const many = parts.length > 1 || p > 0;
+          for (const v of story.filter((x) => (x.storyPart || 0) === p)) Object.assign(v, { season, episode: n, epTitle: many && p ? `${v.story} (Part ${p})` : v.story });
+        }
+      }
+    }
+    g.videos = [...others, ...kept];
+  }
+}
+
 function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFFERENT_UPLOADS } = {}) {
   const groups = new Map();
   for (const v of videos) {
     if (v.private || (v.status && v.status !== 'published')) continue;
     // Sitcom/drama episodes run 12–20 minutes (Papa Ajasco, House Helps); films and anything unmarked need 20.
     const looksEpisode = EPISODE_MARK.test(v.title || '');
+    // Sitcoms whose weekly episodes are named by story, not numbered (channels.json "shows"): "Akpan and Oduma 'Fake NGO'",
+    // "Papa Ajasco and Company Classics 'Two Bad Apples' 2". These are episodes of one show, so the global film rules
+    // (20-minute floor, the word "skit") do not apply; the channel's own skip list still does.
+    const show = showFor(channel, v.title || '');
+    if (show) {
+      if ((v.duration || 0) < MIN_EPISODE_SECONDS || (channel.skip && new RegExp(channel.skip, 'i').test(v.title || '')) || !ukAllowed(v.geoblocking)) continue;
+      const story = showStory(show.raw, show.rule);
+      if (!story) continue;
+      const k = `S|${groupKey(show.rule.name).replace(/ /g, '')}`;
+      if (!groups.has(k)) groups.set(k, { parsed: { name: show.rule.name, part: null, year: null, cast: [] }, series: true, videos: [] });
+      const g = groups.get(k);
+      g.show = show.rule;
+      g.videos.push({ ...v, show: true, story: story.name, storyKey: groupKey(story.name).replace(/ /g, ''), storyPart: story.part });
+      continue;
+    }
     // A numbered part of a multi-part film can run 12–20 minutes ("The Engagement Season 2", 19 min). It is kept only
     // when the same film has at least one full-length upload (checked after grouping), so lone short clips stay out.
     const shortPart = !looksEpisode && !channel.episodic && !channel.seriesOnly && !(channel.languages || []).includes('ha') && (v.duration || 0) >= MIN_EPISODE_SECONDS && (v.duration || 0) < MIN_SECONDS && PART_MARK.test(v.title || '');
@@ -443,6 +522,7 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
       groups.set(`${key}#${i + 1}`, { parsed: { ...g.parsed }, series: false, videos, idSuffix: String(first.id).replace(/[^A-Za-z0-9]/g, '').slice(0, 6).toLowerCase() });
     });
   }
+  numberShowEpisodes(groups);
   const titles = [];
   for (const { parsed, series, videos: vids, idSuffix } of groups.values()) {
     const uploadedAt = new Date(Math.max(...vids.map((v) => v.created_time || 0)) * 1000).toISOString();
@@ -460,7 +540,7 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
       const episodes = [...byEp.values()]
         .sort((a, b) => a.season - b.season || a.episode - b.episode)
         .map((v) => ({
-          season: v.season, episode: v.episode, videoId: v.id, minutes: Math.round(v.duration / 60), quality: v.definition || undefined,
+          season: v.season, episode: v.episode, ...(v.epTitle ? { title: v.epTitle } : {}), videoId: v.id, minutes: Math.round(v.duration / 60), quality: v.definition || undefined,
           released: new Date(v.created_time * 1000).toISOString(),
           // Other uploads of the same episode (same length) are backup streams.
           alternates: vids.filter((o) => o.id !== v.id && o.season === v.season && o.episode === v.episode && sameLength(o.duration, v.duration))
@@ -484,7 +564,7 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
         posterShape: 'landscape',
         sources: { all: `${channel.platform === 'youtube' ? 'YouTube' : 'Dailymotion'} channel ${channel.name} (${channel.user})` },
         channel: channel.user,
-        videos: episodes.map((e) => ({ season: e.season, episode: e.episode, released: e.released })),
+        videos: episodes.map((e) => ({ season: e.season, episode: e.episode, ...(e.title ? { title: e.title } : {}), released: e.released })),
         episodes,
       });
       continue;
