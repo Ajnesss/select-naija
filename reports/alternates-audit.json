@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-01T14:17:51.068Z",
+ "generatedAt": "2026-12-01T17:43:21.373Z",
  "summary": {
-  "filmsChecked": 1372,
-  "uploads": 3170,
-  "available": 3100,
-  "allAvailableReturned": 1372,
+  "filmsChecked": 1375,
+  "uploads": 3175,
+  "available": 3104,
+  "allAvailableReturned": 1375,
   "withDuplicateStreams": 0,
   "unavailableReturned": 0,
-  "splitEntries": 41,
-  "splitReturningOnlyOwn": 41,
-  "foundBySearch": 1338
+  "splitEntries": 42,
+  "splitReturningOnlyOwn": 42,
+  "foundBySearch": 1340
  },
  "rows": [
   {
@@ -16572,16 +16572,14 @@
    "home": "snaija-yt-she-was-broke-miserable-after-her-step-mother-took-all-her-money-but-god-sent-her-a-kind-man-2025",
    "split": false,
    "own": 2,
-   "available": 1,
+   "available": 0,
    "allReturned": true,
    "unavailableReturned": 0,
    "duplicates": 0,
    "foreign": 0,
-   "found": true,
+   "found": false,
    "name": "She Was Broke & Miserable After Her Step-Mother Took All Her Money But God Sent Her a Kind Man",
-   "expectedYt": [
-    "kLRjwUQ0ovQ"
-   ]
+   "expectedYt": []
   },
   {
    "id": "snaija-yt-she-rejected-abandoned-me-but-was-shocked-to-see-me-happily-married-to-her-friend-2025",
@@ -24250,6 +24248,39 @@
    ]
   },
   {
+   "id": "snaija-yt-premonition-2023",
+   "home": "snaija-yt-premonition-2023",
+   "split": true,
+   "own": 1,
+   "available": 1,
+   "allReturned": true,
+   "unavailableReturned": 0,
+   "duplicates": 0,
+   "foreign": 0,
+   "found": true,
+   "name": "Premonition",
+   "expectedYt": [
+    "6m631gQDtI4"
+   ]
+  },
+  {
+   "id": "snaija-yt-fighting-self-2023",
+   "home": "snaija-yt-fighting-self-2023",
+   "split": false,
+   "own": 2,
+   "available": 2,
+   "allReturned": true,
+   "unavailableReturned": 0,
+   "duplicates": 0,
+   "foreign": 0,
+   "found": true,
+   "name": "Fighting Self",
+   "expectedYt": [
+    "neGrfhX_bo0",
+    "-yw_1ZyEl0Y"
+   ]
+  },
+  {
    "id": "snaija-yt-all-for-you-2022",
    "home": "snaija-yt-all-for-you-2022",
    "split": false,
@@ -24298,6 +24329,23 @@
    "expectedYt": [
     "7r_E2UyrFIw",
     "PoiPfXjMEwQ"
+   ]
+  },
+  {
+   "id": "snaija-yt-regardless-2022",
+   "home": "snaija-yt-regardless-2022",
+   "split": false,
+   "own": 2,
+   "available": 2,
+   "allReturned": true,
+   "unavailableReturned": 0,
+   "duplicates": 0,
+   "foreign": 0,
+   "found": true,
+   "name": "Regardless",
+   "expectedYt": [
+    "u5eOoTRqv_s",
+    "DBWKwjAYkOA"
    ]
   }
  ]

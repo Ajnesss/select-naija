@@ -1,29 +1,29 @@
 {
- "generatedAt": "2026-12-01T14:16:39.737Z",
+ "generatedAt": "2026-12-01T17:42:18.012Z",
  "summary": {
-  "absorbedEntries": 527,
+  "absorbedEntries": 528,
   "categories": {
-   "preservedPlayable": 519,
+   "preservedPlayable": 520,
    "preservedUnavailable": 8,
    "notReturned": 0,
    "lost": 0,
    "excluded": 0
   },
-  "absorbedUploads": 868,
-  "uploadsRetained": 868,
-  "uploadsAvailable": 854,
-  "uploadsReturned": 854,
-  "aliasesKept": 527,
-  "oldTitleFindsKept": 519,
-  "oldTitleTopResult": 519,
-  "oldIdStillResolves": 527,
-  "keptEntries": 431,
-  "keptAllAvailableReturned": 431,
+  "absorbedUploads": 869,
+  "uploadsRetained": 869,
+  "uploadsAvailable": 855,
+  "uploadsReturned": 855,
+  "aliasesKept": 528,
+  "oldTitleFindsKept": 520,
+  "oldTitleTopResult": 520,
+  "oldIdStillResolves": 528,
+  "keptEntries": 432,
+  "keptAllAvailableReturned": 432,
   "keptUnavailableReturned": 0,
   "keptDuplicateStreams": 0,
-  "keptTwoPlusReturned": 423,
-  "preferredTitleFindsOnce": 423,
-  "duplicateEntriesInSearch": 4
+  "keptTwoPlusReturned": 424,
+  "preferredTitleFindsOnce": 424,
+  "duplicateEntriesInSearch": 3
  },
  "absorbed": [
   {
@@ -16114,6 +16114,32 @@
    "oldIdStreamsMatch": true,
    "metaResolves": true,
    "category": 1
+  },
+  {
+   "id": "snaija-yt-her-little-sister-she-pretended-to-be-among-just-to-avoid-being-laughed-at-2025",
+   "name": "Her Little Sister- She Pretended to Be Among Just to Avoid Being Laughed At",
+   "channel": "Adakirikiri Studios ",
+   "home": "snaija-yt-her-little-sister-2026",
+   "homeName": "Her Little Sister",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "3_ywgM1QRf4",
+     "inLinks": true,
+     "available": true,
+     "status": "ok",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 1
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 1
   }
  ],
  "kept": [
@@ -19091,7 +19117,7 @@
    "unavailableReturned": [],
    "duplicates": 0,
    "searchPreferred": true,
-   "duplicateEntries": 3
+   "duplicateEntries": 2
   },
   {
    "home": "snaija-yt-maid-fell-in-love-with-the-gate-man-but-was-shocked-to-see-he-is-a-billionaire-searching-for-a-wife-2025",
@@ -21280,6 +21306,18 @@
   {
    "home": "snaija-yt-partial-blindness-2026",
    "name": "Partial Blindness",
+   "links": 2,
+   "available": 2,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-her-little-sister-2026",
+   "name": "Her Little Sister",
    "links": 2,
    "available": 2,
    "returned": 2,

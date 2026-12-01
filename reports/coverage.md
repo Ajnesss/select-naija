@@ -1,4 +1,4 @@
-# Playable coverage — 2026-12-01 14:21 UTC
+# Playable coverage — 2026-12-01 17:46 UTC
 
 Definitions:
 - **Playable**: YouTube, the official API reports the video available (every 4 h; YouTube streams themselves are not fetched). Live providers (FaithStream), the full stream check passed in the latest nightly run (playlist, variant and video segments recognised).
@@ -7,28 +7,28 @@ Definitions:
 - **Independent providers**: playable streams from 2+ different providers (e.g. YouTube and FaithStream).
 - **Nuvio device-tested**: the user confirmed playback on a real device (data/device-playback.json). Automated checks are not device tests.
 
-Every film figure uses the same population: all 18255 films in the catalogue.
+Every film figure uses the same population: all 18244 films in the catalogue.
 
 | Films | Count | Share of catalogue |
 | --- | --- | --- |
-| In the catalogue | 18255 | 100% |
-| At least one playable stream | 15948 | 87.4% |
-| Several playable streams, same provider | 1428 | 7.8% |
-| …of which on several YouTube channels | 190 | 1.0% |
+| In the catalogue | 18244 | 100% |
+| At least one playable stream | 15939 | 87.4% |
+| Several playable streams, same provider | 1431 | 7.8% |
+| …of which on several YouTube channels | 191 | 1.0% |
 | Playable from 2+ independent providers | 15 | 0.1% |
-| Stream listed, none playable at last check | 165 | 0.9% |
-| Incomplete: some parts never uploaded (not counted as playable) | 327 | 1.8% |
+| Stream listed, none playable at last check | 167 | 0.9% |
+| Incomplete: some parts never uploaded (not counted as playable) | 323 | 1.8% |
 | No in-app stream at all | 1815 | 9.9% |
 | …of which only an outside-app link (Tubi, Prime, Netflix…) | 1660 | |
-| Stable (playable in ≥ 90% of checks over 14 days) | 15773 | 86.4% |
+| Stable (playable in ≥ 90% of checks over 14 days) | 15761 | 86.4% |
 | Nuvio device-tested (title + provider pairs) | 1 | |
 
 | Episodes | Count |
 | --- | --- |
-| With a stream source | 6338 |
-| Playable | 6333 (99.9%) |
+| With a stream source | 6428 |
+| Playable | 6423 (99.9%) |
 | Playable from 2+ independent providers | 0 |
-| Series with playable episodes | 465 |
+| Series with playable episodes | 466 |
 
 ## Playable coverage by source
 
@@ -36,8 +36,8 @@ YouTube channels count as one provider. Independent providers are streaming serv
 
 | | Films | Episodes |
 | --- | --- | --- |
-| Playable via YouTube | 15933 | 6316 |
-| …YouTube only | 15918 | 6316 |
+| Playable via YouTube | 15924 | 6406 |
+| …YouTube only | 15909 | 6406 |
 | Playable via an independent provider | 30 | 17 |
 | …independent provider only (not on YouTube) | 15 | 17 |
 | …FaithStream | 30 | 17 |
@@ -48,11 +48,11 @@ YouTube channels count as one provider. Independent providers are streaming serv
 | | Films | Episodes | Series with playable episodes |
 | --- | --- | --- | --- |
 | At the start | 12535 | 3715 | 229 |
-| Now | 15948 | 6333 | 465 |
-| Newly playable | 4719 | 2974 | |
-| …via YouTube | 4719 | 2974 | |
+| Now | 15939 | 6423 | 466 |
+| Newly playable | 4721 | 3101 | |
+| …via YouTube | 4721 | 3101 | |
 | …via an independent provider | 1 | 0 | |
-| Playable at the start, not now | 1306 | | |
+| Playable at the start, not now | 1317 | | |
 
 ## Playable films by language
 
@@ -60,17 +60,17 @@ Primary language: one per film, so the rows add up to the playable total. Eviden
 
 | Language | Playable (primary language) | Playable (available in, overlapping) | Listed (available in) |
 | --- | --- | --- | --- |
-| en | 10401 | 12151 | 12298 |
-| yo | 2699 | 2984 | 3002 |
-| ig | 31 | 1427 | 1429 |
+| en | 10390 | 12141 | 12290 |
+| yo | 2700 | 2985 | 3003 |
+| ig | 31 | 1428 | 1430 |
 | ha | 854 | 881 | 881 |
 | bin | 239 | 261 | 261 |
 | pcm | 0 | 3 | 3 |
 | several Nigerian languages | 3 | | |
-| unconfirmed (multi-language channel, no evidence) | 1721 | | |
-| **Total** | **15948** | | |
+| unconfirmed (multi-language channel, no evidence) | 1722 | | |
+| **Total** | **15939** | | |
 
 ## Provider failure rate (share of failed checks: YouTube over its recent checks, live providers over 7 days)
 
-- YouTube: 0.30%
+- YouTube: 0.37%
 - faithstream: 0.00%
