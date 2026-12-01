@@ -227,4 +227,4 @@ async function main() {
 
 if (require.main === module) main();
 
-module.exports = { seconds, geoblocking };
+module.exports = { seconds, geoblocking, resolveChannel, channelVideos };

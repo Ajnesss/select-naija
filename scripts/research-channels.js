@@ -36,8 +36,27 @@ async function describe(id) {
   };
 }
 
+// Inventory mode (research only): candidates marked "inventory": true with an @handle get their complete upload list,
+// read with discovery's own code and in its cache format, written to research/out/inventory.json, so a channel's
+// films and episodes can be classified offline before it is approved.
+async function inventory(list) {
+  const { resolveChannel, channelVideos } = require('./discover-youtube');
+  const out = {};
+  for (const cand of list.filter((c) => c.inventory && c.q.startsWith('@'))) {
+    try {
+      const info = await resolveChannel({ handle: cand.q }, key);
+      const got = await channelVideos(info.uploads, key, null);
+      out[info.id] = { ...got, title: info.title, subscribers: info.subscribers, handle: cand.q };
+      console.log(`inventory ${cand.q}: ${info.title}, ${got.videos.length} uploads`);
+    } catch (err) { console.log(`inventory ${cand.q}: ERROR ${err.message}`); }
+  }
+  fs.mkdirSync(path.join(__dirname, '..', 'research', 'out'), { recursive: true });
+  fs.writeFileSync(path.join(__dirname, '..', 'research', 'out', 'inventory.json'), JSON.stringify(out));
+}
+
 (async () => {
   const list = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'research', 'channel-candidates.json'), 'utf8'));
+  if (list.some((c) => c.inventory)) return inventory(list);
   const out = [];
   for (const cand of list) {
     try {
