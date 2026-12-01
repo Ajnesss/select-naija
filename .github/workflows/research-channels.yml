@@ -1,7 +1,11 @@
 name: Research YouTube channels
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'candidates (default) or removed (status of research/removed-videos.json)'
+        default: candidates
 
 permissions:
   contents: write
@@ -18,11 +22,12 @@ jobs:
       - name: Look up candidates
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          RESEARCH_MODE: ${{ inputs.mode }}
         run: node scripts/research-channels.js
       - name: Save results
         run: |
           git config user.name "select-naija-research"
           git config user.email "actions@users.noreply.github.com"
-          git add research/out/channels.json research/out/inventory.json 2>/dev/null || git add research/out/channels.json
+          git add research/out/ 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Research channel lookup $(date -u +%Y-%m-%dT%H:%M)"
           for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done

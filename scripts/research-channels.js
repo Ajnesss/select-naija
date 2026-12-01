@@ -54,7 +54,44 @@ async function inventory(list) {
   fs.writeFileSync(path.join(__dirname, '..', 'research', 'out', 'inventory.json'), JSON.stringify(out));
 }
 
+// Removed-video mode (research only): research/removed-videos.json { channels: [channel ids], videos: [video ids] }.
+// For each video: re-read by the videos API (still missing?), its entry in the channel's uploads playlist (YouTube
+// lists a video made private as "Private video" and a deleted one as "Deleted video"; a video missing from the list
+// was removed from the channel), and the public oEmbed status (404 not found, 401/403 not embeddable or private).
+async function removed(spec) {
+  const want = new Set(spec.videos);
+  const out = {};
+  for (const id of spec.videos) out[id] = { videosApi: 'missing', playlist: 'absent', oembed: null };
+  for (let i = 0; i < spec.videos.length; i += 50) {
+    const body = await api(`videos?part=status,contentDetails&id=${spec.videos.slice(i, i + 50).join(',')}`);
+    for (const v of body.items || []) out[v.id].videosApi = { privacy: v.status.privacyStatus, embeddable: v.status.embeddable, upload: v.status.uploadStatus, rejection: v.status.rejectionReason || null, region: v.contentDetails.regionRestriction || null };
+  }
+  for (const cid of spec.channels) {
+    const c = (await api(`channels?part=contentDetails&id=${cid}`)).items?.[0];
+    if (!c) continue;
+    let pageToken = '';
+    do {
+      const body = await api(`playlistItems?part=snippet,status&maxResults=50&playlistId=${c.contentDetails.relatedPlaylists.uploads}${pageToken ? `&pageToken=${pageToken}` : ''}`);
+      for (const it of body.items || []) {
+        const vid = it.snippet?.resourceId?.videoId;
+        if (want.has(vid)) out[vid].playlist = { title: it.snippet.title, privacy: it.status?.privacyStatus || null };
+      }
+      pageToken = body.nextPageToken || '';
+    } while (pageToken);
+  }
+  for (const id of spec.videos) {
+    try { const r = await fetch(`https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${id}&format=json`, { signal: AbortSignal.timeout(15000) }); out[id].oembed = r.status; } catch { out[id].oembed = 'error'; }
+  }
+  fs.mkdirSync(path.join(__dirname, '..', 'research', 'out'), { recursive: true });
+  fs.writeFileSync(path.join(__dirname, '..', 'research', 'out', 'removed.json'), JSON.stringify(out, null, 1));
+  const tally = {};
+  for (const r of Object.values(out)) { const k = `api:${typeof r.videosApi === 'string' ? r.videosApi : r.videosApi.privacy} list:${typeof r.playlist === 'string' ? r.playlist : r.playlist.title === 'Private video' ? 'private' : r.playlist.title === 'Deleted video' ? 'deleted' : 'listed'} oembed:${r.oembed}`; tally[k] = (tally[k] || 0) + 1; }
+  console.log(JSON.stringify(tally, null, 1));
+}
+
 (async () => {
+  const removedSpec = path.join(__dirname, '..', 'research', 'removed-videos.json');
+  if (process.env.RESEARCH_MODE === 'removed' && fs.existsSync(removedSpec)) return removed(JSON.parse(fs.readFileSync(removedSpec, 'utf8')));
   const list = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'research', 'channel-candidates.json'), 'utf8'));
   if (list.some((c) => c.inventory)) return inventory(list);
   const out = [];
