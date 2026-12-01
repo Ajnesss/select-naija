@@ -462,3 +462,36 @@ Independent providers: nothing new could be integrated; see rounds 1–21 for th
 - Calibration: 241,676 NMP×AFOREVO pairs that cannot be the same video (runtimes 10%+ apart): 0 two-frame matches, 0.02% one-frame.
 - Candidates by running time, not titles: 1,070,010 upload pairs within 5%, plus 16,567 complete-upload vs two-part comparisons. 799 entry pairs had a frame match: 39 same film, 23 different cuts (merged: 62 groups), 25 different films, 0 likely, 712 unable (361 cross-position only, 301 one frame, 50 two frames but one generic or casts conflicting).
 - Titles and descriptions of matched pairs describe unrelated plots: the distributor re-titles films with new clickbait; titles are not evidence either way. Of the 2 confirmed pairs where both credit a cast, both share an actor.
+
+## Round 32 (1 Dec 2026): independent provider discovery, Round 1
+
+| Platform | Finding | Verdict |
+|---|---|---|
+| **Fawesome** (fawesome.tv, Future Today Inc.) | Free, ad-supported (Google IMA client-side ads), no account needed on the web. Real Nigerian films verified in browser: *Chance* (2022, Mofe Duncan; 1h48m, 1080p) and *Living In Bondage: Breaking Free* (2h29m) both played. Stream = plain HLS on CloudFront (`d8mvsutu6vcns.cloudfront.net/files/…/<id>/s<id>.m3u8`), no query token, no cookies, no referer, CORS `*`, no DRM (mediaKeys false). Stream URL is found through Fawesome's own API, which needs a site-issued `auth-token`; that call was not tested (blocked as unauthorised access). ToS: personal, non-commercial use; linking allowed; official "Embeddable Player" allowed with a link back; automated access only at human rates | **B** — open question: a legitimate way to resolve streams (and keep ads) |
+| Demand Africa (watch.demandafrica.com, The Africa Channel) | Mostly subscription ($6.99/month); small "Free" row, no Nigerian films seen; runs on Simplestream. ToS s.5–6 bars automated access, framing, third-party apps and indexing | C |
+| Igbowood (igbowood.base44.app) | "App not found" (404) | C — offline |
+| videos.igbopeople.org/movies | "No movies found" | C |
+| ToriBOX | Vertical micro-drama web app, paid model | C |
+| Cinema Yoruba (FreeCast) | Live channel | C |
+| Legit.ng "13 free services" list | All are live TV, already logged, or not Nigerian films (cAfrica, eVOD, FreeVision Play, AFree TV, DStv Stream, Rlaxx, Viu, etc.) | C |
+
+### Round 32b (1 Dec 2026): Fawesome official-route feasibility
+- Embeddable Player: named only in Future Today's Terms (s.5.2: personal, non-commercial websites, prominent link back). No documentation, embed code or embed URL found. Film pages offer only social share links; the schema.org `embedUrl` is the normal watch page, which is served with `X-Frame-Options: SAMEORIGIN` (cannot be framed by third parties).
+- Partner route: futuretodayinc.com "Partner with us" leads to "Distribute Your Content", which is for content owners putting content onto Future Today channels. No developer, API, feed, syndication or third-party app programme is published; terms would need direct contact.
+- Nuvio: stream sources are `url`, `ytId`, `infoHash`, `externalUrl` (opened outside the player). No player-frame/WebView stream type and no client-side ad (IMA/VAST) support found in NuvioMedia source.
+- Verdict: A not feasible; B only by a negotiated agreement that does not exist publicly; C rejected by the user. Status: on hold pending a decision to contact Future Today.
+
+## Round 33 (1 Dec 2026): fresh discovery for a second independent playable source
+| Candidate | Finding | Verdict |
+|---|---|---|
+| AfroCinema (Freeview 271 via Channelbox) | Live FAST channel; afrocinema.vercel.app is a separate "where to watch / free on YouTube" guide | No: live only / YouTube guide |
+| Channelbox | Live channels on Freeview; site unreadable to tools | No: live |
+| Nollywood Africa TV (Accra, 2024) | "Affordable rate" subscription, app | No: paid |
+| Playhub TV, Cinetie, Aecinemax, FilmRoom, Delonifera TV | App-store listings only; PPV or subscription (Aecinemax, FilmRoom, Delonifera) or no public web catalogue (Playhub, Cinetie) | No: app-only / paid |
+| wapTV (Wale Adenuga: Superstory, Papa Ajasco) | VOD only inside the wapTV mobile app; web copies are on YouTube | No: app-only |
+| LG Channels, wedotv, Local Now, theGrio, Mometu, ScreenHits | Carry the Nolly Africa HD live channel; VOD is in TV apps | No: live / app-only |
+| Northflix | AFP (Jan 2026): shut down in 2023 | Closed |
+| Nigerian Movies Hub (iOS) | YouTube embeds | No: YouTube |
+| OptimalVid | Documentary platform, paid | No |
+| CC / public-domain Nollywood | No Nigerian feature films under open licences beyond the Wikimedia item already logged | No |
+Result: no new source passes. Remaining free, legitimate catalogues with clean native streams (Fawesome, Tubi UK) are ad-funded with their own players and need the service's authorisation for in-app playback (same rule as the 12 Nov authorisation check).
