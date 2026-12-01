@@ -121,7 +121,10 @@ function parseTitle(raw) {
   // A cast list after the dash ("AFTER 25 - (Almost 25 Part2) Uche Jombo/ Omeche Oko") is not part of the name.
   if (dash.length > 1 && dash[0].trim().length >= 3) {
     const pm = !PART_RE.test(dash[0]) && dash[1].match(PART_RE);
-    s = pm && !/[/,&(]/.test(dash[1]) ? `${dash[0]} - ${dash[1]}` : dash[0];
+    // A part marker right after the dash belongs to the name even when the cast follows it:
+    // "JANE'S ORDEAL - Part1 UCHECHI TREASURE OKONKWO, IFEOMA NEBE" is part 1 of "Jane's Ordeal".
+    const lead = !PART_RE.test(dash[0]) && dash[1].match(/^\s*(?:part|pt\.?)\s*(\d{1,2})\b/i);
+    s = pm && !/[/,&(]/.test(dash[1]) ? `${dash[0]} - ${dash[1]}` : lead ? `${dash[0]} part ${lead[1]}` : dash[0];
   }
   s = s.replace(/[\s\-–—:.,]+$/, '');
   const castFromTail = /[,&]/.test(tail) && !starring
@@ -385,6 +388,15 @@ function numberShowEpisodes(groups) {
     const own = g.videos.filter((v) => v.show);
     const others = g.videos.filter((v) => !v.show);
     const kept = own.filter((v) => !groups.has(`S|${prefix}${v.storyKey}`));
+    // An upload of a story that has its own numbered series is left out of the show, but it fills that series' gap
+    // when it obviously belongs there: "… 'Radio Africa'" (no number) is episode 1 when the series has no episode 1;
+    // "… Classic: Miss Pepeye Y2K 7." is episode 7 when the series has no episode 7. Never over an existing episode.
+    for (const v of own.filter((x) => !kept.includes(x)).sort((a, b) => b.duration - a.duration)) {
+      const series = groups.get(`S|${prefix}${v.storyKey}`);
+      const n = v.storyPart || 1;
+      if (series.videos.some((x) => (x.season || 1) === 1 && x.episode === n)) continue;
+      series.videos.push({ ...v, show: false, season: 1, episode: n, part: null });
+    }
     const year = (v) => new Date((v.created_time || 0) * 1000).getUTCFullYear();
     const seasonOf = (v) => (g.show.seasons === 'year' ? year(v) : 1);
     // A story belongs to the season of its first upload (a later "Remastered" re-upload stays with it).
@@ -406,6 +418,45 @@ function numberShowEpisodes(groups) {
       }
     }
     g.videos = [...others, ...kept];
+  }
+}
+
+/** "Superstory Classics 'Omajuwa' Season Finale" (no number) is the last episode of that show's numbered series:
+ *  an unnumbered finale upload is placed after the series' highest episode, when the series exists. */
+function placeUnnumberedFinales(groups) {
+  for (const [key, g] of [...groups.entries()]) {
+    if (g.series || key.startsWith('S|')) continue;
+    const show = groups.get(`S|${key}`);
+    if (!show) continue;
+    const finales = g.videos.filter((v) => v.part == null && /\b(?:season\s+finale|episode\s+finale|final\s+episode|finale)\b/i.test(v.title || ''));
+    if (!finales.length) continue;
+    const season = Math.max(...show.videos.map((v) => v.season || 1));
+    const top = Math.max(0, ...show.videos.filter((v) => (v.season || 1) === season).map((v) => v.episode || 0));
+    for (const v of finales) show.videos.push({ ...v, season, episode: top + 1, part: null });
+    g.videos = g.videos.filter((v) => !finales.includes(v));
+    if (!g.videos.length) groups.delete(key);
+  }
+}
+
+/** A story of a "shows" sitcom uploaded with episode numbers but too few to count as a series of its own
+ *  ("Papa Ajasco and Company Classics 'Fuel Matter' Episode 1/2"): its episodes join the show as story parts, together
+ *  with any unnumbered upload of the same story (part 1), instead of being dropped. */
+function absorbSmallStorySeries(groups, channel) {
+  if (!channel.shows || !channel.minEpisodes) return;
+  for (const g of groups.values()) {
+    if (!g.show) continue;
+    const prefix = groupKey(g.show.name).replace(/ /g, '');
+    for (const [key, sg] of [...groups.entries()]) {
+      if (!key.startsWith(`S|${prefix}`) || sg === g || sg.show) continue;
+      const eps = new Set(sg.videos.map((v) => `${v.season}:${v.episode}`));
+      if (eps.size >= channel.minEpisodes) continue;
+      const story = sg.parsed.name.replace(new RegExp(`^${g.show.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*`, 'i'), '').replace(/^['"‘“\s]+|['"’”\s]+$/g, '');
+      if (story.length < 2) continue;
+      const storyKey = groupKey(story).replace(/ /g, '');
+      for (const v of sg.videos) g.videos.push({ ...v, show: true, story, storyKey, storyPart: v.episode, season: undefined, episode: undefined });
+      for (const v of g.videos) if (v.show && v.storyKey === storyKey && v.storyPart == null) v.storyPart = 1;
+      groups.delete(key);
+    }
   }
 }
 
@@ -433,7 +484,11 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
     // A numbered part of a multi-part film can run 12–20 minutes ("The Engagement Season 2", 19 min). It is kept only
     // when the same film has at least one full-length upload (checked after grouping), so lone short clips stay out.
     const shortPart = !looksEpisode && !channel.episodic && !channel.seriesOnly && !(channel.languages || []).includes('ha') && (v.duration || 0) >= MIN_EPISODE_SECONDS && (v.duration || 0) < MIN_SECONDS && PART_MARK.test(v.title || '');
-    if (((v.duration || 0) < (looksEpisode ? MIN_EPISODE_SECONDS : MIN_SECONDS) && !shortPart) || SKIP.test(v.title || '')) continue;
+    // The global skip list is checked on the title after the channel's own spelling rules ("replace"), so a channel
+    // rule can turn "Superstory 'Donaldo' Ep 34 - The Grand Finale" into a plain episode.
+    let fixed = v.title || '';
+    for (const [pat, rep] of channel.replace || []) fixed = fixed.replace(new RegExp(pat, 'gi'), rep);
+    if (((v.duration || 0) < (looksEpisode ? MIN_EPISODE_SECONDS : MIN_SECONDS) && !shortPart) || SKIP.test(fixed)) continue;
     // Per-channel rules for channels that mix films with event livestreams (channels.json: skip, maxMinutes).
     if (channel.skip && new RegExp(channel.skip, 'i').test(v.title || '')) continue;
     if (channel.maxMinutes && (v.duration || 0) > channel.maxMinutes * 60) continue;
@@ -464,10 +519,18 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
     if (channel.episodic && parsed.part != null && parsed.episode == null) Object.assign(parsed, { season: 1, episode: parsed.part, part: null });
     // Web-series channels (channels.json "episodeTitles"): "Visa on Arrival S4: Feminist (EP4)" is episode 4 of season 4
     // of "Visa on Arrival", titled "Feminist" (not a show called "Visa on Arrival S4: Feminist").
+    if (channel.episodeTitles && !/:/.test(parsed.name) && parsed.episode != null && /\s+s\d{1,2}$/i.test(parsed.name)) {
+      parsed.season = Number(parsed.name.match(/\s+s(\d{1,2})$/i)[1]);
+      parsed.name = parsed.name.replace(/\s+s\d{1,2}$/i, '');
+      const after = raw.match(/\)\s*:\s*([^|]+)/);
+      if (after) parsed.epTitle = after[1].trim().replace(/\b\w/g, (c) => c.toUpperCase()).replace(/\B\w+/g, (w) => w.toLowerCase());
+    }
     if (channel.episodeTitles && /:/.test(parsed.name) && (parsed.episode != null || /\b(?:episode|ep)\s*\d/i.test(raw))) {
       const [head, ...rest] = parsed.name.split(':');
       const sm = head.match(/\s+(?:s|season\s*)(\d{1,2})\s*$/i);
-      const epTitle = rest.join(':').trim();
+      let epTitle = rest.join(':').trim();
+      const pp = raw.match(/,\s*part\s*(\d{1,2})\s*\(\s*(?:episode|ep)/i);
+      if (pp && epTitle && !/part\s*\d/i.test(epTitle)) epTitle = `${epTitle} (Part ${pp[1]})`;
       const n = parsed.episode != null ? parsed.episode : parsed.part;
       if (head.trim().length >= 3 && n != null) {
         Object.assign(parsed, { name: head.replace(/\s+(?:s|season\s*)\d{1,2}\s*$/i, '').trim(), season: sm ? Number(sm[1]) : parsed.season || 1, episode: n, part: null, epTitle: epTitle ? epTitle.charAt(0).toUpperCase() + epTitle.slice(1) : undefined });
@@ -533,6 +596,8 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
       groups.set(`${key}#${i + 1}`, { parsed: { ...g.parsed }, series: false, videos, idSuffix: String(first.id).replace(/[^A-Za-z0-9]/g, '').slice(0, 6).toLowerCase() });
     });
   }
+  placeUnnumberedFinales(groups);
+  absorbSmallStorySeries(groups, channel);
   numberShowEpisodes(groups);
   const titles = [];
   for (const { parsed, series, videos: vids, idSuffix } of groups.values()) {

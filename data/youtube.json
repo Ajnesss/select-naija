@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T14:12:37.714Z",
+ "generatedAt": "2026-12-01T17:24:28.918Z",
  "channels": {
   "UCbvdwZvZgdl-pPyomEmaEfg": {
    "name": "Omoni Oboli TV",
@@ -185,7 +185,7 @@
    "name": "Uche Nancy tv",
    "subscribers": 2390000,
    "videos": 1719,
-   "films": 649
+   "films": 639
   },
   "UCB4TZvSKXjSx2pyJG-zIxsQ": {
    "name": "TK ÒPÓMÚLÉRÓ",
@@ -254,11 +254,6 @@
    "videos": 111,
    "films": 7
   },
-  "UCuoDa0ZOF0h9doIaJIkr8yA": {
-   "name": "NOLLYWOOD STARS TV",
-   "wanted": "NollywoodLove",
-   "skipped": "name mismatch"
-  },
   "UCLgjn9SPLG7BxyuFB_uNfXQ": {
    "name": "BIODUNSTEPHEN TV",
    "subscribers": 475000,
@@ -300,15 +295,6 @@
    "subscribers": 223000,
    "videos": 307,
    "films": 114
-  },
-  "UCA_cLbPgQBD9mOCVPdToE1Q": {
-   "name": "Mora Films",
-   "wanted": "Movie More",
-   "skipped": "name mismatch"
-  },
-  "undefined": {
-   "error": "no channel found for \"Nollyvids\"",
-   "keptFromPreviousRun": 0
   },
   "UCgk6r-2ebeVkwaEXMtmXkiw": {
    "name": "EL'S NOLLY TV ",
@@ -483,7 +469,7 @@
    "handle": "@waptvchannel",
    "subscribers": 908000,
    "videos": 6471,
-   "films": 47
+   "films": 48
   },
   "UCmaJwjJJkzMttK8L79g_8zA": {
    "name": "REDTV",
@@ -623,21 +609,21 @@
    "handle": "@toyinabrahamtv1",
    "subscribers": 382000,
    "videos": 41,
-   "films": 18
+   "films": 17
   },
   "UCACI-qnh5ozbLpvgl3ghI9w": {
    "name": "Itelediconstudio",
    "handle": "@itelediconstudio",
    "subscribers": 1290000,
    "videos": 71,
-   "films": 11
+   "films": 10
   },
   "UCyQ8QzfkioDRUgf39YXnLKQ": {
    "name": "AdaKirikiriTv",
    "handle": "@adakirikiri",
    "subscribers": 1630000,
    "videos": 554,
-   "films": 116
+   "films": 114
   },
   "UCcmslDqTD3U72JwVFGJit9g": {
    "name": "Adakirikiri Studios ",
@@ -651,7 +637,7 @@
    "handle": "@bimbooshinstudios",
    "subscribers": 17400,
    "videos": 19,
-   "films": 7
+   "films": 6
   },
   "UCeSLrwEZPSQmt6KwQTzwyzw": {
    "name": "Accelerate TV",
@@ -515393,41 +515379,6 @@
   },
   {
    "id": "snaija-yt-return-of-dear-queen-2020",
-   "type": "movie",
-   "name": "Return of Dear Queen",
-   "aliases": [],
-   "year": 2020,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Romance",
-    "Epic"
-   ],
-   "cast": [],
-   "runtime": "37 min",
-   "uploadedAt": "2020-06-08T06:48:42.000Z",
-   "poster": "https://i.ytimg.com/vi/Ai-9oNp0JD4/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Uche Nancy TV (UCzKrLr1ZD1uds-7c7vaSjVA)"
-   },
-   "channel": "UCzKrLr1ZD1uds-7c7vaSjVA",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "Ai-9oNp0JD4",
-     "minutes": 37,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Uche Nancy tv"
-  },
-  {
-   "id": "snaija-yt-return-of-dear-queen-2020-2",
    "type": "series",
    "name": "Return of Dear Queen",
    "aliases": [],
@@ -515441,7 +515392,7 @@
     "Romance",
     "Epic"
    ],
-   "uploadedAt": "2020-06-05T08:11:04.000Z",
+   "uploadedAt": "2020-06-08T06:48:42.000Z",
    "poster": "https://i.ytimg.com/vi/tslhOgzQsZM/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -515473,6 +515424,11 @@
      "season": 1,
      "episode": 6,
      "released": "2020-06-05T08:11:04.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 7,
+     "released": "2020-06-08T06:48:42.000Z"
     }
    ],
    "episodes": [
@@ -515519,6 +515475,15 @@
      "minutes": 39,
      "quality": "hd",
      "released": "2020-06-05T08:11:04.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 7,
+     "videoId": "Ai-9oNp0JD4",
+     "minutes": 37,
+     "quality": "hd",
+     "released": "2020-06-08T06:48:42.000Z",
      "alternates": []
     }
    ],
@@ -515634,40 +515599,6 @@
   },
   {
    "id": "snaija-yt-to-love-again-2020",
-   "type": "movie",
-   "name": "To Love Again",
-   "aliases": [],
-   "year": 2020,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Romance"
-   ],
-   "cast": [],
-   "runtime": "45 min",
-   "uploadedAt": "2020-03-29T14:53:07.000Z",
-   "poster": "https://i.ytimg.com/vi/Y3oSv2pjDPE/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Uche Nancy TV (UCzKrLr1ZD1uds-7c7vaSjVA)"
-   },
-   "channel": "UCzKrLr1ZD1uds-7c7vaSjVA",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "Y3oSv2pjDPE",
-     "minutes": 45,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Uche Nancy tv"
-  },
-  {
-   "id": "snaija-yt-to-love-again-2020-2",
    "type": "series",
    "name": "To Love Again",
    "aliases": [],
@@ -515680,7 +515611,7 @@
    "genres": [
     "Romance"
    ],
-   "uploadedAt": "2020-03-27T07:11:18.000Z",
+   "uploadedAt": "2020-03-29T14:53:07.000Z",
    "poster": "https://i.ytimg.com/vi/Pu8_L4omP0g/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -515707,6 +515638,11 @@
      "season": 1,
      "episode": 4,
      "released": "2020-03-27T07:11:18.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 5,
+     "released": "2020-03-29T14:53:07.000Z"
     }
    ],
    "episodes": [
@@ -515745,6 +515681,15 @@
      "quality": "hd",
      "released": "2020-03-27T07:11:18.000Z",
      "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 5,
+     "videoId": "Y3oSv2pjDPE",
+     "minutes": 45,
+     "quality": "hd",
+     "released": "2020-03-29T14:53:07.000Z",
+     "alternates": []
     }
    ],
    "channelName": "Uche Nancy tv"
@@ -515763,7 +515708,7 @@
    "genres": [
     "Drama"
    ],
-   "uploadedAt": "2020-03-06T17:04:29.000Z",
+   "uploadedAt": "2020-03-08T18:49:59.000Z",
    "poster": "https://i.ytimg.com/vi/QxdVBsnazpE/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -515795,6 +515740,11 @@
      "season": 1,
      "episode": 5,
      "released": "2020-03-06T17:04:29.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 6,
+     "released": "2020-03-08T18:49:59.000Z"
     }
    ],
    "episodes": [
@@ -515842,6 +515792,15 @@
      "quality": "hd",
      "released": "2020-03-06T17:04:29.000Z",
      "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 6,
+     "videoId": "wpoEkUN9ycU",
+     "minutes": 28,
+     "quality": "hd",
+     "released": "2020-03-08T18:49:59.000Z",
+     "alternates": []
     }
    ],
    "channelName": "Uche Nancy tv"
@@ -515882,40 +515841,6 @@
   },
   {
    "id": "snaija-yt-strong-feelings-2020",
-   "type": "movie",
-   "name": "Strong Feelings",
-   "aliases": [],
-   "year": 2020,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "38 min",
-   "uploadedAt": "2020-02-24T07:09:21.000Z",
-   "poster": "https://i.ytimg.com/vi/zr4emlQq52U/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Uche Nancy TV (UCzKrLr1ZD1uds-7c7vaSjVA)"
-   },
-   "channel": "UCzKrLr1ZD1uds-7c7vaSjVA",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "zr4emlQq52U",
-     "minutes": 38,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Uche Nancy tv"
-  },
-  {
-   "id": "snaija-yt-strong-feelings-2020-2",
    "type": "series",
    "name": "Strong Feelings",
    "aliases": [],
@@ -515928,7 +515853,7 @@
    "genres": [
     "Drama"
    ],
-   "uploadedAt": "2020-02-21T06:57:28.000Z",
+   "uploadedAt": "2020-02-24T07:09:21.000Z",
    "poster": "https://i.ytimg.com/vi/DoTcMFqSVrQ/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -515960,6 +515885,11 @@
      "season": 1,
      "episode": 5,
      "released": "2020-02-21T06:57:28.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 6,
+     "released": "2020-02-24T07:09:21.000Z"
     }
    ],
    "episodes": [
@@ -516006,6 +515936,15 @@
      "minutes": 34,
      "quality": "hd",
      "released": "2020-02-21T06:57:28.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 6,
+     "videoId": "zr4emlQq52U",
+     "minutes": 38,
+     "quality": "hd",
+     "released": "2020-02-24T07:09:21.000Z",
      "alternates": []
     }
    ],
@@ -516488,40 +516427,6 @@
   },
   {
    "id": "snaija-yt-travel-no-travel-2019",
-   "type": "movie",
-   "name": "Travel No Travel",
-   "aliases": [],
-   "year": 2019,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "32 min",
-   "uploadedAt": "2019-11-20T06:21:27.000Z",
-   "poster": "https://i.ytimg.com/vi/xk_uTfXzQB4/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Uche Nancy TV (UCzKrLr1ZD1uds-7c7vaSjVA)"
-   },
-   "channel": "UCzKrLr1ZD1uds-7c7vaSjVA",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "xk_uTfXzQB4",
-     "minutes": 32,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Uche Nancy tv"
-  },
-  {
-   "id": "snaija-yt-travel-no-travel-2019-2",
    "type": "series",
    "name": "Travel No Travel",
    "aliases": [],
@@ -516534,7 +516439,7 @@
    "genres": [
     "Drama"
    ],
-   "uploadedAt": "2019-11-18T07:20:07.000Z",
+   "uploadedAt": "2019-11-20T06:21:27.000Z",
    "poster": "https://i.ytimg.com/vi/_UdwWw7Ty_Q/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -516581,6 +516486,11 @@
      "season": 1,
      "episode": 9,
      "released": "2019-11-18T07:20:07.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 10,
+     "released": "2019-11-20T06:21:27.000Z"
     }
    ],
    "episodes": [
@@ -516654,6 +516564,15 @@
      "minutes": 32,
      "quality": "hd",
      "released": "2019-11-18T07:20:07.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 10,
+     "videoId": "xk_uTfXzQB4",
+     "minutes": 32,
+     "quality": "hd",
+     "released": "2019-11-20T06:21:27.000Z",
      "alternates": []
     }
    ],
@@ -518547,40 +518466,6 @@
   },
   {
    "id": "snaija-yt-pot-of-gold-2018",
-   "type": "movie",
-   "name": "Pot of Gold",
-   "aliases": [],
-   "year": 2018,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Romance"
-   ],
-   "cast": [],
-   "runtime": "40 min",
-   "uploadedAt": "2018-02-28T18:16:39.000Z",
-   "poster": "https://i.ytimg.com/vi/F9zzuSXr0y8/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Uche Nancy TV (UCzKrLr1ZD1uds-7c7vaSjVA)"
-   },
-   "channel": "UCzKrLr1ZD1uds-7c7vaSjVA",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "F9zzuSXr0y8",
-     "minutes": 40,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Uche Nancy tv"
-  },
-  {
-   "id": "snaija-yt-pot-of-gold-2018-2",
    "type": "series",
    "name": "Pot of Gold",
    "aliases": [],
@@ -518593,7 +518478,7 @@
    "genres": [
     "Romance"
    ],
-   "uploadedAt": "2018-02-21T18:38:36.000Z",
+   "uploadedAt": "2018-02-28T18:16:39.000Z",
    "poster": "https://i.ytimg.com/vi/ntZ74noWpCM/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -518615,6 +518500,11 @@
      "season": 1,
      "episode": 3,
      "released": "2018-02-21T18:38:36.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "released": "2018-02-28T18:16:39.000Z"
     }
    ],
    "episodes": [
@@ -518643,6 +518533,15 @@
      "minutes": 51,
      "quality": "sd",
      "released": "2018-02-21T18:38:36.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "videoId": "F9zzuSXr0y8",
+     "minutes": 40,
+     "quality": "hd",
+     "released": "2018-02-28T18:16:39.000Z",
      "alternates": []
     }
    ],
@@ -518865,41 +518764,6 @@
    "channelName": "Uche Nancy tv"
   },
   {
-   "id": "snaija-yt-stubborn-beauty-2017",
-   "type": "movie",
-   "name": "Stubborn Beauty",
-   "aliases": [],
-   "year": 2017,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "50 min",
-   "description": "IF YES, WHAT COULD BE THEIR REASON?....Find out in this trailer STUBBORN BEAUT",
-   "uploadedAt": "2017-09-07T19:16:23.000Z",
-   "poster": "https://i.ytimg.com/vi/i7OqulGHEsM/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Uche Nancy TV (UCzKrLr1ZD1uds-7c7vaSjVA)"
-   },
-   "channel": "UCzKrLr1ZD1uds-7c7vaSjVA",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "i7OqulGHEsM",
-     "minutes": 50,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Uche Nancy tv"
-  },
-  {
    "id": "snaija-yt-stubborn-beauty-nigerian-2017-2017",
    "type": "series",
    "name": "Stubborn Beauty Nigerian 2017",
@@ -518956,7 +518820,7 @@
    "channelName": "Uche Nancy tv"
   },
   {
-   "id": "snaija-yt-stubborn-beauty-2017-2",
+   "id": "snaija-yt-stubborn-beauty-2017",
    "type": "series",
    "name": "Stubborn Beauty",
    "aliases": [],
@@ -518970,7 +518834,7 @@
     "Drama"
    ],
    "description": "IF YES, WHAT COULD BE THEIR REASON?....Find out in this trailer STUBBORN BEAUT",
-   "uploadedAt": "2017-08-27T17:05:54.000Z",
+   "uploadedAt": "2017-09-07T19:16:23.000Z",
    "poster": "https://i.ytimg.com/vi/SeCW3M3yaAk/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -518987,6 +518851,11 @@
      "season": 1,
      "episode": 2,
      "released": "2017-08-27T17:05:54.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "released": "2017-09-07T19:16:23.000Z"
     }
    ],
    "episodes": [
@@ -519006,6 +518875,15 @@
      "minutes": 42,
      "quality": "hd",
      "released": "2017-08-27T17:05:54.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "videoId": "i7OqulGHEsM",
+     "minutes": 50,
+     "quality": "hd",
+     "released": "2017-09-07T19:16:23.000Z",
      "alternates": []
     }
    ],
@@ -519096,41 +518974,6 @@
   },
   {
    "id": "snaija-yt-touch-of-beauty-2017",
-   "type": "movie",
-   "name": "Touch of Beauty",
-   "aliases": [],
-   "year": 2017,
-   "yearIsUpload": true,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "63 min",
-   "description": "Uche Nancy releases the Hot New Latest of Nigerian Latest Movie TOUCH OF BEAUTY. There are so many things done for",
-   "uploadedAt": "2017-07-21T09:36:29.000Z",
-   "poster": "https://i.ytimg.com/vi/pp1w_gmZL-4/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Uche Nancy TV (UCzKrLr1ZD1uds-7c7vaSjVA)"
-   },
-   "channel": "UCzKrLr1ZD1uds-7c7vaSjVA",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "pp1w_gmZL-4",
-     "minutes": 63,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Uche Nancy tv"
-  },
-  {
-   "id": "snaija-yt-touch-of-beauty-2017-2",
    "type": "series",
    "name": "Touch of Beauty",
    "aliases": [],
@@ -519144,7 +518987,7 @@
     "Drama"
    ],
    "description": "Uche Nancy releases the Hot New Latest of Nigerian Latest Movie TOUCH OF BEAUTY. There are so many things done for",
-   "uploadedAt": "2017-07-17T08:13:37.000Z",
+   "uploadedAt": "2017-07-21T09:36:29.000Z",
    "poster": "https://i.ytimg.com/vi/6LGy0Wgd844/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -519166,6 +519009,11 @@
      "season": 1,
      "episode": 3,
      "released": "2017-07-17T08:13:37.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "released": "2017-07-21T09:36:29.000Z"
     }
    ],
    "episodes": [
@@ -519194,6 +519042,15 @@
      "minutes": 70,
      "quality": "sd",
      "released": "2017-07-17T08:13:37.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "videoId": "pp1w_gmZL-4",
+     "minutes": 63,
+     "quality": "sd",
+     "released": "2017-07-21T09:36:29.000Z",
      "alternates": []
     }
    ],
@@ -519362,41 +519219,6 @@
   },
   {
    "id": "snaija-yt-shadows-of-love-2017",
-   "type": "movie",
-   "name": "Shadows of Love",
-   "aliases": [],
-   "year": 2017,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Romance"
-   ],
-   "cast": [],
-   "runtime": "37 min",
-   "description": "Uche Nancy releases the Hot New Latest of Nigerian Latest Movie SHADOWS OF LOVE. There are so many things done for",
-   "uploadedAt": "2017-06-12T09:02:40.000Z",
-   "poster": "https://i.ytimg.com/vi/CIKQ7OeKJbM/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Uche Nancy TV (UCzKrLr1ZD1uds-7c7vaSjVA)"
-   },
-   "channel": "UCzKrLr1ZD1uds-7c7vaSjVA",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "CIKQ7OeKJbM",
-     "minutes": 37,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Uche Nancy tv"
-  },
-  {
-   "id": "snaija-yt-shadows-of-love-2017-2",
    "type": "series",
    "name": "Shadows of Love",
    "aliases": [],
@@ -519410,7 +519232,7 @@
     "Romance"
    ],
    "description": "Uche Nancy releases the Hot New Latest of Nigerian Latest Movie SHADOWS OF LOVE. There are so many things done for",
-   "uploadedAt": "2017-06-09T22:34:47.000Z",
+   "uploadedAt": "2017-06-12T09:02:40.000Z",
    "poster": "https://i.ytimg.com/vi/JMFyXOS4h5U/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -519427,6 +519249,11 @@
      "season": 1,
      "episode": 2,
      "released": "2017-06-09T22:34:47.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "released": "2017-06-12T09:02:40.000Z"
     }
    ],
    "episodes": [
@@ -519447,47 +519274,21 @@
      "quality": "hd",
      "released": "2017-06-09T22:34:47.000Z",
      "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "videoId": "CIKQ7OeKJbM",
+     "minutes": 37,
+     "quality": "hd",
+     "released": "2017-06-12T09:02:40.000Z",
+     "alternates": []
     }
    ],
    "channelName": "Uche Nancy tv"
   },
   {
    "id": "snaija-yt-ladies-with-class-2017",
-   "type": "movie",
-   "name": "Ladies With Class",
-   "aliases": [],
-   "year": 2017,
-   "yearIsUpload": true,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "56 min",
-   "description": "Uche Nancy releases the Hot New Latest of Nigerian Latest Movie...LADIES WITH CLASS, This Series taps into the rigo",
-   "uploadedAt": "2017-06-02T12:03:37.000Z",
-   "poster": "https://i.ytimg.com/vi/6SjQZWPzwo4/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Uche Nancy TV (UCzKrLr1ZD1uds-7c7vaSjVA)"
-   },
-   "channel": "UCzKrLr1ZD1uds-7c7vaSjVA",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "6SjQZWPzwo4",
-     "minutes": 56,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Uche Nancy tv"
-  },
-  {
-   "id": "snaija-yt-ladies-with-class-2017-2",
    "type": "series",
    "name": "Ladies With Class",
    "aliases": [],
@@ -519501,7 +519302,7 @@
     "Drama"
    ],
    "description": "Uche Nancy releases the Hot New Latest of Nigerian Latest Movie...LADIES WITH CLASS, This Series taps into the rigo",
-   "uploadedAt": "2017-05-28T07:09:35.000Z",
+   "uploadedAt": "2017-06-02T12:03:37.000Z",
    "poster": "https://i.ytimg.com/vi/tsLFffpjqkc/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -519523,6 +519324,11 @@
      "season": 1,
      "episode": 3,
      "released": "2017-05-28T07:09:35.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "released": "2017-06-02T12:03:37.000Z"
     }
    ],
    "episodes": [
@@ -519551,6 +519357,15 @@
      "minutes": 54,
      "quality": "sd",
      "released": "2017-05-28T07:09:35.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "videoId": "6SjQZWPzwo4",
+     "minutes": 56,
+     "quality": "sd",
+     "released": "2017-06-02T12:03:37.000Z",
      "alternates": []
     }
    ],
@@ -519599,41 +519414,6 @@
   },
   {
    "id": "snaija-yt-boss-ladies-2017",
-   "type": "movie",
-   "name": "Boss Ladies",
-   "aliases": [],
-   "year": 2017,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "33 min",
-   "description": "Uche Nancy releases the Hot New Latest of Nigerian Latest Movie BOSS LADIES. So many women slay, but there are real",
-   "uploadedAt": "2017-04-28T08:09:14.000Z",
-   "poster": "https://i.ytimg.com/vi/ig89I97H2OU/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Uche Nancy TV (UCzKrLr1ZD1uds-7c7vaSjVA)"
-   },
-   "channel": "UCzKrLr1ZD1uds-7c7vaSjVA",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "ig89I97H2OU",
-     "minutes": 33,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Uche Nancy tv"
-  },
-  {
-   "id": "snaija-yt-boss-ladies-2017-2",
    "type": "series",
    "name": "Boss Ladies",
    "aliases": [],
@@ -519647,7 +519427,7 @@
     "Drama"
    ],
    "description": "Uche Nancy releases the Hot New Latest of Nigerian Latest Movie BOSS LADIES. So many women slay, but there are real",
-   "uploadedAt": "2017-04-24T08:26:02.000Z",
+   "uploadedAt": "2017-04-28T08:09:14.000Z",
    "poster": "https://i.ytimg.com/vi/6Kd9OG5bTtI/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -519664,6 +519444,11 @@
      "season": 1,
      "episode": 2,
      "released": "2017-04-24T08:26:02.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "released": "2017-04-28T08:09:14.000Z"
     }
    ],
    "episodes": [
@@ -519683,6 +519468,15 @@
      "minutes": 38,
      "quality": "hd",
      "released": "2017-04-24T08:26:02.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "videoId": "ig89I97H2OU",
+     "minutes": 33,
+     "quality": "hd",
+     "released": "2017-04-28T08:09:14.000Z",
      "alternates": []
     }
    ],
@@ -642433,552 +642227,894 @@
     {
      "season": 1,
      "episode": 21,
+     "title": "Big Dress (Part 1)",
+     "released": "2018-05-21T13:17:18.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 22,
+     "title": "Big Dress (Part 2)",
+     "released": "2022-12-02T16:12:06.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 23,
      "title": "Cheque Culture",
      "released": "2018-05-28T11:31:21.000Z"
     },
     {
      "season": 1,
-     "episode": 22,
+     "episode": 24,
      "title": "Honest Old Man",
      "released": "2018-06-04T08:14:41.000Z"
     },
     {
      "season": 1,
-     "episode": 23,
+     "episode": 25,
      "title": "Insurance",
      "released": "2018-06-12T07:10:32.000Z"
     },
     {
      "season": 1,
-     "episode": 24,
+     "episode": 26,
+     "title": "Money Power (Part 1)",
+     "released": "2018-06-29T16:45:48.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 27,
+     "title": "Money Power (Part 2)",
+     "released": "2022-12-19T09:34:31.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 28,
      "title": "Meet the First Native Doctor Judge in Court",
      "released": "2018-07-09T14:00:49.000Z"
     },
     {
      "season": 1,
-     "episode": 25,
+     "episode": 29,
      "title": "Partners in Crime",
      "released": "2023-12-08T15:04:13.000Z"
     },
     {
      "season": 1,
-     "episode": 26,
+     "episode": 30,
      "title": "Super Messenger",
      "released": "2018-07-27T15:53:25.000Z"
     },
     {
      "season": 1,
-     "episode": 27,
+     "episode": 31,
      "title": "The House Girl",
      "released": "2018-08-03T17:38:24.000Z"
     },
     {
      "season": 1,
-     "episode": 28,
+     "episode": 32,
      "title": "Pepeye Y2k (Part 2)",
      "released": "2018-08-17T17:26:09.000Z"
     },
     {
      "season": 1,
-     "episode": 29,
+     "episode": 33,
+     "title": "Family Business (Part 1)",
+     "released": "2018-12-24T13:30:54.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 34,
+     "title": "Family Business (Part 2)",
+     "released": "2018-12-28T16:44:49.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 35,
      "title": "Married to a Prostitute",
      "released": "2019-07-05T17:11:48.000Z"
     },
     {
      "season": 1,
-     "episode": 30,
+     "episode": 36,
+     "title": "Fire for Fire (Part 1)",
+     "released": "2019-07-15T15:59:51.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 37,
+     "title": "Fire for Fire (Part 2)",
+     "released": "2019-07-19T16:25:39.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 38,
+     "title": "Fire for Fire (Part 3)",
+     "released": "2019-08-02T17:20:42.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 39,
+     "title": "Fire for Fire (Part 4)",
+     "released": "2019-08-09T15:32:03.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 40,
+     "title": "Fire for Fire (Part 5)",
+     "released": "2019-08-16T16:48:21.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 41,
+     "title": "Oh Mother Oh Daughter (Part 1)",
+     "released": "2019-08-23T17:20:58.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 42,
+     "title": "Oh Mother Oh Daughter (Part 2)",
+     "released": "2019-08-30T17:06:14.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 43,
      "title": "Gsm Buiness (Part 1)",
      "released": "2019-09-20T18:10:31.000Z"
     },
     {
      "season": 1,
-     "episode": 31,
+     "episode": 44,
+     "title": "Gsm Business (Part 2)",
+     "released": "2019-09-27T16:22:58.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 45,
+     "title": "Second Honeymoon (Part 1)",
+     "released": "2019-10-07T14:31:30.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 46,
+     "title": "Second Honeymoon (Part 2)",
+     "released": "2019-10-18T15:44:07.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 47,
+     "title": "The Introduction (Part 1)",
+     "released": "2023-03-17T14:15:56.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 48,
+     "title": "The Introduction (Part 2)",
+     "released": "2019-11-05T14:07:47.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 49,
      "title": "Tit for Tat",
      "released": "2019-11-15T17:17:56.000Z"
     },
     {
      "season": 1,
-     "episode": 32,
+     "episode": 50,
      "title": "Simple Truth",
      "released": "2023-03-24T13:47:07.000Z"
     },
     {
      "season": 1,
-     "episode": 33,
+     "episode": 51,
+     "title": "Juju for Exams (Part 1)",
+     "released": "2020-06-29T16:22:08.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 52,
+     "title": "Juju for Exams (Part 2)",
+     "released": "2020-07-07T10:16:33.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 53,
+     "title": "Alinco Picks a Wife (Part 1)",
+     "released": "2020-08-09T21:48:30.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 54,
+     "title": "Alinco Picks a Wife (Part 2)",
+     "released": "2020-08-14T14:37:12.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 55,
+     "title": "The Many Wives of Alinco (Part 1)",
+     "released": "2022-02-18T17:00:54.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 56,
+     "title": "The Many Wives of Alinco (Part 2)",
+     "released": "2022-02-25T16:50:12.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 57,
      "title": "Expensive Love",
      "released": "2022-03-05T08:16:27.000Z"
     },
     {
      "season": 1,
-     "episode": 34,
+     "episode": 58,
      "title": "A Fighter and a Lover",
      "released": "2022-03-11T14:19:31.000Z"
     },
     {
      "season": 1,
-     "episode": 35,
+     "episode": 59,
+     "title": "Eye Witness (Part 1)",
+     "released": "2022-03-18T16:49:31.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 60,
+     "title": "Eye Witness (Part 2)",
+     "released": "2022-03-25T16:36:45.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 61,
      "title": "A Crack in the Wall",
      "released": "2022-04-01T16:39:42.000Z"
     },
     {
      "season": 1,
-     "episode": 36,
+     "episode": 62,
+     "title": "Insurance Money (Part 1)",
+     "released": "2024-12-27T14:46:55.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 63,
+     "title": "Insurance Money (Part 2)",
+     "released": "2025-01-03T13:37:01.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 64,
      "title": "Fear of Aids",
      "released": "2022-09-23T15:59:37.000Z"
     },
     {
      "season": 1,
-     "episode": 37,
+     "episode": 65,
      "title": "Yam Supplier",
      "released": "2022-09-30T14:25:36.000Z"
     },
     {
      "season": 1,
-     "episode": 38,
+     "episode": 66,
+     "title": "The Curse (Part 2)",
+     "released": "2022-10-17T08:34:54.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 67,
+     "title": "Liver and Kidney Specialist (Part 1)",
+     "released": "2022-10-21T17:40:50.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 68,
+     "title": "Liver and Kidney Specialist (Part 2)",
+     "released": "2022-10-28T17:04:41.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 69,
+     "title": "Life Is Good (Part 1)",
+     "released": "2022-11-04T16:05:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 70,
+     "title": "Life Is Good (Part 2)",
+     "released": "2022-11-11T13:31:09.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 71,
      "title": "Father vs Father",
      "released": "2022-11-18T14:38:39.000Z"
     },
     {
      "season": 1,
-     "episode": 39,
+     "episode": 72,
+     "title": "Pa James in Trouble (Part 1)",
+     "released": "2022-12-23T15:09:52.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 73,
+     "title": "Pa James in Trouble (Part 2)",
+     "released": "2023-01-09T15:52:36.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 74,
+     "title": "Last Laugh (Part 1)",
+     "released": "2022-12-30T16:44:36.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 75,
+     "title": "Last Laugh (Part 2)",
+     "released": "2023-01-20T17:09:05.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 76,
      "title": "Madman",
      "released": "2023-02-03T07:46:54.000Z"
     },
     {
      "season": 1,
-     "episode": 40,
+     "episode": 77,
      "title": "Madly in Love",
      "released": "2023-02-10T17:52:24.000Z"
     },
     {
      "season": 1,
-     "episode": 41,
+     "episode": 78,
      "title": "Spare Part Dealer",
      "released": "2023-02-17T13:26:20.000Z"
     },
     {
      "season": 1,
-     "episode": 42,
+     "episode": 79,
      "title": "Honesty the Best Policy",
      "released": "2025-02-14T17:04:57.000Z"
     },
     {
      "season": 1,
-     "episode": 43,
+     "episode": 80,
      "title": "Bed Rest",
      "released": "2023-03-03T16:31:42.000Z"
     },
     {
      "season": 1,
-     "episode": 44,
+     "episode": 81,
      "title": "Artful Dodger",
      "released": "2023-03-10T15:47:07.000Z"
     },
     {
      "season": 1,
-     "episode": 45,
+     "episode": 82,
      "title": "Pregnancy Business",
      "released": "2023-03-31T16:37:56.000Z"
     },
     {
      "season": 1,
-     "episode": 46,
+     "episode": 83,
      "title": "Fire Love",
      "released": "2023-04-07T11:17:44.000Z"
     },
     {
      "season": 1,
-     "episode": 47,
+     "episode": 84,
      "title": "Boxer's Wife",
      "released": "2023-04-14T12:16:33.000Z"
     },
     {
      "season": 1,
-     "episode": 48,
+     "episode": 85,
      "title": "New Legal System",
      "released": "2023-04-20T16:59:58.000Z"
     },
     {
      "season": 1,
-     "episode": 49,
+     "episode": 86,
      "title": "New Legal System (Part 2)",
      "released": "2023-04-28T17:01:08.000Z"
     },
     {
      "season": 1,
-     "episode": 50,
+     "episode": 87,
      "title": "Cash and Carry (Part 1)",
      "released": "2023-05-05T14:18:19.000Z"
     },
     {
      "season": 1,
-     "episode": 51,
+     "episode": 88,
      "title": "Cash and Carry (Part 2)",
      "released": "2026-03-20T10:01:38.000Z"
     },
     {
      "season": 1,
-     "episode": 52,
+     "episode": 89,
      "title": "Cash and Carry (Part 3)",
      "released": "2026-03-27T17:17:41.000Z"
     },
     {
      "season": 1,
-     "episode": 53,
+     "episode": 90,
      "title": "Cash and Carry (Part 4)",
      "released": "2026-04-03T09:30:18.000Z"
     },
     {
      "season": 1,
-     "episode": 54,
+     "episode": 91,
      "title": "Cash and Carry (Part 5)",
      "released": "2026-04-10T16:41:32.000Z"
     },
     {
      "season": 1,
-     "episode": 55,
+     "episode": 92,
      "title": "Cash and Carry Babies (Part 3)",
      "released": "2023-05-19T16:17:36.000Z"
     },
     {
      "season": 1,
-     "episode": 56,
+     "episode": 93,
      "title": "Cash and Carry Babies (Part 4)",
      "released": "2023-05-26T16:29:34.000Z"
     },
     {
      "season": 1,
-     "episode": 57,
+     "episode": 94,
      "title": "Cash and Carry Babies (Part 5)",
      "released": "2023-06-16T17:31:39.000Z"
     },
     {
      "season": 1,
-     "episode": 58,
+     "episode": 95,
      "title": "The Peacemaker",
      "released": "2023-10-20T17:41:48.000Z"
     },
     {
      "season": 1,
-     "episode": 59,
+     "episode": 96,
      "title": "International House Painter",
      "released": "2023-10-27T14:37:20.000Z"
     },
     {
      "season": 1,
-     "episode": 60,
+     "episode": 97,
+     "title": "Vip Treatment (Part 1)",
+     "released": "2023-11-03T15:59:19.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 98,
+     "title": "Vip Treatment (Part 2)",
+     "released": "2023-11-10T17:40:13.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 99,
+     "title": "Ghost (Part 1)",
+     "released": "2023-11-17T17:47:23.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 100,
+     "title": "Ghost (Part 2)",
+     "released": "2023-11-24T17:39:30.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 101,
+     "title": "Artist of the Year (Part 1)",
+     "released": "2023-12-15T17:11:18.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 102,
+     "title": "Artist of the Year (Part 2)",
+     "released": "2023-12-22T17:27:46.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 103,
+     "title": "Artist of the Year (Part 3)",
+     "released": "2023-12-29T14:45:32.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 104,
+     "title": "Chief Doctor Pa James (Part 2)",
+     "released": "2024-01-12T15:45:09.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 105,
+     "title": "Chief Doctor Pa James (Part 3)",
+     "released": "2024-01-19T15:30:16.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 106,
      "title": "Atm",
      "released": "2024-01-26T17:17:09.000Z"
     },
     {
      "season": 1,
-     "episode": 61,
+     "episode": 107,
+     "title": "2 Weddings: 1 Day (Part 1)",
+     "released": "2024-02-02T15:46:21.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 108,
+     "title": "2 Weddings: 1 Day (Part 2)",
+     "released": "2024-02-09T16:09:51.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 109,
+     "title": "2 Weddings: 1 Day (Part 3)",
+     "released": "2024-02-16T15:16:48.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 110,
      "title": "Love on Trial",
      "released": "2024-04-05T15:24:57.000Z"
     },
     {
      "season": 1,
-     "episode": 62,
+     "episode": 111,
      "title": "Big Girl",
      "released": "2024-04-12T14:45:35.000Z"
     },
     {
      "season": 1,
-     "episode": 63,
+     "episode": 112,
      "title": "Bad Business",
      "released": "2024-05-24T14:21:20.000Z"
     },
     {
      "season": 1,
-     "episode": 64,
+     "episode": 113,
      "title": "It's Your Wedding Day",
      "released": "2024-05-31T16:06:36.000Z"
     },
     {
      "season": 1,
-     "episode": 65,
+     "episode": 114,
      "title": "Pepiscoco",
      "released": "2024-08-23T16:11:59.000Z"
     },
     {
      "season": 1,
-     "episode": 66,
+     "episode": 115,
+     "title": "June 12 (Part 1)",
+     "released": "2024-08-30T15:36:06.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 116,
+     "title": "June 12 (Part 2)",
+     "released": "2024-09-06T15:45:59.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 117,
      "title": "Sweet Love",
      "released": "2024-11-01T15:11:22.000Z"
     },
     {
      "season": 1,
-     "episode": 67,
+     "episode": 118,
      "title": "Alakoba",
      "released": "2024-11-08T15:14:58.000Z"
     },
     {
      "season": 1,
-     "episode": 68,
+     "episode": 119,
      "title": "Original Mad Woman",
      "released": "2024-11-15T17:07:04.000Z"
     },
     {
      "season": 1,
-     "episode": 69,
+     "episode": 120,
      "title": "Papa Ajasco Gets a New Wife",
      "released": "2024-11-22T13:35:16.000Z"
     },
     {
      "season": 1,
-     "episode": 70,
+     "episode": 121,
      "title": "Papa Ajasco Gets a New Wife (Part 2)",
      "released": "2024-11-29T12:32:14.000Z"
     },
     {
      "season": 1,
-     "episode": 71,
+     "episode": 122,
      "title": "International Sculptor",
      "released": "2024-12-06T14:26:58.000Z"
     },
     {
      "season": 1,
-     "episode": 72,
+     "episode": 123,
      "title": "Best Rest",
      "released": "2024-12-13T16:06:56.000Z"
     },
     {
      "season": 1,
-     "episode": 73,
+     "episode": 124,
      "title": "Miss Orobo Beauty Pageant",
      "released": "2025-02-07T16:26:36.000Z"
     },
     {
      "season": 1,
-     "episode": 74,
+     "episode": 125,
      "title": "Lagos Beggar",
      "released": "2025-02-28T14:53:52.000Z"
     },
     {
      "season": 1,
-     "episode": 75,
+     "episode": 126,
      "title": "New Judicial System",
      "released": "2025-03-07T14:32:58.000Z"
     },
     {
      "season": 1,
-     "episode": 76,
+     "episode": 127,
      "title": "Brain Power",
      "released": "2025-05-30T13:00:32.000Z"
     },
     {
      "season": 1,
-     "episode": 77,
+     "episode": 128,
+     "title": "Beauty Business (Part 1)",
+     "released": "2025-06-06T12:00:58.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 129,
+     "title": "Beauty Business (Part 2)",
+     "released": "2025-06-13T11:55:13.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 130,
      "title": "Cane Party",
      "released": "2025-06-20T13:46:21.000Z"
     },
     {
      "season": 1,
-     "episode": 78,
+     "episode": 131,
+     "title": "Hiv Specialist (Part 1)",
+     "released": "2025-06-27T11:35:57.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 132,
+     "title": "Hiv Specialist (Part 2)",
+     "released": "2025-07-04T14:22:46.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 133,
      "title": "Tough Guys Only",
      "released": "2025-07-11T16:06:57.000Z"
     },
     {
      "season": 1,
-     "episode": 79,
+     "episode": 134,
      "title": "Pa James Goes Begging",
      "released": "2025-08-01T14:03:18.000Z"
     },
     {
      "season": 1,
-     "episode": 80,
+     "episode": 135,
      "title": "United We Stand",
      "released": "2025-09-12T16:41:23.000Z"
     },
     {
      "season": 1,
-     "episode": 81,
+     "episode": 136,
      "title": "Mr Terror",
      "released": "2025-09-19T17:36:26.000Z"
     },
     {
      "season": 1,
-     "episode": 82,
+     "episode": 137,
      "title": "The Latest Kidnapper in Town",
      "released": "2025-09-26T14:59:34.000Z"
     },
     {
      "season": 1,
-     "episode": 83,
+     "episode": 138,
      "title": "Not Guilty",
      "released": "2025-10-03T15:11:06.000Z"
     },
     {
      "season": 1,
-     "episode": 84,
+     "episode": 139,
+     "title": "Fuel Matter (Part 1)",
+     "released": "2025-11-07T15:28:13.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 140,
+     "title": "Fuel Matter (Part 2)",
+     "released": "2025-11-14T18:01:40.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 141,
      "title": "Phone Palava",
      "released": "2025-12-26T10:00:26.000Z"
     },
     {
      "season": 1,
-     "episode": 85,
+     "episode": 142,
      "title": "Phone Palava (Part 2)",
      "released": "2026-01-02T11:00:36.000Z"
     },
     {
      "season": 1,
-     "episode": 86,
+     "episode": 143,
      "title": "Fear of the Uniform",
      "released": "2026-01-09T20:55:42.000Z"
     },
     {
      "season": 1,
-     "episode": 87,
+     "episode": 144,
      "title": "Hair Madness",
      "released": "2026-01-16T14:11:37.000Z"
     },
     {
      "season": 1,
-     "episode": 88,
+     "episode": 145,
      "title": "Two Crimes, One Day",
      "released": "2026-01-23T14:14:44.000Z"
     },
     {
      "season": 1,
-     "episode": 89,
+     "episode": 146,
      "title": "Two Crimes, One Day (Part 2)",
      "released": "2026-01-30T14:16:18.000Z"
     },
     {
      "season": 1,
-     "episode": 90,
+     "episode": 147,
      "title": "Happy Kidnappers",
      "released": "2026-02-06T12:55:21.000Z"
     },
     {
      "season": 1,
-     "episode": 91,
+     "episode": 148,
      "title": "Loving Robbers",
      "released": "2026-02-13T13:40:36.000Z"
     },
     {
      "season": 1,
-     "episode": 92,
+     "episode": 149,
      "title": "The Kung-Fu Expert",
      "released": "2026-06-26T15:48:00.000Z"
     },
     {
      "season": 1,
-     "episode": 93,
+     "episode": 150,
      "title": "Gentleman's Disease (Part 1)",
      "released": "2026-07-10T16:01:19.000Z"
     },
     {
      "season": 1,
-     "episode": 94,
+     "episode": 151,
      "title": "Gentleman's Disease (Part 2)",
      "released": "2026-07-17T15:38:21.000Z"
     },
     {
      "season": 1,
-     "episode": 95,
+     "episode": 152,
      "title": "50 50",
      "released": "2026-07-24T13:11:03.000Z"
     },
     {
      "season": 1,
-     "episode": 96,
+     "episode": 153,
      "title": "Chief Dr Pa James (Part 1)",
      "released": "2026-07-31T13:03:43.000Z"
     },
     {
      "season": 1,
-     "episode": 97,
+     "episode": 154,
      "title": "Chief Dr Pa James (Part 3)",
      "released": "2026-08-14T14:22:06.000Z"
     },
     {
      "season": 1,
-     "episode": 98,
+     "episode": 155,
      "title": "International Estate Agent",
      "released": "2026-08-21T14:04:11.000Z"
     },
     {
      "season": 1,
-     "episode": 99,
+     "episode": 156,
      "title": "Invitation to Paradise",
      "released": "2026-08-28T11:47:13.000Z"
     },
     {
      "season": 1,
-     "episode": 100,
+     "episode": 157,
      "title": "The Breakthrough",
      "released": "2026-09-04T17:08:52.000Z"
     },
     {
      "season": 1,
-     "episode": 101,
+     "episode": 158,
      "title": "The General's Daughter",
      "released": "2026-09-11T11:58:46.000Z"
     },
     {
      "season": 1,
-     "episode": 102,
+     "episode": 159,
      "title": "Father of the Bride (Part 1)",
      "released": "2026-09-18T09:09:15.000Z"
     },
     {
      "season": 1,
-     "episode": 103,
+     "episode": 160,
      "title": "Father of the Bride (Part 2)",
      "released": "2026-09-25T14:50:23.000Z"
     },
     {
      "season": 1,
-     "episode": 104,
+     "episode": 161,
      "title": "Father of the Bride (Part 3)",
      "released": "2026-10-02T13:33:17.000Z"
     },
     {
      "season": 1,
-     "episode": 105,
+     "episode": 162,
      "title": "A Typical Ajasco Day",
      "released": "2026-10-09T12:41:26.000Z"
     },
     {
      "season": 1,
-     "episode": 106,
+     "episode": 163,
      "title": "From Usa with Love",
      "released": "2026-10-16T15:29:54.000Z"
     },
     {
      "season": 1,
-     "episode": 107,
+     "episode": 164,
      "title": "Alinco Dubai Wedding (Part 1)",
      "released": "2026-10-23T14:42:17.000Z"
     },
     {
      "season": 1,
-     "episode": 108,
+     "episode": 165,
      "title": "Alinco Dubai Wedding (Part 2)",
      "released": "2026-10-30T15:08:26.000Z"
     },
     {
      "season": 1,
-     "episode": 109,
+     "episode": 166,
      "title": "Two Bad Apples (Part 1)",
      "released": "2026-11-06T12:32:13.000Z"
     },
     {
      "season": 1,
-     "episode": 110,
+     "episode": 167,
      "title": "Two Bad Apples (Part 2)",
      "released": "2026-11-13T17:10:07.000Z"
     },
     {
      "season": 1,
-     "episode": 111,
+     "episode": 168,
      "title": "On to the Next One (Part 1)",
      "released": "2026-11-20T12:36:13.000Z"
     },
     {
      "season": 1,
-     "episode": 112,
+     "episode": 169,
      "title": "On to the Next One (Part 2)",
      "released": "2026-11-27T11:58:00.000Z"
     }
@@ -643211,6 +643347,26 @@
     {
      "season": 1,
      "episode": 21,
+     "title": "Big Dress (Part 1)",
+     "videoId": "RCrOGxK37YI",
+     "minutes": 23,
+     "quality": "hd",
+     "released": "2018-05-21T13:17:18.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 22,
+     "title": "Big Dress (Part 2)",
+     "videoId": "6Bk6TUmtu-Q",
+     "minutes": 17,
+     "quality": "hd",
+     "released": "2022-12-02T16:12:06.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 23,
      "title": "Cheque Culture",
      "videoId": "vB7pWIh20M4",
      "minutes": 22,
@@ -643220,7 +643376,7 @@
     },
     {
      "season": 1,
-     "episode": 22,
+     "episode": 24,
      "title": "Honest Old Man",
      "videoId": "cMLhdWnLNpw",
      "minutes": 22,
@@ -643230,7 +643386,7 @@
     },
     {
      "season": 1,
-     "episode": 23,
+     "episode": 25,
      "title": "Insurance",
      "videoId": "LgB3Fb9-6o8",
      "minutes": 23,
@@ -643240,7 +643396,33 @@
     },
     {
      "season": 1,
-     "episode": 24,
+     "episode": 26,
+     "title": "Money Power (Part 1)",
+     "videoId": "SDYnDW_MShM",
+     "minutes": 21,
+     "quality": "hd",
+     "released": "2018-06-29T16:45:48.000Z",
+     "alternates": [
+      {
+       "videoId": "krdtUEbAi1U",
+       "minutes": 21,
+       "quality": "hd"
+      }
+     ]
+    },
+    {
+     "season": 1,
+     "episode": 27,
+     "title": "Money Power (Part 2)",
+     "videoId": "YtwMgw6ZWL4",
+     "minutes": 18,
+     "quality": "hd",
+     "released": "2022-12-19T09:34:31.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 28,
      "title": "Meet the First Native Doctor Judge in Court",
      "videoId": "G0VE6OEFBXQ",
      "minutes": 22,
@@ -643250,7 +643432,7 @@
     },
     {
      "season": 1,
-     "episode": 25,
+     "episode": 29,
      "title": "Partners in Crime",
      "videoId": "TzkHMe6GZOw",
      "minutes": 22,
@@ -643266,7 +643448,7 @@
     },
     {
      "season": 1,
-     "episode": 26,
+     "episode": 30,
      "title": "Super Messenger",
      "videoId": "g9h6QKP9K28",
      "minutes": 23,
@@ -643276,7 +643458,7 @@
     },
     {
      "season": 1,
-     "episode": 27,
+     "episode": 31,
      "title": "The House Girl",
      "videoId": "y-kIQpztm9A",
      "minutes": 22,
@@ -643286,7 +643468,7 @@
     },
     {
      "season": 1,
-     "episode": 28,
+     "episode": 32,
      "title": "Pepeye Y2k (Part 2)",
      "videoId": "yinxTj-SLuw",
      "minutes": 18,
@@ -643296,7 +643478,27 @@
     },
     {
      "season": 1,
-     "episode": 29,
+     "episode": 33,
+     "title": "Family Business (Part 1)",
+     "videoId": "-7tIsRT3R8M",
+     "minutes": 19,
+     "quality": "hd",
+     "released": "2018-12-24T13:30:54.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 34,
+     "title": "Family Business (Part 2)",
+     "videoId": "9AFt4hDcfe4",
+     "minutes": 16,
+     "quality": "hd",
+     "released": "2018-12-28T16:44:49.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 35,
      "title": "Married to a Prostitute",
      "videoId": "bsKO7M74E1M",
      "minutes": 16,
@@ -643306,7 +643508,77 @@
     },
     {
      "season": 1,
-     "episode": 30,
+     "episode": 36,
+     "title": "Fire for Fire (Part 1)",
+     "videoId": "l4kkrpW_s-8",
+     "minutes": 16,
+     "quality": "sd",
+     "released": "2019-07-15T15:59:51.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 37,
+     "title": "Fire for Fire (Part 2)",
+     "videoId": "23tBtNRq2tk",
+     "minutes": 15,
+     "quality": "sd",
+     "released": "2019-07-19T16:25:39.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 38,
+     "title": "Fire for Fire (Part 3)",
+     "videoId": "owyo647PRbc",
+     "minutes": 14,
+     "quality": "sd",
+     "released": "2019-08-02T17:20:42.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 39,
+     "title": "Fire for Fire (Part 4)",
+     "videoId": "lTlVaWHTll8",
+     "minutes": 16,
+     "quality": "sd",
+     "released": "2019-08-09T15:32:03.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 40,
+     "title": "Fire for Fire (Part 5)",
+     "videoId": "w1tYYx7Q_nQ",
+     "minutes": 17,
+     "quality": "sd",
+     "released": "2019-08-16T16:48:21.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 41,
+     "title": "Oh Mother Oh Daughter (Part 1)",
+     "videoId": "9dZ4EkI4TUk",
+     "minutes": 19,
+     "quality": "hd",
+     "released": "2019-08-23T17:20:58.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 42,
+     "title": "Oh Mother Oh Daughter (Part 2)",
+     "videoId": "6aUFYINRNQ0",
+     "minutes": 14,
+     "quality": "hd",
+     "released": "2019-08-30T17:06:14.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 43,
      "title": "Gsm Buiness (Part 1)",
      "videoId": "vdP_u65SbMQ",
      "minutes": 17,
@@ -643316,7 +643588,63 @@
     },
     {
      "season": 1,
-     "episode": 31,
+     "episode": 44,
+     "title": "Gsm Business (Part 2)",
+     "videoId": "ZVy5ZPEH_XQ",
+     "minutes": 15,
+     "quality": "sd",
+     "released": "2019-09-27T16:22:58.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 45,
+     "title": "Second Honeymoon (Part 1)",
+     "videoId": "GX-Dqdtfd_Y",
+     "minutes": 17,
+     "quality": "sd",
+     "released": "2019-10-07T14:31:30.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 46,
+     "title": "Second Honeymoon (Part 2)",
+     "videoId": "DlrXxvecJ6E",
+     "minutes": 18,
+     "quality": "sd",
+     "released": "2019-10-18T15:44:07.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 47,
+     "title": "The Introduction (Part 1)",
+     "videoId": "sQrKpcvtmSY",
+     "minutes": 17,
+     "quality": "hd",
+     "released": "2023-03-17T14:15:56.000Z",
+     "alternates": [
+      {
+       "videoId": "qQN8aED6dhM",
+       "minutes": 16,
+       "quality": "sd"
+      }
+     ]
+    },
+    {
+     "season": 1,
+     "episode": 48,
+     "title": "The Introduction (Part 2)",
+     "videoId": "J0UkxpxpgKQ",
+     "minutes": 15,
+     "quality": "sd",
+     "released": "2019-11-05T14:07:47.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 49,
      "title": "Tit for Tat",
      "videoId": "Qo6uiKBgAEo",
      "minutes": 18,
@@ -643326,7 +643654,7 @@
     },
     {
      "season": 1,
-     "episode": 32,
+     "episode": 50,
      "title": "Simple Truth",
      "videoId": "c6C0eVq40a0",
      "minutes": 18,
@@ -643347,7 +643675,67 @@
     },
     {
      "season": 1,
-     "episode": 33,
+     "episode": 51,
+     "title": "Juju for Exams (Part 1)",
+     "videoId": "7QtFSewyPMk",
+     "minutes": 16,
+     "quality": "hd",
+     "released": "2020-06-29T16:22:08.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 52,
+     "title": "Juju for Exams (Part 2)",
+     "videoId": "60u2aRy_MU4",
+     "minutes": 14,
+     "quality": "hd",
+     "released": "2020-07-07T10:16:33.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 53,
+     "title": "Alinco Picks a Wife (Part 1)",
+     "videoId": "YRrsV8I2K7o",
+     "minutes": 15,
+     "quality": "hd",
+     "released": "2020-08-09T21:48:30.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 54,
+     "title": "Alinco Picks a Wife (Part 2)",
+     "videoId": "w1RS-LmXVO0",
+     "minutes": 17,
+     "quality": "hd",
+     "released": "2020-08-14T14:37:12.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 55,
+     "title": "The Many Wives of Alinco (Part 1)",
+     "videoId": "DUseGwfDCOM",
+     "minutes": 19,
+     "quality": "hd",
+     "released": "2022-02-18T17:00:54.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 56,
+     "title": "The Many Wives of Alinco (Part 2)",
+     "videoId": "2mqalLyjxfE",
+     "minutes": 17,
+     "quality": "hd",
+     "released": "2022-02-25T16:50:12.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 57,
      "title": "Expensive Love",
      "videoId": "7pZQnAwkyK4",
      "minutes": 20,
@@ -643357,7 +643745,7 @@
     },
     {
      "season": 1,
-     "episode": 34,
+     "episode": 58,
      "title": "A Fighter and a Lover",
      "videoId": "v7f8LsJVNjo",
      "minutes": 17,
@@ -643367,7 +643755,27 @@
     },
     {
      "season": 1,
-     "episode": 35,
+     "episode": 59,
+     "title": "Eye Witness (Part 1)",
+     "videoId": "FYjaJqKAriE",
+     "minutes": 23,
+     "quality": "hd",
+     "released": "2022-03-18T16:49:31.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 60,
+     "title": "Eye Witness (Part 2)",
+     "videoId": "TdibusYeWTU",
+     "minutes": 22,
+     "quality": "hd",
+     "released": "2022-03-25T16:36:45.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 61,
      "title": "A Crack in the Wall",
      "videoId": "4KQ9zfUiSkg",
      "minutes": 21,
@@ -643377,7 +643785,39 @@
     },
     {
      "season": 1,
-     "episode": 36,
+     "episode": 62,
+     "title": "Insurance Money (Part 1)",
+     "videoId": "fGPx4PcClBE",
+     "minutes": 18,
+     "quality": "hd",
+     "released": "2024-12-27T14:46:55.000Z",
+     "alternates": [
+      {
+       "videoId": "wNt_I245LIQ",
+       "minutes": 15,
+       "quality": "hd"
+      }
+     ]
+    },
+    {
+     "season": 1,
+     "episode": 63,
+     "title": "Insurance Money (Part 2)",
+     "videoId": "zXCXSXgBHoE",
+     "minutes": 20,
+     "quality": "hd",
+     "released": "2025-01-03T13:37:01.000Z",
+     "alternates": [
+      {
+       "videoId": "Ml9UZkKXuHs",
+       "minutes": 19,
+       "quality": "hd"
+      }
+     ]
+    },
+    {
+     "season": 1,
+     "episode": 64,
      "title": "Fear of Aids",
      "videoId": "YelBxmwg1ws",
      "minutes": 21,
@@ -643387,7 +643827,7 @@
     },
     {
      "season": 1,
-     "episode": 37,
+     "episode": 65,
      "title": "Yam Supplier",
      "videoId": "RTxKQ5EVTDQ",
      "minutes": 20,
@@ -643397,7 +643837,57 @@
     },
     {
      "season": 1,
-     "episode": 38,
+     "episode": 66,
+     "title": "The Curse (Part 2)",
+     "videoId": "4GXXtce_mS8",
+     "minutes": 17,
+     "quality": "hd",
+     "released": "2022-10-17T08:34:54.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 67,
+     "title": "Liver and Kidney Specialist (Part 1)",
+     "videoId": "RIS9sgs0Mb4",
+     "minutes": 16,
+     "quality": "hd",
+     "released": "2022-10-21T17:40:50.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 68,
+     "title": "Liver and Kidney Specialist (Part 2)",
+     "videoId": "B2l6KS8vi24",
+     "minutes": 15,
+     "quality": "hd",
+     "released": "2022-10-28T17:04:41.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 69,
+     "title": "Life Is Good (Part 1)",
+     "videoId": "nCtjMBdkp3A",
+     "minutes": 19,
+     "quality": "hd",
+     "released": "2022-11-04T16:05:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 70,
+     "title": "Life Is Good (Part 2)",
+     "videoId": "omv-uVPu3hg",
+     "minutes": 18,
+     "quality": "hd",
+     "released": "2022-11-11T13:31:09.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 71,
      "title": "Father vs Father",
      "videoId": "tTYAdK7GFkk",
      "minutes": 18,
@@ -643407,7 +643897,53 @@
     },
     {
      "season": 1,
-     "episode": 39,
+     "episode": 72,
+     "title": "Pa James in Trouble (Part 1)",
+     "videoId": "3PtiQaJZfXg",
+     "minutes": 18,
+     "quality": "hd",
+     "released": "2022-12-23T15:09:52.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 73,
+     "title": "Pa James in Trouble (Part 2)",
+     "videoId": "WoJ6KntdnXw",
+     "minutes": 18,
+     "quality": "hd",
+     "released": "2023-01-09T15:52:36.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 74,
+     "title": "Last Laugh (Part 1)",
+     "videoId": "SsYPph43J5U",
+     "minutes": 19,
+     "quality": "hd",
+     "released": "2022-12-30T16:44:36.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 75,
+     "title": "Last Laugh (Part 2)",
+     "videoId": "RFfNQcqjANg",
+     "minutes": 19,
+     "quality": "hd",
+     "released": "2023-01-20T17:09:05.000Z",
+     "alternates": [
+      {
+       "videoId": "lAam3tg-AW8",
+       "minutes": 19,
+       "quality": "hd"
+      }
+     ]
+    },
+    {
+     "season": 1,
+     "episode": 76,
      "title": "Madman",
      "videoId": "Gqs3tGKCuH4",
      "minutes": 21,
@@ -643417,7 +643953,7 @@
     },
     {
      "season": 1,
-     "episode": 40,
+     "episode": 77,
      "title": "Madly in Love",
      "videoId": "8UxeHQmnF5c",
      "minutes": 20,
@@ -643427,7 +643963,7 @@
     },
     {
      "season": 1,
-     "episode": 41,
+     "episode": 78,
      "title": "Spare Part Dealer",
      "videoId": "0QrayVQuDcA",
      "minutes": 18,
@@ -643437,7 +643973,7 @@
     },
     {
      "season": 1,
-     "episode": 42,
+     "episode": 79,
      "title": "Honesty the Best Policy",
      "videoId": "1v3faZ8cYtE",
      "minutes": 21,
@@ -643453,7 +643989,7 @@
     },
     {
      "season": 1,
-     "episode": 43,
+     "episode": 80,
      "title": "Bed Rest",
      "videoId": "jo1XLHlJBPE",
      "minutes": 17,
@@ -643463,7 +643999,7 @@
     },
     {
      "season": 1,
-     "episode": 44,
+     "episode": 81,
      "title": "Artful Dodger",
      "videoId": "xv9Ke0OyT84",
      "minutes": 16,
@@ -643473,7 +644009,7 @@
     },
     {
      "season": 1,
-     "episode": 45,
+     "episode": 82,
      "title": "Pregnancy Business",
      "videoId": "5qiUDbaTxJs",
      "minutes": 17,
@@ -643483,7 +644019,7 @@
     },
     {
      "season": 1,
-     "episode": 46,
+     "episode": 83,
      "title": "Fire Love",
      "videoId": "_v6bO9N4HDc",
      "minutes": 19,
@@ -643493,7 +644029,7 @@
     },
     {
      "season": 1,
-     "episode": 47,
+     "episode": 84,
      "title": "Boxer's Wife",
      "videoId": "CkVfF2QqhJc",
      "minutes": 14,
@@ -643503,7 +644039,7 @@
     },
     {
      "season": 1,
-     "episode": 48,
+     "episode": 85,
      "title": "New Legal System",
      "videoId": "NZ6uUZwlI_M",
      "minutes": 17,
@@ -643513,7 +644049,7 @@
     },
     {
      "season": 1,
-     "episode": 49,
+     "episode": 86,
      "title": "New Legal System (Part 2)",
      "videoId": "1-d6r-EaAQ4",
      "minutes": 15,
@@ -643523,7 +644059,7 @@
     },
     {
      "season": 1,
-     "episode": 50,
+     "episode": 87,
      "title": "Cash and Carry (Part 1)",
      "videoId": "RbEET842-7k",
      "minutes": 15,
@@ -643533,7 +644069,7 @@
     },
     {
      "season": 1,
-     "episode": 51,
+     "episode": 88,
      "title": "Cash and Carry (Part 2)",
      "videoId": "ywf3W-O1eck",
      "minutes": 13,
@@ -643549,7 +644085,7 @@
     },
     {
      "season": 1,
-     "episode": 52,
+     "episode": 89,
      "title": "Cash and Carry (Part 3)",
      "videoId": "Qrk241jwcRQ",
      "minutes": 14,
@@ -643559,7 +644095,7 @@
     },
     {
      "season": 1,
-     "episode": 53,
+     "episode": 90,
      "title": "Cash and Carry (Part 4)",
      "videoId": "JJtVIeVdY6A",
      "minutes": 18,
@@ -643569,7 +644105,7 @@
     },
     {
      "season": 1,
-     "episode": 54,
+     "episode": 91,
      "title": "Cash and Carry (Part 5)",
      "videoId": "xfhb3xyi1qI",
      "minutes": 18,
@@ -643579,7 +644115,7 @@
     },
     {
      "season": 1,
-     "episode": 55,
+     "episode": 92,
      "title": "Cash and Carry Babies (Part 3)",
      "videoId": "TF19H9Af0uI",
      "minutes": 14,
@@ -643589,7 +644125,7 @@
     },
     {
      "season": 1,
-     "episode": 56,
+     "episode": 93,
      "title": "Cash and Carry Babies (Part 4)",
      "videoId": "F6kuPNpXOSo",
      "minutes": 18,
@@ -643599,7 +644135,7 @@
     },
     {
      "season": 1,
-     "episode": 57,
+     "episode": 94,
      "title": "Cash and Carry Babies (Part 5)",
      "videoId": "8xFZbeXvj3k",
      "minutes": 18,
@@ -643609,7 +644145,7 @@
     },
     {
      "season": 1,
-     "episode": 58,
+     "episode": 95,
      "title": "The Peacemaker",
      "videoId": "6sWSVNfZpCo",
      "minutes": 17,
@@ -643619,7 +644155,7 @@
     },
     {
      "season": 1,
-     "episode": 59,
+     "episode": 96,
      "title": "International House Painter",
      "videoId": "yyQs0mL_RC4",
      "minutes": 15,
@@ -643629,7 +644165,97 @@
     },
     {
      "season": 1,
-     "episode": 60,
+     "episode": 97,
+     "title": "Vip Treatment (Part 1)",
+     "videoId": "Hn5oZw7GTcw",
+     "minutes": 16,
+     "quality": "hd",
+     "released": "2023-11-03T15:59:19.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 98,
+     "title": "Vip Treatment (Part 2)",
+     "videoId": "g6LIobBV4wA",
+     "minutes": 16,
+     "quality": "hd",
+     "released": "2023-11-10T17:40:13.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 99,
+     "title": "Ghost (Part 1)",
+     "videoId": "LCWe0RemPjk",
+     "minutes": 20,
+     "quality": "hd",
+     "released": "2023-11-17T17:47:23.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 100,
+     "title": "Ghost (Part 2)",
+     "videoId": "qUlraAVb_1E",
+     "minutes": 20,
+     "quality": "hd",
+     "released": "2023-11-24T17:39:30.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 101,
+     "title": "Artist of the Year (Part 1)",
+     "videoId": "Z4CckTj3vXg",
+     "minutes": 15,
+     "quality": "hd",
+     "released": "2023-12-15T17:11:18.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 102,
+     "title": "Artist of the Year (Part 2)",
+     "videoId": "6bbpfS9jmT0",
+     "minutes": 13,
+     "quality": "hd",
+     "released": "2023-12-22T17:27:46.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 103,
+     "title": "Artist of the Year (Part 3)",
+     "videoId": "BmQpAzu8j9k",
+     "minutes": 16,
+     "quality": "hd",
+     "released": "2023-12-29T14:45:32.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 104,
+     "title": "Chief Doctor Pa James (Part 2)",
+     "videoId": "3cAR_tx1D_g",
+     "minutes": 17,
+     "quality": "hd",
+     "released": "2024-01-12T15:45:09.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 105,
+     "title": "Chief Doctor Pa James (Part 3)",
+     "videoId": "d1TFkyLjg8c",
+     "minutes": 17,
+     "quality": "hd",
+     "released": "2024-01-19T15:30:16.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 106,
      "title": "Atm",
      "videoId": "n--cvQTTlH0",
      "minutes": 19,
@@ -643639,7 +644265,37 @@
     },
     {
      "season": 1,
-     "episode": 61,
+     "episode": 107,
+     "title": "2 Weddings: 1 Day (Part 1)",
+     "videoId": "gVQEDlUD-y4",
+     "minutes": 14,
+     "quality": "hd",
+     "released": "2024-02-02T15:46:21.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 108,
+     "title": "2 Weddings: 1 Day (Part 2)",
+     "videoId": "ZYRimup_GMs",
+     "minutes": 12,
+     "quality": "hd",
+     "released": "2024-02-09T16:09:51.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 109,
+     "title": "2 Weddings: 1 Day (Part 3)",
+     "videoId": "pq5aXBwFxWE",
+     "minutes": 19,
+     "quality": "hd",
+     "released": "2024-02-16T15:16:48.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 110,
      "title": "Love on Trial",
      "videoId": "RVAHcEtkBtY",
      "minutes": 14,
@@ -643649,7 +644305,7 @@
     },
     {
      "season": 1,
-     "episode": 62,
+     "episode": 111,
      "title": "Big Girl",
      "videoId": "s_xZTc_9K_Q",
      "minutes": 23,
@@ -643659,7 +644315,7 @@
     },
     {
      "season": 1,
-     "episode": 63,
+     "episode": 112,
      "title": "Bad Business",
      "videoId": "-q-3QZ-JqhA",
      "minutes": 20,
@@ -643669,7 +644325,7 @@
     },
     {
      "season": 1,
-     "episode": 64,
+     "episode": 113,
      "title": "It's Your Wedding Day",
      "videoId": "oTivOMizKLs",
      "minutes": 19,
@@ -643679,7 +644335,7 @@
     },
     {
      "season": 1,
-     "episode": 65,
+     "episode": 114,
      "title": "Pepiscoco",
      "videoId": "2OikyLkCKjQ",
      "minutes": 22,
@@ -643689,7 +644345,27 @@
     },
     {
      "season": 1,
-     "episode": 66,
+     "episode": 115,
+     "title": "June 12 (Part 1)",
+     "videoId": "jr1OQ0OvHEY",
+     "minutes": 16,
+     "quality": "hd",
+     "released": "2024-08-30T15:36:06.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 116,
+     "title": "June 12 (Part 2)",
+     "videoId": "tytD014Sg2w",
+     "minutes": 17,
+     "quality": "hd",
+     "released": "2024-09-06T15:45:59.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 117,
      "title": "Sweet Love",
      "videoId": "_9mDmNvbgoU",
      "minutes": 13,
@@ -643699,7 +644375,7 @@
     },
     {
      "season": 1,
-     "episode": 67,
+     "episode": 118,
      "title": "Alakoba",
      "videoId": "l_QMnrnRY3Y",
      "minutes": 21,
@@ -643709,7 +644385,7 @@
     },
     {
      "season": 1,
-     "episode": 68,
+     "episode": 119,
      "title": "Original Mad Woman",
      "videoId": "zCEld5BVcds",
      "minutes": 19,
@@ -643719,7 +644395,7 @@
     },
     {
      "season": 1,
-     "episode": 69,
+     "episode": 120,
      "title": "Papa Ajasco Gets a New Wife",
      "videoId": "-z8gv5mj0h8",
      "minutes": 20,
@@ -643729,7 +644405,7 @@
     },
     {
      "season": 1,
-     "episode": 70,
+     "episode": 121,
      "title": "Papa Ajasco Gets a New Wife (Part 2)",
      "videoId": "9VI8goAwYIE",
      "minutes": 17,
@@ -643739,7 +644415,7 @@
     },
     {
      "season": 1,
-     "episode": 71,
+     "episode": 122,
      "title": "International Sculptor",
      "videoId": "O0iy-hiBCEw",
      "minutes": 19,
@@ -643749,7 +644425,7 @@
     },
     {
      "season": 1,
-     "episode": 72,
+     "episode": 123,
      "title": "Best Rest",
      "videoId": "TKRjlfkoC7I",
      "minutes": 17,
@@ -643759,7 +644435,7 @@
     },
     {
      "season": 1,
-     "episode": 73,
+     "episode": 124,
      "title": "Miss Orobo Beauty Pageant",
      "videoId": "p2PtO8wIRAo",
      "minutes": 21,
@@ -643769,7 +644445,7 @@
     },
     {
      "season": 1,
-     "episode": 74,
+     "episode": 125,
      "title": "Lagos Beggar",
      "videoId": "-Wf6YhwR-1U",
      "minutes": 16,
@@ -643779,7 +644455,7 @@
     },
     {
      "season": 1,
-     "episode": 75,
+     "episode": 126,
      "title": "New Judicial System",
      "videoId": "WSfBfwR4wQA",
      "minutes": 16,
@@ -643789,7 +644465,7 @@
     },
     {
      "season": 1,
-     "episode": 76,
+     "episode": 127,
      "title": "Brain Power",
      "videoId": "2M9LKvBv2eE",
      "minutes": 22,
@@ -643799,7 +644475,27 @@
     },
     {
      "season": 1,
-     "episode": 77,
+     "episode": 128,
+     "title": "Beauty Business (Part 1)",
+     "videoId": "OGydQfZ3QUk",
+     "minutes": 18,
+     "quality": "hd",
+     "released": "2025-06-06T12:00:58.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 129,
+     "title": "Beauty Business (Part 2)",
+     "videoId": "71-LfA3293M",
+     "minutes": 19,
+     "quality": "hd",
+     "released": "2025-06-13T11:55:13.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 130,
      "title": "Cane Party",
      "videoId": "z1tlJX4A54c",
      "minutes": 23,
@@ -643809,7 +644505,27 @@
     },
     {
      "season": 1,
-     "episode": 78,
+     "episode": 131,
+     "title": "Hiv Specialist (Part 1)",
+     "videoId": "BhQwdxBn5G8",
+     "minutes": 18,
+     "quality": "hd",
+     "released": "2025-06-27T11:35:57.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 132,
+     "title": "Hiv Specialist (Part 2)",
+     "videoId": "xO8QHZ7WmVk",
+     "minutes": 16,
+     "quality": "hd",
+     "released": "2025-07-04T14:22:46.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 133,
      "title": "Tough Guys Only",
      "videoId": "hpE7RTSbkCE",
      "minutes": 16,
@@ -643819,7 +644535,7 @@
     },
     {
      "season": 1,
-     "episode": 79,
+     "episode": 134,
      "title": "Pa James Goes Begging",
      "videoId": "aNgbMd_5cdc",
      "minutes": 20,
@@ -643829,7 +644545,7 @@
     },
     {
      "season": 1,
-     "episode": 80,
+     "episode": 135,
      "title": "United We Stand",
      "videoId": "5NEYr2bK6Xs",
      "minutes": 25,
@@ -643839,7 +644555,7 @@
     },
     {
      "season": 1,
-     "episode": 81,
+     "episode": 136,
      "title": "Mr Terror",
      "videoId": "LcdKqkXpOS4",
      "minutes": 14,
@@ -643849,7 +644565,7 @@
     },
     {
      "season": 1,
-     "episode": 82,
+     "episode": 137,
      "title": "The Latest Kidnapper in Town",
      "videoId": "TPi7WE5Ab7I",
      "minutes": 14,
@@ -643859,7 +644575,7 @@
     },
     {
      "season": 1,
-     "episode": 83,
+     "episode": 138,
      "title": "Not Guilty",
      "videoId": "cIAYXYxU4JI",
      "minutes": 24,
@@ -643869,7 +644585,27 @@
     },
     {
      "season": 1,
-     "episode": 84,
+     "episode": 139,
+     "title": "Fuel Matter (Part 1)",
+     "videoId": "IJ0tgXjIDhE",
+     "minutes": 21,
+     "quality": "hd",
+     "released": "2025-11-07T15:28:13.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 140,
+     "title": "Fuel Matter (Part 2)",
+     "videoId": "knuxTLf-sxM",
+     "minutes": 18,
+     "quality": "hd",
+     "released": "2025-11-14T18:01:40.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 141,
      "title": "Phone Palava",
      "videoId": "9Ss0oDpj-ts",
      "minutes": 20,
@@ -643879,7 +644615,7 @@
     },
     {
      "season": 1,
-     "episode": 85,
+     "episode": 142,
      "title": "Phone Palava (Part 2)",
      "videoId": "J2YFbbO27Z8",
      "minutes": 19,
@@ -643889,7 +644625,7 @@
     },
     {
      "season": 1,
-     "episode": 86,
+     "episode": 143,
      "title": "Fear of the Uniform",
      "videoId": "Vdcnty7oftQ",
      "minutes": 22,
@@ -643899,7 +644635,7 @@
     },
     {
      "season": 1,
-     "episode": 87,
+     "episode": 144,
      "title": "Hair Madness",
      "videoId": "jdIYWrgfupk",
      "minutes": 22,
@@ -643909,7 +644645,7 @@
     },
     {
      "season": 1,
-     "episode": 88,
+     "episode": 145,
      "title": "Two Crimes, One Day",
      "videoId": "F6yS4XcRxjI",
      "minutes": 18,
@@ -643919,7 +644655,7 @@
     },
     {
      "season": 1,
-     "episode": 89,
+     "episode": 146,
      "title": "Two Crimes, One Day (Part 2)",
      "videoId": "F0Dt3HoaZ7c",
      "minutes": 18,
@@ -643929,7 +644665,7 @@
     },
     {
      "season": 1,
-     "episode": 90,
+     "episode": 147,
      "title": "Happy Kidnappers",
      "videoId": "4EwBWILZbvE",
      "minutes": 22,
@@ -643939,7 +644675,7 @@
     },
     {
      "season": 1,
-     "episode": 91,
+     "episode": 148,
      "title": "Loving Robbers",
      "videoId": "SC_BjDk1m9c",
      "minutes": 21,
@@ -643949,7 +644685,7 @@
     },
     {
      "season": 1,
-     "episode": 92,
+     "episode": 149,
      "title": "The Kung-Fu Expert",
      "videoId": "XWRIOy1amqc",
      "minutes": 20,
@@ -643959,7 +644695,7 @@
     },
     {
      "season": 1,
-     "episode": 93,
+     "episode": 150,
      "title": "Gentleman's Disease (Part 1)",
      "videoId": "Z9m6bcXQXho",
      "minutes": 16,
@@ -643969,7 +644705,7 @@
     },
     {
      "season": 1,
-     "episode": 94,
+     "episode": 151,
      "title": "Gentleman's Disease (Part 2)",
      "videoId": "C04h1HwggdI",
      "minutes": 17,
@@ -643979,7 +644715,7 @@
     },
     {
      "season": 1,
-     "episode": 95,
+     "episode": 152,
      "title": "50 50",
      "videoId": "3EIMOfcjLOg",
      "minutes": 20,
@@ -643989,7 +644725,7 @@
     },
     {
      "season": 1,
-     "episode": 96,
+     "episode": 153,
      "title": "Chief Dr Pa James (Part 1)",
      "videoId": "tvdZHCI8H7s",
      "minutes": 18,
@@ -644005,7 +644741,7 @@
     },
     {
      "season": 1,
-     "episode": 97,
+     "episode": 154,
      "title": "Chief Dr Pa James (Part 3)",
      "videoId": "9lpb8-_l-FU",
      "minutes": 17,
@@ -644015,7 +644751,7 @@
     },
     {
      "season": 1,
-     "episode": 98,
+     "episode": 155,
      "title": "International Estate Agent",
      "videoId": "8VS7GB0W0eA",
      "minutes": 22,
@@ -644025,7 +644761,7 @@
     },
     {
      "season": 1,
-     "episode": 99,
+     "episode": 156,
      "title": "Invitation to Paradise",
      "videoId": "E06tRH_Hs3s",
      "minutes": 21,
@@ -644035,7 +644771,7 @@
     },
     {
      "season": 1,
-     "episode": 100,
+     "episode": 157,
      "title": "The Breakthrough",
      "videoId": "SZMOxjSwQ6E",
      "minutes": 21,
@@ -644045,7 +644781,7 @@
     },
     {
      "season": 1,
-     "episode": 101,
+     "episode": 158,
      "title": "The General's Daughter",
      "videoId": "rLUxNiApQQQ",
      "minutes": 13,
@@ -644055,7 +644791,7 @@
     },
     {
      "season": 1,
-     "episode": 102,
+     "episode": 159,
      "title": "Father of the Bride (Part 1)",
      "videoId": "FijtOUHgm8w",
      "minutes": 20,
@@ -644065,7 +644801,7 @@
     },
     {
      "season": 1,
-     "episode": 103,
+     "episode": 160,
      "title": "Father of the Bride (Part 2)",
      "videoId": "KE9e_ywr-bM",
      "minutes": 20,
@@ -644075,7 +644811,7 @@
     },
     {
      "season": 1,
-     "episode": 104,
+     "episode": 161,
      "title": "Father of the Bride (Part 3)",
      "videoId": "OBhuszyXyP8",
      "minutes": 21,
@@ -644085,7 +644821,7 @@
     },
     {
      "season": 1,
-     "episode": 105,
+     "episode": 162,
      "title": "A Typical Ajasco Day",
      "videoId": "73RQ3ZDCFrg",
      "minutes": 13,
@@ -644095,7 +644831,7 @@
     },
     {
      "season": 1,
-     "episode": 106,
+     "episode": 163,
      "title": "From Usa with Love",
      "videoId": "2KBdzF7MIgI",
      "minutes": 21,
@@ -644105,7 +644841,7 @@
     },
     {
      "season": 1,
-     "episode": 107,
+     "episode": 164,
      "title": "Alinco Dubai Wedding (Part 1)",
      "videoId": "k443JwSdm98",
      "minutes": 23,
@@ -644115,7 +644851,7 @@
     },
     {
      "season": 1,
-     "episode": 108,
+     "episode": 165,
      "title": "Alinco Dubai Wedding (Part 2)",
      "videoId": "kIDRyto2J5o",
      "minutes": 20,
@@ -644125,7 +644861,7 @@
     },
     {
      "season": 1,
-     "episode": 109,
+     "episode": 166,
      "title": "Two Bad Apples (Part 1)",
      "videoId": "K-XeGfkj_As",
      "minutes": 20,
@@ -644135,7 +644871,7 @@
     },
     {
      "season": 1,
-     "episode": 110,
+     "episode": 167,
      "title": "Two Bad Apples (Part 2)",
      "videoId": "zqRWMScD6qY",
      "minutes": 19,
@@ -644145,7 +644881,7 @@
     },
     {
      "season": 1,
-     "episode": 111,
+     "episode": 168,
      "title": "On to the Next One (Part 1)",
      "videoId": "jORpwyrfcq0",
      "minutes": 22,
@@ -644155,7 +644891,7 @@
     },
     {
      "season": 1,
-     "episode": 112,
+     "episode": 169,
      "title": "On to the Next One (Part 2)",
      "videoId": "fDiXZMTwDk4",
      "minutes": 20,
@@ -648303,13 +649039,18 @@
     "Comedy"
    ],
    "uploadedAt": "2025-11-03T09:21:05.000Z",
-   "poster": "https://i.ytimg.com/vi/USsmSjkcdd8/maxresdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/gVz6MwnIOkw/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel wapTV (UCtl7BVgRMGDUcLOD1MIqiYw)"
    },
    "channel": "UCtl7BVgRMGDUcLOD1MIqiYw",
    "videos": [
+    {
+     "season": 1,
+     "episode": 1,
+     "released": "2025-10-10T16:23:49.000Z"
+    },
     {
      "season": 1,
      "episode": 2,
@@ -648327,6 +649068,15 @@
     }
    ],
    "episodes": [
+    {
+     "season": 1,
+     "episode": 1,
+     "videoId": "gVz6MwnIOkw",
+     "minutes": 20,
+     "quality": "hd",
+     "released": "2025-10-10T16:23:49.000Z",
+     "alternates": []
+    },
     {
      "season": 1,
      "episode": 2,
@@ -648375,7 +649125,7 @@
     "Family"
    ],
    "description": "Donaldo, is a loving family man, philanthropist and awesome football player on one hand, but on the other side, an overambitious, hardened criminal mastermind who has an insatiable lust for money, women and a luxurious life. His only challenge is Jalade, a persistent female cop obsessed with bringin",
-   "uploadedAt": "2025-10-06T15:36:29.000Z",
+   "uploadedAt": "2025-10-13T13:31:27.000Z",
    "poster": "https://i.ytimg.com/vi/G3KyO6Rvz1Q/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -648535,6 +649285,11 @@
     },
     {
      "season": 1,
+     "episode": 31,
+     "released": "2025-09-19T16:08:07.000Z"
+    },
+    {
+     "season": 1,
      "episode": 32,
      "released": "2025-09-30T12:50:26.000Z"
     },
@@ -648542,6 +649297,11 @@
      "season": 1,
      "episode": 33,
      "released": "2025-10-06T15:36:29.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 34,
+     "released": "2025-10-13T13:31:27.000Z"
     }
    ],
    "episodes": [
@@ -648817,6 +649577,15 @@
     },
     {
      "season": 1,
+     "episode": 31,
+     "videoId": "A5cq7Ps9f_M",
+     "minutes": 28,
+     "quality": "hd",
+     "released": "2025-09-19T16:08:07.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
      "episode": 32,
      "videoId": "trb47lM5VXc",
      "minutes": 33,
@@ -648831,6 +649600,15 @@
      "minutes": 25,
      "quality": "hd",
      "released": "2025-10-06T15:36:29.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 34,
+     "videoId": "xScVqXhNdgg",
+     "minutes": 24,
+     "quality": "hd",
+     "released": "2025-10-13T13:31:27.000Z",
      "alternates": []
     }
    ],
@@ -649951,13 +650729,18 @@
     "Drama"
    ],
    "uploadedAt": "2024-08-09T14:52:55.000Z",
-   "poster": "https://i.ytimg.com/vi/T_oFKV88d4Y/hqdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/YC90sIZA7rY/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel wapTV (UCtl7BVgRMGDUcLOD1MIqiYw)"
    },
    "channel": "UCtl7BVgRMGDUcLOD1MIqiYw",
    "videos": [
+    {
+     "season": 1,
+     "episode": 1,
+     "released": "2024-06-07T16:14:50.000Z"
+    },
     {
      "season": 1,
      "episode": 2,
@@ -650005,6 +650788,15 @@
     }
    ],
    "episodes": [
+    {
+     "season": 1,
+     "episode": 1,
+     "videoId": "YC90sIZA7rY",
+     "minutes": 20,
+     "quality": "hd",
+     "released": "2024-06-07T16:14:50.000Z",
+     "alternates": []
+    },
     {
      "season": 1,
      "episode": 2,
@@ -651364,14 +652156,20 @@
    "genres": [
     "Comedy"
    ],
+   "description": "Boy Alinco and his friends want Miss Pepeiye, but she has an aristo. Enjoy this hilarious episode.",
    "uploadedAt": "2022-05-13T15:33:08.000Z",
-   "poster": "https://i.ytimg.com/vi/xCAg6zJebFY/maxresdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/gFyqVehJsQ8/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel wapTV (UCtl7BVgRMGDUcLOD1MIqiYw)"
    },
    "channel": "UCtl7BVgRMGDUcLOD1MIqiYw",
    "videos": [
+    {
+     "season": 1,
+     "episode": 1,
+     "released": "2022-04-08T12:42:52.000Z"
+    },
     {
      "season": 1,
      "episode": 2,
@@ -651389,6 +652187,15 @@
     }
    ],
    "episodes": [
+    {
+     "season": 1,
+     "episode": 1,
+     "videoId": "gFyqVehJsQ8",
+     "minutes": 18,
+     "quality": "hd",
+     "released": "2022-04-08T12:42:52.000Z",
+     "alternates": []
+    },
     {
      "season": 1,
      "episode": 2,
@@ -652068,15 +652875,20 @@
    "genres": [
     "Comedy"
    ],
-   "description": "In this hilarious episode, Mama Ajasco goes to Papa Ajasco's office to make a confirmation.",
-   "uploadedAt": "2021-06-04T17:10:22.000Z",
-   "poster": "https://i.ytimg.com/vi/LR_FL41ur7Y/maxresdefault.jpg",
+   "description": "In this hilarious episode, Papa Ajasco receives an unwanted visitor in his office. This visitor, however, is unique. Can Papa Ajasco handle him?",
+   "uploadedAt": "2021-06-07T08:26:16.000Z",
+   "poster": "https://i.ytimg.com/vi/OwON98JScS4/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel wapTV (UCtl7BVgRMGDUcLOD1MIqiYw)"
    },
    "channel": "UCtl7BVgRMGDUcLOD1MIqiYw",
    "videos": [
+    {
+     "season": 1,
+     "episode": 1,
+     "released": "2021-04-09T15:49:46.000Z"
+    },
     {
      "season": 1,
      "episode": 2,
@@ -652104,11 +652916,25 @@
     },
     {
      "season": 1,
+     "episode": 7,
+     "released": "2021-06-07T08:26:16.000Z"
+    },
+    {
+     "season": 1,
      "episode": 8,
      "released": "2021-06-04T17:10:22.000Z"
     }
    ],
    "episodes": [
+    {
+     "season": 1,
+     "episode": 1,
+     "videoId": "OwON98JScS4",
+     "minutes": 18,
+     "quality": "hd",
+     "released": "2021-04-09T15:49:46.000Z",
+     "alternates": []
+    },
     {
      "season": 1,
      "episode": 2,
@@ -652156,6 +652982,15 @@
     },
     {
      "season": 1,
+     "episode": 7,
+     "videoId": "l59j3Nvhf-Q",
+     "minutes": 19,
+     "quality": "hd",
+     "released": "2021-06-07T08:26:16.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
      "episode": 8,
      "videoId": "NUmFUGZOd6c",
      "minutes": 19,
@@ -652183,7 +653018,7 @@
     "Family"
    ],
    "description": "When Dami (a young female undergraduate from a wealthy family) rescues Mercy (a fellow female student from an underprivileged background) from a terrifying situation, she (Dami) invites Mercy to move in with her on campus, thus sowing the seeds for a friendship that would forever change the lives an",
-   "uploadedAt": "2021-04-20T14:43:37.000Z",
+   "uploadedAt": "2021-04-27T12:01:21.000Z",
    "poster": "https://i.ytimg.com/vi/r3U-c7_qWPQ/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -652228,6 +653063,11 @@
     },
     {
      "season": 1,
+     "episode": 9,
+     "released": "2021-04-06T13:24:42.000Z"
+    },
+    {
+     "season": 1,
      "episode": 10,
      "released": "2021-04-13T14:43:54.000Z"
     },
@@ -652235,6 +653075,11 @@
      "season": 1,
      "episode": 11,
      "released": "2021-04-20T14:43:37.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 12,
+     "released": "2021-04-27T12:01:21.000Z"
     }
    ],
    "episodes": [
@@ -652303,6 +653148,15 @@
     },
     {
      "season": 1,
+     "episode": 9,
+     "videoId": "SxUomDVrcmg",
+     "minutes": 59,
+     "quality": "hd",
+     "released": "2021-04-06T13:24:42.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
      "episode": 10,
      "videoId": "CN29oOqFYjw",
      "minutes": 61,
@@ -652317,6 +653171,15 @@
      "minutes": 53,
      "quality": "hd",
      "released": "2021-04-20T14:43:37.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 12,
+     "videoId": "pbuCe8jE804",
+     "minutes": 26,
+     "quality": "hd",
+     "released": "2021-04-27T12:01:21.000Z",
      "alternates": []
     }
    ],
@@ -652885,17 +653748,23 @@
    "languageFrom": "channel",
    "category": "series",
    "genres": [
-    "Drama"
+    "Romance",
+    "Family"
    ],
-   "description": "Temisan advises Jimmy about his lifestyle. Will he change or remain the same? Enjoy this captivating episode.",
-   "uploadedAt": "2020-09-15T10:34:58.000Z",
-   "poster": "https://i.ytimg.com/vi/Xo_xW_rWg_E/hqdefault.jpg",
+   "description": "Lara is forced to stop her education after she gets pregnant and delivers Jimi out of wedlock. Years later, Lara gets married leaving Jimi with her mom. This makes Jimi feel abandoned and exposed to all sorts of crimes. Enjoy this action-packed episode.",
+   "uploadedAt": "2020-09-29T11:00:50.000Z",
+   "poster": "https://i.ytimg.com/vi/1iQULkI-Hds/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel wapTV (UCtl7BVgRMGDUcLOD1MIqiYw)"
    },
    "channel": "UCtl7BVgRMGDUcLOD1MIqiYw",
    "videos": [
+    {
+     "season": 1,
+     "episode": 1,
+     "released": "2020-08-11T17:00:09.000Z"
+    },
     {
      "season": 1,
      "episode": 2,
@@ -652920,9 +653789,23 @@
      "season": 1,
      "episode": 6,
      "released": "2020-09-15T10:34:58.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 7,
+     "released": "2020-09-29T11:00:50.000Z"
     }
    ],
    "episodes": [
+    {
+     "season": 1,
+     "episode": 1,
+     "videoId": "1iQULkI-Hds",
+     "minutes": 60,
+     "quality": "hd",
+     "released": "2020-08-11T17:00:09.000Z",
+     "alternates": []
+    },
     {
      "season": 1,
      "episode": 2,
@@ -652966,6 +653849,15 @@
      "minutes": 60,
      "quality": "hd",
      "released": "2020-09-15T10:34:58.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 7,
+     "videoId": "gJOeatUJFbc",
+     "minutes": 42,
+     "quality": "hd",
+     "released": "2020-09-29T11:00:50.000Z",
      "alternates": []
     }
    ],
@@ -653052,6 +653944,78 @@
      "minutes": 78,
      "quality": "hd",
      "released": "2020-08-06T12:22:14.000Z",
+     "alternates": []
+    }
+   ],
+   "channelName": "wapTVchannel"
+  },
+  {
+   "id": "snaija-yt-papa-ajasco-and-company-classics-the-invisible-man-2020",
+   "type": "series",
+   "name": "Papa Ajasco and Company Classics 'The Invisible Man'",
+   "aliases": [],
+   "year": 2020,
+   "languages": [
+    "en",
+    "yo",
+    "pcm"
+   ],
+   "languageFrom": "channel",
+   "category": "series",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "An invisible man has been stealing money from Papa Ajasco's office. Who might the invisible man be?",
+   "uploadedAt": "2020-07-24T17:15:22.000Z",
+   "poster": "https://i.ytimg.com/vi/t_1YUsyDxGQ/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel wapTV (UCtl7BVgRMGDUcLOD1MIqiYw)"
+   },
+   "channel": "UCtl7BVgRMGDUcLOD1MIqiYw",
+   "videos": [
+    {
+     "season": 1,
+     "episode": 1,
+     "released": "2020-07-12T21:16:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "released": "2020-07-17T17:19:24.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "released": "2020-07-24T17:15:22.000Z"
+    }
+   ],
+   "episodes": [
+    {
+     "season": 1,
+     "episode": 1,
+     "videoId": "t_1YUsyDxGQ",
+     "minutes": 16,
+     "quality": "hd",
+     "released": "2020-07-12T21:16:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "videoId": "iwYX5aZ3x7c",
+     "minutes": 16,
+     "quality": "hd",
+     "released": "2020-07-17T17:19:24.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "videoId": "sELo8NogagQ",
+     "minutes": 16,
+     "quality": "hd",
+     "released": "2020-07-24T17:15:22.000Z",
      "alternates": []
     }
    ],
@@ -653686,17 +654650,22 @@
    "languageFrom": "channel",
    "category": "series",
    "genres": [
-    "Romance"
+    "Drama"
    ],
-   "description": "For the love of money, miss Pepeiye and her friend Tolotolo ended up with a wannabe who...",
+   "description": "Papa Ajasco sneaks to the river where Pepeye and Rose had gone for a swim to take a peep at them.",
    "uploadedAt": "2018-12-07T15:45:25.000Z",
-   "poster": "https://i.ytimg.com/vi/qT8MUrnEIFw/maxresdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/OpLQ14tQQ2I/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel wapTV (UCtl7BVgRMGDUcLOD1MIqiYw)"
    },
    "channel": "UCtl7BVgRMGDUcLOD1MIqiYw",
    "videos": [
+    {
+     "season": 1,
+     "episode": 1,
+     "released": "2018-08-14T10:33:45.000Z"
+    },
     {
      "season": 1,
      "episode": 3,
@@ -653719,8 +654688,23 @@
     },
     {
      "season": 1,
+     "episode": 7,
+     "released": "2018-10-12T16:59:09.000Z"
+    },
+    {
+     "season": 1,
      "episode": 8,
      "released": "2018-10-19T16:17:56.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 10,
+     "released": "2018-11-03T22:02:49.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 11,
+     "released": "2018-11-09T15:19:10.000Z"
     },
     {
      "season": 1,
@@ -653739,6 +654723,15 @@
     }
    ],
    "episodes": [
+    {
+     "season": 1,
+     "episode": 1,
+     "videoId": "OpLQ14tQQ2I",
+     "minutes": 21,
+     "quality": "hd",
+     "released": "2018-08-14T10:33:45.000Z",
+     "alternates": []
+    },
     {
      "season": 1,
      "episode": 3,
@@ -653777,11 +654770,38 @@
     },
     {
      "season": 1,
+     "episode": 7,
+     "videoId": "C6Vs5DI31wo",
+     "minutes": 20,
+     "quality": "hd",
+     "released": "2018-10-12T16:59:09.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
      "episode": 8,
      "videoId": "dLPiaQBjgJA",
      "minutes": 19,
      "quality": "hd",
      "released": "2018-10-19T16:17:56.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 10,
+     "videoId": "-xYhhEU8ozo",
+     "minutes": 16,
+     "quality": "hd",
+     "released": "2018-11-03T22:02:49.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 11,
+     "videoId": "ZEZas-d8sOw",
+     "minutes": 18,
+     "quality": "hd",
+     "released": "2018-11-09T15:19:10.000Z",
      "alternates": []
     },
     {
@@ -787038,21 +788058,25 @@
     "Drama"
    ],
    "cast": [
-    "Toyin Abraham"
+    "Toyin Abraham",
+    "Micheal Ejoor"
    ],
-   "runtime": "121 min",
-   "partsMissing": [
-    1
-   ],
-   "description": "ALABOSI 2 FULL MOVIE is here! Watch the complete Nigerian Yoruba movie on Toyin Abraham TV, filled with drama, powerful performances, unforgettable moments and an engaging story you won't want to miss. The story continues in ALABOSI",
+   "runtime": "195 min",
+   "description": "ALABOSI (The Hypocrite) - Full Movie She’s so down to earth. …Or maybe that’s exactly what she wants you to believe. A woman like no other – genuine on the surface, but hiding something beneath. Watch the full drama, laughter, and unforgettable life lessons in this explosive new",
    "uploadedAt": "2026-07-28T14:00:11.000Z",
-   "poster": "https://i.ytimg.com/vi/2XCE7kchd9o/maxresdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/BPolND9t7mQ/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel Toyin Abraham TV (UCoSnFVOBlcdgjSUETGd65kA)"
    },
    "channel": "UCoSnFVOBlcdgjSUETGd65kA",
    "parts": [
+    {
+     "part": 1,
+     "videoId": "BPolND9t7mQ",
+     "minutes": 74,
+     "quality": "hd"
+    },
     {
      "part": 2,
      "videoId": "2XCE7kchd9o",
@@ -787192,46 +788216,6 @@
      "part": 1,
      "videoId": "OLmUOAjZqOg",
      "minutes": 93,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Toyin Abraham TV",
-   "family": "ajeyemi"
-  },
-  {
-   "id": "snaija-yt-alabosi-the-hypocrite-2026",
-   "type": "movie",
-   "name": "Alabosi (the Hypocrite)",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "yo",
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [
-    "Toyin Abraham",
-    "Micheal Ejoor"
-   ],
-   "runtime": "74 min",
-   "description": "ALABOSI (The Hypocrite) - Full Movie She’s so down to earth. …Or maybe that’s exactly what she wants you to believe. A woman like no other – genuine on the surface, but hiding something beneath. Watch the full drama, laughter, and unforgettable life lessons in this explosive new",
-   "uploadedAt": "2026-06-02T14:00:28.000Z",
-   "poster": "https://i.ytimg.com/vi/BPolND9t7mQ/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Toyin Abraham TV (UCoSnFVOBlcdgjSUETGd65kA)"
-   },
-   "channel": "UCoSnFVOBlcdgjSUETGd65kA",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "BPolND9t7mQ",
-     "minutes": 74,
      "quality": "hd"
     }
    ],
@@ -788008,50 +788992,12 @@
    "languageFrom": "title",
    "category": "film",
    "genres": [
-    "Supernatural"
-   ],
-   "cast": [],
-   "runtime": "75 min",
-   "partsMissing": [
-    1
-   ],
-   "description": "OSODIRAN: The Origin of Koleoso (Part 2) The journey continues… and the mystery goes deeper. This is not just a story of the past — this is a first life, a world beyond what you understand. Powers will rise, secrets will unfold, and destinies will collide. If you thought Part 1 was intense… you’r",
-   "uploadedAt": "2026-04-03T15:01:04.000Z",
-   "poster": "https://i.ytimg.com/vi/HTbBeSNmzLc/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Itelediconstudio (UCACI-qnh5ozbLpvgl3ghI9w)"
-   },
-   "channel": "UCACI-qnh5ozbLpvgl3ghI9w",
-   "parts": [
-    {
-     "part": 2,
-     "videoId": "HTbBeSNmzLc",
-     "minutes": 75,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Itelediconstudio"
-  },
-  {
-   "id": "snaija-yt-osodiran-the-origin-of-koleoso-2026",
-   "type": "movie",
-   "name": "Osodiran ( the Origin of Koleoso)",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
     "Drama"
    ],
    "cast": [],
-   "runtime": "81 min",
+   "runtime": "156 min",
    "description": "Before the legend of Koleoso, there was a beginning… A beginning filled with secrets, power, and destiny. OSODIRAN – The Origin of Koleoso takes you back to where it all started. The birth of a legend.",
-   "uploadedAt": "2026-03-13T15:00:02.000Z",
+   "uploadedAt": "2026-04-03T15:01:04.000Z",
    "poster": "https://i.ytimg.com/vi/j3AcXkcvY3Q/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -788063,6 +789009,12 @@
      "part": 1,
      "videoId": "j3AcXkcvY3Q",
      "minutes": 81,
+     "quality": "hd"
+    },
+    {
+     "part": 2,
+     "videoId": "HTbBeSNmzLc",
+     "minutes": 75,
      "quality": "hd"
     }
    ],
@@ -789232,24 +790184,25 @@
    "family": "adakirikiri"
   },
   {
-   "id": "snaija-yt-premonition-2025",
+   "id": "snaija-yt-premonition-2023",
    "type": "movie",
    "name": "Premonition",
    "aliases": [],
-   "year": 2025,
-   "yearIsUpload": true,
+   "year": 2023,
+   "yearIsUpload": false,
    "languages": [
     "en"
    ],
    "languageFrom": "channel",
    "category": "film",
    "genres": [
-    "Drama"
+    "Family"
    ],
    "cast": [],
-   "runtime": "130 min",
-   "uploadedAt": "2025-12-05T17:00:03.000Z",
-   "poster": "https://i.ytimg.com/vi/-n9Svt2W--0/maxresdefault.jpg",
+   "runtime": "137 min",
+   "description": "DUKE(Chike Daniels) and MABEL(Chinelo Enemchukwu) are a not so happy couple with thier only daughter SANDRA(Uchechi treasure Adakirikiri) who is 13 years old and since after her birth,her mother hasn’t been able to conceive again hence the strong hatred her father has for her amongst ot",
+   "uploadedAt": "2023-06-13T16:57:22.000Z",
+   "poster": "https://i.ytimg.com/vi/6m631gQDtI4/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel AdaKirikiriTv (UCyQ8QzfkioDRUgf39YXnLKQ)"
@@ -789258,8 +790211,8 @@
    "parts": [
     {
      "part": 1,
-     "videoId": "-n9Svt2W--0",
-     "minutes": 130,
+     "videoId": "6m631gQDtI4",
+     "minutes": 137,
      "quality": "hd"
     }
    ],
@@ -789863,19 +790816,22 @@
     "Family"
    ],
    "cast": [],
-   "runtime": "100 min",
-   "partsMissing": [
-    1
-   ],
+   "runtime": "242 min",
    "description": "A story of a single mother who all her life has trained her child single handedly by herself and now the deadbeat father shows up years later with claims of wanting yo be a part of thier lives but how clear is his intention?",
    "uploadedAt": "2024-12-16T17:00:09.000Z",
-   "poster": "https://i.ytimg.com/vi/8kTktj95lqk/maxresdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/5FsSH26UfrQ/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel AdaKirikiriTv (UCyQ8QzfkioDRUgf39YXnLKQ)"
    },
    "channel": "UCyQ8QzfkioDRUgf39YXnLKQ",
    "parts": [
+    {
+     "part": 1,
+     "videoId": "5FsSH26UfrQ",
+     "minutes": 142,
+     "quality": "hd"
+    },
     {
      "part": 2,
      "videoId": "8kTktj95lqk",
@@ -789923,11 +790879,11 @@
    "family": "adakirikiri"
   },
   {
-   "id": "snaija-yt-too-sweet-anang-uchechi-treasure-okonkwo-adakirikiri-and-ajanigo-inikpi-fighting-self-new-2024",
+   "id": "snaija-yt-fighting-self-2023",
    "type": "movie",
-   "name": "Too Sweet Anang, Uchechi Treasure Okonkwo (Adakirikiri) and Ajanigo Inikpi Fighting Self New",
+   "name": "Fighting Self",
    "aliases": [],
-   "year": 2024,
+   "year": 2023,
    "yearIsUpload": true,
    "languages": [
     "en"
@@ -789935,12 +790891,13 @@
    "languageFrom": "channel",
    "category": "film",
    "genres": [
-    "Drama"
+    "Family"
    ],
    "cast": [],
-   "runtime": "99 min",
+   "runtime": "102 min",
+   "description": "MARIA(UCHECHI TREASURE OKONKWO) and ALICIA(OMA OJUKWU) are both sisters who loves thier father STEVE(TOO SWEET ANANG) very much as he is the only parent they have since the death of thier mum..this trio have a very strong bond and the girls made thier dad promise that he wouldn’t bring another woman",
    "uploadedAt": "2024-11-05T17:05:50.000Z",
-   "poster": "https://i.ytimg.com/vi/-yw_1ZyEl0Y/hqdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/neGrfhX_bo0/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel AdaKirikiriTv (UCyQ8QzfkioDRUgf39YXnLKQ)"
@@ -789949,9 +790906,22 @@
    "parts": [
     {
      "part": 1,
-     "videoId": "-yw_1ZyEl0Y",
-     "minutes": 99,
+     "videoId": "neGrfhX_bo0",
+     "minutes": 102,
      "quality": "hd"
+    }
+   ],
+   "alternates": [
+    {
+     "label": "another upload",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "-yw_1ZyEl0Y",
+       "minutes": 99,
+       "quality": "hd"
+      }
+     ]
     }
    ],
    "channelName": "AdaKirikiriTv",
@@ -790169,43 +791139,6 @@
      "part": 1,
      "videoId": "Wha7XsoC2og",
      "minutes": 82,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "AdaKirikiriTv",
-   "family": "adakirikiri"
-  },
-  {
-   "id": "snaija-yt-love-lies-2023",
-   "type": "movie",
-   "name": "Love & Lies",
-   "aliases": [],
-   "year": 2023,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Romance",
-    "Family"
-   ],
-   "cast": [],
-   "runtime": "142 min",
-   "description": "A story of a single mother who all her life has trained her child single handedly by herself and now the deadbeat father shows up years later with claims of wanting yo be a part of thier lives but how clear is his intention?",
-   "uploadedAt": "2024-09-13T17:04:49.000Z",
-   "poster": "https://i.ytimg.com/vi/5FsSH26UfrQ/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel AdaKirikiriTv (UCyQ8QzfkioDRUgf39YXnLKQ)"
-   },
-   "channel": "UCyQ8QzfkioDRUgf39YXnLKQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "5FsSH26UfrQ",
-     "minutes": 142,
      "quality": "hd"
     }
    ],
@@ -790733,10 +791666,10 @@
     "Family"
    ],
    "cast": [],
-   "runtime": "99 min",
-   "description": "UCHECHI TREASURE OKONKWO (Adakirikiri) sold into hardship as a maid by her wicked step mother(IFEOMA NEBE) Just to clear her out of the way for her selfish interest unknown to the family she was sold to tgat there is something fishy..Jane trying to fit into the family as a maid whose job is tend to",
+   "runtime": "190 min",
+   "description": "this is a tale of a young girl(UCHECHI TREASURE OKONKWO) sold into hardship as a maid by her wicked step mother(IFEOMA NEBE) Just to clear her out of the way for her selfish interest unknown to the family she was sold to tgat there is something fishy..Jane trying to fit into the family as a maid who",
    "uploadedAt": "2024-04-16T17:01:21.000Z",
-   "poster": "https://i.ytimg.com/vi/eON6YyJcWIg/hqdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/QoB4VvYDZUg/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel AdaKirikiriTv (UCyQ8QzfkioDRUgf39YXnLKQ)"
@@ -790745,6 +791678,12 @@
    "parts": [
     {
      "part": 1,
+     "videoId": "QoB4VvYDZUg",
+     "minutes": 91,
+     "quality": "hd"
+    },
+    {
+     "part": 2,
      "videoId": "eON6YyJcWIg",
      "minutes": 99,
      "quality": "hd"
@@ -791310,42 +792249,6 @@
    "family": "adakirikiri"
   },
   {
-   "id": "snaija-yt-fighting-self-2023",
-   "type": "movie",
-   "name": "Fighting Self",
-   "aliases": [],
-   "year": 2023,
-   "yearIsUpload": true,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Family"
-   ],
-   "cast": [],
-   "runtime": "102 min",
-   "description": "MARIA(UCHECHI TREASURE OKONKWO) and ALICIA(OMA OJUKWU) are both sisters who loves thier father STEVE(TOO SWEET ANANG) very much as he is the only parent they have since the death of thier mum..this trio have a very strong bond and the girls made thier dad promise that he wouldn’t bring another woman",
-   "uploadedAt": "2023-10-10T17:44:58.000Z",
-   "poster": "https://i.ytimg.com/vi/neGrfhX_bo0/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel AdaKirikiriTv (UCyQ8QzfkioDRUgf39YXnLKQ)"
-   },
-   "channel": "UCyQ8QzfkioDRUgf39YXnLKQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "neGrfhX_bo0",
-     "minutes": 102,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "AdaKirikiriTv",
-   "family": "adakirikiri"
-  },
-  {
    "id": "snaija-yt-sweet-pill-2023",
    "type": "movie",
    "name": "Sweet Pill",
@@ -791528,6 +792431,42 @@
    "family": "adakirikiri"
   },
   {
+   "id": "snaija-yt-love-s-lies-2023",
+   "type": "movie",
+   "name": "Love's Lies",
+   "aliases": [],
+   "year": 2023,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance"
+   ],
+   "cast": [],
+   "runtime": "112 min",
+   "description": "LUCAS (KACHI NNOCHIRI) and CARA(AJANIGO INIKPI) are both single parents who randomly met and fell in love but decided to set a ground rule of making sure thier new partners are aware that they have a child but what they dint expect from this is that both thier daughters AVERY(UCHECHI TREASURE OKONKW",
+   "uploadedAt": "2023-08-12T16:52:55.000Z",
+   "poster": "https://i.ytimg.com/vi/fu9ZuhSYyXU/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel AdaKirikiriTv (UCyQ8QzfkioDRUgf39YXnLKQ)"
+   },
+   "channel": "UCyQ8QzfkioDRUgf39YXnLKQ",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "fu9ZuhSYyXU",
+     "minutes": 112,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "AdaKirikiriTv",
+   "family": "adakirikiri"
+  },
+  {
    "id": "snaija-yt-pandora-s-box-2023",
    "type": "movie",
    "name": "Pandora's Box",
@@ -791593,42 +792532,6 @@
     {
      "part": 1,
      "videoId": "u4L0DkeTKZU",
-     "minutes": 137,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "AdaKirikiriTv",
-   "family": "adakirikiri"
-  },
-  {
-   "id": "snaija-yt-premonition-chinelo-enemchukwu-chike-daniels-ifeoma-nebe-ugegbe-ajaelo-uchechi-treasure-new-2023-2023",
-   "type": "movie",
-   "name": "Premonition Chinelo Enemchukwu, Chike Daniels, Ifeoma Nebe, Ugegbe Ajaelo, Uchechi Treasure New 2023",
-   "aliases": [],
-   "year": 2023,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Family"
-   ],
-   "cast": [],
-   "runtime": "137 min",
-   "description": "DUKE(Chike Daniels) and MABEL(Chinelo Enemchukwu) are a not so happy couple with thier only daughter SANDRA(Uchechi treasure Adakirikiri) who is 13 years old and since after her birth,her mother hasn’t been able to conceive again hence the strong hatred her father has for her amongst ot",
-   "uploadedAt": "2023-06-13T16:57:22.000Z",
-   "poster": "https://i.ytimg.com/vi/6m631gQDtI4/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel AdaKirikiriTv (UCyQ8QzfkioDRUgf39YXnLKQ)"
-   },
-   "channel": "UCyQ8QzfkioDRUgf39YXnLKQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "6m631gQDtI4",
      "minutes": 137,
      "quality": "hd"
     }
@@ -792374,41 +793277,6 @@
    "cast": [],
    "runtime": "89 min",
    "uploadedAt": "2022-10-14T14:11:29.000Z",
-   "poster": "https://i.ytimg.com/vi/DBWKwjAYkOA/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel AdaKirikiriTv (UCyQ8QzfkioDRUgf39YXnLKQ)"
-   },
-   "channel": "UCyQ8QzfkioDRUgf39YXnLKQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "DBWKwjAYkOA",
-     "minutes": 89,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "AdaKirikiriTv",
-   "family": "adakirikiri"
-  },
-  {
-   "id": "snaija-yt-regardless-2022-exclusive-latest-uchechi-treasure-and-kenechukwu-ezeh-nigerian-top-trending-2022",
-   "type": "movie",
-   "name": "Regardless (2022) Exclusive Latest Uchechi Treasure and Kenechukwu Ezeh Nigerian Top Trending",
-   "aliases": [],
-   "year": 2022,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "89 min",
-   "uploadedAt": "2022-08-24T17:13:02.000Z",
    "poster": "https://i.ytimg.com/vi/u5eOoTRqv_s/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -792421,6 +793289,19 @@
      "videoId": "u5eOoTRqv_s",
      "minutes": 89,
      "quality": "hd"
+    }
+   ],
+   "alternates": [
+    {
+     "label": "another upload",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "DBWKwjAYkOA",
+       "minutes": 89,
+       "quality": "hd"
+      }
+     ]
     }
    ],
    "channelName": "AdaKirikiriTv",
@@ -792491,6 +793372,41 @@
      "part": 1,
      "videoId": "RF2s3G0NHWI",
      "minutes": 154,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "AdaKirikiriTv",
+   "family": "adakirikiri"
+  },
+  {
+   "id": "snaija-yt-premonition-2025-n9svt2",
+   "type": "movie",
+   "name": "Premonition",
+   "aliases": [],
+   "year": 2025,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "130 min",
+   "uploadedAt": "2025-12-05T17:00:03.000Z",
+   "poster": "https://i.ytimg.com/vi/-n9Svt2W--0/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel AdaKirikiriTv (UCyQ8QzfkioDRUgf39YXnLKQ)"
+   },
+   "channel": "UCyQ8QzfkioDRUgf39YXnLKQ",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "-n9Svt2W--0",
+     "minutes": 130,
      "quality": "hd"
     }
    ],
@@ -793687,45 +794603,8 @@
     "Drama"
    ],
    "cast": [],
-   "runtime": "64 min",
-   "partsMissing": [
-    1
-   ],
+   "runtime": "136 min",
    "uploadedAt": "2025-02-07T15:00:57.000Z",
-   "poster": "https://i.ytimg.com/vi/_v27PMEnhjo/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Bimbo Oshin Studios (UCmc_cOsX6hadtIDJCukNsrw)"
-   },
-   "channel": "UCmc_cOsX6hadtIDJCukNsrw",
-   "parts": [
-    {
-     "part": 2,
-     "videoId": "_v27PMEnhjo",
-     "minutes": 64,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "BIMBO OSHIN STUDIOS"
-  },
-  {
-   "id": "snaija-yt-temiyemi-ti-e-nko-latest-2025-2025",
-   "type": "movie",
-   "name": "Temiyemi Ti E Nko? Latest 2025",
-   "aliases": [],
-   "year": 2025,
-   "yearIsUpload": false,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "72 min",
-   "uploadedAt": "2025-01-17T16:00:56.000Z",
    "poster": "https://i.ytimg.com/vi/qQartnxrzig/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -793737,6 +794616,12 @@
      "part": 1,
      "videoId": "qQartnxrzig",
      "minutes": 72,
+     "quality": "sd"
+    },
+    {
+     "part": 2,
+     "videoId": "_v27PMEnhjo",
+     "minutes": 64,
      "quality": "sd"
     }
    ],
@@ -793834,6 +794719,12 @@
      "season": 1,
      "episode": 12,
      "released": "2025-03-21T15:00:06.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 1,
+     "title": "Valentine Special",
+     "released": "2022-02-14T12:00:35.000Z"
     },
     {
      "season": 2,
@@ -794089,6 +794980,17 @@
      "released": "2024-08-30T15:00:40.000Z"
     },
     {
+     "season": 5,
+     "episode": 12,
+     "title": "Golden Lady",
+     "released": "2024-09-06T15:00:07.000Z"
+    },
+    {
+     "season": 6,
+     "episode": 1,
+     "released": "2024-12-20T17:00:45.000Z"
+    },
+    {
      "season": 6,
      "episode": 2,
      "released": "2025-01-10T17:00:46.000Z"
@@ -794197,6 +795099,11 @@
      "season": 7,
      "episode": 12,
      "released": "2025-10-24T15:00:06.000Z"
+    },
+    {
+     "season": 8,
+     "episode": 1,
+     "released": "2025-12-19T15:00:06.000Z"
     },
     {
      "season": 8,
@@ -794430,6 +795337,16 @@
      "minutes": 24,
      "quality": "hd",
      "released": "2025-03-21T15:00:06.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 1,
+     "title": "Valentine Special",
+     "videoId": "AsMe8ZKevLo",
+     "minutes": 21,
+     "quality": "hd",
+     "released": "2022-02-14T12:00:35.000Z",
      "alternates": []
     },
     {
@@ -794862,6 +795779,25 @@
      "alternates": []
     },
     {
+     "season": 5,
+     "episode": 12,
+     "title": "Golden Lady",
+     "videoId": "yZlN8d8xjY0",
+     "minutes": 26,
+     "quality": "hd",
+     "released": "2024-09-06T15:00:07.000Z",
+     "alternates": []
+    },
+    {
+     "season": 6,
+     "episode": 1,
+     "videoId": "eGtL_ayoKzE",
+     "minutes": 23,
+     "quality": "hd",
+     "released": "2024-12-20T17:00:45.000Z",
+     "alternates": []
+    },
+    {
      "season": 6,
      "episode": 2,
      "videoId": "eUrJEjmnnlQ",
@@ -795063,6 +795999,15 @@
      "minutes": 27,
      "quality": "hd",
      "released": "2025-10-24T15:00:06.000Z",
+     "alternates": []
+    },
+    {
+     "season": 8,
+     "episode": 1,
+     "videoId": "b2A7iLxJtng",
+     "minutes": 35,
+     "quality": "hd",
+     "released": "2025-12-19T15:00:06.000Z",
      "alternates": []
     },
     {
@@ -796196,13 +797141,13 @@
     {
      "season": 1,
      "episode": 5,
-     "title": "False Prophet",
+     "title": "False Prophet (Part 1)",
      "released": "2022-02-09T15:03:17.000Z"
     },
     {
      "season": 1,
      "episode": 6,
-     "title": "False Prophet",
+     "title": "False Prophet (Part 2)",
      "released": "2022-02-16T14:56:32.000Z"
     },
     {
@@ -796292,7 +797237,7 @@
     {
      "season": 1,
      "episode": 5,
-     "title": "False Prophet",
+     "title": "False Prophet (Part 1)",
      "videoId": "XAPN2b_Trv0",
      "minutes": 27,
      "quality": "hd",
@@ -796302,7 +797247,7 @@
     {
      "season": 1,
      "episode": 6,
-     "title": "False Prophet",
+     "title": "False Prophet (Part 2)",
      "videoId": "zHFj3cSOgAE",
      "minutes": 22,
      "quality": "hd",

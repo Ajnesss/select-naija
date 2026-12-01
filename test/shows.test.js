@@ -90,3 +90,45 @@ test('a word opening a quote is capitalised, apostrophes inside words are not', 
   assert.equal(parseTitle("Papa Ajasco and Company Classics 'money palava' Episode 2").name, "Papa Ajasco and Company Classics 'Money Palava'");
   assert.equal(parseTitle("GENTLEMAN'S DISEASE").name, "Gentleman's Disease");
 });
+
+// Round 35 (0.21.1): audit fixes.
+test('a part marker right after the dash is kept even when the cast follows ("JANE\'S ORDEAL - Part1 CAST")', () => {
+  const ch = { platform: 'youtube', name: 'Ada', user: 'UCada', languages: ['en'] };
+  const vids = [
+    vid('j1', "JANE'S ORDEAL - Part1 UCHECHI TREASURE OKONKWO, IFEOMA NEBE, IFEYINWA NWOKOCHA", 91, '2024-04-05T10:00:00Z'),
+    vid('j2', "JANE'S ORDEAL - Part2 UCHECHI TREASURE OKONKWO (Adakirikiri) IFEYINWA NWOKOCHA", 99, '2024-04-16T10:00:00Z'),
+  ];
+  const [film] = buildTitles(ch, vids, { idPrefix: 'snaija-yt' });
+  assert.deepEqual(film.parts.map((p) => [p.part, p.videoId]), [[1, 'j1'], [2, 'j2']]);
+  assert.ok(!film.partsMissing || !film.partsMissing.length);
+});
+
+test('an unnumbered "FINAL EPISODE" upload is the last episode of its series, not a film of its own', () => {
+  const ch = { platform: 'youtube', name: 'UN', user: 'UCun', languages: ['en'] };
+  const vids = [1, 2, 3].map((n) => vid(`e${n}`, `RETURN OF DEAR QUEEN (EPISODE ${n}) -2020 LATEST`, 30, `2020-01-0${n}T10:00:00Z`))
+    .concat(vid('fin', 'RETURN OF DEAR QUEEN (FINAL EPISODE )-2020 LATEST', 37, '2020-01-09T10:00:00Z'));
+  const titles = buildTitles(ch, vids, { idPrefix: 'snaija-yt' });
+  assert.equal(titles.filter((t) => t.type === 'movie').length, 0);
+  const show = titles.find((t) => t.type === 'series');
+  assert.deepEqual(show.episodes.map((e) => e.videoId), ['e1', 'e2', 'e3', 'fin']);
+  assert.equal(show.episodes[3].episode, 4);
+});
+
+test('a story with too few numbered episodes joins the show; an excluded upload fills its own series\' gap only', () => {
+  const vids2 = videos.concat([
+    vid('f1', "Papa Ajasco and Company Classics 'Fuel Matter' Episode 1", 21, '2026-08-01T10:00:00Z'),
+    vid('f2', "Papa Ajasco and Company Classics 'Fuel Matter' Episode 2", 18, '2026-08-08T10:00:00Z'),
+    vid('r1', "Papa Ajasco and Company Classics 'Radio Africa' Episode 2", 20, '2025-03-01T10:00:00Z'),
+    vid('r2', "Papa Ajasco and Company Classics 'Radio Africa' Episode 3", 20, '2025-03-08T10:00:00Z'),
+    vid('r3', "Papa Ajasco and Company Classics 'Radio Africa' Episode 4", 20, '2025-03-15T10:00:00Z'),
+    vid('r0', "Papa Ajasco and Company Classics 'Radio Africa'", 20, '2025-02-22T10:00:00Z'),
+  ]);
+  const titles = buildTitles(channel, vids2, { idPrefix: 'snaija-yt' }).filter((t) => keepTitle(channel, t, vids2));
+  const classics = titles.find((t) => t.name === 'Papa Ajasco and Company Classics');
+  assert.deepEqual(classics.episodes.filter((e) => /Fuel Matter/.test(e.title)).map((e) => e.title), ['Fuel Matter (Part 1)', 'Fuel Matter (Part 2)']);
+  const radio = titles.find((t) => /Radio Africa/.test(t.name));
+  assert.deepEqual(radio.episodes.map((e) => [e.episode, e.videoId]), [[1, 'r0'], [2, 'r1'], [3, 'r2'], [4, 'r3']]);
+  // Mischief Maker already has episodes 1–3, so its unnumbered upload does not replace any of them.
+  const mischief = titles.find((t) => /Mischief Maker/.test(t.name));
+  assert.deepEqual(mischief.episodes.map((e) => e.videoId), ['s1', 's2', 's3']);
+});

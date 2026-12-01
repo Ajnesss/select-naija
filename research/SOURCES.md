@@ -520,3 +520,26 @@ Result: no new source passes. Remaining free, legitimate catalogues with clean n
   15 parts) and Okiki Tv+'s "Koleoso" (390 min) are not compared yet and stay separate entries.
 - Inventories were read with the manual research workflow (full upload lists in discovery's cache format,
   research/out/inventory.json); frames with the manual identity workflow (research/identity/ada-*.json).
+
+## Round 35 (1 Dec 2026): 0.21.0 audit, removed uploads, Koleoso (0.21.1)
+- **231 removed uploads** (reports/removed-2026-12-01.md/.json): all film uploads (191 main streams, 40 backups; no episodes).
+  All three signals agree: not returned by the videos API, absent from the channel's public uploads list, refused by oEmbed
+  (403 ×191: consistent with being made private: AFOREVO STAGE 94, Nigerian Movies Plus 64, Okiki Tv+ 16, NollyReel 10,
+  AFOREVO MAX 7; 404 ×40: consistent with deletion: Nollywoodpicturestv 34, APATATV+ 4, Uche Nancy 2). No region blocks.
+  158 films affected: 156 have no working stream, 1 kept a complete backup, 1 lost only a backup. Recovered: 0. Frames
+  (stored hashes for 162 of the 231) found no surviving copy in the hashed pool (AFOREVO STAGE/MAX, NMP and NollyReel are
+  fully hashed); no candidate met cast+synopsis (AFOREVO/NMP descriptions are templates; Okiki credits the same producers
+  on every film). The films stay hidden while unavailable and return automatically if restored.
+- **Koleoso** (Itelediconstudio parts 1–15 vs Okiki Tv+ "pt 10, 12, 13"): same production (Iteledicon's series; same
+  credited cast; Okiki's uploads on the same days as Itele's parts 10–12), but a different cut and segmentation: runtimes
+  106/178/106 min do not match any of Itele's parts or consecutive sums, and none of Okiki's 9 frames is within 10 bits of
+  any of Itele's 45 (closest 18). Kept separate; Okiki's entry stays "incomplete" (not counted as playable).
+- **0.21.0 audit fixes:** "Title - Part1 CAST" keeps its part number (Jane's Ordeal was listed complete with part 2 only);
+  part 1 found for Alabosi (The Hypocrite), Osodiran (The Origin of Koleoso), Love and Lies ("LOVE & LIES"), Temiyemi Ti E
+  Nko ("? LATEST"); "Love's Lies" (different cast) separated from "Love & Lies". Unnumbered finales ("FINAL EPISODE",
+  "Season Finale", "Ep 34 - The Grand Finale") become the last episode of their series: 10 Uche Nancy "films" were final
+  episodes. Small numbered stories (Papa Ajasco Classics 'Fuel Matter' Ep 1–2…) join the show instead of being dropped;
+  excluded uploads fill their own series' missing episode only. Accelerate: real "Christmas Special" episodes were excluded
+  by a too-broad "special" rule (fixed). Ada Kirikiri: Her Little Sister merged on frames; Fighting Self and Regardless
+  names cleaned (same-channel alternates); the two Premonition uploads (frames differ, 5% runtime) kept apart
+  (data/different-uploads.json).

@@ -1047,10 +1047,6 @@
      ""
     ],
     [
-     "^.*?\\s[-–]\\s(?=superstory\\b)",
-     ""
-    ],
-    [
      "\\s*[-–]\\s*the grand finale\\b",
      ""
     ],
@@ -1085,6 +1081,30 @@
     [
      "(classics )(?!['\"])([^'\"|]+)'(\\s*episode)",
      "$1'$2'$3"
+    ],
+    [
+     "^.*?\\s*[-–]\\s*(?=superstory\\b)",
+     ""
+    ],
+    [
+     "pepieye",
+     "Pepeye"
+    ],
+    [
+     "'\\s*(?:the\\s+)?original madman",
+     "'The Original Madman"
+    ],
+    [
+     "'\\s*(?:the\\s+)?invisible man",
+     "'The Invisible Man"
+    ],
+    [
+     "'\\s*pepeye y2k",
+     "'Miss Pepeye Y2k"
+    ],
+    [
+     "^superstory\\s+'(because you loved me|more than a friend)'",
+     "Superstory Classics '$1'"
     ]
    ],
    "shows": [
@@ -1390,7 +1410,13 @@
    "approved": true,
    "handle": "@toyinabrahamtv1",
    "skip": "\\b(concert|live stream|livestream)\\b",
-   "family": "ajeyemi"
+   "family": "ajeyemi",
+   "replace": [
+    [
+     "^ALABOSI \\(The Hypocrite\\)(?!\\s*part)",
+     "ALABOSI"
+    ]
+   ]
   },
   {
    "platform": "youtube",
@@ -1400,7 +1426,13 @@
    ],
    "owner": "Ibrahim Yekini Bakare (Itele D Icon), Yoruba actor-director; producer of Koleoso (first Nollywood title past 100M YouTube views, Premium Times)",
    "approved": true,
-   "handle": "@itelediconstudio"
+   "handle": "@itelediconstudio",
+   "replace": [
+    [
+     "\\s*\\(\\s*the origin of koleoso\\s*\\)",
+     ""
+    ]
+   ]
   },
   {
    "platform": "youtube",
@@ -1411,7 +1443,25 @@
    "owner": "Uchechi Treasure Okonkwo (Ada Kirikiri), actress-producer; 'Official YouTube Channel of Uchechi Treasure Okonkwo'",
    "approved": true,
    "handle": "@adakirikiri",
-   "family": "adakirikiri"
+   "family": "adakirikiri",
+   "replace": [
+    [
+     "^LOVE & LIES\\b",
+     "LOVE AND LIES"
+    ],
+    [
+     "^TOO SWEET ANANG, Uchechi Treasure Okonkwo \\(Adakirikiri\\) and AJANIGO INIKPI\\s+(fighting self)",
+     "$1 -"
+    ],
+    [
+     "^(PREMONITION)\\s+(?=CHINELO)",
+     "$1 - "
+    ],
+    [
+     "^(REGARDLESS)\\s*\\(2022\\)\\s*EXCLUSIVE LATEST",
+     "$1 -"
+    ]
+   ]
   },
   {
    "platform": "youtube",
@@ -1433,7 +1483,13 @@
    ],
    "owner": "Bimbo Oshin, Yoruba actress-producer; 'Experience the best of Nollywood Contents by Bimbo Oshin'",
    "approved": true,
-   "handle": "@bimbooshinstudios"
+   "handle": "@bimbooshinstudios",
+   "replace": [
+    [
+     "\\?\\s+(?=latest\\b)",
+     " | "
+    ]
+   ]
   },
   {
    "platform": "youtube",
@@ -1448,7 +1504,7 @@
    "seriesOnly": true,
    "minEpisodes": 3,
    "episodeTitles": true,
-   "skip": "^(?!.*\\b(?:visa on arrival|third avenue|corper shun|the olive|clinically speaking|unbrided|big books? of lies|just friends)\\b)|\\b(?:compilation|best of|special|behind the scenes|bts|trailer|teaser|recap|cast of)\\b",
+   "skip": "^(?!.*\\b(?:visa on arrival|third avenue|corper shun|the olive|clinically speaking|unbrided|big books? of lies|just friends)\\b)|\\b(?:compilation|best of|the olive special|behind the scenes|bts|trailer|teaser|recap|cast of)\\b",
    "replace": [
     [
      "^BBL:\\s*UNBRIDED\\b",
