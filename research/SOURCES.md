@@ -543,3 +543,20 @@ Result: no new source passes. Remaining free, legitimate catalogues with clean n
   by a too-broad "special" rule (fixed). Ada Kirikiri: Her Little Sister merged on frames; Fighting Self and Regardless
   names cleaned (same-channel alternates); the two Premonition uploads (frames differ, 5% runtime) kept apart
   (data/different-uploads.json).
+
+## Round 36 (1 Dec 2026): missing-upload recovery audit after 0.21.1
+
+- Removal totals reconfirmed against live data: 233 uploads (192 main streams, 41 alternates, 0 episodes), including
+  kLRjwUQ0ovQ (AFOREVO STAGE) and kbiqwAuanRQ (NollyReel, In Her Shoes), removed later on 1 Dec. All 233: videos API not
+  returned, absent from uploads list; oEmbed 403 ×193, 404 ×40. 159 films affected; 158 have no working stream; 1 keeps a
+  complete stream (only a backup was lost). The film previously counted as "main lost, backup works" (She Was Broke &
+  Miserable…) lost its backup kLRjwUQ0ovQ and is now among the 158.
+- Frames: 6,427 surviving uploads on 90 approved channels within 5% runtime of a lost film or part were hashed
+  (research/identity/recovery-frames.json; pool 17,391 hashed uploads). 0 candidates with two close frames for any of the
+  163 hashed removed uploads; best second-frame distance 13. Single-frame coincidences: 5 distinctive, all different
+  productions by title, cast or synopsis. Positive control: 677 of 1,477 same-channel single-part alternate pairs show
+  two close frames, so the method finds real duplicates.
+- 70 removed uploads (42 films) without retrievable frames: title variants, year, runtime, cast and synopsis checked on all
+  approved channels. Same-name candidates only for The Defender (Realnolly: a different film, Hanks Anuku/Alex Usifo) and
+  In Her Shoes (three uploads with different casts and runtimes). No same production found.
+- Result: 0 films recovered; 158 unavailable. No catalogue change, no deploy. Report: reports/removed-2026-12-01.md.
