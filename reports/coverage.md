@@ -1,4 +1,4 @@
-# Playable coverage — 2026-12-02 21:11 UTC
+# Playable coverage — 2026-12-02 21:28 UTC
 
 Definitions:
 - **Playable**: YouTube, the official API reports the video available (every 4 h; YouTube streams themselves are not fetched). Live providers (FaithStream), the full stream check passed in the latest nightly run (playlist, variant and video segments recognised).
@@ -7,28 +7,28 @@ Definitions:
 - **Independent providers**: playable streams from 2+ different providers (e.g. YouTube and FaithStream).
 - **Nuvio device-tested**: the user confirmed playback on a real device (data/device-playback.json). Automated checks are not device tests.
 
-Every film figure uses the same population: all 17933 films in the catalogue.
+Every film figure uses the same population: all 17944 films in the catalogue.
 
 | Films | Count | Share of catalogue |
 | --- | --- | --- |
-| In the catalogue | 17933 | 100% |
-| At least one playable stream | 15626 | 87.1% |
-| Several playable streams, same provider | 1428 | 8.0% |
+| In the catalogue | 17944 | 100% |
+| At least one playable stream | 15638 | 87.1% |
+| Several playable streams, same provider | 1430 | 8.0% |
 | …of which on several YouTube channels | 191 | 1.1% |
 | Playable from 2+ independent providers | 15 | 0.1% |
-| Stream listed, none playable at last check | 172 | 1.0% |
+| Stream listed, none playable at last check | 171 | 1.0% |
 | Incomplete: some parts never uploaded (not counted as playable) | 319 | 1.8% |
 | No in-app stream at all | 1816 | 10.1% |
 | …of which only an outside-app link (Tubi, Prime, Netflix…) | 1662 | |
-| Stable (playable in ≥ 90% of checks over 14 days) | 15625 | 87.1% |
+| Stable (playable in ≥ 90% of checks over 14 days) | 15622 | 87.1% |
 | Nuvio device-tested (title + provider pairs) | 1 | |
 
 | Episodes | Count |
 | --- | --- |
-| With a stream source | 5514 |
-| Playable | 5482 (99.4%) |
+| With a stream source | 5515 |
+| Playable | 5509 (99.9%) |
 | Playable from 2+ independent providers | 0 |
-| Series with playable episodes | 397 |
+| Series with playable episodes | 398 |
 
 ## Playable coverage by source
 
@@ -36,8 +36,8 @@ YouTube channels count as one provider. Independent providers are streaming serv
 
 | | Films | Episodes |
 | --- | --- | --- |
-| Playable via YouTube | 15611 | 5465 |
-| …YouTube only | 15596 | 5465 |
+| Playable via YouTube | 15623 | 5492 |
+| …YouTube only | 15608 | 5492 |
 | Playable via an independent provider | 30 | 17 |
 | …independent provider only (not on YouTube) | 15 | 17 |
 | …FaithStream | 30 | 17 |
@@ -48,11 +48,11 @@ YouTube channels count as one provider. Independent providers are streaming serv
 | | Films | Episodes | Series with playable episodes |
 | --- | --- | --- | --- |
 | At the start | 12535 | 3715 | 229 |
-| Now | 15626 | 5482 | 397 |
-| Newly playable | 4721 | 3267 | |
-| …via YouTube | 4721 | 3267 | |
+| Now | 15638 | 5509 | 398 |
+| Newly playable | 4734 | 3294 | |
+| …via YouTube | 4734 | 3294 | |
 | …via an independent provider | 1 | 0 | |
-| Playable at the start, not now | 1630 | | |
+| Playable at the start, not now | 1631 | | |
 
 ## Playable films by language
 
@@ -60,17 +60,17 @@ Primary language: one per film, so the rows add up to the playable total. Eviden
 
 | Language | Playable (primary language) | Playable (available in, overlapping) | Listed (available in) |
 | --- | --- | --- | --- |
-| en | 11810 | 12131 | 12282 |
-| yo | 2700 | 2985 | 3003 |
+| en | 11819 | 12140 | 12289 |
+| yo | 2700 | 2985 | 3007 |
 | ha | 573 | 573 | 573 |
 | bin | 239 | 261 | 261 |
-| ig | 3 | 3 | 6 |
+| ig | 6 | 6 | 6 |
 | pcm | 0 | 3 | 3 |
 | several Nigerian languages | 3 | | |
 | unconfirmed (multi-language channel, no evidence) | 298 | | |
-| **Total** | **15626** | | |
+| **Total** | **15638** | | |
 
 ## Provider failure rate (share of failed checks: YouTube over its recent checks, live providers over 7 days)
 
-- YouTube: 0.62%
+- YouTube: 0.70%
 - faithstream: 0.00%
