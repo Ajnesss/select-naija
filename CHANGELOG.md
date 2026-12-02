@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.22.1
+- Igbo labels: "Igbo movie" in an upload title is a regional label (most such films are in English), so it no longer makes a film Igbo; Igbo needs "Igbo language", "in Igbo", an Igbo film "subtitled in English", the film's own description, declared audio, or a cited source. Nollywoodpicturestv (15) and BTAtv (5) films labelled Igbo by title alone are English.
+- Igbo-language films: two official channels added — PNATV (Play Network Africa, which acquired the rights to Living in Bondage, Rattlesnake and Glamour Girls) and Obi Emelonye TV (his own back catalogue). Living in Bondage (1992), Rattlesnake (1995) and Onye Ozi (2013) are Igbo on cited sources (channels.json titleLanguages); Glamour Girls, The Mirror Boy and The Calabash (26 episodes) are listed with the channel default.
+- Films uploaded in numbered parts under one name are one film: Ali Nuhu's FKD films (Adamsy 1–3, Mujadala, Kuduri, Khusufi, Carbin Kwai, Madubin Dubawa 1–4, Ni Da Ke Mun Dace 1–4), Nkoli Nwa Nsukka "Season 1–20", and Saint Ossai / Oso Ossia / Diamond Ossai (one six-part film). "Alaqa S 3 Episoeasonde 11" is an Alaqa episode, not a film.
+
 ## 0.22.0
 - Hausa/Kannywood: seven official channels added (Dan Hajiya Films Production, Zinariya Hausa TV, Muryar Hausa TV for Wata Shida, Mansurah Isah TV, M. Soja Concept, Bakan Gizo TV, El-Mustapha TV); channel-specific parsing for their numbering (Kashi/Zango, Hausa number words, "2.0" seasons, compilations and excerpts left out).
 - AREWA24: drama series only (Dadin Kowa, Kwana Casa'in, Zabi Biyu, Littafi, So Sanadi, Badariyya, Duniyar Nan, Tashe). Talk, magazine, cooking, music, sports, kids and education programmes are not films or series and are no longer listed; Prefects (a Kenyan-Ugandan series dubbed into Hausa) is left out.

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T07:03:06.654Z",
+ "generatedAt": "2026-12-02T21:09:57.217Z",
  "channels": {
   "UCbvdwZvZgdl-pPyomEmaEfg": {
    "name": "Omoni Oboli TV",
@@ -89,7 +89,7 @@
    "name": "Nollywood RealnollyTV",
    "subscribers": 1920000,
    "videos": 6237,
-   "films": 663
+   "films": 661
   },
   "UCm6NRZvIcYwpj79CIa1Lj9g": {
    "name": "IBAKATV",
@@ -125,7 +125,7 @@
    "name": "Nollywoodpicturestv",
    "subscribers": 3010000,
    "videos": 10688,
-   "films": 1665
+   "films": 1657
   },
   "UCNq7_TKmIc8J6j-qUcyxNFA": {
    "name": "Bconceptnetwork",
@@ -254,11 +254,6 @@
    "videos": 111,
    "films": 7
   },
-  "UCuoDa0ZOF0h9doIaJIkr8yA": {
-   "name": "NOLLYWOOD STARS TV",
-   "wanted": "NollywoodLove",
-   "skipped": "name mismatch"
-  },
   "UCLgjn9SPLG7BxyuFB_uNfXQ": {
    "name": "BIODUNSTEPHEN TV",
    "subscribers": 475000,
@@ -301,15 +296,6 @@
    "videos": 307,
    "films": 114
   },
-  "UCA_cLbPgQBD9mOCVPdToE1Q": {
-   "name": "Mora Films",
-   "wanted": "Movie More",
-   "skipped": "name mismatch"
-  },
-  "undefined": {
-   "error": "no channel found for \"Nollyvids\"",
-   "keptFromPreviousRun": 0
-  },
   "UCgk6r-2ebeVkwaEXMtmXkiw": {
    "name": "EL'S NOLLY TV ",
    "handle": "@elsnollytv77",
@@ -322,7 +308,7 @@
    "handle": "@alinuhu74",
    "subscribers": 672000,
    "videos": 469,
-   "films": 65
+   "films": 54
   },
   "UCJ1sz8vDjvbBh0trUOUX0lw": {
    "name": "Dorayi Films TV",
@@ -708,6 +694,20 @@
    "subscribers": 6950,
    "videos": 147,
    "films": 8
+  },
+  "UCCPN35XwRi1duxqq3aj6JFQ": {
+   "name": "PNATV",
+   "handle": "@playnetworkafricatv",
+   "subscribers": 13200,
+   "videos": 15,
+   "films": 3
+  },
+  "UCoPPlqluWxR8Qek0sHKturA": {
+   "name": "Obi Emelonye PhD",
+   "handle": "@obiemelonyetv",
+   "subscribers": 2950,
+   "videos": 70,
+   "films": 3
   }
  },
  "titles": [
@@ -93308,7 +93308,7 @@
     "Drama"
    ],
    "cast": [],
-   "runtime": "131 min",
+   "runtime": "393 min",
    "uploadedAt": "2014-08-25T09:58:07.000Z",
    "poster": "https://i.ytimg.com/vi/VjCVLHG2BeE/maxresdefault.jpg",
    "posterShape": "landscape",
@@ -93328,39 +93328,7 @@
      "videoId": "T59JIXkjyAg",
      "minutes": 66,
      "quality": "sd"
-    }
-   ],
-   "channelName": "Nollywood RealnollyTV"
-  },
-  {
-   "id": "snaija-yt-oso-ossia-2014",
-   "type": "movie",
-   "name": "Oso Ossia",
-   "aliases": [],
-   "year": 2014,
-   "yearIsUpload": true,
-   "languages": [
-    "ig"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "133 min",
-   "partsMissing": [
-    1,
-    2
-   ],
-   "uploadedAt": "2014-08-25T09:57:58.000Z",
-   "poster": "https://i.ytimg.com/vi/pb7hEwrOpAY/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Nollywood RealnollyTV (UCRpVhC2Mv9B-CIhYXGb0IdA)"
-   },
-   "channel": "UCRpVhC2Mv9B-CIhYXGb0IdA",
-   "parts": [
+    },
     {
      "part": 3,
      "videoId": "pb7hEwrOpAY",
@@ -93372,41 +93340,7 @@
      "videoId": "uHmF5RuPB1s",
      "minutes": 66,
      "quality": "sd"
-    }
-   ],
-   "channelName": "Nollywood RealnollyTV"
-  },
-  {
-   "id": "snaija-yt-diamond-ossai-2014",
-   "type": "movie",
-   "name": "Diamond Ossai",
-   "aliases": [],
-   "year": 2014,
-   "yearIsUpload": true,
-   "languages": [
-    "ig"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "129 min",
-   "partsMissing": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "uploadedAt": "2014-08-25T09:57:47.000Z",
-   "poster": "https://i.ytimg.com/vi/foAUO0lyLfY/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Nollywood RealnollyTV (UCRpVhC2Mv9B-CIhYXGb0IdA)"
-   },
-   "channel": "UCRpVhC2Mv9B-CIhYXGb0IdA",
-   "parts": [
+    },
     {
      "part": 5,
      "videoId": "foAUO0lyLfY",
@@ -272869,9 +272803,9 @@
    "year": 2017,
    "yearIsUpload": false,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Romance"
@@ -275826,34 +275760,72 @@
    "year": 2016,
    "yearIsUpload": false,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
-    "Romance"
+    "Drama"
    ],
    "cast": [],
-   "runtime": "645 min",
-   "partsMissing": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-   ],
-   "description": "This gripping story of Nkoli (Racheal Okonkwo) a local damsel continues.",
+   "runtime": "1053 min",
+   "description": "Here comes the thrilling story of Nkoli (Racheal Okonkwo); a beautiful local girl; whose kind heartedness pushes into doing a huge and unimaginable favour for the only man she loves. But like they say, life presents many uncertainties which are beyond human comprehension. How was she to know that su",
    "uploadedAt": "2016-10-29T13:43:33.000Z",
-   "poster": "https://i.ytimg.com/vi/7e_ev7G5U1g/maxresdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/h0cYGN5-wUY/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
    },
    "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
    "parts": [
+    {
+     "part": 1,
+     "videoId": "h0cYGN5-wUY",
+     "minutes": 52,
+     "quality": "sd"
+    },
+    {
+     "part": 2,
+     "videoId": "wO4K5PubYFU",
+     "minutes": 49,
+     "quality": "sd"
+    },
+    {
+     "part": 3,
+     "videoId": "bW3W0igjRBI",
+     "minutes": 48,
+     "quality": "sd"
+    },
+    {
+     "part": 4,
+     "videoId": "q0ngFSnx890",
+     "minutes": 53,
+     "quality": "sd"
+    },
+    {
+     "part": 5,
+     "videoId": "tqF7lfO_T0A",
+     "minutes": 47,
+     "quality": "sd"
+    },
+    {
+     "part": 6,
+     "videoId": "H9HNszp8Ays",
+     "minutes": 58,
+     "quality": "sd"
+    },
+    {
+     "part": 7,
+     "videoId": "89ziP1f_tps",
+     "minutes": 54,
+     "quality": "sd"
+    },
+    {
+     "part": 8,
+     "videoId": "bwhf3oU6c28",
+     "minutes": 47,
+     "quality": "sd"
+    },
     {
      "part": 9,
      "videoId": "7e_ev7G5U1g",
@@ -276372,9 +276344,9 @@
    "year": 2016,
    "yearIsUpload": false,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Romance",
@@ -279440,9 +279412,9 @@
    "year": 2016,
    "yearIsUpload": false,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Family"
@@ -279703,9 +279675,9 @@
    "year": 2016,
    "yearIsUpload": false,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Thriller"
@@ -280446,9 +280418,9 @@
    "year": 2016,
    "yearIsUpload": false,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Drama"
@@ -281590,9 +281562,9 @@
    "year": 2016,
    "yearIsUpload": false,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Drama"
@@ -282558,9 +282530,9 @@
    "year": 2015,
    "yearIsUpload": true,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Drama"
@@ -282683,9 +282655,9 @@
    "year": 2015,
    "yearIsUpload": false,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Drama"
@@ -282777,9 +282749,9 @@
    "year": 2015,
    "yearIsUpload": false,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Drama"
@@ -282818,9 +282790,9 @@
    "year": 2015,
    "yearIsUpload": true,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Drama"
@@ -283124,9 +283096,9 @@
    "year": 2015,
    "yearIsUpload": true,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Comedy"
@@ -284827,76 +284799,6 @@
    "channelName": "Nollywoodpicturestv"
   },
   {
-   "id": "snaija-yt-nkoli-nwa-nsukka-7-latest-nigerian-nollywood-2015",
-   "type": "movie",
-   "name": "Nkoli Nwa Nsukka 7 Latest Nigerian Nollywood",
-   "aliases": [],
-   "year": 2015,
-   "yearIsUpload": true,
-   "languages": [
-    "ig"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Romance"
-   ],
-   "cast": [],
-   "runtime": "54 min",
-   "description": "This gripping story of Nkoli (Racheal Okonkwo) a local damsel continues.",
-   "uploadedAt": "2015-07-06T12:38:45.000Z",
-   "poster": "https://i.ytimg.com/vi/89ziP1f_tps/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
-   },
-   "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "89ziP1f_tps",
-     "minutes": 54,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Nollywoodpicturestv"
-  },
-  {
-   "id": "snaija-yt-nkoli-nwa-nsukka-8-latest-nigerian-nollywood-2015",
-   "type": "movie",
-   "name": "Nkoli Nwa Nsukka 8 Latest Nigerian Nollywood",
-   "aliases": [],
-   "year": 2015,
-   "yearIsUpload": true,
-   "languages": [
-    "ig"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Romance"
-   ],
-   "cast": [],
-   "runtime": "47 min",
-   "description": "This gripping story of Nkoli (Racheal Okonkwo) a local damsel continues.",
-   "uploadedAt": "2015-07-06T12:38:45.000Z",
-   "poster": "https://i.ytimg.com/vi/bwhf3oU6c28/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
-   },
-   "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "bwhf3oU6c28",
-     "minutes": 47,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Nollywoodpicturestv"
-  },
-  {
    "id": "snaija-yt-nneoma-my-soulmate-2015",
    "type": "movie",
    "name": "Nneoma My Soulmate",
@@ -286467,9 +286369,9 @@
    "year": 2015,
    "yearIsUpload": false,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Drama"
@@ -287285,9 +287187,9 @@
    "year": 2015,
    "yearIsUpload": true,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Epic"
@@ -287326,9 +287228,9 @@
    "year": 2015,
    "yearIsUpload": true,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Epic"
@@ -287884,78 +287786,6 @@
      "part": 2,
      "videoId": "h7novne8hbQ",
      "minutes": 36,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Nollywoodpicturestv"
-  },
-  {
-   "id": "snaija-yt-nkoli-nwa-nsukka-6-latest-nigerian-nollywood-2015",
-   "type": "movie",
-   "name": "Nkoli Nwa Nsukka 6 Latest Nigerian Nollywood",
-   "aliases": [],
-   "year": 2015,
-   "yearIsUpload": true,
-   "languages": [
-    "ig"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Romance",
-    "Epic"
-   ],
-   "cast": [],
-   "runtime": "58 min",
-   "description": "This movie in its comic nature focuses on Nkoli (Racheal Okonkwo) a timid and local girl from a very remote village. Following Nkoli’s journey to city and the many challenging events experienced in the city; is a never expected life in the city as the wife of a rich handsome man called Uchenna (Mac",
-   "uploadedAt": "2015-03-23T16:00:11.000Z",
-   "poster": "https://i.ytimg.com/vi/H9HNszp8Ays/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
-   },
-   "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "H9HNszp8Ays",
-     "minutes": 58,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Nollywoodpicturestv"
-  },
-  {
-   "id": "snaija-yt-nkoli-nwa-nsukka-5-latest-nigerian-nollywood-2015",
-   "type": "movie",
-   "name": "Nkoli Nwa Nsukka 5 Latest Nigerian Nollywood",
-   "aliases": [],
-   "year": 2015,
-   "yearIsUpload": true,
-   "languages": [
-    "ig"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Romance",
-    "Epic"
-   ],
-   "cast": [],
-   "runtime": "47 min",
-   "description": "This movie in its comic nature focuses on Nkoli (Racheal Okonkwo) a timid and local girl from a very remote village. Following Nkoli’s journey to city and the many challenging events experienced in the city; is a never expected life in the city as the wife of a rich handsome man called Uchenna (Mac",
-   "uploadedAt": "2015-03-23T15:58:01.000Z",
-   "poster": "https://i.ytimg.com/vi/tqF7lfO_T0A/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
-   },
-   "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "tqF7lfO_T0A",
-     "minutes": 47,
      "quality": "sd"
     }
    ],
@@ -291593,76 +291423,6 @@
    "channelName": "Nollywoodpicturestv"
   },
   {
-   "id": "snaija-yt-nkoli-nwa-nsukka-4-latest-nigerian-nollywood-2014",
-   "type": "movie",
-   "name": "Nkoli Nwa Nsukka 4 Latest Nigerian Nollywood",
-   "aliases": [],
-   "year": 2014,
-   "yearIsUpload": true,
-   "languages": [
-    "ig"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Epic"
-   ],
-   "cast": [],
-   "runtime": "53 min",
-   "description": "This is the sequel to NKOLI NWA NSUKKA. Devastated and heartbroken by the sudden turn out of events in her village, Nkoli relocates to the city for a better livelihood. Life in the city isn’t a bed of roses. Faced with new challenges, she battles with unexpected twists around her. Unknown to her is",
-   "uploadedAt": "2014-11-17T09:36:54.000Z",
-   "poster": "https://i.ytimg.com/vi/q0ngFSnx890/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
-   },
-   "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "q0ngFSnx890",
-     "minutes": 53,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Nollywoodpicturestv"
-  },
-  {
-   "id": "snaija-yt-nkoli-nwa-nsukka-3-latest-nigerian-nollywood-2014",
-   "type": "movie",
-   "name": "Nkoli Nwa Nsukka 3 Latest Nigerian Nollywood",
-   "aliases": [],
-   "year": 2014,
-   "yearIsUpload": true,
-   "languages": [
-    "ig"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Epic"
-   ],
-   "cast": [],
-   "runtime": "48 min",
-   "description": "This is the sequel to NKOLI NWA NSUKKA. Devastated and heartbroken by the sudden turn out of events in her village, Nkoli relocates to the city for a better livelihood. Life in the city isn’t a bed of roses. Faced with new challenges, she battles with unexpected twists around her. Unknown to her is",
-   "uploadedAt": "2014-11-17T09:36:19.000Z",
-   "poster": "https://i.ytimg.com/vi/bW3W0igjRBI/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
-   },
-   "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "bW3W0igjRBI",
-     "minutes": 48,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Nollywoodpicturestv"
-  },
-  {
    "id": "snaija-yt-in-the-kingdom-2014",
    "type": "movie",
    "name": "In the Kingdom",
@@ -292144,76 +291904,6 @@
      "part": 2,
      "videoId": "GjKXoaKlL78",
      "minutes": 63,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Nollywoodpicturestv"
-  },
-  {
-   "id": "snaija-yt-nkoli-nwa-nsukka-2-latest-nigerian-nollywood-2014",
-   "type": "movie",
-   "name": "Nkoli Nwa Nsukka 2 Latest Nigerian Nollywood",
-   "aliases": [],
-   "year": 2014,
-   "yearIsUpload": true,
-   "languages": [
-    "ig"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "49 min",
-   "description": "Here comes the thrilling story of Nkoli (Racheal Okonkwo); a beautiful local girl; whose kind heartedness pushes into doing a huge and unimaginable favour for the only man she loves. But like they say, life presents many uncertainties which are beyond human comprehension. How was she to know that su",
-   "uploadedAt": "2014-10-22T09:07:54.000Z",
-   "poster": "https://i.ytimg.com/vi/wO4K5PubYFU/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
-   },
-   "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "wO4K5PubYFU",
-     "minutes": 49,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Nollywoodpicturestv"
-  },
-  {
-   "id": "snaija-yt-nkoli-nwa-nsukka-1-latest-nigerian-nollywood-2014",
-   "type": "movie",
-   "name": "Nkoli Nwa Nsukka 1 Latest Nigerian Nollywood",
-   "aliases": [],
-   "year": 2014,
-   "yearIsUpload": true,
-   "languages": [
-    "ig"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "52 min",
-   "description": "Here comes the thrilling story of Nkoli (Racheal Okonkwo); a beautiful local girl; whose kind heartedness pushes into doing a huge and unimaginable favour for the only man she loves. But like they say, life presents many uncertainties which are beyond human comprehension. How was she to know that su",
-   "uploadedAt": "2014-10-22T09:06:58.000Z",
-   "poster": "https://i.ytimg.com/vi/h0cYGN5-wUY/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
-   },
-   "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "h0cYGN5-wUY",
-     "minutes": 52,
      "quality": "sd"
     }
    ],
@@ -468876,9 +468566,9 @@
    "year": 2018,
    "yearIsUpload": true,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Drama"
@@ -472826,9 +472516,9 @@
    "year": 2018,
    "yearIsUpload": true,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Romance"
@@ -473851,9 +473541,9 @@
    "year": 2018,
    "yearIsUpload": true,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Drama"
@@ -477249,9 +476939,9 @@
    "year": 2018,
    "yearIsUpload": true,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Romance"
@@ -477683,9 +477373,9 @@
    "year": 2018,
    "yearIsUpload": true,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Romance"
@@ -478580,9 +478270,9 @@
    "year": 2018,
    "yearIsUpload": true,
    "languages": [
-    "ig"
+    "en"
    ],
-   "languageFrom": "title",
+   "languageFrom": "channel",
    "category": "film",
    "genres": [
     "Romance"
@@ -581207,6 +580897,11 @@
     },
     {
      "season": 3,
+     "episode": 11,
+     "released": "2022-12-30T19:00:09.000Z"
+    },
+    {
+     "season": 3,
      "episode": 12,
      "released": "2023-01-06T19:00:18.000Z"
     },
@@ -581669,6 +581364,15 @@
      "minutes": 45,
      "quality": "hd",
      "released": "2022-12-23T19:13:22.000Z",
+     "alternates": []
+    },
+    {
+     "season": 3,
+     "episode": 11,
+     "videoId": "Rem5pH-4r9E",
+     "minutes": 45,
+     "quality": "hd",
+     "released": "2022-12-30T19:00:09.000Z",
      "alternates": []
     },
     {
@@ -582137,41 +581841,6 @@
      "quality": "hd",
      "released": "2023-09-19T19:00:04.000Z",
      "alternates": []
-    }
-   ],
-   "channelName": "Ali Nuhu"
-  },
-  {
-   "id": "snaija-yt-alaqa-s-3-episoeasonde-11-subtitled-in-english-2022",
-   "type": "movie",
-   "name": "Alaqa S 3 Episoeasonde 11 Subtitled in English",
-   "aliases": [],
-   "year": 2022,
-   "yearIsUpload": true,
-   "languages": [
-    "ha"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "45 min",
-   "description": "FKD Production Hausa Series ALAQA subtitled in English",
-   "uploadedAt": "2022-12-30T19:00:09.000Z",
-   "poster": "https://i.ytimg.com/vi/Rem5pH-4r9E/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Ali Nuhu (UCufHPl0sfIsvxKcCe18T0NQ)"
-   },
-   "channel": "UCufHPl0sfIsvxKcCe18T0NQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "Rem5pH-4r9E",
-     "minutes": 45,
-     "quality": "hd"
     }
    ],
    "channelName": "Ali Nuhu"
@@ -583704,9 +583373,9 @@
    "channelName": "Ali Nuhu"
   },
   {
-   "id": "snaija-yt-adamsy-3-fkd-2020",
+   "id": "snaija-yt-adamsy-2020",
    "type": "movie",
-   "name": "Adamsy 3 Fkd",
+   "name": "Adamsy",
    "aliases": [],
    "year": 2020,
    "yearIsUpload": true,
@@ -583719,79 +583388,9 @@
     "Drama"
    ],
    "cast": [],
-   "runtime": "61 min",
-   "description": "FKD Production Movie ADAMSY 3 Featuring :Adam A Zango, Saddiq Sani Saddiq, Ali Nuhu, Fati Mohd, Ladidi Fagge, Aisha Musa, Sadiq Ahmad, Auwal Isa West and Balarabe Jaji Produced by Adam A Zango",
-   "uploadedAt": "2020-06-06T16:46:41.000Z",
-   "poster": "https://i.ytimg.com/vi/7b1A560RuMA/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Ali Nuhu (UCufHPl0sfIsvxKcCe18T0NQ)"
-   },
-   "channel": "UCufHPl0sfIsvxKcCe18T0NQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "7b1A560RuMA",
-     "minutes": 61,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Ali Nuhu"
-  },
-  {
-   "id": "snaija-yt-adamsy-2-fkd-2020",
-   "type": "movie",
-   "name": "Adamsy 2 Fkd",
-   "aliases": [],
-   "year": 2020,
-   "yearIsUpload": true,
-   "languages": [
-    "ha"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "61 min",
-   "description": "FKD Production Movie ADAMSY 2 Featuring :Adam A Zango, Saddiq Sani Saddiq, Ali Nuhu, Fati Mohd, Ladidi Fagge, Aisha Musa, Sadiq Ahmad, Auwal Isa West and Balarabe Jaji Produced by Adam A Zango",
-   "uploadedAt": "2020-06-06T12:29:41.000Z",
-   "poster": "https://i.ytimg.com/vi/825wQncpNm8/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Ali Nuhu (UCufHPl0sfIsvxKcCe18T0NQ)"
-   },
-   "channel": "UCufHPl0sfIsvxKcCe18T0NQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "825wQncpNm8",
-     "minutes": 61,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Ali Nuhu"
-  },
-  {
-   "id": "snaija-yt-adamsy-1-fkd-2020",
-   "type": "movie",
-   "name": "Adamsy 1 Fkd",
-   "aliases": [],
-   "year": 2020,
-   "yearIsUpload": true,
-   "languages": [
-    "ha"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "66 min",
+   "runtime": "188 min",
    "description": "FKD Production Movie ADAMSY 1 Featuring :Adam A Zango, Saddiq Sani Saddiq, Ali Nuhu, Fati Mohd, Ladidi Fagge, Aisha Musa, Sadiq Ahmad, Auwal Isa West and Balarabe Jaji Produced by Adam A Zango",
-   "uploadedAt": "2020-06-04T16:06:49.000Z",
+   "uploadedAt": "2020-06-06T16:46:41.000Z",
    "poster": "https://i.ytimg.com/vi/bnZvYu8VrQY/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -583804,49 +583403,26 @@
      "videoId": "bnZvYu8VrQY",
      "minutes": 66,
      "quality": "sd"
-    }
-   ],
-   "channelName": "Ali Nuhu"
-  },
-  {
-   "id": "snaija-yt-mujadala-2-fkd-2020",
-   "type": "movie",
-   "name": "Mujadala 2 Fkd",
-   "aliases": [],
-   "year": 2020,
-   "yearIsUpload": true,
-   "languages": [
-    "ha"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "96 min",
-   "description": "FKD Production Movie MUJADALA Featuring : Ali Nuhu, Ahmad S Nuhu, Fati Mohd, Abida Mohd, Maijidda Abdulkadir, Aminu Hudu, Aisha Ibrahim Saliha, Hajara Usman, Bashir Nayaya, Baballe Hayatu, Nura Imam, Ali Rabi'u Ali and Others Produced by Ali Nuhu",
-   "uploadedAt": "2020-06-01T10:19:46.000Z",
-   "poster": "https://i.ytimg.com/vi/gagNICogo2Y/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Ali Nuhu (UCufHPl0sfIsvxKcCe18T0NQ)"
-   },
-   "channel": "UCufHPl0sfIsvxKcCe18T0NQ",
-   "parts": [
+    },
     {
-     "part": 1,
-     "videoId": "gagNICogo2Y",
-     "minutes": 96,
+     "part": 2,
+     "videoId": "825wQncpNm8",
+     "minutes": 61,
+     "quality": "sd"
+    },
+    {
+     "part": 3,
+     "videoId": "7b1A560RuMA",
+     "minutes": 61,
      "quality": "sd"
     }
    ],
    "channelName": "Ali Nuhu"
   },
   {
-   "id": "snaija-yt-mujadala-1-fkd-2020",
+   "id": "snaija-yt-mujadala-2020",
    "type": "movie",
-   "name": "Mujadala 1 Fkd",
+   "name": "Mujadala",
    "aliases": [],
    "year": 2020,
    "yearIsUpload": true,
@@ -583859,9 +583435,9 @@
     "Drama"
    ],
    "cast": [],
-   "runtime": "85 min",
+   "runtime": "181 min",
    "description": "FKD Production Movie MUJADALA Featuring : Ali Nuhu, Ahmad S Nuhu, Fati Mohd, Abida Mohd, Maijidda Abdulkadir, Aminu Hudu, Aisha Ibrahim Saliha, Hajara Usman, Bashir Nayaya, Baballe Hayatu, Nura Imam, Ali Rabi'u Ali and Others Produced by Ali Nuhu",
-   "uploadedAt": "2020-06-01T09:01:13.000Z",
+   "uploadedAt": "2020-06-01T10:19:46.000Z",
    "poster": "https://i.ytimg.com/vi/Jty7JqQf8c4/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -583873,6 +583449,12 @@
      "part": 1,
      "videoId": "Jty7JqQf8c4",
      "minutes": 85,
+     "quality": "sd"
+    },
+    {
+     "part": 2,
+     "videoId": "gagNICogo2Y",
+     "minutes": 96,
      "quality": "sd"
     }
    ],
@@ -583949,9 +583531,9 @@
    "channelName": "Ali Nuhu"
   },
   {
-   "id": "snaija-yt-khusufi-2-fkd-2020",
+   "id": "snaija-yt-khusufi-2020",
    "type": "movie",
-   "name": "Khusufi 2 Fkd",
+   "name": "Khusufi",
    "aliases": [],
    "year": 2020,
    "yearIsUpload": true,
@@ -583964,44 +583546,9 @@
     "Drama"
    ],
    "cast": [],
-   "runtime": "85 min",
+   "runtime": "168 min",
    "description": "FKD Production movie KHUSUFI Featuring : Ahmad S Nuhu, Maijidda Ibrahim, Kabiru Nakwango, Hauwa Ali Dodo, Ali Nuhu, Hussaini Sule Koki, Baballe Hayatu, Rukayya Dawayya, Shariff Aminu Ahlan, Hajara Usman, Ahmed Bello and Others Produced by Ahmad S Nuhu",
    "uploadedAt": "2020-05-27T21:36:00.000Z",
-   "poster": "https://i.ytimg.com/vi/vLZiVEik9aY/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Ali Nuhu (UCufHPl0sfIsvxKcCe18T0NQ)"
-   },
-   "channel": "UCufHPl0sfIsvxKcCe18T0NQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "vLZiVEik9aY",
-     "minutes": 85,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Ali Nuhu"
-  },
-  {
-   "id": "snaija-yt-khusufi-fkd-2020",
-   "type": "movie",
-   "name": "Khusufi Fkd",
-   "aliases": [],
-   "year": 2020,
-   "yearIsUpload": true,
-   "languages": [
-    "ha"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "83 min",
-   "description": "FKD Production movie KHUSUFI Featuring : Ahmad S Nuhu, Maijidda Ibrahim, Kabiru Nakwango, Hauwa Ali Dodo, Ali Nuhu, Hussaini Sule Koki, Baballe Hayatu, Rukayya Dawayya, Shariff Aminu Ahlan, Hajara Usman, Ahmed Bello and Others Produced by Ahmad S Nuhu",
-   "uploadedAt": "2020-05-27T12:07:20.000Z",
    "poster": "https://i.ytimg.com/vi/034YLixySqI/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -584014,14 +583561,20 @@
      "videoId": "034YLixySqI",
      "minutes": 83,
      "quality": "sd"
+    },
+    {
+     "part": 2,
+     "videoId": "vLZiVEik9aY",
+     "minutes": 85,
+     "quality": "sd"
     }
    ],
    "channelName": "Ali Nuhu"
   },
   {
-   "id": "snaija-yt-sharadi-fkd-2020",
+   "id": "snaija-yt-sharadi-2020",
    "type": "movie",
-   "name": "Sharadi Fkd",
+   "name": "Sharadi",
    "aliases": [],
    "year": 2020,
    "yearIsUpload": true,
@@ -584054,9 +583607,9 @@
    "channelName": "Ali Nuhu"
   },
   {
-   "id": "snaija-yt-so-fkd-2020",
+   "id": "snaija-yt-so-2020",
    "type": "movie",
-   "name": "So Fkd",
+   "name": "So",
    "aliases": [],
    "year": 2020,
    "yearIsUpload": true,
@@ -584089,9 +583642,9 @@
    "channelName": "Ali Nuhu"
   },
   {
-   "id": "snaija-yt-kuduri-2-fkd-2020",
+   "id": "snaija-yt-kuduri-2020",
    "type": "movie",
-   "name": "Kuduri 2 Fkd",
+   "name": "Kuduri",
    "aliases": [],
    "year": 2020,
    "yearIsUpload": true,
@@ -584104,44 +583657,9 @@
     "Drama"
    ],
    "cast": [],
-   "runtime": "70 min",
+   "runtime": "145 min",
    "description": "FKD PRODUCTION Movie KUDURI Featuring : Zilkiflu Mohd, Ali Nuhu, Sulaiman Gambo, Fati Mohd, Abida Mohd, Saima Mohd, Aminu Hudu, Amina Garba, Hajara Usman, Kabiru Nakwango Produced by AHMAD S NUHU",
    "uploadedAt": "2020-05-20T21:57:29.000Z",
-   "poster": "https://i.ytimg.com/vi/BBMc0IWrhFE/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Ali Nuhu (UCufHPl0sfIsvxKcCe18T0NQ)"
-   },
-   "channel": "UCufHPl0sfIsvxKcCe18T0NQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "BBMc0IWrhFE",
-     "minutes": 70,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Ali Nuhu"
-  },
-  {
-   "id": "snaija-yt-kuduri-1-fkd-2020",
-   "type": "movie",
-   "name": "Kuduri 1 Fkd",
-   "aliases": [],
-   "year": 2020,
-   "yearIsUpload": true,
-   "languages": [
-    "ha"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "75 min",
-   "description": "FKD PRODUCTION Movie KUDURI Featuring : Zilkiflu Mohd, Ali Nuhu, Sulaiman Gambo, Fati Mohd, Abida Mohd, Saima Mohd, Aminu Hudu, Amina Garba, Hajara Usman, Kabiru Nakwango Produced by AHMAD S NUHU",
-   "uploadedAt": "2020-05-20T11:04:04.000Z",
    "poster": "https://i.ytimg.com/vi/qBWjUfAU6H0/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -584153,6 +583671,12 @@
      "part": 1,
      "videoId": "qBWjUfAU6H0",
      "minutes": 75,
+     "quality": "sd"
+    },
+    {
+     "part": 2,
+     "videoId": "BBMc0IWrhFE",
+     "minutes": 70,
      "quality": "sd"
     }
    ],
@@ -584240,9 +583764,9 @@
    "channelName": "Ali Nuhu"
   },
   {
-   "id": "snaija-yt-fil-azal-fkd-2020",
+   "id": "snaija-yt-fil-azal-2020",
    "type": "movie",
-   "name": "Fil'azal Fkd",
+   "name": "Fil'azal",
    "aliases": [],
    "year": 2020,
    "yearIsUpload": true,
@@ -584274,9 +583798,9 @@
    "channelName": "Ali Nuhu"
   },
   {
-   "id": "snaija-yt-dijangala-fkd-2020",
+   "id": "snaija-yt-dijangala-2020",
    "type": "movie",
-   "name": "Dijangala Fkd",
+   "name": "Dijangala",
    "aliases": [],
    "year": 2020,
    "yearIsUpload": true,
@@ -584308,40 +583832,6 @@
    "channelName": "Ali Nuhu"
   },
   {
-   "id": "snaija-yt-ni-da-ke-mun-dace-fkd-2020",
-   "type": "movie",
-   "name": "Ni Da Ke Mun Dace Fkd",
-   "aliases": [],
-   "year": 2020,
-   "yearIsUpload": true,
-   "languages": [
-    "ha"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "53 min",
-   "uploadedAt": "2020-01-27T11:35:49.000Z",
-   "poster": "https://i.ytimg.com/vi/BwQ8dNNtL4A/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Ali Nuhu (UCufHPl0sfIsvxKcCe18T0NQ)"
-   },
-   "channel": "UCufHPl0sfIsvxKcCe18T0NQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "BwQ8dNNtL4A",
-     "minutes": 53,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Ali Nuhu"
-  },
-  {
    "id": "snaija-yt-ni-da-ke-mun-dace-2020",
    "type": "movie",
    "name": "Ni Da Ke Mun Dace",
@@ -584357,8 +583847,8 @@
     "Drama"
    ],
    "cast": [],
-   "runtime": "163 min",
-   "uploadedAt": "2020-01-27T01:14:34.000Z",
+   "runtime": "216 min",
+   "uploadedAt": "2020-01-27T11:35:49.000Z",
    "poster": "https://i.ytimg.com/vi/ImAFT2rhp4w/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -584382,6 +583872,12 @@
      "part": 3,
      "videoId": "E4tbtPqtAE4",
      "minutes": 52,
+     "quality": "sd"
+    },
+    {
+     "part": 4,
+     "videoId": "BwQ8dNNtL4A",
+     "minutes": 53,
      "quality": "sd"
     }
    ],
@@ -584457,9 +583953,9 @@
    "channelName": "Ali Nuhu"
   },
   {
-   "id": "snaija-yt-carbin-kwai-2-fkd-2018",
+   "id": "snaija-yt-carbin-kwai-2018",
    "type": "movie",
-   "name": "Carbin Kwai 2 Fkd",
+   "name": "Carbin Kwai",
    "aliases": [],
    "year": 2018,
    "yearIsUpload": true,
@@ -584472,42 +583968,8 @@
     "Drama"
    ],
    "cast": [],
-   "runtime": "58 min",
+   "runtime": "112 min",
    "uploadedAt": "2018-09-11T13:45:53.000Z",
-   "poster": "https://i.ytimg.com/vi/h_9ksNn6_-I/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Ali Nuhu (UCufHPl0sfIsvxKcCe18T0NQ)"
-   },
-   "channel": "UCufHPl0sfIsvxKcCe18T0NQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "h_9ksNn6_-I",
-     "minutes": 58,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Ali Nuhu"
-  },
-  {
-   "id": "snaija-yt-carbin-kwai-1-fkd-2018",
-   "type": "movie",
-   "name": "Carbin Kwai 1 Fkd",
-   "aliases": [],
-   "year": 2018,
-   "yearIsUpload": true,
-   "languages": [
-    "ha"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "54 min",
-   "uploadedAt": "2018-09-11T11:38:41.000Z",
    "poster": "https://i.ytimg.com/vi/G3kucRcdVTE/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -584520,14 +583982,20 @@
      "videoId": "G3kucRcdVTE",
      "minutes": 54,
      "quality": "sd"
+    },
+    {
+     "part": 2,
+     "videoId": "h_9ksNn6_-I",
+     "minutes": 58,
+     "quality": "sd"
     }
    ],
    "channelName": "Ali Nuhu"
   },
   {
-   "id": "snaija-yt-madubin-dubawa-movie-2018",
+   "id": "snaija-yt-madubin-dubawa-2018",
    "type": "movie",
-   "name": "Madubin Dubawa Movie",
+   "name": "Madubin Dubawa",
    "aliases": [],
    "year": 2018,
    "yearIsUpload": true,
@@ -584540,95 +584008,38 @@
     "Drama"
    ],
    "cast": [],
-   "runtime": "55 min",
-   "partsMissing": [
-    1,
-    2,
-    3
-   ],
-   "description": "Officially uploaded MADUBIN DUBAWA BY FKD Production",
+   "runtime": "228 min",
+   "description": "Officially uploaded version of FKD PRODUCTION'S MADUBIN DUBAWA.",
    "uploadedAt": "2018-09-08T19:05:06.000Z",
-   "poster": "https://i.ytimg.com/vi/lGP6ueFLRKA/hqdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/D5dmRkG_KYA/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel Ali Nuhu (UCufHPl0sfIsvxKcCe18T0NQ)"
    },
    "channel": "UCufHPl0sfIsvxKcCe18T0NQ",
    "parts": [
+    {
+     "part": 1,
+     "videoId": "D5dmRkG_KYA",
+     "minutes": 56,
+     "quality": "sd"
+    },
+    {
+     "part": 2,
+     "videoId": "UE8JwjHHmEE",
+     "minutes": 53,
+     "quality": "sd"
+    },
+    {
+     "part": 3,
+     "videoId": "181SlX319Ak",
+     "minutes": 64,
+     "quality": "sd"
+    },
     {
      "part": 4,
      "videoId": "lGP6ueFLRKA",
      "minutes": 55,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Ali Nuhu"
-  },
-  {
-   "id": "snaija-yt-madubin-dubawa-3-fkd-2018",
-   "type": "movie",
-   "name": "Madubin Dubawa 3 Fkd",
-   "aliases": [],
-   "year": 2018,
-   "yearIsUpload": true,
-   "languages": [
-    "ha"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "64 min",
-   "description": "Officially uploaded MADUBIN DUBAWA by FKD Production Featuring : Ali Nuhu, Nafisa Abdullahi, Rahama Hassan, Hajara Usman, Saratu Gidado, Ladidi Fagge, Aminu Hudu, Aisha Musa, Aisha Mahuta, Fati Yola and Bashir Nayaya Produced by Usman Muazu & Ibrahim B Nuhu",
-   "uploadedAt": "2018-09-08T08:26:21.000Z",
-   "poster": "https://i.ytimg.com/vi/181SlX319Ak/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Ali Nuhu (UCufHPl0sfIsvxKcCe18T0NQ)"
-   },
-   "channel": "UCufHPl0sfIsvxKcCe18T0NQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "181SlX319Ak",
-     "minutes": 64,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Ali Nuhu"
-  },
-  {
-   "id": "snaija-yt-madubin-dubawa-2-fkd-2018",
-   "type": "movie",
-   "name": "Madubin Dubawa 2 Fkd",
-   "aliases": [],
-   "year": 2018,
-   "yearIsUpload": true,
-   "languages": [
-    "ha"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "53 min",
-   "description": "Officially uploaded MADUBIN DUBAWA part 2 by FKD Production Featuring : Ali Nuhu, Nafisa Abdullahi, Rahama Hassan, Hajara Usman, Saratu Gidado, Ladidi Fagge, Aminu Hudu, Aisha Musa, Aisha Mahuta, Fati Yola and Bashir Nayaya Produced by Usman Muazu & Ibrahim B Nuhu",
-   "uploadedAt": "2018-09-01T14:04:58.000Z",
-   "poster": "https://i.ytimg.com/vi/UE8JwjHHmEE/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Ali Nuhu (UCufHPl0sfIsvxKcCe18T0NQ)"
-   },
-   "channel": "UCufHPl0sfIsvxKcCe18T0NQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "UE8JwjHHmEE",
-     "minutes": 53,
      "quality": "sd"
     }
    ],
@@ -584670,41 +584081,6 @@
      "part": 2,
      "videoId": "sUXyu5DDxR4",
      "minutes": 70,
-     "quality": "sd"
-    }
-   ],
-   "channelName": "Ali Nuhu"
-  },
-  {
-   "id": "snaija-yt-madubin-dubawa-2018",
-   "type": "movie",
-   "name": "Madubin Dubawa",
-   "aliases": [],
-   "year": 2018,
-   "yearIsUpload": true,
-   "languages": [
-    "ha"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "56 min",
-   "description": "Officially uploaded version of FKD PRODUCTION'S MADUBIN DUBAWA.",
-   "uploadedAt": "2018-08-30T07:39:22.000Z",
-   "poster": "https://i.ytimg.com/vi/D5dmRkG_KYA/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Ali Nuhu (UCufHPl0sfIsvxKcCe18T0NQ)"
-   },
-   "channel": "UCufHPl0sfIsvxKcCe18T0NQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "D5dmRkG_KYA",
-     "minutes": 56,
      "quality": "sd"
     }
    ],
@@ -770883,6 +770259,572 @@
     }
    ],
    "channelName": "EL-MUSTAPHA TV"
+  },
+  {
+   "id": "snaija-yt-glamour-girls-1994",
+   "type": "movie",
+   "name": "Glamour Girls",
+   "aliases": [],
+   "year": 1994,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "225 min",
+   "uploadedAt": "2021-01-11T19:46:27.000Z",
+   "poster": "https://i.ytimg.com/vi/BGdS1M3xPK0/hqdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel PNATV (Play Network Africa) (UCCPN35XwRi1duxqq3aj6JFQ)"
+   },
+   "channel": "UCCPN35XwRi1duxqq3aj6JFQ",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "BGdS1M3xPK0",
+     "minutes": 225,
+     "quality": "sd"
+    }
+   ],
+   "channelName": "PNATV"
+  },
+  {
+   "id": "snaija-yt-rattlesnake-1995",
+   "type": "movie",
+   "name": "Rattlesnake",
+   "aliases": [],
+   "year": 1995,
+   "yearIsUpload": false,
+   "languages": [
+    "ig"
+   ],
+   "languageFrom": "source",
+   "category": "film",
+   "genres": [
+    "Epic"
+   ],
+   "cast": [],
+   "runtime": "179 min",
+   "description": "Rattlesnake is a pioneer film of cultural significance in Nollywood, first premiered in 1994 by Nigerian filmmaker Amaka Igwe.",
+   "uploadedAt": "2020-10-30T20:27:30.000Z",
+   "poster": "https://i.ytimg.com/vi/4xC5Q5ahGlo/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel PNATV (Play Network Africa) (UCCPN35XwRi1duxqq3aj6JFQ)"
+   },
+   "channel": "UCCPN35XwRi1duxqq3aj6JFQ",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "4xC5Q5ahGlo",
+     "minutes": 179,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "PNATV"
+  },
+  {
+   "id": "snaija-yt-living-in-bondage-1992",
+   "type": "movie",
+   "name": "Living in Bondage",
+   "aliases": [],
+   "year": 1992,
+   "yearIsUpload": false,
+   "languages": [
+    "ig"
+   ],
+   "languageFrom": "source",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "319 min",
+   "description": "Enjoy the first 'Living in Bondage' movie released 26 years ago in anticipation of the release of 'Living in Bondage the Sequel' in cinemas nationwide from November 8th.",
+   "uploadedAt": "2019-10-26T11:15:04.000Z",
+   "poster": "https://i.ytimg.com/vi/aIOl2zOngFk/hqdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel PNATV (Play Network Africa) (UCCPN35XwRi1duxqq3aj6JFQ)"
+   },
+   "channel": "UCCPN35XwRi1duxqq3aj6JFQ",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "aIOl2zOngFk",
+     "minutes": 319,
+     "quality": "sd"
+    }
+   ],
+   "channelName": "PNATV"
+  },
+  {
+   "id": "snaija-yt-the-calabash-2020",
+   "type": "series",
+   "name": "The Calabash",
+   "aliases": [],
+   "year": 2020,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "series",
+   "genres": [
+    "Supernatural"
+   ],
+   "description": "Lock up your men...the bankers are coming! THE CALABASH (Season1) will be 'breaking' exclusively on Africa Magic on the 5th of January 2015. THE CALABASH, Obi Emelonye's first movie series is set in the banking sector of Africa's largest economy. It focuses on the lives of bankers from an imaginary",
+   "uploadedAt": "2020-11-27T18:00:11.000Z",
+   "poster": "https://i.ytimg.com/vi/WMRIu6_HL8o/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Obi Emelonye TV (UCoPPlqluWxR8Qek0sHKturA)"
+   },
+   "channel": "UCoPPlqluWxR8Qek0sHKturA",
+   "videos": [
+    {
+     "season": 1,
+     "episode": 1,
+     "released": "2020-04-23T18:36:02.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "released": "2020-05-01T13:20:25.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "released": "2020-05-16T00:48:01.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "released": "2020-05-15T15:06:57.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 5,
+     "released": "2020-05-29T12:29:28.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 6,
+     "released": "2020-06-05T18:23:59.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 7,
+     "released": "2020-06-12T17:00:14.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 8,
+     "released": "2020-06-19T17:00:25.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 9,
+     "released": "2020-06-26T12:59:49.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 10,
+     "released": "2020-07-04T09:59:29.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 11,
+     "released": "2020-07-10T10:53:13.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 12,
+     "released": "2020-07-16T23:00:10.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 13,
+     "released": "2020-07-23T23:00:10.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 14,
+     "released": "2020-08-02T04:14:27.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 15,
+     "released": "2020-08-07T16:00:09.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 16,
+     "released": "2020-08-28T08:52:02.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 17,
+     "released": "2020-09-04T16:00:10.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 18,
+     "released": "2020-09-05T22:53:46.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 19,
+     "released": "2020-09-13T10:37:08.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 20,
+     "released": "2020-09-25T08:15:09.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 21,
+     "released": "2020-10-01T23:00:12.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 22,
+     "released": "2020-10-08T23:00:10.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 23,
+     "released": "2020-11-08T16:11:55.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 24,
+     "released": "2020-11-13T17:45:10.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 25,
+     "released": "2020-11-20T07:45:10.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 26,
+     "released": "2020-11-27T18:00:11.000Z"
+    }
+   ],
+   "episodes": [
+    {
+     "season": 1,
+     "episode": 1,
+     "videoId": "WMRIu6_HL8o",
+     "minutes": 28,
+     "quality": "hd",
+     "released": "2020-04-23T18:36:02.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "videoId": "-JP6eadwhwE",
+     "minutes": 30,
+     "quality": "hd",
+     "released": "2020-05-01T13:20:25.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "videoId": "0WSi3RxjSMU",
+     "minutes": 25,
+     "quality": "hd",
+     "released": "2020-05-16T00:48:01.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "videoId": "RL0aIULXOhw",
+     "minutes": 28,
+     "quality": "hd",
+     "released": "2020-05-15T15:06:57.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 5,
+     "videoId": "Lf3zTE6DVy8",
+     "minutes": 28,
+     "quality": "hd",
+     "released": "2020-05-29T12:29:28.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 6,
+     "videoId": "n_QRSJ8hh_M",
+     "minutes": 30,
+     "quality": "hd",
+     "released": "2020-06-05T18:23:59.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 7,
+     "videoId": "F3VDHmlEPKM",
+     "minutes": 30,
+     "quality": "hd",
+     "released": "2020-06-12T17:00:14.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 8,
+     "videoId": "O_IAA8rU1cY",
+     "minutes": 28,
+     "quality": "hd",
+     "released": "2020-06-19T17:00:25.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 9,
+     "videoId": "0qn0Gar50O8",
+     "minutes": 25,
+     "quality": "hd",
+     "released": "2020-06-26T12:59:49.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 10,
+     "videoId": "JwLQodG5f3E",
+     "minutes": 27,
+     "quality": "hd",
+     "released": "2020-07-04T09:59:29.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 11,
+     "videoId": "E6J5UIigDiY",
+     "minutes": 27,
+     "quality": "hd",
+     "released": "2020-07-10T10:53:13.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 12,
+     "videoId": "YKa6mTqqgNY",
+     "minutes": 26,
+     "quality": "hd",
+     "released": "2020-07-16T23:00:10.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 13,
+     "videoId": "Zjt3ykOTI0Y",
+     "minutes": 29,
+     "quality": "hd",
+     "released": "2020-07-23T23:00:10.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 14,
+     "videoId": "d5-Ph25gSRI",
+     "minutes": 30,
+     "quality": "hd",
+     "released": "2020-08-02T04:14:27.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 15,
+     "videoId": "5bHECrF1vD0",
+     "minutes": 29,
+     "quality": "hd",
+     "released": "2020-08-07T16:00:09.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 16,
+     "videoId": "1y_je9MHjOs",
+     "minutes": 26,
+     "quality": "hd",
+     "released": "2020-08-28T08:52:02.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 17,
+     "videoId": "Te02eFUocpU",
+     "minutes": 26,
+     "quality": "hd",
+     "released": "2020-09-04T16:00:10.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 18,
+     "videoId": "pa1_75efmfU",
+     "minutes": 24,
+     "quality": "hd",
+     "released": "2020-09-05T22:53:46.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 19,
+     "videoId": "JpImhXxCKfI",
+     "minutes": 24,
+     "quality": "hd",
+     "released": "2020-09-13T10:37:08.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 20,
+     "videoId": "ZKDdy4SS5yU",
+     "minutes": 28,
+     "quality": "hd",
+     "released": "2020-09-25T08:15:09.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 21,
+     "videoId": "a6rV3Ki_AWI",
+     "minutes": 28,
+     "quality": "hd",
+     "released": "2020-10-01T23:00:12.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 22,
+     "videoId": "8NnxOb__hiE",
+     "minutes": 24,
+     "quality": "hd",
+     "released": "2020-10-08T23:00:10.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 23,
+     "videoId": "oauZ7ghyiBY",
+     "minutes": 27,
+     "quality": "hd",
+     "released": "2020-11-08T16:11:55.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 24,
+     "videoId": "tTioZVd3JRA",
+     "minutes": 22,
+     "quality": "hd",
+     "released": "2020-11-13T17:45:10.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 25,
+     "videoId": "mv4Gl9STBfs",
+     "minutes": 28,
+     "quality": "hd",
+     "released": "2020-11-20T07:45:10.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 26,
+     "videoId": "VV9H9VI3V_c",
+     "minutes": 28,
+     "quality": "hd",
+     "released": "2020-11-27T18:00:11.000Z",
+     "alternates": []
+    }
+   ],
+   "channelName": "Obi Emelonye PhD"
+  },
+  {
+   "id": "snaija-yt-onye-ozi-2013",
+   "type": "movie",
+   "name": "Onye Ozi",
+   "aliases": [],
+   "year": 2013,
+   "yearIsUpload": false,
+   "languages": [
+    "ig"
+   ],
+   "languageFrom": "source",
+   "category": "film",
+   "genres": [
+    "Romance"
+   ],
+   "cast": [],
+   "runtime": "83 min",
+   "description": "Metumaribe (Okey Bakassi) has just arrived in London with high expectations and a two-year plan to return to Nigeria a rich man. However, life in London with his new wife Mkpurunma (Ngozi Igwebike) is not going to plan. On a fateful night, TJ an old English man (Stephen Moriaty) is chased, by some",
+   "uploadedAt": "2020-01-17T17:00:11.000Z",
+   "poster": "https://i.ytimg.com/vi/x_CVvncl6Ds/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Obi Emelonye TV (UCoPPlqluWxR8Qek0sHKturA)"
+   },
+   "channel": "UCoPPlqluWxR8Qek0sHKturA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "x_CVvncl6Ds",
+     "minutes": 83,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Obi Emelonye PhD"
+  },
+  {
+   "id": "snaija-yt-the-mirror-boy-2011",
+   "type": "movie",
+   "name": "The Mirror Boy",
+   "aliases": [],
+   "year": 2011,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "86 min",
+   "description": "The seminal Nollywood Film THE MIRROR BOY launched the Nigerian film Industry and the careers of its stars into global recognition. As a footnote, it established Obi Emelonye as a veritable teller of African stories. The Mirror Boy is officially Africa's most awarded contemporary film- winning nearl",
+   "uploadedAt": "2020-01-03T17:00:12.000Z",
+   "poster": "https://i.ytimg.com/vi/ZRQSHLNkkXU/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Obi Emelonye TV (UCoPPlqluWxR8Qek0sHKturA)"
+   },
+   "channel": "UCoPPlqluWxR8Qek0sHKturA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "ZRQSHLNkkXU",
+     "minutes": 86,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Obi Emelonye PhD"
   }
  ]
 }

@@ -598,3 +598,37 @@ Changes (0.22.0): seven channels added; AREWA24 drama only; episodes uploaded in
 parts (Dadin Kowa: 31 episodes, 110 in all; Bimbo Ademoye's Sibe E1); channels labelled "English and Igbo" relabelled
 English (Igbo only on a film's own evidence; a title about Igbo — "Ozo N'Igbo", "speaking Igbo" — is not evidence);
 Ali Nuhu relabelled Hausa and his three making-of uploads left out.
+
+## Round 38 (2 Dec 2026): 0.22.0 reconciliation and focused Igbo search (0.22.1)
+
+Reconciliation (same status data before/after; reports/reconciliation-0.22.1.md):
+- Hausa films 0.21.1 → 0.22.0: like-for-like 575 → 583 (+11 new from El-Mustapha 7, Bakan Gizo 2, Dan Hajiya 1, Mansurah
+  1; −3 AREWA24 drama entries folded into series episodes). The 0.22.0 report's "552 drama + 27 Ali Nuhu" counted an
+  AREWA24 interview and Ali Nuhu's 3 making-of uploads.
+- Igbo row in 0.22.0: 35 titles = 31 complete films + 4 incomplete. Of the 31, only 3 have explicit Igbo-language evidence
+  (Nwanyi Udi, Nwanyi Udi Na Omugwo — "shot in the rural tongue (Igbo language)"; Saint Ossai — "Igbo Movie Subtitled in
+  English"). The rest were "Latest Nigerian Nollywood Igbo movie" titles: a regional label (Wikipedia: "the vast
+  majority of the dialogue is in English"); BTAtv's uploads declare English audio.
+- Inflation found and fixed: Ali Nuhu's FKD films were split per part (15 entries → 6 films) and an Alaqa episode was a
+  film; Nkoli Nwa Nsukka "Season 1–20" is one 20-part film; Saint Ossai, Oso Ossia and Diamond Ossai are one six-part
+  film ("The Links for the 6 Parts of this movie"). Frames checked: different footage, same credits (parts, not copies).
+
+Hausa channel ownership (no change to approvals): Dan Hajiya, Muryar Hausa (Wata Shida: IMDb/episode credits Al-Hayat
+International), M. Soja Concept (Hausa Wikipedia), Mansurah Isah — high. Zinariya (self-stated "Eagle Eye Brainscope Nig.
+Limited (Director Sunusi Dan Yaro)", repeated in BTM 2.0 episode descriptions; no independent source), Bakan Gizo
+(self-stated company; @LaureHausaTV lookup returned nothing), El-Mustapha (JAGA WORLD credits on the films; no third-party
+link to the channel) — moderate. No contrary ownership claim found for any of them.
+
+Igbo search (YouTube API: 12 name/handle lookups ≈1,200 units, 5 inventories; manual workflow, no schedule):
+- Approved: PNATV @playnetworkafricatv ("Official YouTube page for exclusive Play Network Africa content"; Charles
+  Okpaleke's company acquired Living in Bondage from Kenneth Nnebue — ThisDay, Guardian, Wikipedia — and the rights to
+  Rattlesnake and Glamour Girls — Wikipedia, Pulse). Wikipedia gives the Living in Bondage acquisition as "for a period
+  of ten years" (from 2015); no later statement found. Obi Emelonye TV @obiemelonyetv (his own back catalogue, "for free").
+- Igbo-language on cited sources: Living in Bondage (1992), Rattlesnake (1995), Onye Ozi (2013: "performed exclusively in
+  the Igbo language", BellaNaija; AMVCA 2015 Best Indigenous Language Igbo).
+- Not approved: igbowood @igbowood (22 genuine Igbo-language films from 2013, but no producer or rights holder named
+  anywhere — Igbowood is an industry movement); Igbo Comedy Tv @igbocomedytv (films of several copyright owners — Damian
+  Moses, Zelex Nigeria Limited — no statement that the channel is theirs); Uche Nnanna TV (3 films; channel aims at Igbo
+  but no film states its language; NNE-KA, an AMVCA Igbo winner, is only a 5-minute teaser); Infinitynollywood TV
+  (aggregator); EBOXoffice9ja (3 uploads, none full-length); Steph Nora Okere, Flavour's Ada Bekee, Diana Nyeche, Ugezu J
+  Ugezu, Natives Filmworks, Ofeke, Onyeka Nwelue (no channel or no full films).

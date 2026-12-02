@@ -194,7 +194,7 @@ function loadData(
   const langEvidence = readJson(path.join(dataDir, 'language-evidence.json'), {});
   for (const { t, platform, at } of videoTitles) {
     if (!t?.id || !t.name || byId.has(t.id)) continue;
-    if (t.type === 'movie' && t.languageFrom !== 'title') {
+    if (t.type === 'movie' && t.languageFrom !== 'title' && t.languageFrom !== 'source') {
       const e = (t.parts || []).map((p) => langEvidence[p.videoId]).find(Boolean);
       if (e) Object.assign(t, { languages: [e.lang, ...(t.languages || []).filter((l) => l !== e.lang)], languageFrom: e.from });
     }

@@ -141,7 +141,9 @@ test('films whose earlier parts were never uploaded are flagged incomplete; "X" 
 test('language comes from what the upload title says, not just the channel ("igbo" in Yoruba means forest)', () => {
   const { languagesFor } = require('../scripts/discover-dailymotion');
   assert.deepEqual(languagesFor('ASIRI IGBO Latest Yoruba Movie 2026', { languages: ['yo'] }), ['yo']);
-  assert.deepEqual(languagesFor('Nneka Igbo Movie', { languages: ['en'] }), ['ig']);
+  // Round 38: "Igbo Movie" names the region, not the language (most such films are in English); the language must be stated.
+  assert.deepEqual(languagesFor('Nneka Igbo Movie', { languages: ['en'] }), ['en']);
+  assert.deepEqual(languagesFor('Nneka - Igbo Language Movie', { languages: ['en'] }), ['ig']);
   assert.deepEqual(languagesFor('NOSAKAHRE [COMPLETE BENIN MOVIE]', { languages: ['bin', 'en'] }), ['bin']);
   assert.deepEqual(languagesFor('Benin City Love Story', { languages: ['en'] }), ['en']);
 });

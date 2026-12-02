@@ -94,12 +94,13 @@ for (const [, t] of films) {
 // English unless the upload title names the language ("Igbo Movie"). A single-language channel (Okiki Tv+: Yoruba,
 // Amart: Hausa — confirmed by its upload titles) keeps its language.
 // Main language, one per film. Evidence in order: the upload title states it; the film's own description states
-// it, or the uploader declared Yoruba/Hausa/Igbo audio (data/language-evidence.json); the channel publishes in
+// it, or the uploader declared Yoruba/Hausa/Igbo audio (data/language-evidence.json), or a cited source names it
+// (channels.json titleLanguages); the channel publishes in
 // one language only. A channel that publishes in several languages is not evidence: such films are "unconfirmed".
 const channelLangs = new Map(readJson(path.join(root, 'data', 'channels.json'), { channels: [] }).channels.map((c) => [c.name, c.languages || []]));
 const primaryOf = (t) => {
   const langs = t.languages || [];
-  if (['title', 'description', 'declared'].includes(t.languageFrom)) {
+  if (['title', 'description', 'declared', 'source'].includes(t.languageFrom)) {
     if (t.languageFrom !== 'title') return langs[0];
     const ng = langs.filter((l) => l !== 'en');
     return ng.length === 1 ? ng[0] : ng.length > 1 ? 'multiple' : langs[0] || 'unconfirmed';

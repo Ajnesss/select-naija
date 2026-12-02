@@ -230,18 +230,35 @@ function sameLength(a, b) {
 // (in Yoruba "igbo" means forest: "Asiri Igbo" is a Yoruba film), so it counts only when no phrase says otherwise.
 const LANG_CODE = { yoruba: 'yo', igbo: 'ig', hausa: 'ha', benin: 'bin', edo: 'bin' };
 /** Does the upload title itself name the language ("Yoruba Movie", "latest Hausa")? */
-function languageStated(title) {
+// Languages an upload title states ("Yoruba Movie", "in Hausa"). "Igbo movie" is a marketing label for
+// English-language films from the South-East (their uploads declare English audio): Igbo counts only when stated
+// explicitly — "Igbo language", "in Igbo", "Igbo version", or an Igbo film "subtitled in English".
+function statedLanguages(title) {
   const t = normalize(title);
-  return Object.keys(LANG_CODE).some((l) => new RegExp(`\\b${l} (?:movie|movies|film|films|nollywood|drama|series|comedy|epic|language|version)|\\bin ${l}\\b|\\blatest ${l}\\b|\\bnew ${l}\\b`).test(t));
+  const igboSaid = /\bigbo language\b|\bin igbo\b|\bigbo version\b/.test(t) || (/\bigbo\b/.test(t) && /\bsubtitl/.test(t));
+  return Object.keys(LANG_CODE).filter((l) => (l === 'igbo' ? igboSaid
+    : new RegExp(`\\b${l} (?:movie|movies|film|films|nollywood|drama|series|comedy|epic|language|version)|\\bin ${l}\\b|\\blatest ${l}\\b|\\bnew ${l}\\b`).test(t)));
+}
+
+// A film whose language is documented outside its upload (Wikipedia, press, awards) but not in its title or
+// description: channels.json "titleLanguages": [[title pattern, language code, source]]. Only for named films with a
+// cited source; never a channel-wide default.
+function sourcedLanguage(vids, channel) {
+  for (const [pat, code] of channel.titleLanguages || []) if (vids.some((v) => new RegExp(pat, 'i').test(v.title || ''))) return code;
+  return null;
+}
+
+function languageStated(title) {
+  return statedLanguages(title).length > 0;
 }
 
 function languagesFor(title, channel) {
   const t = normalize(title);
-  const phrase = Object.keys(LANG_CODE).filter((l) => new RegExp(`\\b${l} (?:movie|movies|film|films|nollywood|drama|series|comedy|epic|language|version)|\\bin ${l}\\b|\\blatest ${l}\\b|\\bnew ${l}\\b`).test(t));
+  const phrase = statedLanguages(title);
   if (phrase.length) return phrase.map((l) => LANG_CODE[l]);
-  // Bare words only for the three big languages; "Benin"/"Edo" alone are usually places ("Benin City").
-  // (not "Ozo N'Igbo" — in Igboland — or "a boy speaking Igbo": the film is about the language, not in it).
-  const bare = ['yoruba', 'igbo', 'hausa'].filter((l) => new RegExp(`\\b${l}\\b`).test(t) && !new RegExp(`(?:\\bn ?'? ?|\\bspeak(?:s|ing)? )${l}\\b`).test(t));
+  // Bare words only for Yoruba and Hausa; "Benin"/"Edo" alone are usually places ("Benin City"), and a bare "Igbo" is
+  // a subject, not a language ("Idi Igbo", "Ozo N'Igbo", "a boy speaking Igbo").
+  const bare = ['yoruba', 'hausa'].filter((l) => new RegExp(`\\b${l}\\b`).test(t) && !new RegExp(`(?:\\bn ?'? ?|\\bspeak(?:s|ing)? )${l}\\b`).test(t));
   const channelLang = (channel.languages || []).some((l) => ['yo', 'ig', 'ha', 'bin'].includes(l));
   return bare.length === 1 && !channelLang ? [LANG_CODE[bare[0]]] : channel.languages;
 }
@@ -728,8 +745,9 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
       aliases: [],
       year,
       yearIsUpload: !vids.some((v) => v.year),
-      languages: languagesFor(vids.map((v) => v.title).join(' '), channel),
-      languageFrom: languageStated(vids.map((v) => v.title).join(' ')) ? 'title' : 'channel',
+      ...(sourcedLanguage(vids, channel)
+        ? { languages: [sourcedLanguage(vids, channel)], languageFrom: 'source' }
+        : { languages: languagesFor(vids.map((v) => v.title).join(' '), channel), languageFrom: languageStated(vids.map((v) => v.title).join(' ')) ? 'title' : 'channel' }),
       category: 'film',
       genres: genresFor(`${parsed.name} ${first.description || ''}`),
       cast: [...new Set(vids.flatMap((v) => parseTitle(v.title).cast))].slice(0, 8),
@@ -802,4 +820,4 @@ async function main() {
 
 if (require.main === module) main();
 
-module.exports = { subtitleTitle, parseTitle, kannywoodVolumes, languagesFor, buildTitles, ukAllowed, groupKey, cleanDescription, genresFor, tidyCast };
+module.exports = { sourcedLanguage, subtitleTitle, parseTitle, kannywoodVolumes, languagesFor, buildTitles, ukAllowed, groupKey, cleanDescription, genresFor, tidyCast };

@@ -1,7 +1,7 @@
 // Builds data/language-evidence.json from research/identity/evidence.json (no API calls).
 // Evidence per upload, strongest first:
-//   description – a sentence in this film's own description states the language ("an igbo drama",
-//                 "shot in ... (Igbo language)", "Yoruba movie"); lines repeated across a channel's uploads,
+//   description – a sentence in this film's own description states the language ("shot in ... (Igbo language)",
+//                 "Yoruba movie"; for Igbo a "movie/drama" label alone is not enough); lines repeated across a channel's uploads,
 //                 cast lists and setting phrases ("in Igbo land", "Igbo tradition") do not count.
 //   declared    – the uploader set the video's audio language to Yoruba, Hausa or Igbo. A declared English is
 //                 ignored: channels leave it as a default (AFOREVO STAGE declares Hindi for English films,
@@ -27,6 +27,9 @@ for (const t of titles) for (const p of t.parts) {
       const w = (x[1] || x[2] || x[3]).toLowerCase();
       const after = l.slice(x.index + x[0].length).trim();
       if (x[3] && SETTING.test(after)) continue;
+      // "an Igbo movie/drama" is a label for South-East films in English; Igbo needs "(Igbo language)", "shot in
+      // Igbo" or an Igbo film subtitled in English.
+      if (w === 'igbo' && x[1] && !/language/i.test(x[0]) && !/subtitl/i.test(l)) continue;
       said.add(CODE[w]); why = why || l.slice(0, 140);
     }
   }

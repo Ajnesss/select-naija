@@ -208,7 +208,14 @@
    ],
    "owner": "Realnollymovies International Agencies Ltd",
    "approved": true,
-   "search": "Nollywood RealnollyTV"
+   "search": "Nollywood RealnollyTV",
+   "replace": [
+    [
+     "^(?:Saint Ossai|Oso Ossia|Diamond Ossai) ([1-6]) - (Nigerian Igbo Movie Subtitled in English)$",
+     "Saint Ossai $1 - $2"
+    ]
+   ],
+   "partsNote": "Round 38: Saint Ossai 1-2, Oso Ossia 3-4 and Diamond Ossai 5-6 are 'the 6 Parts of this movie' (upload descriptions)."
   },
   {
    "platform": "youtube",
@@ -283,7 +290,13 @@
    "owner": "Nollymovies Entertainment Ltd",
    "approved": true,
    "search": "Nollywoodpicturestv",
-   "skip": "behind nollywood"
+   "skip": "behind nollywood",
+   "replace": [
+    [
+     "^(Nkoli Nwa Nsukka) [Ss]eason (\\d+)\\s+(Latest Nigerian Nollywood Igbo movie)$",
+     "$1 Season $2 - $3"
+    ]
+   ]
   },
   {
    "platform": "youtube",
@@ -812,7 +825,38 @@
    "approved": true,
    "handle": "@alinuhu74",
    "skip": "\\b(conversation|fans|interview|behind the scenes)\\b|\\bmaking of\\b|^sirrin (madubin dubawa|ni da ?ke mun dace|sai wata rana)\\b",
-   "languageNote": "Hausa (round 37): FKD Production Hausa films and series; 'English' meant English subtitles"
+   "languageNote": "Hausa (round 37): FKD Production Hausa films and series; 'English' meant English subtitles",
+   "replace": [
+    [
+     "^(NI DA KE MUN DACE) FKD Movie$",
+     "$1 part 4"
+    ],
+    [
+     "^(KHUSUFI) FKD Movie$",
+     "$1 part 1"
+    ],
+    [
+     "^(.+?) Part (\\d) FKD Movie$",
+     "$1 part $2"
+    ],
+    [
+     "^(.+?) (\\d) FKD Movie$",
+     "$1 part $2"
+    ],
+    [
+     "^(MADUBIN DUBAWA) movie part (\\d)$",
+     "$1 part $2"
+    ],
+    [
+     "^(.+?) FKD Movie$",
+     "$1"
+    ],
+    [
+     "^ALAQA S 3 Episoeasonde (\\d+)",
+     "ALAQA Season 3 Episode $1"
+    ]
+   ],
+   "partsNote": "Round 38: FKD films uploaded as 'TITLE 1/2/3 FKD Movie' are parts of one film (same credits, uploaded together, different footage by frame comparison); 'NI DA KE MUN DACE FKD Movie' is its unnumbered fourth part (same credits, uploaded the day after parts 1-3, footage different from all three)."
   },
   {
    "platform": "youtube",
@@ -1774,6 +1818,78 @@
     [
      "\\s*\\|\\s*$",
      ""
+    ]
+   ]
+  },
+  {
+   "platform": "youtube",
+   "name": "PNATV (Play Network Africa)",
+   "languages": [
+    "en"
+   ],
+   "owner": "Play Network Africa / Play Network Studios (Charles Okpaleke): channel self-described as the 'Official YouTube page for exclusive Play Network Africa content'; the company acquired the rights to Living in Bondage from its producer Kenneth Nnebue (2015, ThisDay/Guardian/Wikipedia) and to Rattlesnake and Glamour Girls (Wikipedia, Pulse); uploads include its own premieres and trailers",
+   "approved": true,
+   "handle": "@playnetworkafricatv",
+   "skip": "\\b(trailer|teaser|premiere)\\b|^living in bondage the sequel|^living in bondage part 1$|\\btene\\b",
+   "replace": [
+    [
+     "^OLD Living in Bondage Movie Part 1 & 2 - Full Movie$",
+     "Living in Bondage | 1992"
+    ],
+    [
+     "^Rattlesnake Nigerian Movie \\(1995\\)$",
+     "Rattlesnake | 1995"
+    ],
+    [
+     "^Glamour Girls Nigerian Movie \\(1994\\)$",
+     "Glamour Girls | 1994"
+    ]
+   ],
+   "languageNote": "Round 38: Living in Bondage (1992) is 'the Igbo language film' (Wikipedia, Nollywood); Rattlesnake (1995): 'Language: Igbo Language' (Wikipedia), 'Ibo' (IMDb). Glamour Girls (1994) is English. 'Living In Bondage Part 1' (71 min) is only the first half of the full upload and is left out.",
+   "rightsNote": "Wikipedia says the Living in Bondage rights were acquired 'for a period of ten years' (from 2015); no later statement either way was found. The uploads remain on the company's own channel.",
+   "titleLanguages": [
+    [
+     "^OLD Living in Bondage Movie Part 1 & 2",
+     "ig",
+     "Wikipedia (Nollywood): 'the Igbo language film Living in Bondage'"
+    ],
+    [
+     "^Rattlesnake Nigerian Movie \\(1995\\)",
+     "ig",
+     "Wikipedia: Language: Igbo Language; IMDb: Ibo"
+    ]
+   ]
+  },
+  {
+   "platform": "youtube",
+   "name": "Obi Emelonye TV",
+   "languages": [
+    "en"
+   ],
+   "owner": "Obi Emelonye, British-Nigerian writer-director-producer (The Mirror Boy, Onye Ozi, Last Flight to Abuja); channel self-described as opening 'his valuable back catalogue of films and TV projects on Youtube; for free'",
+   "approved": true,
+   "handle": "@obiemelonyetv",
+   "skip": "\\b(trailer|teaser|promo|behind the scenes|making of|sneak peek|advert|greetings|birthday|confirmation|premiere|101)\\b|heart 2 heart",
+   "replace": [
+    [
+     "^ONYE OZI \\(The Messenger\\)$",
+     "Onye Ozi | 2013"
+    ],
+    [
+     "^THE MIRROR BOY$",
+     "The Mirror Boy | 2011"
+    ],
+    [
+     "^(?:the\\s+)?calabash\\s+(?:season 1\\s+)?episode",
+     "The Calabash Episode"
+    ]
+   ],
+   "languageNote": "Round 38: Onye Ozi (2013) is 'performed exclusively in the Igbo language ... and subtitled in English' (BellaNaija), Language: Igbo (Wikipedia), AMVCA 2015 Best Indigenous Language (Igbo). The Mirror Boy is English. The Calabash's language is not stated anywhere found; it keeps the channel default.",
+   "titleLanguages": [
+    [
+     "^ONYE OZI \\(The Messenger\\)$",
+     "ig",
+     "BellaNaija: 'performed exclusively in the Igbo language ... and subtitled in English'; Wikipedia: Language: Igbo; AMVCA 2015 Best Indigenous Language (Igbo)"
     ]
    ]
   }
