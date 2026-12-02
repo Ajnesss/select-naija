@@ -70,3 +70,15 @@ Films/episodes on more than one provider: 206 / 41, unchanged.
 
 Two different films share the ID snaija-yt-woman-king-2026-2 (Okiki Tv+ "Woman King" and Nigerian Movies Plus "Woman
 King: The Bald Maiden ..."), so only the first (Nigerian Movies Plus) is served and Okiki Tv+'s is hidden. Present since before 0.22.0; outside this round's scope.
+
+AFOREVO STAGE now has four different uploads with the same title ("Drop Everything You Intend To Do And And Watch This
+MindBlowing Family Movie", 90–190 min, 22 Nov – 1 Dec). Since the fourth arrived (the 2 Dec 00:06 refresh, before
+0.22.1), none of them is listed, so In Her Shoes (AFOREVO MAX) lost its confirmed second stream ZVtUQc4mh-4: the only
+regression in the 0.22.1 live merge check apart from the intended Ossai regrouping. Existing title logic, not changed here.
+
+## Live checks (0.22.1, commit 006dd48)
+
+- Language live check: all passed; Igbo row 6 films, none from English-labelled channels.
+- Live merge check: kept 432/432, old IDs 528/528, alternates 1,372/1,372, Nigerian Movies Plus 2,637/2,637,
+  cross-channel 62/62, oEmbed 7,009/7,009. Restored legacy entries 253/257: Saint Ossai, Oso Ossia and Diamond Ossai now
+  return the six parts of the one film (intended), and In Her Shoes as above. Search misses 8 (8 in 0.22.0).
