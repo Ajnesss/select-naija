@@ -1,123 +1,232 @@
 {
- "incompleteFilms": 319,
- "phase": {
-  "since": "b81b24b",
-  "films": {
-   "before": 12535,
-   "now": 15638,
-   "added": 4734,
-   "noLongerPlayable": 1631,
-   "addedBySource": {
-    "youtube": 4734,
-    "youtubeOnly": 4733,
-    "independent": 1,
-    "independentOnly": 0,
-    "perProvider": {
-     "YouTube": 4734,
-     "faithstream": 1
-    }
-   }
+ "playable": 16471,
+ "youtubeOnly": 16299,
+ "youtubeShare": 99,
+ "nonYoutube": 172,
+ "nonYoutubeBySource": {
+  "Plex": 14,
+  "Tubi": 158,
+  "Prime Video": 20
+ },
+ "bySource": {
+  "Plex": 14,
+  "Tubi": 158,
+  "Prime Video": 20,
+  "YouTube": 16333
+ },
+ "byChannel": {
+  "Plex: -": 14,
+  "Tubi: -": 158,
+  "Prime Video: -": 20,
+  "YouTube: Nollywood RealnollyTV": 661,
+  "YouTube: Omoni Oboli TV": 106,
+  "YouTube: APATATV+": 336,
+  "YouTube: RuthKadiri247": 177,
+  "YouTube: Uchenna Mbunabo Tv": 165,
+  "YouTube: Maurice Sam TV": 101,
+  "YouTube: FAAN TV": 47,
+  "YouTube: Bimbo Ademoye TV": 17,
+  "YouTube: SANDRA OKUNZUWA TV": 43,
+  "YouTube: Sonia Uche Tv": 61,
+  "YouTube: GEORGINA IBEH TV": 33,
+  "YouTube: Uduak Isong TV": 74,
+  "YouTube: Uche Montana TV": 24,
+  "YouTube: ChinneyLoveEze Tv": 66,
+  "YouTube: Frederick Leonard TV.": 29,
+  "YouTube: IBAKATV": 11,
+  "YouTube: LibraTv": 170,
+  "YouTube: OrjiTv": 120,
+  "YouTube: Regina Daniels Tv": 4,
+  "YouTube: AFOREVO STAGE": 1813,
+  "YouTube: Nollywoodpicturestv": 1651,
+  "YouTube: Bconceptnetwork": 13,
+  "YouTube: Neptune3 Studios": 21,
+  "YouTube: Nigerian Movies Plus": 2645,
+  "YouTube: ROCKCELLY NOLLYWOOD FILMS TV": 795,
+  "YouTube: BTAtv": 1400,
+  "YouTube: Global Update Movies Nollywood": 142,
+  "YouTube: EbonyLife Films": 1,
+  "YouTube: OLUCHI AFUNDU TV": 65,
+  "YouTube: EDDIE WATSON TV": 30,
+  "YouTube: Uche Nancy tv": 637,
+  "YouTube: TK ÒPÓMÚLÉRÓ": 57,
+  "YouTube: Damilola Mike-Bamiloye": 231,
+  "YouTube: Saira Movies": 8,
+  "YouTube: BAKORI TV": 12,
+  "YouTube: UK ENTERTAINMENT": 6,
+  "YouTube: ABNUR ENTERTAINMENT": 35,
+  "YouTube: YAKUBU MOHAMMED 2EFFECT TV": 31,
+  "YouTube: Sani Danja Tv": 4,
+  "YouTube: Maishadda Global Resources": 16,
+  "YouTube: AREWA24": 10,
+  "YouTube: Lilin Baba": 1,
+  "YouTube: KAP STREAM": 7,
+  "YouTube: BIODUNSTEPHEN TV": 48,
+  "YouTube: The Chioma Chukwuka TV": 9,
+  "YouTube: AMCChannels": 75,
+  "YouTube: Okiki Premium TV": 48,
+  "YouTube: Okiki Tv+": 1987,
+  "YouTube: YORUBAPLAY": 3,
+  "YouTube: NollyReel": 353,
+  "YouTube: nollynetwork": 114,
+  "YouTube: EL'S NOLLY TV ": 41,
+  "YouTube: Ali Nuhu": 54,
+  "YouTube: Dorayi Films TV": 25,
+  "YouTube: Mercyjohnsonokojie TV": 59,
+  "YouTube: DestinyEtiko Tv": 22,
+  "YouTube: Yul Edochie TV": 3,
+  "YouTube: Uju Okoli Tv": 12,
+  "YouTube: Ini Edo Tv": 11,
+  "YouTube: Wumitoriolatv": 31,
+  "YouTube: Lateef Adedimeji Tv": 1,
+  "YouTube: Mide Martins TV": 4,
+  "YouTube: Yinka Quadri Tv": 7,
+  "YouTube: NdaniTV": 13,
+  "YouTube: OAFP TV": 16,
+  "YouTube: Femi Adebayo TV": 11,
+  "YouTube: Muy Authentic Tv": 20,
+  "YouTube: KolawoleAjeyemi Channel": 7,
+  "YouTube: ToyinAjeyemiTV": 3,
+  "YouTube: Eniola Ajao Films Tv": 6,
+  "YouTube: Mike Ezuruonye Tv": 15,
+  "YouTube: Ebele Okaro Tv": 13,
+  "YouTube: Angela Eguavoen Tv": 3,
+  "YouTube: EKENE UMENWA OGBODO TV": 27,
+  "YouTube: LizzyGold Tv": 47,
+  "YouTube: wapTVchannel": 48,
+  "YouTube: REDTV": 11,
+  "YouTube: Matashiya Films": 7,
+  "YouTube: FAUZIYYA D SULAIMAN": 15,
+  "YouTube: Sylvester Uwadiae TV": 246,
+  "YouTube: Sadiq Sani Sadiq": 5,
+  "YouTube: HADIZA GABON OFFICIAL": 1,
+  "YouTube: MercyAigbeTV": 4,
+  "YouTube: Patience Ozokwo TV": 5,
+  "YouTube: KOK TV": 7,
+  "YouTube: KING TONTO DIKEH": 3,
+  "YouTube: Royal Arts TV": 89,
+  "YouTube: AFOREVO MAX TV": 416,
+  "YouTube: MOUNTZIONFILMS": 3,
+  "YouTube: THE PHILM REPUBLIC": 11,
+  "YouTube: Amart Entertainment ltd": 442,
+  "YouTube: LANCELOT IMASUEN TV (LITV)": 11,
+  "YouTube: TECO BENSON TV": 23,
+  "YouTube: Toyin Abraham TV": 17,
+  "YouTube: Itelediconstudio": 10,
+  "YouTube: AdaKirikiriTv": 114,
+  "YouTube: Adakirikiri Studios ": 27,
+  "YouTube: BIMBO OSHIN STUDIOS": 6,
+  "YouTube: Accelerate TV": 7,
+  "YouTube: Dan Hajiya Films Production": 5,
+  "YouTube: Zinariya Hausa TV": 4,
+  "YouTube: MURYAR HAUSA TV": 1,
+  "YouTube: Mansurah Isah TV": 3,
+  "YouTube: M SOJA CONCEPT ": 3,
+  "YouTube: BAKAN GIZO TV": 5,
+  "YouTube: EL-MUSTAPHA TV": 8,
+  "YouTube: PNATV": 3,
+  "YouTube: Obi Emelonye PhD": 3
+ },
+ "generatedAt": "2026-12-03T12:02:42.058Z",
+ "statusGeneratedAt": "2026-12-03T12:02:42.006Z",
+ "groups": {
+  "classics": {
+   "total": 1,
+   "covered": 1,
+   "coverage": 100
   },
-  "episodes": {
-   "before": 3715,
-   "now": 5509,
-   "added": 3294,
-   "addedBySource": {
-    "youtube": 3294,
-    "youtubeOnly": 3294,
-    "independent": 0,
-    "independentOnly": 0,
-    "perProvider": {
-     "YouTube": 3294
-    }
-   }
-  },
-  "series": {
-   "before": 229,
-   "now": 398
+  "recent": {
+   "total": 1,
+   "covered": 0,
+   "coverage": 0
   }
  },
- "filmsBySource": {
-  "youtube": 15623,
-  "youtubeOnly": 15608,
-  "independent": 30,
-  "independentOnly": 15,
-  "perProvider": {
-   "YouTube": 15623,
-   "faithstream": 30
-  }
- },
- "episodesBySource": {
-  "youtube": 5492,
-  "youtubeOnly": 5492,
-  "independent": 17,
-  "independentOnly": 17,
-  "perProvider": {
-   "YouTube": 5492,
-   "faithstream": 17
-  }
- },
- "generatedAt": "2026-12-03T04:01:51.427Z",
- "catalogueFilms": 17944,
- "listedWithoutStream": 1816,
- "noStreamExternalOnly": 1662,
- "nuvioDeviceTested": 1,
- "films": {
-  "total": 15809,
-  "working": 15638,
-  "sameProviderMulti": 1431,
-  "twoSources": 206,
-  "twoProviders": 15,
-  "stable": 15622,
-  "recovered": 0
- },
- "episodes": {
-  "total": 5515,
-  "working": 5509,
-  "sameProviderMulti": 139,
-  "twoSources": 41,
-  "twoProviders": 0,
-  "stable": 5482,
-  "recovered": 0,
-  "seriesWithPlayableEpisodes": 398
- },
- "byLanguage": {
+ "languages": {
   "en": {
-   "total": 12289,
-   "working": 12140
+   "catalogued": 14561,
+   "covered": 12771,
+   "withoutTmdb": 14366,
+   "coverage": 87.7
   },
   "yo": {
-   "total": 3007,
-   "working": 2985
+   "catalogued": 3286,
+   "covered": 3153,
+   "withoutTmdb": 3239,
+   "coverage": 96
   },
   "ig": {
-   "total": 6,
-   "working": 6
-  },
-  "bin": {
-   "total": 261,
-   "working": 261
+   "catalogued": 30,
+   "covered": 11,
+   "withoutTmdb": 17,
+   "coverage": 36.7
   },
   "ha": {
-   "total": 573,
-   "working": 573
+   "catalogued": 707,
+   "covered": 702,
+   "withoutTmdb": 701,
+   "coverage": 99.3
+  },
+  "fr": {
+   "catalogued": 1,
+   "covered": 1,
+   "withoutTmdb": 1,
+   "coverage": 100
+  },
+  "de": {
+   "catalogued": 1,
+   "covered": 1,
+   "withoutTmdb": 0,
+   "coverage": 100
+  },
+  "bin": {
+   "catalogued": 269,
+   "covered": 269,
+   "withoutTmdb": 269,
+   "coverage": 100
   },
   "pcm": {
-   "total": 3,
-   "working": 3
+   "catalogued": 68,
+   "covered": 68,
+   "withoutTmdb": 68,
+   "coverage": 100
   }
  },
- "byPrimaryLanguage": {
-  "en": 11819,
-  "yo": 2700,
-  "unconfirmed": 298,
-  "ig": 6,
-  "bin": 239,
-  "ha": 573,
-  "multiple": 3
+ "providers": {
+  "tubi": {
+   "score": 88,
+   "reliability30d": 80,
+   "accuracy": 100,
+   "freshness": 100,
+   "checks30d": 4402
+  },
+  "plex": {
+   "score": 96,
+   "reliability30d": 93,
+   "accuracy": 100,
+   "freshness": 100,
+   "checks30d": 45
+  },
+  "selftest": {
+   "score": 100,
+   "reliability30d": 100,
+   "accuracy": 100,
+   "freshness": 100,
+   "checks30d": 47
+  },
+  "youtube": {
+   "score": 98,
+   "reliability30d": 97,
+   "accuracy": 100,
+   "freshness": 100,
+   "checks30d": 32
+  }
  },
- "providerFailureRate7d": {
-  "YouTube": 0.0078,
-  "faithstream": 0
- }
+ "gaps": [
+  {
+   "id": "tt8355352",
+   "group": "recent",
+   "note": "documentary, Tubi (marked unavailable on 10 Nov 2026)",
+   "name": "Buddy Goes to Nollywood"
+  }
+ ]
 }
