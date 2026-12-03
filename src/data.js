@@ -408,8 +408,17 @@ function loadData(
     const sameFilm = readJson(path.join(dataDir, 'same-film.json'), { groups: [] }).groups || [];
     const prefer = (t) => (/AFOREVO MAX|Okiki Premium/.test(t.channelName || '') ? 0 : 1);
     const gone = new Set();
+    // A group binds the uploads it was verified on (g.pinned, scripts/pin-same-film.js). An entry that no longer
+    // holds any of its pinned uploads is now a different film under the same ID: it stays a separate entry.
+    const holdsPinned = (g, t) => {
+      const pin = g.pinned && g.pinned[t.id];
+      if (!pin) return true;
+      const own = [...(t.parts || []), ...(t.alternates || []).flatMap((a) => a.parts || [])].map((p) => p.videoId);
+      return own.some((v) => pin.includes(v));
+    };
     for (const g of sameFilm) {
-      const list = g.titles.map((id) => byId.get(id)).filter((t) => t && !gone.has(t.id));
+      if (g.keep && byId.get(g.keep) && !holdsPinned(g, byId.get(g.keep))) continue;
+      const list = g.titles.map((id) => byId.get(id)).filter((t) => t && !gone.has(t.id) && holdsPinned(g, t));
       if (list.length < 2) continue;
       // A group names its kept entry when every other member was matched to that entry directly (frames).
       list.sort((a, b) => (b.id === g.keep) - (a.id === g.keep) || prefer(a) - prefer(b) || (b.parts || []).length - (a.parts || []).length || String(a.uploadedAt).localeCompare(String(b.uploadedAt)));

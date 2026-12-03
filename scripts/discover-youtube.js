@@ -225,18 +225,29 @@ async function main() {
       if (old && !taken.has(old)) { t.id = old; taken.add(old); }
     }
   }
-  // The same film on two channels: keep IDs unique (both stay, as alternative streams come later via matching).
-  const seen = new Map();
-  for (const t of result.titles) {
-    const n = seen.get(t.id) || 0;
-    seen.set(t.id, n + 1);
-    if (n) t.id = `${t.id}-${n + 1}`;
-  }
+  uniqueIds(result.titles);
   fs.writeFileSync(OUT, `${JSON.stringify(result, null, 1)}\n`);
   fs.writeFileSync(RESOLVED, `${JSON.stringify(cache, null, 1)}\n`);
   fs.writeFileSync(VIDEO_CACHE, JSON.stringify(videoCache));
 }
 
+// The same name on two channels: keep IDs unique (both stay, as alternative streams come later via matching).
+// The suffix must be free: an ID kept from the previous build ("woman-king-2026-2", Nigerian Movies Plus) is not
+// handed to another film ("Woman King", Okiki Tv+, added later), which would hide one of the two.
+function uniqueIds(titles) {
+  const taken = new Set(titles.map((t) => t.id));
+  const seen = new Set();
+  for (const t of titles) {
+    if (!seen.has(t.id)) { seen.add(t.id); continue; }
+    let n = 2;
+    while (taken.has(`${t.id}-${n}`) || seen.has(`${t.id}-${n}`)) n += 1;
+    t.id = `${t.id}-${n}`;
+    seen.add(t.id);
+    taken.add(t.id);
+  }
+  return titles;
+}
+
 if (require.main === module) main();
 
-module.exports = { seconds, geoblocking, keepTitle, resolveChannel, channelVideos };
+module.exports = { seconds, geoblocking, keepTitle, resolveChannel, channelVideos, uniqueIds };
