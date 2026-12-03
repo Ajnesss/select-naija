@@ -1,23 +1,23 @@
-# Live providers — 2026-12-03T04:02:22.253Z
+# Live providers — 2026-12-03T22:21:37.800Z
 
 ## Coverage
 
 - **archive**: 200 title(s)
-  - ISE ALAGBEDE (2023) — CC BY-SA 4.0
   - IKORODO DANCE (2022) — CC BY-NC-ND 4.0
+  - Paralisis Del Sueno (2010) — CC BY-NC-SA 4.0
+  - NYC General Assembly, January 12, 2012 (?) — CC BY-NC-ND 3.0
   - MUSIC_VIDEO_4U SADE By Your Side / Sweetest Taboo / Soldier Of Love (1994) — CC0
-  - Angola and Nigeria (part 3) (1930) — CC BY-NC-ND 3.0
-  - Case Study: Return (?) — CC BY-NC-ND 3.0
+  - 2-6 News [Adamawa Television, 2020s] (?) — CC BY-ND 4.0
+  - Hausa Soul Winning Gospel Presentation Only JESUS CHRIST Saves (?) — Public domain
   - Africa Revisited 2010 A triptych of differing themes. (2010) — CC BY 2.0
   - [video] U.S. Army Medical Research Unit - Improving malaria diagnostics, Kisumu, Kenya, May 2010 (2010) — CC BY 2.0
   - U.S. Army Medical Research Unit - Improving malaria diagnostics, Kisumu, Kenya 05-2010 (2010) — CC BY 2.0
-  - Dj Milor Session 1996 Antinos discoteque Lagos de Moreno, Jal. (?) — CC BY-ND 3.0
-  - Countering Asymmetric Threats: Evaluating Nigeria’s Strategic Approaches to International Terrorism in the Boko Haram Era (2026) — CC0
-  - Clinical, hematobiochemical and histopathological alterations in acute inhalational cypermethrin toxicity in Issa brown commercial layers and treatment protocol: a case report (2026) — CC0
-  - Cooking in Harmony: Mountains to Mountains - Black Life, Food, and Community Across Appalachia & VT (2026) — CC BY-NC-SA 4.0
-  - Vermont Council on World Affairs: New Media Delegation - Programme En Français (Program in French) (2025) — CC BY-NC-SA 4.0
-  - Other Minds Festival: OM 8: Djerassi Resident Artists Program Panel Discussions (2002) — CC BY-NC-ND 3.0
-  - This Week In Terror (Mali, Pakistan, Nigeria, Philippines, United States) (David Wood) (2019) — Public domain
+  - MVI_1891 (2010) — CC BY 2.0
+  - Sex Show 26 Marzo 2012 (?) — CC BY-ND 3.0
+  - Stephanie Busari: How fake news does real harm (2017) — CC BY-NC-ND 3.0
+  - Shock (?) — CC BY-ND 3.0
+  - SECURITY MANAGEMENT STRATEGIES AND ACADEMIC STAFF PRODUCTIVITY IN THE NIGER DELTA UNIVERSITY (2026) — CC0
+  - PUBLIC ADMINISTRATION AND SOLID WASTE MANAGEMENT: ASSESSING SERVICE DELIVERY IN URBAN MUNICIPALITIES IN PORT HARCOURT METROPOLIS, RIVERS STATE, NIGERIA. (2026) — CC0
 - **commons**: 0 title(s)
 - **faithstream**: 16 title(s) · types {"series_episode/null":10,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":25,"PrayerStreams/Prayer-room":27}
   - BREAKING POINT (61 min)
