@@ -742,7 +742,8 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
       id: `${idPrefix}-${slugify(parsed.name)}-${year}${idSuffix ? `-${idSuffix}` : ''}`,
       type: 'movie',
       name: parsed.name,
-      aliases: [],
+      // Names the uploader also used for this film (channels.json aliases: {"Saint Ossai": ["Oso Ossia", ...]}): searchable.
+      aliases: [...((channel.aliases || {})[parsed.name] || [])],
       year,
       yearIsUpload: !vids.some((v) => v.year),
       ...(sourcedLanguage(vids, channel)

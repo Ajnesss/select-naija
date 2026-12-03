@@ -69,3 +69,20 @@ test('real data: no duplicate entry IDs, and every same-film group is pinned for
   const unpinned = groups.filter((g) => !g.pinned || g.titles.some((id) => !(g.pinned[id] || []).length));
   assert.deepEqual(unpinned.map((g) => g.keep || g.titles[0]), [], 'run scripts/pin-same-film.js after an identity script');
 });
+
+test('Saint Ossai keeps the uploader\'s other names searchable after its six parts were grouped', () => {
+  const { buildTitles } = require('../scripts/discover-dailymotion');
+  const ch = { ...require('../data/channels.json').channels.find((c) => c.name === 'Nollywood RealnollyTV'), user: 'UCx' };
+  const v = (id, t) => ({ id, title: t, duration: 3900, created_time: 1400000000, geoblocking: ['allow'], status: 'published' });
+  const [t] = buildTitles(ch, [v('a', 'Saint Ossai 1 - Nigerian Igbo Movie Subtitled in English'), v('b', 'Oso Ossia 3 - Nigerian Igbo Movie Subtitled in English')], { idPrefix: 'snaija-yt' });
+  assert.deepEqual(t.aliases, ['Oso Ossia', 'Diamond Ossai']);
+  const { queryCatalog } = require('../src/catalog');
+  const d = loadData(path.join(__dirname, '..', 'data'));
+  for (const q of ['Oso Ossia', 'Diamond Ossai']) assert.equal(queryCatalog('movie', 'snaija-search', { search: q }, d)[0]?.id, 'snaija-yt-saint-ossai-2014', q);
+});
+
+test('legacy-restore expectations revised in 0.22.2 keep their earlier values and a reason', () => {
+  const r = require('../reports/legacy-restore.json').entries.filter((e) => e.revised);
+  assert.deepEqual(r.map((e) => e.id).sort(), ['snaija-yt-diamond-ossai-2014', 'snaija-yt-in-her-shoes-2026-2', 'snaija-yt-oso-ossia-2014', 'snaija-yt-saint-ossai-2014']);
+  for (const e of r) assert.ok(e.revised.reason && e.revised.expectedYtBefore.length, e.id);
+});

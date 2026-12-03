@@ -6056,8 +6056,21 @@
    "home": "snaija-yt-saint-ossai-2014",
    "expectedYt": [
     "VjCVLHG2BeE",
-    "T59JIXkjyAg"
-   ]
+    "T59JIXkjyAg",
+    "pb7hEwrOpAY",
+    "uHmF5RuPB1s",
+    "foAUO0lyLfY",
+    "ow2YHfGk0Cs"
+   ],
+   "revised": {
+    "in": "0.22.2",
+    "reason": "0.22.1: Saint Ossai, Oso Ossia and Diamond Ossai are the six parts of one film (uploader: \"The Links for the 6 Parts of this movie\")",
+    "expectedYtBefore": [
+     "VjCVLHG2BeE",
+     "T59JIXkjyAg"
+    ],
+    "homeBefore": "snaija-yt-saint-ossai-2014"
+   }
   },
   {
    "id": "snaija-dm-oso-ossia-2018",
@@ -6090,11 +6103,24 @@
    "searchable": true,
    "cls": 5,
    "name": "Oso Ossia",
-   "home": "snaija-yt-oso-ossia-2014",
+   "home": "snaija-yt-saint-ossai-2014",
    "expectedYt": [
+    "VjCVLHG2BeE",
+    "T59JIXkjyAg",
     "pb7hEwrOpAY",
-    "uHmF5RuPB1s"
-   ]
+    "uHmF5RuPB1s",
+    "foAUO0lyLfY",
+    "ow2YHfGk0Cs"
+   ],
+   "revised": {
+    "in": "0.22.2",
+    "reason": "0.22.1: parts 3-4 of Saint Ossai; the old ID redirects (data/id-moves.json) and the name is a search alias (0.22.2)",
+    "expectedYtBefore": [
+     "pb7hEwrOpAY",
+     "uHmF5RuPB1s"
+    ],
+    "homeBefore": "snaija-yt-oso-ossia-2014"
+   }
   },
   {
    "id": "snaija-dm-diamond-ossai-2018",
@@ -6127,11 +6153,24 @@
    "searchable": true,
    "cls": 5,
    "name": "Diamond Ossai",
-   "home": "snaija-yt-diamond-ossai-2014",
+   "home": "snaija-yt-saint-ossai-2014",
    "expectedYt": [
+    "VjCVLHG2BeE",
+    "T59JIXkjyAg",
+    "pb7hEwrOpAY",
+    "uHmF5RuPB1s",
     "foAUO0lyLfY",
     "ow2YHfGk0Cs"
-   ]
+   ],
+   "revised": {
+    "in": "0.22.2",
+    "reason": "0.22.1: parts 5-6 of Saint Ossai; the old ID redirects (data/id-moves.json) and the name is a search alias (0.22.2)",
+    "expectedYtBefore": [
+     "foAUO0lyLfY",
+     "ow2YHfGk0Cs"
+    ],
+    "homeBefore": "snaija-yt-diamond-ossai-2014"
+   }
   },
   {
    "id": "snaija-dm-sins-of-yesterday-2018",
@@ -7935,9 +7974,17 @@
    "name": "In Her Shoes",
    "home": "snaija-yt-in-her-shoes-2026-2",
    "expectedYt": [
-    "ZVtUQc4mh-4",
     "xYHT9d-NQ4U"
-   ]
+   ],
+   "revised": {
+    "in": "0.22.2",
+    "reason": "0.22.2: ZVtUQc4mh-4 matches In Her Shoes on one distinctive frame only (the other is generic), below the cross-channel standard; it is no longer offered as a backup. A92f0g4yhpk (190 min) is a different film.",
+    "expectedYtBefore": [
+     "ZVtUQc4mh-4",
+     "xYHT9d-NQ4U"
+    ],
+    "homeBefore": "snaija-yt-in-her-shoes-2026-2"
+   }
   },
   {
    "id": "snaija-yt-love-and-sacrifice-2025",

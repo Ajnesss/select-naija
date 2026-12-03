@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.2
+- Entry IDs: when two films on different channels share a name and year, the second gets the next free suffix. Okiki Tv+'s "Woman King" (Yoruba, 221 min) had been given snaija-yt-woman-king-2026-2, which Nigerian Movies Plus's "Woman King: The Bald Maiden..." already held, so it was hidden; it is now snaija-yt-woman-king-2026-3.
+- Same-film groups are pinned to the uploads they were verified on (data/same-film.json "pinned"; scripts/pin-same-film.js). An entry that later holds a different upload stays a separate film instead of becoming a wrong stream of another. This removes the 190-minute AFOREVO STAGE upload A92f0g4yhpk from In Her Shoes: AFOREVO STAGE gives several different films one plot-summary title, and only the longest keeps the entry, so the group set up for the 130-minute upload followed the entry ID onto a different film.
+- scripts/same-film-drift.js: offline audit that every frame-matched group still matches on frames in the current uploads (503 of 504 members; the one that did not was In Her Shoes).
+- FaithStream token-expiry test follows the fixed-quality streams the provider has returned since 29 Nov 2026 (it assumed an adaptive master playlist and stopped).
+
 ## 0.22.1
 - Igbo labels: "Igbo movie" in an upload title is a regional label (most such films are in English), so it no longer makes a film Igbo; Igbo needs "Igbo language", "in Igbo", an Igbo film "subtitled in English", the film's own description, declared audio, or a cited source. Nollywoodpicturestv (15) and BTAtv (5) films labelled Igbo by title alone are English.
 - Igbo-language films: two official channels added — PNATV (Play Network Africa, which acquired the rights to Living in Bondage, Rattlesnake and Glamour Girls) and Obi Emelonye TV (his own back catalogue). Living in Bondage (1992), Rattlesnake (1995) and Onye Ozi (2013) are Igbo on cited sources (channels.json titleLanguages); Glamour Girls, The Mirror Boy and The Calabash (26 episodes) are listed with the channel default.
