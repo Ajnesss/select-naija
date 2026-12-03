@@ -1,4 +1,4 @@
-# Playable coverage — 2026-12-02 21:28 UTC
+# Playable coverage — 2026-12-03 04:01 UTC
 
 Definitions:
 - **Playable**: YouTube, the official API reports the video available (every 4 h; YouTube streams themselves are not fetched). Live providers (FaithStream), the full stream check passed in the latest nightly run (playlist, variant and video segments recognised).
@@ -13,7 +13,7 @@ Every film figure uses the same population: all 17944 films in the catalogue.
 | --- | --- | --- |
 | In the catalogue | 17944 | 100% |
 | At least one playable stream | 15638 | 87.1% |
-| Several playable streams, same provider | 1430 | 8.0% |
+| Several playable streams, same provider | 1431 | 8.0% |
 | …of which on several YouTube channels | 191 | 1.1% |
 | Playable from 2+ independent providers | 15 | 0.1% |
 | Stream listed, none playable at last check | 171 | 1.0% |
@@ -72,5 +72,5 @@ Primary language: one per film, so the rows add up to the playable total. Eviden
 
 ## Provider failure rate (share of failed checks: YouTube over its recent checks, live providers over 7 days)
 
-- YouTube: 0.70%
+- YouTube: 0.78%
 - faithstream: 0.00%
