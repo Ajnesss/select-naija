@@ -1,29 +1,29 @@
 {
- "generatedAt": "2026-12-03T22:34:13.759Z",
+ "generatedAt": "2026-12-04T18:20:01.753Z",
  "summary": {
-  "absorbedEntries": 527,
+  "absorbedEntries": 548,
   "categories": {
    "preservedPlayable": 519,
-   "preservedUnavailable": 8,
+   "preservedUnavailable": 29,
    "notReturned": 0,
    "lost": 0,
    "excluded": 0
   },
-  "absorbedUploads": 868,
-  "uploadsRetained": 868,
+  "absorbedUploads": 889,
+  "uploadsRetained": 889,
   "uploadsAvailable": 854,
-  "uploadsReturned": 854,
-  "aliasesKept": 527,
-  "oldTitleFindsKept": 519,
+  "uploadsReturned": 875,
+  "aliasesKept": 548,
+  "oldTitleFindsKept": 540,
   "oldTitleTopResult": 519,
-  "oldIdStillResolves": 527,
-  "keptEntries": 431,
-  "keptAllAvailableReturned": 431,
-  "keptUnavailableReturned": 0,
+  "oldIdStillResolves": 548,
+  "keptEntries": 448,
+  "keptAllAvailableReturned": 448,
+  "keptUnavailableReturned": 19,
   "keptDuplicateStreams": 0,
-  "keptTwoPlusReturned": 423,
-  "preferredTitleFindsOnce": 423,
-  "duplicateEntriesInSearch": 1
+  "keptTwoPlusReturned": 440,
+  "preferredTitleFindsOnce": 440,
+  "duplicateEntriesInSearch": 5
  },
  "absorbed": [
   {
@@ -9657,7 +9657,7 @@
    "search": {
     "rank": 0,
     "top": true,
-    "results": 1
+    "results": 2
    },
    "oldIdStreamsMatch": true,
    "metaResolves": true,
@@ -10544,7 +10544,7 @@
    "search": {
     "rank": 0,
     "top": true,
-    "results": 1
+    "results": 2
    },
    "oldIdStreamsMatch": true,
    "metaResolves": true,
@@ -10752,9 +10752,9 @@
    ],
    "aliasKept": true,
    "search": {
-    "rank": 0,
-    "top": true,
-    "results": 1
+    "rank": 1,
+    "top": false,
+    "results": 2
    },
    "oldIdStreamsMatch": true,
    "metaResolves": true,
@@ -11948,9 +11948,9 @@
    ],
    "aliasKept": true,
    "search": {
-    "rank": 0,
-    "top": true,
-    "results": 1
+    "rank": 2,
+    "top": false,
+    "results": 3
    },
    "oldIdStreamsMatch": true,
    "metaResolves": true,
@@ -16114,6 +16114,552 @@
    "oldIdStreamsMatch": true,
    "metaResolves": true,
    "category": 1
+  },
+  {
+   "id": "snaija-yt-i-urge-every-lady-to-watch-this-life-changing-marriage-movie-learn-something-2026-8jasux",
+   "name": "I Urge Every Lady to Watch This Life-Changing Marriage Movie & Learn Something",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-enemy-in-my-camp-2026",
+   "homeName": "Enemy in My Camp",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "8JASuXd_Dyw",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 2,
+    "top": false,
+    "results": 4
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-i-urge-every-lady-to-watch-this-life-changing-marriage-movie-learn-something-2026-sjegyo",
+   "name": "I Urge Every Lady to Watch This Life-Changing Marriage Movie & Learn Something",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-daddy-duties-2026",
+   "homeName": "Daddy Duties",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "SjEGyoIgkMo",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 1,
+    "top": false,
+    "results": 4
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-i-urge-every-lady-to-watch-this-life-changing-marriage-movie-learn-something-2026-mt4uxx",
+   "name": "I Urge Every Lady to Watch This Life-Changing Marriage Movie & Learn Something",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-enemy-in-my-camp-2026",
+   "homeName": "Enemy in My Camp",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "MT4uXXqDn_s",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 2,
+    "top": false,
+    "results": 4
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-i-urge-every-lady-to-watch-this-life-changing-marriage-movie-learn-something-2026-mzgfra",
+   "name": "I Urge Every Lady to Watch This Life-Changing Marriage Movie & Learn Something",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-falling-for-you-2025-2",
+   "homeName": "Falling for You",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "MZgFRA22M0A",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 3,
+    "top": false,
+    "results": 4
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-i-urge-every-lady-never-to-skip-this-mindblowing-love-movie-and-learn-from-it-2026-7ztyba",
+   "name": "I Urge Every Lady Never to Skip This Mindblowing Love Movie and Learn From It",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-love-at-war-2026",
+   "homeName": "Love At War",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "7ZTYbaEK4tI",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 1,
+    "top": false,
+    "results": 3
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-i-urge-every-lady-never-to-skip-this-mindblowing-love-movie-and-learn-from-it-2026-wmld8q",
+   "name": "I Urge Every Lady Never to Skip This Mindblowing Love Movie and Learn From It",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-sour-marriage-secrets-2026",
+   "homeName": "Sour Marriage Secrets",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "WMld8q3AIPc",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 3
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-drop-everything-you-intend-to-do-and-and-watch-this-mindblowing-family-2026-kn0pub",
+   "name": "Drop Everything You Intend to Do and and Watch This Mindblowing Family",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-the-fake-fiance-2026",
+   "homeName": "The Fake Fiancé",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "_k-n0puBPxA",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 1,
+    "top": false,
+    "results": 2
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-no-matter-what-you-do-today-don-t-skip-this-emotional-movie-based-on-true-story-2026-plfctw",
+   "name": "No Matter What You Do Today Don't Skip This Emotional Movie Based on True Story",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-romantic-cheat-2022",
+   "homeName": "Romantic Cheat",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "pLFctWs4EzE",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 4,
+    "top": false,
+    "results": 5
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-no-matter-what-you-do-today-don-t-skip-this-emotional-movie-based-on-true-story-2026-tagxvx",
+   "name": "No Matter What You Do Today Don't Skip This Emotional Movie Based on True Story",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-orphans-revenge-2026",
+   "homeName": "Orphans' Revenge",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "tAgXvxsVPhU",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 1,
+    "top": false,
+    "results": 5
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-no-matter-what-you-do-today-don-t-skip-this-emotional-movie-based-on-true-story-2026-gsl3uw",
+   "name": "No Matter What You Do Today Don't Skip This Emotional Movie Based on True Story",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-sisters-from-hell-2026",
+   "homeName": "Sisters From Hell",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "GsL3Uw_hU3A",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 2,
+    "top": false,
+    "results": 5
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-no-matter-what-you-do-today-don-t-skip-this-emotional-movie-based-on-true-story-2026-pcgnbo",
+   "name": "No Matter What You Do Today Don't Skip This Emotional Movie Based on True Story",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-false-comfort-victory-michael-angela-unigwe-chioma-nwosu-2026-2026",
+   "homeName": "False Comfort ; Victory Michael, Angela Unigwe, Chioma Nwosu, 2026",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "pcGNbO3hKRY",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 3,
+    "top": false,
+    "results": 5
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-i-plead-with-every-woman-to-watch-this-explosive-love-movie-learn-a-life-lesson-2026-msu3kk",
+   "name": "I Plead With Every Woman to Watch This Explosive Love Movie & Learn a Life Lesson",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-falling-for-you-2025-2",
+   "homeName": "Falling for You",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "MSu3KkiG9Ts",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 2,
+    "top": false,
+    "results": 3
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-i-plead-with-every-woman-to-watch-this-explosive-love-movie-learn-a-life-lesson-2026-j955p4",
+   "name": "I Plead With Every Woman to Watch This Explosive Love Movie & Learn a Life Lesson",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-i-hate-the-maid-2026",
+   "homeName": "I Hate the Maid",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "j955P4ZJ6to",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 1,
+    "top": false,
+    "results": 3
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-every-lady-will-cry-tears-while-watching-this-touching-love-movie-but-smile-later-2026-zowgvr",
+   "name": "Every Lady Will Cry Tears While Watching This Touching Love Movie But Smile Later",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-second-chance-2026",
+   "homeName": "Second Chance",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "ZowGvr829eo",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 1,
+    "top": false,
+    "results": 2
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-ladies-be-the-first-to-watch-this-emotional-love-movie-with-a-big-life-lesson-2026-gcfzxn",
+   "name": "Ladies Be the First to Watch This Emotional Love Movie With a Big Life Lesson",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-the-mother-in-law-between-us-2026",
+   "homeName": "The Mother-in-Law Between Us",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "GcFzxNGIbLY",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 1,
+    "top": false,
+    "results": 2
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-i-plead-with-wife-to-watch-this-explosive-famiy-movie-learn-a-life-lesson-2026-cghv6j",
+   "name": "I Plead With Wife to Watch This Explosive Famiy Movie & Learn a Life Lesson",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-billionaire-married-the-kind-lady-that-took-care-of-his-son-after-his-rude-wife-abandoned-him-2025",
+   "homeName": "Billionaire Married the Kind Lady That Took Care of His Son After His Rude Wife Abandoned Him",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "CGhv6-Jdc-M",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 0,
+    "top": true,
+    "results": 2
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-i-plead-with-every-wife-to-watch-this-explosive-family-movie-learn-a-life-2026-guoz8b",
+   "name": "I Plead With Every Wife to Watch This Explosive Family Movie & Learn a Life",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-deza-the-great-his-trusted-houseboy-covered-his-cheating-until-this-happened-2026",
+   "homeName": "Deza the Great: His Trusted Houseboy Covered His Cheating Until This Happened",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "GuOz8bG8XSU",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 1,
+    "top": false,
+    "results": 2
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-a-painful-love-marriage-based-on-true-life-story-that-will-make-you-shed-tears-2026-jsysdu",
+   "name": "A Painful Love Marriage Based on True Life Story That Will Make You Shed Tears",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-a-lover-boy-2026",
+   "homeName": "A Lover Boy",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "jSySDU5ZWwA",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 1,
+    "top": false,
+    "results": 2
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-she-was-mean-rude-to-the-humble-maid-but-never-knew-her-billionaire-fiance-will-marry-the-maid-2025-bet8sw",
+   "name": "She Was Mean & Rude to the Humble Maid But Never Knew Her Billionaire Fiance Will Marry the Maid",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-she-humiliated-the-maid-but-was-shocked-to-see-her-billionaire-fiance-abandon-her-for-the-maid-2025",
+   "homeName": "She Humiliated the Maid But Was Shocked to See Her Billionaire Fiance Abandon Her for the Maid",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "bET8SW3srVM",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 1,
+    "top": false,
+    "results": 2
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-i-beg-every-lady-to-watch-this-emotional-movie-learn-a-big-life-lesson-today-2025-rncuwj",
+   "name": "I Beg Every Lady to Watch This Emotional Movie & Learn a Big Life Lesson Today",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-royal-wrath-the-banished-maiden-came-with-special-powers-to-stop-the-evil-king-2025",
+   "homeName": "Royal Wrath: The Banished Maiden Came with Special Powers to Stop the Evil King!",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "RnCUwJ_HVi4",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 1,
+    "top": false,
+    "results": 2
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
+  },
+  {
+   "id": "snaija-yt-she-maltreated-her-step-daughter-but-was-shocked-to-see-a-billionaire-marry-her-not-her-daughter-2025-tkak6l",
+   "name": "She Maltreated Her Step-Daughter But Was Shocked to See a Billionaire Marry Her & Not Her Daughter",
+   "channel": "AFOREVO STAGE",
+   "home": "snaija-yt-poor-orphan-was-kind-to-a-stranger-but-was-shocked-to-see-him-return-as-a-billionaire-to-marry-her-2025",
+   "homeName": "Poor Orphan Was Kind to a Stranger But Was Shocked to See Him Return As a Billionaire to Marry Her",
+   "evidence": "frames",
+   "videos": [
+    {
+     "v": "TkAK6l32Aww",
+     "inLinks": true,
+     "available": false,
+     "status": "unchecked",
+     "returned": true
+    }
+   ],
+   "aliasKept": true,
+   "search": {
+    "rank": 1,
+    "top": false,
+    "results": 2
+   },
+   "oldIdStreamsMatch": true,
+   "metaResolves": true,
+   "category": 2
   }
  ],
  "kept": [
@@ -16816,11 +17362,13 @@
   {
    "home": "snaija-yt-she-humiliated-the-maid-but-was-shocked-to-see-her-billionaire-fiance-abandon-her-for-the-maid-2025",
    "name": "She Humiliated the Maid But Was Shocked to See Her Billionaire Fiance Abandon Her for the Maid",
-   "links": 2,
+   "links": 3,
    "available": 2,
-   "returned": 2,
+   "returned": 3,
    "missingAvailable": [],
-   "unavailableReturned": [],
+   "unavailableReturned": [
+    "bET8SW3srVM"
+   ],
    "duplicates": 0,
    "searchPreferred": true,
    "duplicateEntries": 0
@@ -18220,11 +18768,13 @@
   {
    "home": "snaija-yt-billionaire-married-the-kind-lady-that-took-care-of-his-son-after-his-rude-wife-abandoned-him-2025",
    "name": "Billionaire Married the Kind Lady That Took Care of His Son After His Rude Wife Abandoned Him",
-   "links": 2,
+   "links": 3,
    "available": 2,
-   "returned": 2,
+   "returned": 3,
    "missingAvailable": [],
-   "unavailableReturned": [],
+   "unavailableReturned": [
+    "CGhv6-Jdc-M"
+   ],
    "duplicates": 0,
    "searchPreferred": true,
    "duplicateEntries": 0
@@ -21285,6 +21835,246 @@
    "returned": 2,
    "missingAvailable": [],
    "unavailableReturned": [],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-enemy-in-my-camp-2026",
+   "name": "Enemy in My Camp",
+   "links": 3,
+   "available": 1,
+   "returned": 3,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "8JASuXd_Dyw",
+    "MT4uXXqDn_s"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-daddy-duties-2026",
+   "name": "Daddy Duties",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "SjEGyoIgkMo"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-falling-for-you-2025-2",
+   "name": "Falling for You",
+   "links": 3,
+   "available": 1,
+   "returned": 3,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "MZgFRA22M0A",
+    "MSu3KkiG9Ts"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 3
+  },
+  {
+   "home": "snaija-yt-love-at-war-2026",
+   "name": "Love At War",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "7ZTYbaEK4tI"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-sour-marriage-secrets-2026",
+   "name": "Sour Marriage Secrets",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "WMld8q3AIPc"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-the-fake-fiance-2026",
+   "name": "The Fake Fiancé",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "_k-n0puBPxA"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-romantic-cheat-2022",
+   "name": "Romantic Cheat",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "pLFctWs4EzE"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-orphans-revenge-2026",
+   "name": "Orphans' Revenge",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "tAgXvxsVPhU"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-sisters-from-hell-2026",
+   "name": "Sisters From Hell",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "GsL3Uw_hU3A"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-false-comfort-victory-michael-angela-unigwe-chioma-nwosu-2026-2026",
+   "name": "False Comfort ; Victory Michael, Angela Unigwe, Chioma Nwosu, 2026",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "pcGNbO3hKRY"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-i-hate-the-maid-2026",
+   "name": "I Hate the Maid",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "j955P4ZJ6to"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-second-chance-2026",
+   "name": "Second Chance",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "ZowGvr829eo"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 1
+  },
+  {
+   "home": "snaija-yt-the-mother-in-law-between-us-2026",
+   "name": "The Mother-in-Law Between Us",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "GcFzxNGIbLY"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-deza-the-great-his-trusted-houseboy-covered-his-cheating-until-this-happened-2026",
+   "name": "Deza the Great: His Trusted Houseboy Covered His Cheating Until This Happened",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "GuOz8bG8XSU"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-a-lover-boy-2026",
+   "name": "A Lover Boy",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "jSySDU5ZWwA"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-royal-wrath-the-banished-maiden-came-with-special-powers-to-stop-the-evil-king-2025",
+   "name": "Royal Wrath: The Banished Maiden Came with Special Powers to Stop the Evil King!",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "RnCUwJ_HVi4"
+   ],
+   "duplicates": 0,
+   "searchPreferred": true,
+   "duplicateEntries": 0
+  },
+  {
+   "home": "snaija-yt-poor-orphan-was-kind-to-a-stranger-but-was-shocked-to-see-him-return-as-a-billionaire-to-marry-her-2025",
+   "name": "Poor Orphan Was Kind to a Stranger But Was Shocked to See Him Return As a Billionaire to Marry Her",
+   "links": 2,
+   "available": 1,
+   "returned": 2,
+   "missingAvailable": [],
+   "unavailableReturned": [
+    "TkAK6l32Aww"
+   ],
    "duplicates": 0,
    "searchPreferred": true,
    "duplicateEntries": 0

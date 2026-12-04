@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-03T22:36:23.497Z",
+ "generatedAt": "2026-12-04T18:22:40.757Z",
  "summary": {
-  "filmsChecked": 1374,
-  "uploads": 3154,
-  "available": 3080,
-  "allAvailableReturned": 1374,
+  "filmsChecked": 1395,
+  "uploads": 3175,
+  "available": 3075,
+  "allAvailableReturned": 1395,
   "withDuplicateStreams": 0,
-  "unavailableReturned": 0,
-  "splitEntries": 42,
+  "unavailableReturned": 21,
+  "splitEntries": 63,
   "splitReturningOnlyOwn": 42,
-  "foundBySearch": 1338
+  "foundBySearch": 1357
  },
  "rows": [
   {
@@ -323,6 +323,23 @@
    ]
   },
   {
+   "id": "snaija-yt-i-urge-every-lady-to-watch-this-life-changing-marriage-movie-learn-something-2026",
+   "home": "snaija-yt-i-urge-every-lady-to-watch-this-life-changing-marriage-movie-learn-something-2026",
+   "split": false,
+   "own": 2,
+   "available": 2,
+   "allReturned": true,
+   "unavailableReturned": 0,
+   "duplicates": 0,
+   "foreign": 0,
+   "found": true,
+   "name": "I Urge Every Lady to Watch This Life-Changing Marriage Movie & Learn Something",
+   "expectedYt": [
+    "8Cc1B4W7OdE",
+    "ei4erBcFJP4"
+   ]
+  },
+  {
    "id": "snaija-yt-i-plead-with-every-woman-to-watch-dis-explosive-family-movie-learn-a-life-lesson-2026",
    "home": "snaija-yt-i-plead-with-every-woman-to-watch-dis-explosive-family-movie-learn-a-life-lesson-2026",
    "split": false,
@@ -354,23 +371,6 @@
    "expectedYt": [
     "1Si-ROpCRHM",
     "5yVJMHw_exY"
-   ]
-  },
-  {
-   "id": "snaija-yt-i-urge-every-lady-to-watch-this-life-changing-marriage-movie-learn-something-2026",
-   "home": "snaija-yt-i-urge-every-lady-to-watch-this-life-changing-marriage-movie-learn-something-2026",
-   "split": false,
-   "own": 2,
-   "available": 2,
-   "allReturned": true,
-   "unavailableReturned": 0,
-   "duplicates": 0,
-   "foreign": 0,
-   "found": true,
-   "name": "I Urge Every Lady to Watch This Life-Changing Marriage Movie & Learn Something",
-   "expectedYt": [
-    "8Cc1B4W7OdE",
-    "ei4erBcFJP4"
    ]
   },
   {
@@ -6668,18 +6668,14 @@
    "home": "snaija-yt-billionaire-lady-only-visited-her-friend-but-fell-in-love-with-her-brother-at-first-sight-2025",
    "split": false,
    "own": 3,
-   "available": 3,
+   "available": 0,
    "allReturned": true,
    "unavailableReturned": 0,
    "duplicates": 0,
    "foreign": 0,
-   "found": true,
+   "found": false,
    "name": "Billionaire Lady Only Visited Her Friend But Fell in Love With Her Brother At First Sight",
-   "expectedYt": [
-    "T_7XS0Rbd8M",
-    "AHH7AzirzlM",
-    "3Zxq1TE3lZU"
-   ]
+   "expectedYt": []
   },
   {
    "id": "snaija-yt-he-was-shocked-to-see-his-ex-wife-he-abused-divorced-happily-married-to-a-kind-billionaire-2025",
@@ -18565,17 +18561,14 @@
    "home": "snaija-yt-husband-neglected-his-wife-to-focus-on-his-work-but-was-shocked-to-catch-her-with-his-brother-2025",
    "split": false,
    "own": 2,
-   "available": 2,
+   "available": 0,
    "allReturned": true,
    "unavailableReturned": 0,
    "duplicates": 0,
    "foreign": 0,
-   "found": true,
+   "found": false,
    "name": "Husband Neglected His Wife to Focus on His Work But Was Shocked to Catch Her With His Brother",
-   "expectedYt": [
-    "o41pO0Af5OA",
-    "IWiB01N6jYU"
-   ]
+   "expectedYt": []
   },
   {
    "id": "snaija-yt-her-step-mother-kicked-her-out-to-suffer-but-was-shocked-to-see-her-return-as-a-billionaire-s-wife-2025",
@@ -19556,6 +19549,369 @@
    "expectedYt": [
     "yRX_KZ984pc",
     "0AHSSJKvE58"
+   ]
+  },
+  {
+   "id": "snaija-yt-i-urge-every-lady-to-watch-this-life-changing-marriage-movie-learn-something-2026-8jasux",
+   "home": "snaija-yt-enemy-in-my-camp-2026",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "I Urge Every Lady to Watch This Life-Changing Marriage Movie & Learn Something",
+   "expectedYt": [
+    "J1MptmiwIHE",
+    "8JASuXd_Dyw",
+    "MT4uXXqDn_s"
+   ]
+  },
+  {
+   "id": "snaija-yt-i-urge-every-lady-to-watch-this-life-changing-marriage-movie-learn-something-2026-sjegyo",
+   "home": "snaija-yt-daddy-duties-2026",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "I Urge Every Lady to Watch This Life-Changing Marriage Movie & Learn Something",
+   "expectedYt": [
+    "7CIau4_h4aQ",
+    "SjEGyoIgkMo"
+   ]
+  },
+  {
+   "id": "snaija-yt-i-urge-every-lady-to-watch-this-life-changing-marriage-movie-learn-something-2026-mt4uxx",
+   "home": "snaija-yt-enemy-in-my-camp-2026",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "I Urge Every Lady to Watch This Life-Changing Marriage Movie & Learn Something",
+   "expectedYt": [
+    "J1MptmiwIHE",
+    "8JASuXd_Dyw",
+    "MT4uXXqDn_s"
+   ]
+  },
+  {
+   "id": "snaija-yt-i-urge-every-lady-to-watch-this-life-changing-marriage-movie-learn-something-2026-mzgfra",
+   "home": "snaija-yt-falling-for-you-2025-2",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "I Urge Every Lady to Watch This Life-Changing Marriage Movie & Learn Something",
+   "expectedYt": [
+    "BhLzODzRnME",
+    "MZgFRA22M0A",
+    "MSu3KkiG9Ts"
+   ]
+  },
+  {
+   "id": "snaija-yt-i-urge-every-lady-never-to-skip-this-mindblowing-love-movie-and-learn-from-it-2026-7ztyba",
+   "home": "snaija-yt-love-at-war-2026",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "I Urge Every Lady Never to Skip This Mindblowing Love Movie and Learn From It",
+   "expectedYt": [
+    "WDjAur1q3PI",
+    "7ZTYbaEK4tI"
+   ]
+  },
+  {
+   "id": "snaija-yt-i-urge-every-lady-never-to-skip-this-mindblowing-love-movie-and-learn-from-it-2026-wmld8q",
+   "home": "snaija-yt-sour-marriage-secrets-2026",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "I Urge Every Lady Never to Skip This Mindblowing Love Movie and Learn From It",
+   "expectedYt": [
+    "Wj6dAbR9ARc",
+    "WMld8q3AIPc"
+   ]
+  },
+  {
+   "id": "snaija-yt-drop-everything-you-intend-to-do-and-and-watch-this-mindblowing-family-2026-kn0pub",
+   "home": "snaija-yt-the-fake-fiance-2026",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "Drop Everything You Intend to Do and and Watch This Mindblowing Family",
+   "expectedYt": [
+    "CALQW8Gv-zI",
+    "_k-n0puBPxA"
+   ]
+  },
+  {
+   "id": "snaija-yt-no-matter-what-you-do-today-don-t-skip-this-emotional-movie-based-on-true-story-2026-plfctw",
+   "home": "snaija-yt-romantic-cheat-2022",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "No Matter What You Do Today Don't Skip This Emotional Movie Based on True Story",
+   "expectedYt": [
+    "2WFSiDvnaqY",
+    "pLFctWs4EzE"
+   ]
+  },
+  {
+   "id": "snaija-yt-no-matter-what-you-do-today-don-t-skip-this-emotional-movie-based-on-true-story-2026-tagxvx",
+   "home": "snaija-yt-orphans-revenge-2026",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "No Matter What You Do Today Don't Skip This Emotional Movie Based on True Story",
+   "expectedYt": [
+    "ULJ3Cab6X2M",
+    "tAgXvxsVPhU"
+   ]
+  },
+  {
+   "id": "snaija-yt-no-matter-what-you-do-today-don-t-skip-this-emotional-movie-based-on-true-story-2026-gsl3uw",
+   "home": "snaija-yt-sisters-from-hell-2026",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "No Matter What You Do Today Don't Skip This Emotional Movie Based on True Story",
+   "expectedYt": [
+    "LCaU_QGsFvQ",
+    "GsL3Uw_hU3A"
+   ]
+  },
+  {
+   "id": "snaija-yt-no-matter-what-you-do-today-don-t-skip-this-emotional-movie-based-on-true-story-2026-pcgnbo",
+   "home": "snaija-yt-false-comfort-victory-michael-angela-unigwe-chioma-nwosu-2026-2026",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "No Matter What You Do Today Don't Skip This Emotional Movie Based on True Story",
+   "expectedYt": [
+    "P2e9uwesJP8",
+    "pcGNbO3hKRY"
+   ]
+  },
+  {
+   "id": "snaija-yt-i-plead-with-every-woman-to-watch-this-explosive-love-movie-learn-a-life-lesson-2026-msu3kk",
+   "home": "snaija-yt-falling-for-you-2025-2",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "I Plead With Every Woman to Watch This Explosive Love Movie & Learn a Life Lesson",
+   "expectedYt": [
+    "BhLzODzRnME",
+    "MZgFRA22M0A",
+    "MSu3KkiG9Ts"
+   ]
+  },
+  {
+   "id": "snaija-yt-i-plead-with-every-woman-to-watch-this-explosive-love-movie-learn-a-life-lesson-2026-j955p4",
+   "home": "snaija-yt-i-hate-the-maid-2026",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "I Plead With Every Woman to Watch This Explosive Love Movie & Learn a Life Lesson",
+   "expectedYt": [
+    "-T7smaG6frs",
+    "j955P4ZJ6to"
+   ]
+  },
+  {
+   "id": "snaija-yt-every-lady-will-cry-tears-while-watching-this-touching-love-movie-but-smile-later-2026-zowgvr",
+   "home": "snaija-yt-second-chance-2026",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "Every Lady Will Cry Tears While Watching This Touching Love Movie But Smile Later",
+   "expectedYt": [
+    "HnQusLsM4j4",
+    "ZowGvr829eo"
+   ]
+  },
+  {
+   "id": "snaija-yt-ladies-be-the-first-to-watch-this-emotional-love-movie-with-a-big-life-lesson-2026-gcfzxn",
+   "home": "snaija-yt-the-mother-in-law-between-us-2026",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "Ladies Be the First to Watch This Emotional Love Movie With a Big Life Lesson",
+   "expectedYt": [
+    "_g0QpMZ6nc8",
+    "GcFzxNGIbLY"
+   ]
+  },
+  {
+   "id": "snaija-yt-i-plead-with-wife-to-watch-this-explosive-famiy-movie-learn-a-life-lesson-2026-cghv6j",
+   "home": "snaija-yt-billionaire-married-the-kind-lady-that-took-care-of-his-son-after-his-rude-wife-abandoned-him-2025",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "I Plead With Wife to Watch This Explosive Famiy Movie & Learn a Life Lesson",
+   "expectedYt": [
+    "fXiFxFrzrNE",
+    "q6Qg4MCwaww",
+    "CGhv6-Jdc-M"
+   ]
+  },
+  {
+   "id": "snaija-yt-i-plead-with-every-wife-to-watch-this-explosive-family-movie-learn-a-life-2026-guoz8b",
+   "home": "snaija-yt-deza-the-great-his-trusted-houseboy-covered-his-cheating-until-this-happened-2026",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "I Plead With Every Wife to Watch This Explosive Family Movie & Learn a Life",
+   "expectedYt": [
+    "-RvovHFpOlQ",
+    "GuOz8bG8XSU"
+   ]
+  },
+  {
+   "id": "snaija-yt-a-painful-love-marriage-based-on-true-life-story-that-will-make-you-shed-tears-2026-jsysdu",
+   "home": "snaija-yt-a-lover-boy-2026",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "A Painful Love Marriage Based on True Life Story That Will Make You Shed Tears",
+   "expectedYt": [
+    "Z7TWTXu5vns",
+    "jSySDU5ZWwA"
+   ]
+  },
+  {
+   "id": "snaija-yt-she-was-mean-rude-to-the-humble-maid-but-never-knew-her-billionaire-fiance-will-marry-the-maid-2025-bet8sw",
+   "home": "snaija-yt-she-humiliated-the-maid-but-was-shocked-to-see-her-billionaire-fiance-abandon-her-for-the-maid-2025",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "She Was Mean & Rude to the Humble Maid But Never Knew Her Billionaire Fiance Will Marry the Maid",
+   "expectedYt": [
+    "ZMAVLoVY7-A",
+    "GWCEKsVsS0c",
+    "bET8SW3srVM"
+   ]
+  },
+  {
+   "id": "snaija-yt-i-beg-every-lady-to-watch-this-emotional-movie-learn-a-big-life-lesson-today-2025-rncuwj",
+   "home": "snaija-yt-royal-wrath-the-banished-maiden-came-with-special-powers-to-stop-the-evil-king-2025",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "I Beg Every Lady to Watch This Emotional Movie & Learn a Big Life Lesson Today",
+   "expectedYt": [
+    "dKv9cURR3ew",
+    "RnCUwJ_HVi4"
+   ]
+  },
+  {
+   "id": "snaija-yt-she-maltreated-her-step-daughter-but-was-shocked-to-see-a-billionaire-marry-her-not-her-daughter-2025-tkak6l",
+   "home": "snaija-yt-poor-orphan-was-kind-to-a-stranger-but-was-shocked-to-see-him-return-as-a-billionaire-to-marry-her-2025",
+   "split": true,
+   "own": 1,
+   "available": 0,
+   "allReturned": true,
+   "unavailableReturned": 1,
+   "duplicates": 0,
+   "foreign": null,
+   "found": true,
+   "name": "She Maltreated Her Step-Daughter But Was Shocked to See a Billionaire Marry Her & Not Her Daughter",
+   "expectedYt": [
+    "E9N0oq4omZQ",
+    "TkAK6l32Aww"
    ]
   },
   {

@@ -21,7 +21,10 @@ const EPISODE_MARK = /\b(?:episode|ep\.?\s*\d|s\d{1,2}\s*e\d{1,3}|s\d{1,2}\s*ep|
 const MIN_FILM_MINUTES = 30;
 // Uploads confirmed as different films from the one they were grouped with (scripts/classify-alternates.js).
 const DIFFERENT_UPLOADS = (() => {
-  try { return new Set(JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', 'data', 'different-uploads.json'), 'utf8')).uploads.map((u) => u.videoId)); } catch { return new Set(); }
+  try {
+    const u = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', 'data', 'different-uploads.json'), 'utf8')).uploads;
+    return Object.assign(new Set(u.map((x) => x.videoId)), { alone: new Set(u.filter((x) => x.alone).map((x) => x.videoId)) });
+  } catch { return Object.assign(new Set(), { alone: new Set() }); }
 })();
 const PART_MARK = /\b(?:part|pt\.?|season)\s*\d{1,2}\b/i;
 const SKIP = /\b(sceneone ?tv live|our view on|masterclass|campaign|birthday (?:party|celebration)|recap|highlights?|trailer|teaser|preview|remix|behind the scenes|bts|interview|music video|official video|skit|vlog|livestream|live stream|is live|live now|podcast|reaction|prank|unboxing|q ?& ?a|meet the cast|compilation|meditation|sermon|worship service|showing (?:tonight|now|soon)|coming soon|conference|fiesta|power night|crusade|convention|camp meeting|vigil|church service|(?:morning|afternoon|evening) session|grand finale|24\/7|(?:honest )?movie review|game show|true talk game|ggdm|drama ministers?'? (?:power )?night|minnister'?s power night)\b/i;
@@ -478,7 +481,7 @@ function absorbSmallStorySeries(groups, channel) {
   }
 }
 
-function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFFERENT_UPLOADS } = {}) {
+function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFFERENT_UPLOADS, keepPrimary = null } = {}) {
   const groups = new Map();
   for (const v of videos) {
     if (v.private || (v.status && v.status !== 'published')) continue;
@@ -610,7 +613,12 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
     const clusters = [[sorted[0]]];
     for (const v of sorted.slice(1)) { const last = clusters[clusters.length - 1]; if ((v.created_time || 0) - (last[last.length - 1].created_time || 0) > 180 * 86400) clusters.push([v]); else last.push(v); }
     let pieces;
-    if (clusters.length >= 2) pieces = clusters;
+    // Uploads flagged "alone" (0.22.3: each a copy of a different catalogue film, several AFOREVO STAGE films sharing
+    // one title) are one entry each, and nothing else in the group moves. Earlier flags keep the original rule.
+    const aloneSet = different.alone || new Set();
+    const alone = g.videos.filter((v) => aloneSet.has(v.id));
+    if (alone.length) pieces = [g.videos.filter((v) => !aloneSet.has(v.id)), ...alone.map((v) => [v])].filter((x) => x.length);
+    else if (clusters.length >= 2) pieces = clusters;
     else pieces = [g.videos.filter((v) => !different.has(v.id)), g.videos.filter((v) => different.has(v.id))].filter((x) => x.length);
     if (pieces.length < 2) continue;
     // The piece holding the most uploads keeps the original entry; the others become new entries.
@@ -714,10 +722,15 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
     const wholeFilm = whole && whole.length ? whole[0] : gaps && complete.length ? complete[0] : null;
     if (wholeFilm) complete = [wholeFilm];
     const pool = vids.filter((v) => !complete.includes(v));
+    // Several uploads of one part: the one that represented it in the previous build stays (keepPrimary), so a new,
+    // longer upload with the same title cannot take over the entry. AFOREVO STAGE gives different films one
+    // plot-summary title: a 190-minute film replaced the 130-minute one under "Drop Everything..." (In Her Shoes,
+    // 0.22.2). Without a previous choice, the longest.
+    const prefer = (a, b) => { const ka = keepPrimary && keepPrimary.has(a.id), kb = keepPrimary && keepPrimary.has(b.id); return ka !== kb ? ka : a.duration > b.duration; };
     const byPart = new Map();
     for (const v of pool) {
       const k = v.part ?? 1;
-      if (!byPart.has(k) || v.duration > byPart.get(k).duration) byPart.set(k, v);
+      if (!byPart.has(k) || prefer(v, byPart.get(k))) byPart.set(k, v);
     }
     const asPart = (part, v) => ({ part, videoId: v.id, minutes: Math.round(v.duration / 60), quality: v.definition || undefined });
     const parts = [...byPart.entries()].sort((a, b) => a[0] - b[0]).map(([part, v]) => asPart(part, v));
