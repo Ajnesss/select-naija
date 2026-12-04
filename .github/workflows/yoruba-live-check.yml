@@ -1,0 +1,16 @@
+name: Yoruba live check
+
+# Manual only (no schedule): checks the deployed addon's 0.22.4 Yoruba additions (scripts/yoruba-live-check.js).
+on:
+  workflow_dispatch: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/yoruba-live-check.js
