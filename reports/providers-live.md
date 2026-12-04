@@ -1,23 +1,23 @@
-# Live providers — 2026-12-03T22:21:37.800Z
+# Live providers — 2026-12-04T05:25:02.691Z
 
 ## Coverage
 
 - **archive**: 200 title(s)
-  - IKORODO DANCE (2022) — CC BY-NC-ND 4.0
-  - Paralisis Del Sueno (2010) — CC BY-NC-SA 4.0
-  - NYC General Assembly, January 12, 2012 (?) — CC BY-NC-ND 3.0
-  - MUSIC_VIDEO_4U SADE By Your Side / Sweetest Taboo / Soldier Of Love (1994) — CC0
-  - 2-6 News [Adamawa Television, 2020s] (?) — CC BY-ND 4.0
-  - Hausa Soul Winning Gospel Presentation Only JESUS CHRIST Saves (?) — Public domain
-  - Africa Revisited 2010 A triptych of differing themes. (2010) — CC BY 2.0
-  - [video] U.S. Army Medical Research Unit - Improving malaria diagnostics, Kisumu, Kenya, May 2010 (2010) — CC BY 2.0
-  - U.S. Army Medical Research Unit - Improving malaria diagnostics, Kisumu, Kenya 05-2010 (2010) — CC BY 2.0
-  - MVI_1891 (2010) — CC BY 2.0
-  - Sex Show 26 Marzo 2012 (?) — CC BY-ND 3.0
-  - Stephanie Busari: How fake news does real harm (2017) — CC BY-NC-ND 3.0
-  - Shock (?) — CC BY-ND 3.0
-  - SECURITY MANAGEMENT STRATEGIES AND ACADEMIC STAFF PRODUCTIVITY IN THE NIGER DELTA UNIVERSITY (2026) — CC0
-  - PUBLIC ADMINISTRATION AND SOLID WASTE MANAGEMENT: ASSESSING SERVICE DELIVERY IN URBAN MUNICIPALITIES IN PORT HARCOURT METROPOLIS, RIVERS STATE, NIGERIA. (2026) — CC0
+  - programa 29_08_2011 (?) — CC0
+  - FLOODS WIND VIRUS FOR CARP CONTROL #WEATHER WARFARE LIVE !! (2020) — CC BY-NC-ND 4.0
+  - VCWA: New Media Delegation - Africa's Political Contributions To The World (2025) — CC BY-NC-SA 4.0
+  - Tech News Today 68: Lag-on*Con (2010) — CC BY-NC-SA 3.0
+  - The great Lagos crusade with Archbishop Benson Idahosa (?) — CC BY-ND 3.0
+  - Journeys through food, faith and culture - Jimi Famurewa I RSA REPLAY (2022) — CC BY-NC-ND 4.0
+  - C4I Nov 15Dr Wm Mount and Patricia discuss issues (2016) — CC BY-NC-ND 3.0
+  - EKEREAGWU/AGBOROGWỤ DANCE (2022) — CC BY-NC-ND 4.0
+  - Sunday Magazine [Labaran Al'umma], [NTA Daura, December 1, 2015] (2015) — CC BY-ND 4.0
+  - EN-HB(MM) (?) — CC BY 3.0
+  - Katsina State Television Service Livestream [December 7, 2020] (2020) — CC BY-ND 4.0
+  - Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0
+  - Chinua Achebe addresses the inaugural Palestine Festival of Literature (2009) — CC BY 3.0
+  - Taraba Television Live Stream [September 14, 2018] (2018) — CC BY-ND 4.0
+  - Internet Society Early Career Fellowship Symposium 2026 (2026) — CC BY-SA 4.0
 - **commons**: 0 title(s)
 - **faithstream**: 16 title(s) · types {"series_episode/null":10,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":25,"PrayerStreams/Prayer-room":27}
   - BREAKING POINT (61 min)

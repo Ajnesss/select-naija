@@ -1,4 +1,4 @@
-# Playable coverage — 2026-12-03 23:40 UTC
+# Playable coverage — 2026-12-04 05:24 UTC
 
 Definitions:
 - **Playable**: YouTube, the official API reports the video available (every 4 h; YouTube streams themselves are not fetched). Live providers (FaithStream), the full stream check passed in the latest nightly run (playlist, variant and video segments recognised).
@@ -20,7 +20,7 @@ Every film figure uses the same population: all 17967 films in the catalogue.
 | Incomplete: some parts never uploaded (not counted as playable) | 319 | 1.8% |
 | No in-app stream at all | 1819 | 10.1% |
 | …of which only an outside-app link (Tubi, Prime, Netflix…) | 1664 | |
-| Stable (playable in ≥ 90% of checks over 14 days) | 15634 | 87.0% |
+| Stable (playable in ≥ 90% of checks over 14 days) | 15638 | 87.0% |
 | Nuvio device-tested (title + provider pairs) | 1 | |
 
 | Episodes | Count |
@@ -72,5 +72,5 @@ Primary language: one per film, so the rows add up to the playable total. Eviden
 
 ## Provider failure rate (share of failed checks: YouTube over its recent checks, live providers over 7 days)
 
-- YouTube: 0.78%
+- YouTube: 0.79%
 - faithstream: 0.00%
