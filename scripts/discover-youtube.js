@@ -163,6 +163,8 @@ async function main() {
   } catch {
     /* first run */
   }
+  // Uploads that represented a film in the previous build keep representing it (see buildTitles keepPrimary).
+  const keepPrimary = new Set((previous?.titles || []).filter((t) => t.type === 'movie').flatMap((t) => (t.parts || []).map((p) => p.videoId)));
   let cache = {};
   try {
     cache = JSON.parse(fs.readFileSync(RESOLVED, 'utf8'));
@@ -189,7 +191,7 @@ async function main() {
         videoCache[info.id] = { ...got, title: info.title, subscribers: info.subscribers, handle: channel.handle };
       }
       const videos = videoCache[info.id].videos;
-      const titles = buildTitles({ ...channel, user: info.id }, videos, { idPrefix: 'snaija-yt' }).map((t) => ({ ...t, channelName: info.title, ...(channel.family ? { family: channel.family } : {}) }))
+      const titles = buildTitles({ ...channel, user: info.id }, videos, { idPrefix: 'snaija-yt', keepPrimary }).map((t) => ({ ...t, channelName: info.title, ...(channel.family ? { family: channel.family } : {}) }))
         // Channel rules (channels.json): seriesOnly for web-series channels whose other uploads are talk shows;
         // minEpisodes drops one-off uploads that only look like a series.
         .filter((t) => keepTitle(channel, t, videos));
@@ -203,7 +205,7 @@ async function main() {
         || Object.keys(videoCache).find((k) => channel.handle && String(videoCache[k].handle || '').toLowerCase() === channel.handle.toLowerCase());
       let kept;
       if (id && videoCache[id]?.videos) {
-        kept = buildTitles({ ...channel, user: id }, videoCache[id].videos, { idPrefix: 'snaija-yt' }).map((t) => ({ ...t, channelName: videoCache[id].title || channel.name, ...(channel.family ? { family: channel.family } : {}) }))
+        kept = buildTitles({ ...channel, user: id }, videoCache[id].videos, { idPrefix: 'snaija-yt', keepPrimary }).map((t) => ({ ...t, channelName: videoCache[id].title || channel.name, ...(channel.family ? { family: channel.family } : {}) }))
           .filter((t) => keepTitle(channel, t, videoCache[id].videos));
       } else kept = (previous?.titles || []).filter((t) => id && t.channel === id);
       result.titles.push(...kept);

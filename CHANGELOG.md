@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.3
+- AFOREVO merge integrity audit (reports/aforevo-audit-0.22.3.md): 158 hidden same-title uploads, 506 merged entries and 2,040 same-channel alternate uploads checked against the two-distinctive-frame standard.
+- 21 hidden AFOREVO STAGE uploads are confirmed copies of 19 films already in the catalogue on other channels (The Fake Fiancé, Love at War, Enemy in My Camp, ...): now backup streams of those films (data/different-uploads.json "alone", pinned same-film groups). No new catalogue entries.
+- A new, longer upload with the same title no longer replaces the upload a film entry already holds (discovery keeps the previous build's choice).
+- Nothing unmerged or removed: 48 merges and 298 alternates that fail the stricter standard show no evidence of different films and are listed for review.
+
 ## 0.22.2
 - Entry IDs: when two films on different channels share a name and year, the second gets the next free suffix. Okiki Tv+'s "Woman King" (Yoruba, 221 min) had been given snaija-yt-woman-king-2026-2, which Nigerian Movies Plus's "Woman King: The Bald Maiden..." already held, so it was hidden; it is now snaija-yt-woman-king-2026-3.
 - Same-film groups are pinned to the uploads they were verified on (data/same-film.json "pinned"; scripts/pin-same-film.js). An entry that later holds a different upload stays a separate film instead of becoming a wrong stream of another. This removes the 190-minute AFOREVO STAGE upload A92f0g4yhpk from In Her Shoes: AFOREVO STAGE gives several different films one plot-summary title, and only the longest keeps the entry, so the group set up for the 130-minute upload followed the entry ID onto a different film.
