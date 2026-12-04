@@ -1475,7 +1475,7 @@
    "approved": true,
    "handle": "@okikitvpluss",
    "family": "okiki",
-   "skip": "\\b(pasuma|remi aluko|k1 de ultimate|wasiu ayinde|saheed osupa|fuji|juju music|live performance|album)\\b"
+   "skip": "^(?!.*\\byoruba movie\\b).*\\b(pasuma|remi aluko|k1 de ultimate|wasiu ayinde|saheed osupa|fuji|juju music|live performance|album)\\b"
   },
   {
    "platform": "youtube",

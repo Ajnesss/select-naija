@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.22.4
+- Requested Yoruba films audit (reports/yoruba-audit-0.22.4.md): the 15 titles on the family list checked against the full catalogue, every stored upload of the approved YouTube channels, FaithStream, Tubi and the discovery list. Two are in the catalogue (Adunni, Eniola Ajao's own 2026 upload; Ada Omo Daddy, Tubi app link); the other 13 have no complete free upload on any approved source (cinema releases now on Netflix, Prime Video or Kava, or not yet released).
+- Okiki Tv+: the channel's music filter skipped any title naming Saheed Osupa or Pasuma, so 28 film uploads starring them never reached the catalogue. Titles that say "Yoruba Movie" are no longer skipped; music uploads still are. Frames show Okiki uploaded several of these films under two to four titles: 13 films, the other titles kept as backup streams and search names (8 pinned same-film groups).
+- 50 uploads hidden behind a same-title film (Okiki Tv+ 46, APATATV+ 3, LibraTv 1) are separate films: no credited cast in common with the upload the entry holds, different running time, and no frame match in any of the 24 approved Yoruba channels. Each is now its own entry ("alone" in data/different-uploads.json). Two Okiki films uploaded twice under different titles are added once.
+- Seven existing entries had taken their year from a hidden different film's title; their IDs follow the corrected year and the old IDs keep working (data/id-moves.json).
+- Not changed: 585 existing Okiki Tv+ entries are frame-identical re-uploads of other entries under new titles. Listed in the audit for a separate decision.
+
 ## 0.22.3
 - AFOREVO merge integrity audit (reports/aforevo-audit-0.22.3.md): 158 hidden same-title uploads, 506 merged entries and 2,040 same-channel alternate uploads checked against the two-distinctive-frame standard.
 - 21 hidden AFOREVO STAGE uploads are confirmed copies of 19 films already in the catalogue on other channels (The Fake Fiancé, Love at War, Enemy in My Camp, ...): now backup streams of those films (data/different-uploads.json "alone", pinned same-film groups). No new catalogue entries.
