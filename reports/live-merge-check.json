@@ -1,27 +1,27 @@
 {
- "checkedAt": "2026-12-04T20:16:40.626Z",
+ "checkedAt": "2026-12-04T21:39:11.599Z",
  "summary": {
   "server": {
    "ok": true,
    "version": "0.22.3",
-   "commit": "699d8e61b8eb",
+   "commit": "b82c17e1adb9",
    "titles": 18401,
    "links": 38230,
    "statusGeneratedAt": "2026-12-04T18:27:28.078Z",
-   "dataLoadedAt": "2026-12-04T18:46:24.540Z"
+   "dataLoadedAt": "2026-12-04T20:11:43.423Z"
   },
   "keptChecked": 448,
-  "keptHttpOk": 445,
-  "keptAllAbsorbedReturned": 445,
-  "keptTwoPlus": 437,
+  "keptHttpOk": 448,
+  "keptAllAbsorbedReturned": 448,
+  "keptTwoPlus": 440,
   "keptDuplicateIds": 0,
   "absorbedChecked": 548,
-  "oldIdReturnsKeptStreams": 545,
+  "oldIdReturnsKeptStreams": 548,
   "oldTitleFindsKept": 540,
   "oldTitleTop": 519,
   "restoredChecked": 257,
-  "restoredExactStreams": 257,
-  "restoredFoundBySearch": 257,
+  "restoredExactStreams": 253,
+  "restoredFoundBySearch": 253,
   "alternatesFilmsChecked": 1395,
   "alternatesExact": 1395,
   "alternatesDuplicates": 0,
@@ -31,19 +31,11 @@
   "nmpFoundBySearch": 2640,
   "crossChannelChecked": 62,
   "crossChannelExact": 62,
-  "videosReturned": 7043,
-  "videosOembedOk": 7043,
+  "videosReturned": 7030,
+  "videosOembedOk": 7030,
   "failures": {
-   "kept": [
-    "snaija-yt-my-husband-abandoned-me-our-sick-daughter-for-another-lady-but-god-changed-my-story-2025",
-    "snaija-yt-selfish-wife-refused-to-get-pregnant-for-her-husband-but-shocked-to-see-him-married-to-another-lady-2026",
-    "snaija-yt-patience-ozokwor-and-ngozi-ezeonu-are-mothers-who-hate-each-arrive-for-omugwo-at-the-same-time-2026"
-   ],
-   "oldId": [
-    "snaija-yt-he-abandoned-his-sick-daughter-wife-for-another-lady-but-was-shocked-to-regret-his-decisions-2025 (HTTP 200)",
-    "snaija-yt-selfish-wife-refused-to-get-pregnant-for-her-husband-but-shocked-to-see-him-married-to-a-humble-lady-2026 (HTTP 200)",
-    "snaija-yt-i-beg-everyone-to-watch-this-amazing-family-movie-that-will-teach-you-a-big-life-lesson-2026 (HTTP 200)"
-   ],
+   "kept": [],
+   "oldId": [],
    "search": [
     "snaija-yt-billionaire-looked-down-on-the-street-girl-but-fell-in-love-with-her-after-she-fixed-his-faulty-car-2025 (HTTP 200)",
     "snaija-yt-he-returned-from-america-in-search-of-a-good-wife-but-fell-deeply-in-love-with-his-mother-maid-2026 (HTTP 200)",
@@ -55,7 +47,13 @@
     "snaija-yt-he-maltreated-a-poor-single-mother-thinking-no-one-would-save-her-but-god-sent-a-kind-billionaire-2026 (HTTP 200)"
    ],
    "oembed": [],
-   "restored": [],
+   "restored": [
+    "snaija-yt-heartless-wife-2024 (HTTP error)",
+    "snaija-yt-heartless-wife-2024-2 (HTTP 200)",
+    "snaija-yt-family-matters-2020 (HTTP error)",
+    "snaija-yt-family-matters-2023 (HTTP error)",
+    "snaija-yt-eni-ibi-2026 (HTTP error)"
+   ],
    "alternates": [
     "snaija-yt-eve-2025-7vmc8t (HTTP 200)",
     "snaija-yt-blind-evil-2024-vdvzq5 (HTTP 200)"
@@ -5518,6 +5516,51 @@
    "title": "YOU ARE MY DESTINY HELPER! 😂 She Fought Thugs For Me - Ekene Umenwa & Stephen Odimgbe"
   },
   {
+   "v": "d-J_cP_0jKU",
+   "ok": true,
+   "title": "He Abandoned His Sick Daughter & Wife For Another Lady But Was Shocked To Regret His Decisions"
+  },
+  {
+   "v": "U0zUQ6-fTbY",
+   "ok": true,
+   "title": "My Husband Abandoned Me & Our Sick Daughter For Another Lady But God Changed My Story"
+  },
+  {
+   "v": "1Sd9WLu3Ijg",
+   "ok": true,
+   "title": "He Abandoned His Sick Daughter & Wife For Another Lady But Was Shocked To Regret His Decisions"
+  },
+  {
+   "v": "bIWbcXynNdM",
+   "ok": true,
+   "title": "He Abandoned His Sick Daughter & Wife For Another Lady But Was Shocked To Regret His Decisions"
+  },
+  {
+   "v": "cMLI-zaiK7Y",
+   "ok": true,
+   "title": "Selfish Wife Refused To Get Pregnant For Her Husband But Shocked To See Him Married To A Humble Lady"
+  },
+  {
+   "v": "-ZZZ-shL9eM",
+   "ok": true,
+   "title": "Selfish Wife Refused To Get Pregnant For Her Husband But Shocked To See Him Married To Another Lady"
+  },
+  {
+   "v": "X80ho0G1kyY",
+   "ok": true,
+   "title": "Selfish Wife Refused To Get Pregnant For Her Husband But Shocked To See Him Married To A Humble Lady"
+  },
+  {
+   "v": "E28YfsSCozA",
+   "ok": true,
+   "title": "I Beg Everyone To Watch This Amazing Family Movie That Will Teach You A Big Life Lesson"
+  },
+  {
+   "v": "TLsaXANa44c",
+   "ok": true,
+   "title": "Patience Ozokwor and Ngozi Ezeonu are mothers who hate each arrive for Omugwo at the same time!"
+  },
+  {
    "v": "b2d--BJLGJs",
    "ok": true,
    "title": "She Dumped Her Struggling Fiancé For A Wealthy Lover But Was Shocked To See Him As A Billionaire"
@@ -9383,61 +9426,6 @@
    "title": "WHERE LOVES LIVES -  GRACE CHARIS 2026 LATEST NIGERIAN MOVIE"
   },
   {
-   "v": "ryK9Tf7N748",
-   "ok": true,
-   "title": "HEARTLESS WIFE (SEASON 1){NEW TRENDING NIGERIAN MOVIE} - 2024 LATEST NIGERIAN NOLLYWOOD MOVIES"
-  },
-  {
-   "v": "NZy_YuQz2Mw",
-   "ok": true,
-   "title": "HEARTLESS WIFE (SEASON 3){NEW TRENDING NIGERIAN MOVIE} - 2024 LATEST NIGERIAN NOLLYWOOD MOVIES"
-  },
-  {
-   "v": "D4tXR2ZLcoQ",
-   "ok": true,
-   "title": "HEARTLESS WIFE (SEASON 4){NEW TRENDING NIGERIAN MOVIE} - 2024 LATEST NIGERIAN NOLLYWOOD MOVIES"
-  },
-  {
-   "v": "EieE0FHS7KE",
-   "ok": true,
-   "title": "HEARTLESS WIFE (SEASON 5){NEW TRENDING NIGERIAN MOVIE} - 2024 LATEST NIGERIAN NOLLYWOOD MOVIES"
-  },
-  {
-   "v": "Iyta_EL6jdU",
-   "ok": true,
-   "title": "HEARTLESS WIFE (SEASON 6){NEW TRENDING NIGERIAN MOVIE} - 2024 LATEST NIGERIAN NOLLYWOOD MOVIES"
-  },
-  {
-   "v": "wYQ8HJ7vfj0",
-   "ok": true,
-   "title": "HEARTLESS WIFE (SEASON 7){NEW TRENDING NIGERIAN MOVIE} - 2024 LATEST NIGERIAN NOLLYWOOD MOVIES"
-  },
-  {
-   "v": "3TWJcFjEUdA",
-   "ok": true,
-   "title": "HEARTLESS WIFE (SEASON 8){NEW TRENDING NIGERIAN MOVIE} - 2024 LATEST NIGERIAN NOLLYWOOD MOVIES"
-  },
-  {
-   "v": "EEycejYyuHY",
-   "ok": true,
-   "title": "HEARTLESS WIFE (SEASON 9){NEW TRENDING NIGERIAN MOVIE} - 2024 LATEST NIGERIAN NOLLYWOOD MOVIES"
-  },
-  {
-   "v": "CRozn-Rlhu8",
-   "ok": true,
-   "title": "HEARTLESS WIFE (SEASON 10){NEW TRENDING NIGERIAN MOVIE} - 2024 LATEST NIGERIAN NOLLYWOOD MOVIES"
-  },
-  {
-   "v": "pzSVnL4VbyQ",
-   "ok": true,
-   "title": "HEARTLESS WIFE (SEASON 11){NEW TRENDING NIGERIAN MOVIE} - 2024 LATEST NIGERIAN NOLLYWOOD MOVIES"
-  },
-  {
-   "v": "vbYEDviVOzs",
-   "ok": true,
-   "title": "HEARTLESS WIFE (SEASON 12){NEW TRENDING NIGERIAN MOVIE} - 2024 LATEST NIGERIAN NOLLYWOOD MOVIES"
-  },
-  {
    "v": "RwfBxVXnn64",
    "ok": true,
    "title": "HEARTLESS WIFE| My Ghost Will Give U No PEACE Until You CONFESS What U Did 2My Body - African Movies"
@@ -9446,26 +9434,6 @@
    "v": "-Eje0B18TcE",
    "ok": true,
    "title": "HEARTLESS WIFE 2| The Powerful Man Frm God Came Wt Powers 2STOP D WICKED Old WITCH- African Movies"
-  },
-  {
-   "v": "G5vWjISTKuI",
-   "ok": true,
-   "title": "FAMILY MATTERS 1 - LATEST NIGERIAN NOLLYWOOD MOVIES"
-  },
-  {
-   "v": "rfsO1Z57SXc",
-   "ok": true,
-   "title": "FAMILY MATTERS 2 - LATEST NIGERIAN NOLLYWOOD MOVIES"
-  },
-  {
-   "v": "Tn_UgEjH7_U",
-   "ok": true,
-   "title": "FAMILY MATTERS | ZUBBY MICHAEL | MERCY JOHNSON | CHIKAMSO EJIOFOR | NOLLYWOOD NEW MOVIES 2023"
-  },
-  {
-   "v": "GJIpNaOG7Ek",
-   "ok": true,
-   "title": "ENI IBI Latest Yoruba Movie 2026 Wumi Toriola, Kiki Bakare, Seilat Adebowale, Ladi Folarin"
   },
   {
    "v": "-dpkg7JrPCM",
@@ -10288,26 +10256,6 @@
    "title": "She Only Stepped Out With Her Sister For Her Morning Jogging But She Ran Into The Right Man For Her"
   },
   {
-   "v": "d-J_cP_0jKU",
-   "ok": true,
-   "title": "He Abandoned His Sick Daughter & Wife For Another Lady But Was Shocked To Regret His Decisions"
-  },
-  {
-   "v": "U0zUQ6-fTbY",
-   "ok": true,
-   "title": "My Husband Abandoned Me & Our Sick Daughter For Another Lady But God Changed My Story"
-  },
-  {
-   "v": "1Sd9WLu3Ijg",
-   "ok": true,
-   "title": "He Abandoned His Sick Daughter & Wife For Another Lady But Was Shocked To Regret His Decisions"
-  },
-  {
-   "v": "bIWbcXynNdM",
-   "ok": true,
-   "title": "He Abandoned His Sick Daughter & Wife For Another Lady But Was Shocked To Regret His Decisions"
-  },
-  {
    "v": "vGLUwsbq6PA",
    "ok": true,
    "title": "My Wife Left Me For Another Man Thinking Will Not Bounce Back But God Changed My Story"
@@ -11066,21 +11014,6 @@
    "v": "tpGlTX9laDw",
    "ok": true,
    "title": "She Humiliated & Abandoned Her Husband But Returned To See Him Happily Married To Their Maid"
-  },
-  {
-   "v": "cMLI-zaiK7Y",
-   "ok": true,
-   "title": "Selfish Wife Refused To Get Pregnant For Her Husband But Shocked To See Him Married To A Humble Lady"
-  },
-  {
-   "v": "-ZZZ-shL9eM",
-   "ok": true,
-   "title": "Selfish Wife Refused To Get Pregnant For Her Husband But Shocked To See Him Married To Another Lady"
-  },
-  {
-   "v": "X80ho0G1kyY",
-   "ok": true,
-   "title": "Selfish Wife Refused To Get Pregnant For Her Husband But Shocked To See Him Married To A Humble Lady"
   },
   {
    "v": "d46D7tl-2Cw",
