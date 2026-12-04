@@ -63,3 +63,10 @@ possibly incomplete, for review.
 - Discovery keeps the upload that represented a title in the previous build; a new, longer upload with the same title
   stays hidden instead of taking over the entry (the In Her Shoes failure, 0.22.2).
 - Nothing unmerged, nothing removed.
+
+## Totals (same status data, 4 Dec 18:44)
+
+Playable films 15,653 before and after (backups only). Films with several playable streams 1,427 → 1,444 (19 films
+gained a stream; 2 already had several); on several YouTube channels 190 → 206. Playable episodes 5,511, unchanged.
+Served entries 18,401, unchanged; distinct streams 35,253 → 35,274, none lost. The 21 new streams: YouTube status
+check ok (4 Dec 18:44).
