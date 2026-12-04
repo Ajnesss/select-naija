@@ -137,7 +137,8 @@ The catalogue total fell because the 4-hourly YouTube refresh at 23:02 found tha
 - Every existing entry checked after the rebuild: no existing entry lost or changed an upload; 7 IDs changed year as above, with redirects.
 - Provider check on the release branch: passed.
 - YouTube status check on main after release: all 86 new streams ok.
-- Live server: LIVE_RESULTS
+- Live server (4 Dec 23:2x, GitHub Actions run 47445879197, scripts/yoruba-live-check.js): server reports 0.22.4. All 63 added films return their meta and every expected YouTube upload (main and backup copies). The 15 merged titles and the 7 moved IDs open the right film. Adunni returns iP_v1RFghEQ. Ada Omo Daddy's page is served. Searches for "Adunni", "Ogun Amotekun" and "Aaro Ilu" find the right entries. YouTube oEmbed: 80 of 80 returned videos are public and embeddable. Language live check: passed (server 0.22.4).
+- Not run: the 80-minute live merge check of all older merged films, because this release changed none of them.
 
 ## Unresolved
 
