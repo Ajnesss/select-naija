@@ -70,3 +70,17 @@ Playable films 15,653 before and after (backups only). Films with several playab
 gained a stream; 2 already had several); on several YouTube channels 190 → 206. Playable episodes 5,511, unchanged.
 Served entries 18,401, unchanged; distinct streams 35,253 → 35,274, none lost. The 21 new streams: YouTube status
 check ok (4 Dec 18:44).
+
+## Live checks (0.22.3)
+
+- Language live check: passed; server 0.22.3 (code commit 699d8e6).
+- Live merge check, run 1 (18:55–20:16, server data from 699d8e6): kept 445/448, old IDs 545/548, restored 257/257,
+  alternates 1,395/1,395, cross-channel 62/62, oEmbed 7,043/7,043; Nigerian Movies Plus 1 mismatch.
+- Run 2 (20:18–21:39, server data from b82c17e): kept 448/448, old IDs 548/548, alternates 1,395/1,395,
+  cross-channel 62/62, oEmbed 7,030/7,030; restored 253/257 (4 "HTTP error": no answer in 3 tries; 1 HTTP 200).
+- The failures differ between runs and none reproduces offline: src/streams.js and src/catalog.js on the deployed data
+  return every expected stream for all of them (kept, old IDs, restored 257/257). Most likely intermittent server
+  responses; not verified beyond that.
+- Nigerian Movies Plus "Melissa": the channel uploaded "Melissa 2|" at 17:00 on 4 Dec; the film now has its part 2
+  (channel rule), and reports/nmp-audit.json, generated before that upload, still expects one part. Not a defect.
+- Unchanged from 0.22.2: 8 search misses, 2 flagged same-channel alternates (Eve, Blind Evil).
