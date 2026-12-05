@@ -77,5 +77,6 @@ test('real data: confirmed copies are backup streams of the film they copy, not 
 
 test('real data: In Her Shoes still serves only its own upload', () => {
   const d = loadData(path.join(__dirname, '..', 'data'));
-  assert.deepEqual((d.linksByTitle.get('snaija-yt-in-her-shoes-2026-2') || []).map((l) => l.ytId), ['xYHT9d-NQ4U']);
+  const id = d.alias.get('snaija-yt-in-her-shoes-2026-2') || 'snaija-yt-in-her-shoes-2026-2'; // moved 5 Dec (see data/id-moves.json)
+  assert.deepEqual((d.linksByTitle.get(id) || []).map((l) => l.ytId), ['xYHT9d-NQ4U']);
 });

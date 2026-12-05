@@ -49,8 +49,10 @@ test('same-title different films (no shared credited cast) are separate entries;
 
 test('re-yeared entries keep their old IDs working', () => {
   for (const [from, to] of [['snaija-yt-omo-odo-2020', 'snaija-yt-omo-odo-2019'], ['snaija-yt-ogun-ife-2026', 'snaija-yt-ogun-ife-2025']]) {
-    assert.equal(data.alias.get(from), to);
-    assert.ok(data.byId.get(to));
+    // 0.22.5 may consolidate the re-yeared entry further (Ogun Ife is a confirmed copy of Agbo Meji): follow the redirect.
+    const final = data.alias.get(to) || to;
+    assert.equal(data.alias.get(from), final);
+    assert.ok(data.byId.get(final));
   }
 });
 

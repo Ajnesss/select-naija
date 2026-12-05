@@ -47,15 +47,18 @@ test('a same-film group merges an entry only while it still holds the upload the
 test('real data: In Her Shoes no longer serves the 190-minute AFOREVO STAGE film, which is listed on its own', () => {
   const d = loadData(path.join(__dirname, '..', 'data'));
   const drop = 'snaija-yt-drop-everything-you-intend-to-do-and-and-watch-this-mindblowing-family-2026';
-  assert.ok(!streams(d, 'snaija-yt-in-her-shoes-2026-2').includes('A92f0g4yhpk'));
-  assert.ok(streams(d, 'snaija-yt-in-her-shoes-2026-2').includes('xYHT9d-NQ4U'));
+  // 5 Dec: AFOREVO STAGE deleted its 190-minute upload; In Her Shoes moved to the plain ID and the old ID redirects.
+  const shoes = d.alias.get('snaija-yt-in-her-shoes-2026-2') || 'snaija-yt-in-her-shoes-2026-2';
+  assert.ok(!streams(d, shoes).includes('A92f0g4yhpk'));
+  assert.ok(streams(d, shoes).includes('xYHT9d-NQ4U'));
   if (d.byId.has(drop)) assert.equal(d.alias.get(drop), undefined);
 });
 
 test('real data: the three Woman King films each keep their own ID and upload', () => {
   const d = loadData(path.join(__dirname, '..', 'data'));
   const want = { 'snaija-yt-woman-king-2026': 'bhckSppkkIY', 'snaija-yt-woman-king-2026-2': 'dZcNAnIhkxo', 'snaija-yt-woman-king-2026-3': 'XXSb1Da8fQM' };
-  for (const [id, v] of Object.entries(want)) assert.deepEqual(streams(d, id), [v], id);
+  // 0.22.5: the Okiki Woman King is also uploaded as "Oba Ologbon" (frame-identical, same cast), now a backup stream.
+  for (const [id, v] of Object.entries(want)) assert.ok(streams(d, id).includes(v) && Object.values(want).filter((w) => w !== v).every((w) => !streams(d, id).includes(w)), id);
   assert.equal(d.byId.get('snaija-yt-woman-king-2026-3').channelName, 'Okiki Tv+');
 });
 

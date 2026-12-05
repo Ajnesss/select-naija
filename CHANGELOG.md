@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.22.5
+- Okiki Tv+ duplicate audit (reports/okiki-duplicates-0.22.5.md and .json): all 585 suspected duplicate entries compared upload by upload (YouTube automatic frames at 25/50/75%, running time to the second, part structure, credited cast and synopsis from the upload titles and descriptions). 543 confirmed duplicates, 42 probable, 0 different films, 0 unresolved.
+- The 543 confirmed duplicates are consolidated into 358 films (pinned same-film groups, evidence=frames). Each kept film keeps its own upload, year, cast and description; every upload of its copies is a backup stream; every other title is a search name; every old ID opens the kept film. Probable duplicates stay separate.
+- Confirmed standard: every part of both entries matches with at least 2 distinctive frames within 10 bits and running times within 10 seconds (or all 3 frames within 2%), and the parts line up one to one. When the credits in the upload titles disagree, only all 3 frames and the same running time to the second confirm a match.
+- Okiki Tv+ now lists 1,526 films (was 2,068). No YouTube stream lost: 34,866 served before and after.
+- In Her Shoes (AFOREVO MAX TV) moved to the plain ID after AFOREVO STAGE deleted its other film of that name on 5 Dec; the old ID redirects. Tests updated for that and for Woman King (Okiki), now also holding its "Oba Ologbon" copy.
+- Manual live check for the consolidations (scripts/okiki-live-check.js). The live merge check may run up to 4 hours (it now covers 1,096 absorbed entries).
+
 ## 0.22.4
 - Requested Yoruba films audit (reports/yoruba-audit-0.22.4.md): the 15 titles on the family list checked against the full catalogue, every stored upload of the approved YouTube channels, FaithStream, Tubi and the discovery list. Two are in the catalogue (Adunni, Eniola Ajao's own 2026 upload; Ada Omo Daddy, Tubi app link); the other 13 have no complete free upload on any approved source (cinema releases now on Netflix, Prime Video or Kava, or not yet released).
 - Okiki Tv+: the channel's music filter skipped any title naming Saheed Osupa or Pasuma, so 28 film uploads starring them never reached the catalogue. Titles that say "Yoruba Movie" are no longer skipped; music uploads still are. Frames show Okiki uploaded several of these films under two to four titles: 13 films, the other titles kept as backup streams and search names (8 pinned same-film groups).
