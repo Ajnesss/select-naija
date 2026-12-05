@@ -1,0 +1,7208 @@
+{
+ "generatedAt": "2026-12-05T23:14:58.659Z",
+ "version": "0.22.6",
+ "counts": {
+  "auditedAssociations": 151,
+  "handAdded": 1,
+  "preserved": 53,
+  "removedDifferent": 80,
+  "excludedUncertain": 17,
+  "original63": {
+   "different": 60,
+   "uncertain": 3
+  },
+  "additionalDifferent": 20,
+  "additionalWrongListings": 1
+ },
+ "rows": [
+  {
+   "tubiId": "100061282",
+   "tubiUrl": "https://tubitv.com/movies/100061282",
+   "tubi": {
+    "name": "Rattlesnake: The Ahanna Story",
+    "year": 2020,
+    "runtime": 142,
+    "country": "Nigeria",
+    "imdb": "tt13890834",
+    "actors": [
+     "Stan Nze",
+     "Osas Ighodaro",
+     "Bucci Franklin",
+     "Odera Adimorah",
+     "Efa Iwara"
+    ],
+    "directors": [
+     "Ramsey Nouah"
+    ]
+   },
+   "catalogueFilm": "tt13890834",
+   "catalogue": {
+    "name": "Rattlesnake: The Ahanna Story",
+    "year": 2020,
+    "runtime": 135,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt13890834"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt13890834",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:12:37.559Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100037889",
+   "tubiUrl": "https://tubitv.com/movies/100037889",
+   "tubi": {
+    "name": "What No One Knows",
+    "year": 2023,
+    "runtime": 125,
+    "country": "Nigeria",
+    "imdb": "tt24215588",
+    "actors": [
+     "Tope Laguda",
+     "Adunni Ade",
+     "Mofe Duncan",
+     "Enyinna Nwigwe",
+     "Carol King"
+    ],
+    "directors": [
+     "Tope Laguda"
+    ]
+   },
+   "catalogueFilm": "tt24215588",
+   "catalogue": {
+    "name": "What No One Knows",
+    "year": 2024,
+    "runtime": 125,
+    "country": "NG, GB",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt24215588"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt24215588",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:22:12.839Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100047943",
+   "tubiUrl": "https://tubitv.com/movies/100047943",
+   "tubi": {
+    "name": "Gwoza",
+    "year": 2025,
+    "runtime": 114,
+    "country": "Nigeria",
+    "imdb": "tt37539115",
+    "actors": [
+     "Meg Otanwa",
+     "Udoka Oyeka",
+     "Ini Dima Okojie",
+     "Sadiq Daba",
+     "O.C. Ukeje"
+    ],
+    "directors": [
+     "Taiwo Omole",
+     "Akinyemi Sebastian Akinropo"
+    ]
+   },
+   "catalogueFilm": "tt37539115",
+   "catalogue": {
+    "name": "Gwoza",
+    "year": 2025,
+    "runtime": 110,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt37539115",
+    "synopses share 8 words (62%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt37539115",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:12:31.208Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100063447",
+   "tubiUrl": "https://tubitv.com/movies/100063447",
+   "tubi": {
+    "name": "Day of Destiny",
+    "year": 2021,
+    "runtime": 114,
+    "country": "Nigeria",
+    "imdb": "tt15149712",
+    "actors": [
+     "Olumide Oworu",
+     "Denola Grey",
+     "Gbemi Akinlade",
+     "Jide Kosoko",
+     "Iretiola Doyle"
+    ],
+    "directors": [
+     "Akay Ilozobhie",
+     "Abosi Ogba"
+    ]
+   },
+   "catalogueFilm": "tt15149712",
+   "catalogue": {
+    "name": "Day of Destiny",
+    "year": 2021,
+    "runtime": 110,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt15149712",
+    "synopses share 8 words (57%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt15149712",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:16:45.050Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100048070",
+   "tubiUrl": "https://tubitv.com/movies/100048070",
+   "tubi": {
+    "name": "Yeni",
+    "year": 2025,
+    "runtime": 140,
+    "country": "Nigeria",
+    "imdb": "tt38201042",
+    "actors": [
+     "Ayo Olaiya",
+     "Seilat Adeyemi",
+     "Ronke Ayodele",
+     "Lumide Femi-Isedowo",
+     "Oladele Kuboye"
+    ],
+    "directors": [
+     "Seun Olaiya"
+    ]
+   },
+   "catalogueFilm": "tt38201042",
+   "catalogue": {
+    "name": "Yeni",
+    "year": 2025,
+    "runtime": 139,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt38201042",
+    "synopses share 12 words (80%)",
+    "synopsis names on both: Brilliant, Yeni"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt38201042",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:04.513Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100060265",
+   "tubiUrl": "https://tubitv.com/movies/100060265",
+   "tubi": {
+    "name": "Fate of Alakada",
+    "year": 2020,
+    "runtime": 113,
+    "country": "Nigeria",
+    "imdb": "tt11829884",
+    "actors": [
+     "Toyin Abraham",
+     "Samuel A. Perry",
+     "Mercy Eke",
+     "Bimbo Ademoye",
+     "Khafi Kareem"
+    ],
+    "directors": [
+     "Kayode Kasum"
+    ]
+   },
+   "catalogueFilm": "tt11829884",
+   "catalogue": {
+    "name": "Fate of Alakada",
+    "year": 2020,
+    "runtime": 114,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt11829884"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt11829884",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:16:25.666Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100051712",
+   "tubiUrl": "https://tubitv.com/movies/100051712",
+   "tubi": {
+    "name": "A Country Called Ghana",
+    "year": 2024,
+    "runtime": 88,
+    "country": "Ghana",
+    "imdb": "tt32167216",
+    "actors": [
+     "Ramsey Nouah",
+     "Kwadwo Nikansah",
+     "Victor Ozuagu",
+     "Charles Awurum",
+     "Tony Hans"
+    ],
+    "directors": [
+     "Frank Fiifi Gharbin"
+    ]
+   },
+   "catalogueFilm": "tt32167216",
+   "catalogue": {
+    "name": "A Country Called Ghana",
+    "year": 2024,
+    "runtime": 88,
+    "country": "GH, NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt32167216",
+    "synopses share 5 words (36%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt32167216",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:14.061Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100006273",
+   "tubiUrl": "https://tubitv.com/movies/100006273",
+   "tubi": {
+    "name": "Stranded",
+    "year": 2015,
+    "runtime": 65,
+    "country": "Australia",
+    "imdb": "tt4678134",
+    "actors": [
+     "Chris Bailey",
+     "Ed Kuepper",
+     "Mark Callaghan",
+     "Kym Bradshaw",
+     "Clinton Walker"
+    ],
+    "directors": [
+     "Serge Ou",
+     "Andy Nehl"
+    ]
+   },
+   "catalogueFilm": "tt23849124",
+   "catalogue": {
+    "name": "Stranded",
+    "year": 2022,
+    "runtime": 75,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi's IMDb ID tt4678134 is not tt23849124",
+    "Tubi lists the production country as Australia; the catalogue film is from NG",
+    "year 2015 on Tubi, 2022 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:16:54.648Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100065427",
+   "tubiUrl": "https://tubitv.com/movies/100065427",
+   "tubi": {
+    "name": "Once Upon a Honeymoon",
+    "year": 2024,
+    "runtime": 110,
+    "country": "Nigeria",
+    "imdb": "tt33887354",
+    "actors": [
+     "Efa Iwara",
+     "Diane Russet",
+     "Baaj Adebule",
+     "Chy Nwakanma",
+     "Uzor Arukwe"
+    ],
+    "directors": [
+     "Michael Akinrogunde"
+    ]
+   },
+   "catalogueFilm": "tt33887354",
+   "catalogue": {
+    "name": "Once Upon a Honeymoon",
+    "year": 2024,
+    "runtime": 109,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt33887354"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt33887354",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:24:52.061Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100020752",
+   "tubiUrl": "https://tubitv.com/movies/100020752",
+   "tubi": {
+    "name": "Otiti",
+    "year": 2022,
+    "runtime": 95,
+    "country": "Nigeria",
+    "imdb": "tt14643640",
+    "actors": [
+     "Gina Castel",
+     "Charles Etubiebi",
+     "Emem Isaac",
+     "Yinka Davies",
+     "Tunde Daniels"
+    ],
+    "directors": [
+     "Ema Edosio"
+    ]
+   },
+   "catalogueFilm": "tt14643640",
+   "catalogue": {
+    "name": "Otiti",
+    "year": 2022,
+    "runtime": 90,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt14643640",
+    "synopses share 7 words (54%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt14643640",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:16:48.271Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100024025",
+   "tubiUrl": "https://tubitv.com/movies/100024025",
+   "tubi": {
+    "name": "Never Saw It Coming",
+    "year": 2018,
+    "runtime": 83,
+    "country": "Canada",
+    "imdb": "tt6858948",
+    "actors": [
+     "Emily Hampshire",
+     "Eric Roberts",
+     "Katie Boland",
+     "Tamara Podemski",
+     "Keegan Hedley"
+    ],
+    "directors": [
+     "Gail Harvey"
+    ]
+   },
+   "catalogueFilm": "tt15670174",
+   "catalogue": {
+    "name": "Never Saw It Coming",
+    "year": 2019,
+    "runtime": 60,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi's IMDb ID tt6858948 is not tt15670174",
+    "Tubi lists the production country as Canada; the catalogue film is from NG",
+    "running time 83 min on Tubi, 60 min in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:06.828Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100045559",
+   "tubiUrl": "https://tubitv.com/movies/100045559",
+   "tubi": {
+    "name": "The Thing About Pain",
+    "year": 2024,
+    "runtime": 110,
+    "country": "Nigeria",
+    "imdb": "tt34773041",
+    "actors": [
+     "Chuks Joseph",
+     "Echelon Mbadiwe",
+     "Patience Ozokwor",
+     "Emeka Rollas"
+    ],
+    "directors": [
+     "Victor Onwudiwe"
+    ]
+   },
+   "catalogueFilm": "tt34773041",
+   "catalogue": {
+    "name": "The Thing About Pain",
+    "year": 2024,
+    "runtime": 105,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt34773041",
+    "synopses share 8 words (62%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt34773041",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:15:16.410Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100052032",
+   "tubiUrl": "https://tubitv.com/movies/100052032",
+   "tubi": {
+    "name": "Curse of the River",
+    "year": 2025,
+    "runtime": 94,
+    "country": "Nigeria",
+    "imdb": "tt37364062",
+    "actors": [
+     "Rosie Afuwape",
+     "Stan Nze",
+     "Jibola Dabo",
+     "Tina Mba",
+     "Chioma Nwosu"
+    ],
+    "directors": [
+     "Usman Ogunlade Blackky"
+    ]
+   },
+   "catalogueFilm": "tt37364062",
+   "catalogue": {
+    "name": "Curse of the River",
+    "year": 2025,
+    "runtime": 93,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt37364062",
+    "synopses share 6 words (43%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt37364062",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:17.166Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "704115",
+   "tubiUrl": "https://tubitv.com/movies/704115",
+   "tubi": {
+    "name": "In My Head",
+    "year": 2022,
+    "runtime": 72,
+    "country": "Nigeria",
+    "imdb": null,
+    "actors": [
+     "Akinola Akano",
+     "Oghenetega Igho",
+     "Akinbayode Itunu",
+     "Maureen Vincent",
+     "Aramide Oloko"
+    ],
+    "directors": [
+     "Adeyinka Adetoyi"
+    ]
+   },
+   "catalogueFilm": "tt26693465",
+   "catalogue": {
+    "name": "In My Head",
+    "year": 2022,
+    "runtime": 71,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "synopses share 13 words (93%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt26693465",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:10.258Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100048281",
+   "tubiUrl": "https://tubitv.com/movies/100048281",
+   "tubi": {
+    "name": "Munachi",
+    "year": 2021,
+    "runtime": 90,
+    "country": "Nigeria",
+    "imdb": null,
+    "actors": [
+     "Jibola Dabo",
+     "Jennifer Eliogu",
+     "Aninze Akonrwo",
+     "Andy Ike",
+     "Ikenna Okereke"
+    ],
+    "directors": [
+     "Chukwuemeka Bishop Nwanbunze"
+    ]
+   },
+   "catalogueFilm": "snaija-tmdb-movie-1250484",
+   "catalogue": {
+    "name": "Munachi",
+    "year": 2022,
+    "runtime": null,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": "snaija-tubi-100048281",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:29.966Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "600991",
+   "tubiUrl": "https://tubitv.com/movies/600991",
+   "tubi": {
+    "name": "Shelter",
+    "year": 2017,
+    "runtime": 93,
+    "country": "Israel, France, Germany",
+    "imdb": "tt6249434",
+    "actors": [
+     "Golshifteh Farahani",
+     "Neta Riskin",
+     "Lior Ashkenazi",
+     "Doraid Liddawi",
+     "Yehuda Almagor"
+    ],
+    "directors": [
+     "Eran Riklis"
+    ]
+   },
+   "catalogueFilm": "tt3136112",
+   "catalogue": {
+    "name": "Shelter",
+    "year": 2014,
+    "runtime": 105,
+    "country": "US",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi's IMDb ID tt6249434 is not tt3136112",
+    "year 2017 on Tubi, 2014 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:22:19.567Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "495757",
+   "tubiUrl": "https://tubitv.com/movies/495757",
+   "tubi": {
+    "name": "She Said No",
+    "year": 1990,
+    "runtime": 95,
+    "country": "United States",
+    "imdb": "tt0100592",
+    "actors": [
+     "Veronica Hamel",
+     "Judd Hirsch",
+     "Lee Grant",
+     "Ray Baker",
+     "Rae Allen"
+    ],
+    "directors": [
+     "John Patterson"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-she-said-no-2026",
+   "catalogue": {
+    "name": "She Said No",
+    "year": 2026,
+    "yearIsUpload": false,
+    "runtime": 99,
+    "country": "Nigeria/Africa (Nollywood channel Omoni Oboli TV)",
+    "cast": [],
+    "channel": "Omoni Oboli TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Omoni Oboli TV)",
+    "year 1990 on Tubi, 2026 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:39.675Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100063573",
+   "tubiUrl": "https://tubitv.com/movies/100063573",
+   "tubi": {
+    "name": "The Sisters",
+    "year": 1938,
+    "runtime": 99,
+    "country": "United States",
+    "imdb": "tt0030755",
+    "actors": [
+     "Errol Flynn",
+     "Bette Davis",
+     "Anita Louise",
+     "Ian Hunter",
+     "Donald Crisp"
+    ],
+    "directors": [
+     "Anatole Litvak"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-the-sisters-2025",
+   "catalogue": {
+    "name": "The Sisters",
+    "year": 2025,
+    "yearIsUpload": true,
+    "runtime": 102,
+    "country": "Nigeria/Africa (Nollywood channel RuthKadiri247)",
+    "cast": [],
+    "channel": "RuthKadiri247"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (RuthKadiri247)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:16.755Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "579250",
+   "tubiUrl": "https://tubitv.com/movies/579250",
+   "tubi": {
+    "name": "I Met a Girl",
+    "year": 2020,
+    "runtime": 108,
+    "country": "Australia",
+    "imdb": "tt9731360",
+    "actors": [
+     "Brenton Thwaites",
+     "Lily Sullivan",
+     "Joel Jackson",
+     "Zahra Newman",
+     "Liam Graham"
+    ],
+    "directors": [
+     "Luke Eve"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-i-met-a-girl-2024",
+   "catalogue": {
+    "name": "I Met a Girl",
+    "year": 2024,
+    "yearIsUpload": true,
+    "runtime": 105,
+    "country": "Nigeria/Africa (Nollywood channel RuthKadiri247)",
+    "cast": [],
+    "channel": "RuthKadiri247"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Australia; the catalogue film is a Nollywood channel film (RuthKadiri247)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:42.876Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100044662",
+   "tubiUrl": "https://tubitv.com/movies/100044662",
+   "tubi": {
+    "name": "Lucky Star",
+    "year": 1929,
+    "runtime": 99,
+    "country": "United States",
+    "imdb": "tt0020122",
+    "actors": [
+     "Janet Gaynor",
+     "Charles Farrell",
+     "Guinn 'Big Boy' Williams",
+     "Paul Fix",
+     "Hedwiga Reicher"
+    ],
+    "directors": [
+     "Frank Borzage"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-lucky-star-2024",
+   "catalogue": {
+    "name": "Lucky Star",
+    "year": 2024,
+    "yearIsUpload": true,
+    "runtime": 95,
+    "country": "Nigeria/Africa (Nollywood channel RuthKadiri247)",
+    "cast": [],
+    "channel": "RuthKadiri247"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (RuthKadiri247)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:46.308Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "665817",
+   "tubiUrl": "https://tubitv.com/movies/665817",
+   "tubi": {
+    "name": "Social Media",
+    "year": 2022,
+    "runtime": 101,
+    "country": "United States",
+    "imdb": null,
+    "actors": [
+     "Deron James"
+    ],
+    "directors": [
+     "Patrick Ray Gallows"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-social-media-2023",
+   "catalogue": {
+    "name": "Social Media",
+    "year": 2023,
+    "yearIsUpload": true,
+    "runtime": 99,
+    "country": "Nigeria/Africa (Nollywood channel RuthKadiri247)",
+    "cast": [],
+    "channel": "RuthKadiri247"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (RuthKadiri247)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:49.745Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100003225",
+   "tubiUrl": "https://tubitv.com/movies/100003225",
+   "tubi": {
+    "name": "No Way Out",
+    "year": 2008,
+    "runtime": 99,
+    "country": "Philippines",
+    "imdb": "tt1308171",
+    "actors": [
+     "Polo Ravales",
+     "Joseph Bitangcol",
+     "Emilio Garcia",
+     "Jean Garcia",
+     "Althea Vega"
+    ],
+    "directors": [
+     "Joel Lamangan"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-no-way-out-2026",
+   "catalogue": {
+    "name": "No Way Out",
+    "year": 2026,
+    "yearIsUpload": true,
+    "runtime": 97,
+    "country": "Nigeria/Africa (Nollywood channel Maurice Sam TV)",
+    "cast": [],
+    "channel": "Maurice Sam TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Philippines; the catalogue film is a Nollywood channel film (Maurice Sam TV)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:23:02.683Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100061985",
+   "tubiUrl": "https://tubitv.com/movies/100061985",
+   "tubi": {
+    "name": "I Want Your Man",
+    "year": 2025,
+    "runtime": 129,
+    "country": "United States",
+    "imdb": null,
+    "actors": [
+     "Ruth Kadiri",
+     "Emem Iwang",
+     "Hydra Aneme",
+     "Byan Emmanuel",
+     "Sonia Ogene"
+    ],
+    "directors": [
+     "Kingsley Iweru"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-i-want-your-man-2025",
+   "catalogue": {
+    "name": "I Want Your Man",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 133,
+    "country": "Nigeria/Africa (Nollywood channel Maurice Sam TV)",
+    "cast": [],
+    "channel": "Maurice Sam TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Maurice Sam TV)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:19.981Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "466652",
+   "tubiUrl": "https://tubitv.com/movies/466652",
+   "tubi": {
+    "name": "Body and Soul",
+    "year": 1981,
+    "runtime": 105,
+    "country": "United States",
+    "imdb": "tt0082090",
+    "actors": [
+     "Leon Isaac Kennedy",
+     "Jayne Kennedy",
+     "Muhammad Ali",
+     "Michael V. Gazzo",
+     "Peter Lawford"
+    ],
+    "directors": [
+     "George Bowers"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-body-and-soul-2025",
+   "catalogue": {
+    "name": "Body and Soul",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 109,
+    "country": "Nigeria/Africa (Nollywood channel Maurice Sam TV)",
+    "cast": [],
+    "channel": "Maurice Sam TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Maurice Sam TV)",
+    "year 1981 on Tubi, 2025 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:53.223Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "672648",
+   "tubiUrl": "https://tubitv.com/movies/672648",
+   "tubi": {
+    "name": "Whatever It Takes",
+    "year": 1998,
+    "runtime": 101,
+    "country": "United States",
+    "imdb": "tt0161084",
+    "actors": [
+     "Andrew Dice Clay",
+     "Don Wilson",
+     "Fred Williamson",
+     "Craig Susser",
+     "Michael Bailey Smith"
+    ],
+    "directors": [
+     "Brady MacKenzie"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-whatever-it-takes-2025",
+   "catalogue": {
+    "name": "Whatever It Takes",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 102,
+    "country": "Nigeria/Africa (Nollywood channel Maurice Sam TV)",
+    "cast": [],
+    "channel": "Maurice Sam TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Maurice Sam TV)",
+    "year 1998 on Tubi, 2025 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:19:24.472Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "467624",
+   "tubiUrl": "https://tubitv.com/movies/467624",
+   "tubi": {
+    "name": "Love Triangle",
+    "year": 2013,
+    "runtime": 125,
+    "country": "United States",
+    "imdb": "tt2624220",
+    "actors": [
+     "Markiss McFadden",
+     "Cynthia Rodriguez",
+     "Byron Smith",
+     "Ashley A. Williams",
+     "Kevan Sidney"
+    ],
+    "directors": [
+     "Markiss McFadden"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-love-triangle-2024",
+   "catalogue": {
+    "name": "Love Triangle",
+    "year": 2024,
+    "yearIsUpload": false,
+    "runtime": 129,
+    "country": "Nigeria/Africa (Nollywood channel Maurice Sam TV)",
+    "cast": [],
+    "channel": "Maurice Sam TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Maurice Sam TV)",
+    "year 2013 on Tubi, 2024 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:59.916Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100007983",
+   "tubiUrl": "https://tubitv.com/movies/100007983",
+   "tubi": {
+    "name": "Kidnapped",
+    "year": 1974,
+    "runtime": 96,
+    "country": "Italy",
+    "imdb": "tt0071275",
+    "actors": [
+     "Lea Lander",
+     "George Eastman",
+     "Riccardo Cucciolla",
+     "Don Backy",
+     "Maurice Poli"
+    ],
+    "directors": [
+     "Mario Bava"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-kidnapped-2020",
+   "catalogue": {
+    "name": "Kidnapped",
+    "year": 2020,
+    "yearIsUpload": true,
+    "runtime": 97,
+    "country": "Nigeria/Africa (Nollywood channel FAAN TV)",
+    "cast": [],
+    "channel": "FAAN TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Italy; the catalogue film is a Nollywood channel film (FAAN TV)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:22:25.962Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100036792",
+   "tubiUrl": "https://tubitv.com/movies/100036792",
+   "tubi": {
+    "name": "The Intruder",
+    "year": 2016,
+    "runtime": 98,
+    "country": "Germany",
+    "imdb": "tt5651272",
+    "actors": [
+     "Anna König",
+     "Odine Johne",
+     "Kaya Marie Möller",
+     "Julia Dietze",
+     "Korina Krauss"
+    ],
+    "directors": [
+     "Olaf Kraemer"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-the-intruder-2025",
+   "catalogue": {
+    "name": "The Intruder",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 94,
+    "country": "Nigeria/Africa (Nollywood channel GEORGINA IBEH TV)",
+    "cast": [],
+    "channel": "GEORGINA IBEH TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Germany; the catalogue film is a Nollywood channel film (GEORGINA IBEH TV)",
+    "year 2016 on Tubi, 2025 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:26:06.002Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100003102",
+   "tubiUrl": "https://tubitv.com/movies/100003102",
+   "tubi": {
+    "name": "Beautiful Liar",
+    "year": 2022,
+    "runtime": 100,
+    "country": "Nigeria",
+    "imdb": "tt16995030",
+    "actors": [
+     "Favour Akpan",
+     "Onyii Alex",
+     "John Chukwudi",
+     "Mark Denis",
+     "Cherish Ogbodo"
+    ],
+    "directors": [
+     "Emmanuel Anyaka"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-beautiful-liar-2024",
+   "catalogue": {
+    "name": "Beautiful Liar",
+    "year": 2024,
+    "yearIsUpload": false,
+    "runtime": 102,
+    "country": "Nigeria/Africa (Nollywood channel GEORGINA IBEH TV)",
+    "cast": [],
+    "channel": "GEORGINA IBEH TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:21:03.084Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "342037",
+   "tubiUrl": "https://tubitv.com/movies/342037",
+   "tubi": {
+    "name": "A Second Chance",
+    "year": 2013,
+    "runtime": 95,
+    "country": "Australia",
+    "imdb": "tt2150139",
+    "actors": [
+     "Nina Pearce",
+     "Adam Tuominen",
+     "Emily Morris",
+     "Carmel Johnson",
+     "Alanah Gilbert"
+    ],
+    "directors": [
+     "Clay Glen"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-a-second-chance-2024",
+   "catalogue": {
+    "name": "A Second Chance",
+    "year": 2024,
+    "yearIsUpload": false,
+    "runtime": 96,
+    "country": "Nigeria/Africa (Nollywood channel GEORGINA IBEH TV)",
+    "cast": [],
+    "channel": "GEORGINA IBEH TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Australia; the catalogue film is a Nollywood channel film (GEORGINA IBEH TV)",
+    "year 2013 on Tubi, 2024 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:56.276Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100008913",
+   "tubiUrl": "https://tubitv.com/movies/100008913",
+   "tubi": {
+    "name": "First Love",
+    "year": 2020,
+    "runtime": 103,
+    "country": "Korea, Republic Of",
+    "imdb": "tt26762470",
+    "actors": [
+     "Jin Hye-kyoung",
+     "Pyo Ye-jin",
+     "Eun-Kyung Shin",
+     "Yoon Hee-seok",
+     "Kim Dowoo"
+    ],
+    "directors": [
+     "Sudong Hong"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-first-love-2025",
+   "catalogue": {
+    "name": "First Love",
+    "year": 2025,
+    "yearIsUpload": true,
+    "runtime": 108,
+    "country": "Nigeria/Africa (Nollywood channel Uduak Isong TV)",
+    "cast": [
+     "Daniel Etim Effiong",
+     "Debby Felix",
+     "Iveren Antiev"
+    ],
+    "channel": "Uduak Isong TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Korea, Republic Of; the catalogue film is a Nollywood channel film (Uduak Isong TV)",
+    "credited casts share no one (Daniel Etim Effiong, Debby Felix, Iveren Antiev / Jin Hye-kyoung, Pyo Ye-jin, Eun-Kyung Shin)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:22:29.387Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100038718",
+   "tubiUrl": "https://tubitv.com/movies/100038718",
+   "tubi": {
+    "name": "Finding Love",
+    "year": 2024,
+    "runtime": 125,
+    "country": "United States",
+    "imdb": "tt30175736",
+    "actors": [
+     "Jessica Dime",
+     "Tonethegoat",
+     "Tyni Johnson",
+     "White Dolemite",
+     "Queen Gill"
+    ],
+    "directors": [
+     "Tonethegoat"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-finding-love-2023",
+   "catalogue": {
+    "name": "'Finding Love",
+    "year": 2023,
+    "yearIsUpload": true,
+    "runtime": 122,
+    "country": "Nigeria/Africa (Nollywood channel Uduak Isong TV)",
+    "cast": [],
+    "channel": "Uduak Isong TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Uduak Isong TV)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:23.276Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "579088",
+   "tubiUrl": "https://tubitv.com/movies/579088",
+   "tubi": {
+    "name": "Koko",
+    "year": 2021,
+    "runtime": 100,
+    "country": "United States",
+    "imdb": "tt10573984",
+    "actors": [
+     "Anthony Esposito",
+     "Dulaney Sundin",
+     "Rachel Willis",
+     "Travis Chase"
+    ],
+    "directors": [
+     "Anjani Pandey"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-koko-2022",
+   "catalogue": {
+    "name": "Koko",
+    "year": 2022,
+    "yearIsUpload": true,
+    "runtime": 98,
+    "country": "Nigeria/Africa (Nollywood channel Uduak Isong TV)",
+    "cast": [
+     "Yemi Blaq"
+    ],
+    "channel": "Uduak Isong TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Uduak Isong TV)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:21:06.506Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100013725",
+   "tubiUrl": "https://tubitv.com/movies/100013725",
+   "tubi": {
+    "name": "The Best Men",
+    "year": 2021,
+    "runtime": 103,
+    "country": "Nigeria",
+    "imdb": "tt17056796",
+    "actors": [
+     "Amina Anyaegbuna",
+     "Daniel Etim Effiong",
+     "Debby Felix",
+     "Deyemi Okanlawon",
+     "Emmanuella Onochie"
+    ],
+    "directors": [
+     "Akin-Tijani Balogun"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-the-best-men-2021",
+   "catalogue": {
+    "name": "The Best Men",
+    "year": 2021,
+    "yearIsUpload": true,
+    "runtime": 98,
+    "country": "Nigeria/Africa (Nollywood channel Uduak Isong TV)",
+    "cast": [
+     "Daniel Etim",
+     "Deyemi Okanlawon"
+    ],
+    "channel": "Uduak Isong TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Debby Felix, Deyemi Okanlawon, Akin-Tijani Balogun"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-yt-the-best-men-2021",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:59.678Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100056864",
+   "tubiUrl": "https://tubitv.com/movies/100056864",
+   "tubi": {
+    "name": "Out of Time",
+    "year": 2025,
+    "runtime": 93,
+    "country": "Nigeria",
+    "imdb": "tt38940685",
+    "actors": [
+     "Chuks Joseph",
+     "Chy Nwakanma",
+     "Kalu Ikeagwu"
+    ],
+    "directors": [
+     "Modupe Fakorede"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-out-of-time-2026",
+   "catalogue": {
+    "name": "Out of Time",
+    "year": 2026,
+    "yearIsUpload": false,
+    "runtime": 125,
+    "country": "Nigeria/Africa (Nollywood channel Frederick Leonard TV.)",
+    "cast": [],
+    "channel": "Frederick Leonard TV."
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [
+    "running time 93 min on Tubi, 125 min in the catalogue"
+   ],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": "snaija-tubi-100056864",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:24:45.388Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100049690",
+   "tubiUrl": "https://tubitv.com/movies/100049690",
+   "tubi": {
+    "name": "Cruel",
+    "year": 2022,
+    "runtime": 126,
+    "country": "Nigeria",
+    "imdb": null,
+    "actors": [
+     "Uzee Usman",
+     "Stella Udeze",
+     "Lemmy Iwuji",
+     "Jazzy Okey",
+     "Kingsley Nnadozie"
+    ],
+    "directors": [
+     "Onyebuchi Stephen"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-cruel-2025",
+   "catalogue": {
+    "name": "Cruel",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 122,
+    "country": "Nigeria/Africa (Nollywood channel Nollywood RealnollyTV)",
+    "cast": [],
+    "channel": "Nollywood RealnollyTV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [
+    "year 2022 on Tubi, 2025 in the catalogue"
+   ],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:03.088Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100049022",
+   "tubiUrl": "https://tubitv.com/movies/100049022",
+   "tubi": {
+    "name": "The Initiation",
+    "year": 1984,
+    "runtime": 97,
+    "country": "United States",
+    "imdb": "tt0087472",
+    "actors": [
+     "Vera Miles",
+     "Clu Gulager",
+     "Daphne Zuniga",
+     "James Read",
+     "Marilyn Kagan"
+    ],
+    "directors": [
+     "Larry Stewart",
+     "Peter Crane"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-the-initiation-2015",
+   "catalogue": {
+    "name": "The Initiation",
+    "year": 2015,
+    "yearIsUpload": false,
+    "runtime": 97,
+    "country": "Nigeria/Africa (Nollywood channel Nollywood RealnollyTV)",
+    "cast": [],
+    "channel": "Nollywood RealnollyTV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Nollywood RealnollyTV)",
+    "year 1984 on Tubi, 2015 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:06.228Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100053049",
+   "tubiUrl": "https://tubitv.com/movies/100053049",
+   "tubi": {
+    "name": "All That Glitters",
+    "year": 2010,
+    "runtime": 100,
+    "country": "France",
+    "imdb": "tt1587877",
+    "actors": [
+     "Leïla Bekhti",
+     "Géraldine Nakache",
+     "Virginie Ledoyen",
+     "Linh-Dan Pham",
+     "Simon Buret"
+    ],
+    "directors": [
+     "Hervé Mimran",
+     "Géraldine Nakache"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-all-that-glitters-2024",
+   "catalogue": {
+    "name": "All That Glitters",
+    "year": 2024,
+    "yearIsUpload": false,
+    "runtime": 99,
+    "country": "Nigeria/Africa (Nollywood channel IBAKATV)",
+    "cast": [],
+    "channel": "IBAKATV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as France; the catalogue film is a Nollywood channel film (IBAKATV)",
+    "year 2010 on Tubi, 2024 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:09.397Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100025072",
+   "tubiUrl": "https://tubitv.com/movies/100025072",
+   "tubi": {
+    "name": "Two Sisters",
+    "year": 2019,
+    "runtime": 87,
+    "country": "Malaysia",
+    "imdb": "tt9777462",
+    "actors": [
+     "Emily Lim",
+     "Mei Fen Lim",
+     "William Boo",
+     "Paige Chan",
+     "Adery Chin"
+    ],
+    "directors": [
+     "James Lee"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-two-sisters-2026",
+   "catalogue": {
+    "name": "Two Sisters",
+    "year": 2026,
+    "yearIsUpload": false,
+    "runtime": 85,
+    "country": "Nigeria/Africa (Nollywood channel LibraTv)",
+    "cast": [],
+    "channel": "LibraTv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Malaysia; the catalogue film is a Nollywood channel film (LibraTv)",
+    "year 2019 on Tubi, 2026 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:26.705Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100030683",
+   "tubiUrl": "https://tubitv.com/movies/100030683",
+   "tubi": {
+    "name": "Boundaries",
+    "year": 2024,
+    "runtime": 110,
+    "country": "United States",
+    "imdb": "tt33526371",
+    "actors": [
+     "King Wesley",
+     "NuNu Thurman",
+     "Unique Walker",
+     "Meech Icewood",
+     "Christine R'nee"
+    ],
+    "directors": [
+     "KC Carson"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-boundaries-2025",
+   "catalogue": {
+    "name": "Boundaries",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 109,
+    "country": "Nigeria/Africa (Nollywood channel LibraTv)",
+    "cast": [],
+    "channel": "LibraTv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (LibraTv)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:30.016Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "587248",
+   "tubiUrl": "https://tubitv.com/movies/587248",
+   "tubi": {
+    "name": "Falling for You",
+    "year": 1995,
+    "runtime": 90,
+    "country": "United States, Canada, United Kingdom",
+    "imdb": "tt0113017",
+    "actors": [
+     "Jennie Garth",
+     "Costas Mandylor",
+     "Billy Dee Williams",
+     "Peter Outerbridge"
+    ],
+    "directors": [
+     "Eric Till"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-falling-for-you-2025-2",
+   "catalogue": {
+    "name": "Falling for You",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 91,
+    "country": "Nigeria/Africa (Nollywood channel OrjiTv)",
+    "cast": [],
+    "channel": "OrjiTv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States, Canada, United Kingdom; the catalogue film is a Nollywood channel film (OrjiTv)",
+    "year 1995 on Tubi, 2025 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:22:32.822Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100049698",
+   "tubiUrl": "https://tubitv.com/movies/100049698",
+   "tubi": {
+    "name": "No Truer Love",
+    "year": 2024,
+    "runtime": 88,
+    "country": "Nigeria",
+    "imdb": null,
+    "actors": [
+     "Bolanle Ninalowo",
+     "Pamela Okoye",
+     "Bryan Okoye",
+     "Ijeoma Charles",
+     "Ehi Achanya"
+    ],
+    "directors": [
+     "Okoliagu Onyebuchi"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-no-truer-love-2024",
+   "catalogue": {
+    "name": "No Truer Love",
+    "year": 2024,
+    "yearIsUpload": false,
+    "runtime": 85,
+    "country": "Nigeria/Africa (Nollywood channel OrjiTv)",
+    "cast": [],
+    "channel": "OrjiTv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Pamela Okoye, Bryan Okoye, Ijeoma Charles, Ehi Achanya"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-yt-no-truer-love-2024",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:12.533Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100058797",
+   "tubiUrl": "https://tubitv.com/movies/100058797",
+   "tubi": {
+    "name": "In Her Absence",
+    "year": 2024,
+    "runtime": 109,
+    "country": "Nigeria",
+    "imdb": "tt39276745",
+    "actors": [
+     "Mary Uche",
+     "Sam Sunny",
+     "Barbara Ossai",
+     "Christiana Iduh Ochanya",
+     "Wendy Uzowuihe"
+    ],
+    "directors": [
+     "Matthew Ajallys"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-in-her-absence-2023",
+   "catalogue": {
+    "name": "In Her Absence",
+    "year": 2023,
+    "yearIsUpload": false,
+    "runtime": 104,
+    "country": "Nigeria/Africa (Nollywood channel Nollywoodpicturestv)",
+    "cast": [],
+    "channel": "Nollywoodpicturestv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:33.220Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100027004",
+   "tubiUrl": "https://tubitv.com/movies/100027004",
+   "tubi": {
+    "name": "Playing With Fire",
+    "year": 2023,
+    "runtime": 67,
+    "country": "United States",
+    "imdb": "tt29890506",
+    "actors": [
+     "Abby Bolt",
+     "Lacey England",
+     "Monique Hein"
+    ],
+    "directors": [
+     "Deborah Attoinese"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-playing-with-fire-2016",
+   "catalogue": {
+    "name": "Playing With Fire",
+    "year": 2016,
+    "yearIsUpload": false,
+    "runtime": 69,
+    "country": "Nigeria/Africa (Nollywood channel Nollywoodpicturestv)",
+    "cast": [],
+    "channel": "Nollywoodpicturestv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Nollywoodpicturestv)",
+    "year 2023 on Tubi, 2016 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:15.924Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "619874",
+   "tubiUrl": "https://tubitv.com/movies/619874",
+   "tubi": {
+    "name": "Entanglement",
+    "year": 2021,
+    "runtime": 95,
+    "country": "United States",
+    "imdb": "tt7510166",
+    "actors": [
+     "Cisco Reyes",
+     "Jasmine Burke",
+     "Omar Gooding",
+     "Tangi Miller",
+     "Travis Cure"
+    ],
+    "directors": [
+     "Damon Jamal"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-entanglement-2015",
+   "catalogue": {
+    "name": "Entanglement",
+    "year": 2015,
+    "yearIsUpload": true,
+    "runtime": 97,
+    "country": "Nigeria/Africa (Nollywood channel Nollywoodpicturestv)",
+    "cast": [],
+    "channel": "Nollywoodpicturestv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Nollywoodpicturestv)",
+    "year 2021 on Tubi, 2015 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:19.062Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "519032",
+   "tubiUrl": "https://tubitv.com/movies/519032",
+   "tubi": {
+    "name": "Now and Forever",
+    "year": 1983,
+    "runtime": 96,
+    "country": "Australia",
+    "imdb": "tt0086024",
+    "actors": [
+     "Cheryl Ladd",
+     "Robert Coleby"
+    ],
+    "directors": [
+     "Adrian Carr"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-now-and-forever-2015",
+   "catalogue": {
+    "name": "Now and Forever",
+    "year": 2015,
+    "yearIsUpload": true,
+    "runtime": 94,
+    "country": "Nigeria/Africa (Nollywood channel Nollywoodpicturestv)",
+    "cast": [],
+    "channel": "Nollywoodpicturestv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Australia; the catalogue film is a Nollywood channel film (Nollywoodpicturestv)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:23:36.207Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "574318",
+   "tubiUrl": "https://tubitv.com/movies/574318",
+   "tubi": {
+    "name": "Betrayed",
+    "year": 2018,
+    "runtime": 98,
+    "country": "United States",
+    "imdb": "tt7014430",
+    "actors": [
+     "John Savage",
+     "Billy Wirth",
+     "Richard Tyson",
+     "Blanca Blanco",
+     "TJ Storm"
+    ],
+    "directors": [
+     "Harley Wallen"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-betrayed-2026",
+   "catalogue": {
+    "name": "Betrayed: The Powerful Ghost of My Mother Came to Save Me from My Wicked Husband!",
+    "year": 2026,
+    "yearIsUpload": true,
+    "runtime": 95,
+    "country": "Nigeria/Africa (Nollywood channel Nigerian Movies Plus)",
+    "cast": [],
+    "channel": "Nigerian Movies Plus"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Nigerian Movies Plus)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:21:09.660Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "468612",
+   "tubiUrl": "https://tubitv.com/movies/468612",
+   "tubi": {
+    "name": "Nora",
+    "year": 2000,
+    "runtime": 107,
+    "country": "Ireland, United Kingdom, Italy, Germany",
+    "imdb": "tt0158033",
+    "actors": [
+     "Ewan McGregor",
+     "Susan Lynch",
+     "Andrew Scott"
+    ],
+    "directors": [
+     "Pat Murphy"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-nora-2025",
+   "catalogue": {
+    "name": "Nora: The Powerful Ghost of My Mother Came to Save Me from My Evil Heartless Stepmom",
+    "year": 2025,
+    "yearIsUpload": true,
+    "runtime": 104,
+    "country": "Nigeria/Africa (Nollywood channel Nigerian Movies Plus)",
+    "cast": [],
+    "channel": "Nigerian Movies Plus"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Ireland, United Kingdom, Italy, Germany; the catalogue film is a Nollywood channel film (Nigerian Movies Plus)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:22.236Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "570250",
+   "tubiUrl": "https://tubitv.com/movies/570250",
+   "tubi": {
+    "name": "Mara",
+    "year": 2018,
+    "runtime": 99,
+    "country": "United States",
+    "imdb": "tt1773753",
+    "actors": [
+     "Olga Kurylenko",
+     "Javier Botet",
+     "Lance E. Nichols"
+    ],
+    "directors": [
+     "Clive Tonge"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-mara-2025",
+   "catalogue": {
+    "name": "Mara: My Sister and Her Friends Poisoned Me to Death but My Ghost Is Back for Revenge",
+    "year": 2025,
+    "yearIsUpload": true,
+    "runtime": 103,
+    "country": "Nigeria/Africa (Nollywood channel Nigerian Movies Plus)",
+    "cast": [],
+    "channel": "Nigerian Movies Plus"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Nigerian Movies Plus)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:22:36.302Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100058786",
+   "tubiUrl": "https://tubitv.com/movies/100058786",
+   "tubi": {
+    "name": "Dead End",
+    "year": 2013,
+    "runtime": 126,
+    "country": "Uganda",
+    "imdb": "tt35364134",
+    "actors": [
+     "Walter Brians Baingana",
+     "Nakyanzi Sandra Elizabeth",
+     "Ishaka Emmanuel",
+     "Arinaitwe Ramadha",
+     "Margino Eric Ssentamu"
+    ],
+    "directors": [
+     "Hussein Omar"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-dead-end-2025",
+   "catalogue": {
+    "name": "Dead End: You Killed Me So U Can Marry My Daughter but My Ghost Will Stop the Wedding",
+    "year": 2025,
+    "yearIsUpload": true,
+    "runtime": 120,
+    "country": "Nigeria/Africa (Nollywood channel Nigerian Movies Plus)",
+    "cast": [],
+    "channel": "Nigerian Movies Plus"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Uganda; the catalogue film is a Nollywood channel film (Nigerian Movies Plus)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:21:13.058Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100061687",
+   "tubiUrl": "https://tubitv.com/movies/100061687",
+   "tubi": {
+    "name": "Trapped",
+    "year": 2025,
+    "runtime": 131,
+    "country": "China",
+    "imdb": "tt36375652",
+    "actors": [
+     "White-K",
+     "Baiqing Xin",
+     "Yueting Lang",
+     "Le Geng",
+     "Ning Sun"
+    ],
+    "directors": [
+     "Sagara",
+     "Qi Zhang"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-trapped-2024",
+   "catalogue": {
+    "name": "Trapped: My Ghost Will Give This Family No Rest Until I Silence Those Who Killed Me",
+    "year": 2024,
+    "yearIsUpload": true,
+    "runtime": 126,
+    "country": "Nigeria/Africa (Nollywood channel Nigerian Movies Plus)",
+    "cast": [],
+    "channel": "Nigerian Movies Plus"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as China; the catalogue film is a Nollywood channel film (Nigerian Movies Plus)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:21:16.550Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "671673",
+   "tubiUrl": "https://tubitv.com/movies/671673",
+   "tubi": {
+    "name": "The Monster",
+    "year": 1994,
+    "runtime": 118,
+    "country": "Italy",
+    "imdb": "tt0110570",
+    "actors": [
+     "Roberto Benigni",
+     "Michel Blanc",
+     "Nicoletta Braschi",
+     "Dominique Lavanant",
+     "Jean-Claude Brialy"
+    ],
+    "directors": [
+     "Roberto Benigni"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-the-monster-2025",
+   "catalogue": {
+    "name": "The Monster",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 118,
+    "country": "Nigeria/Africa (Nollywood channel ROCKCELLY NOLLYWOOD FILMS TV)",
+    "cast": [],
+    "channel": "ROCKCELLY NOLLYWOOD FILMS TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Italy; the catalogue film is a Nollywood channel film (ROCKCELLY NOLLYWOOD FILMS TV)",
+    "year 1994 on Tubi, 2025 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:21:19.989Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100053521",
+   "tubiUrl": "https://tubitv.com/movies/100053521",
+   "tubi": {
+    "name": "Not My Blood",
+    "year": 2024,
+    "runtime": 132,
+    "country": "Nigeria",
+    "imdb": null,
+    "actors": [
+     "Angel Unigwe",
+     "Moc Madu",
+     "Emmanuel Nse",
+     "Liz Selle",
+     "Lilian Ukpabia"
+    ],
+    "directors": [
+     "Kingsley Iweru"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-not-my-blood-2024",
+   "catalogue": {
+    "name": "Not My Blood",
+    "year": 2024,
+    "yearIsUpload": false,
+    "runtime": 136,
+    "country": "Nigeria/Africa (Nollywood channel ROCKCELLY NOLLYWOOD FILMS TV)",
+    "cast": [],
+    "channel": "ROCKCELLY NOLLYWOOD FILMS TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:21:23.118Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100033566",
+   "tubiUrl": "https://tubitv.com/movies/100033566",
+   "tubi": {
+    "name": "My Kingdom",
+    "year": 2001,
+    "runtime": 116,
+    "country": "Italy, United Kingdom",
+    "imdb": "tt0273851",
+    "actors": [
+     "Richard Harris",
+     "Reece Noi",
+     "Lynn Redgrave",
+     "Emma Catherwood",
+     "Lorraine Pilkington"
+    ],
+    "directors": [
+     "Don Boyd"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-my-kingdom-2025",
+   "catalogue": {
+    "name": "My Kingdom",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 118,
+    "country": "Nigeria/Africa (Nollywood channel ROCKCELLY NOLLYWOOD FILMS TV)",
+    "cast": [],
+    "channel": "ROCKCELLY NOLLYWOOD FILMS TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Italy, United Kingdom; the catalogue film is a Nollywood channel film (ROCKCELLY NOLLYWOOD FILMS TV)",
+    "year 2001 on Tubi, 2025 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:25.703Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100068422",
+   "tubiUrl": "https://tubitv.com/movies/100068422",
+   "tubi": {
+    "name": "Crazy Couple",
+    "year": 2025,
+    "runtime": 113,
+    "country": "Nigeria",
+    "imdb": "tt37806829",
+    "actors": [
+     "Becky Eloho Patrick",
+     "Tommy Roland",
+     "David Akwari",
+     "Ebigba Owotorufa",
+     "Gloria Yahayaella Patrick"
+    ],
+    "directors": [
+     "Mamuzo Sam Oyas"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-crazy-couple-2024",
+   "catalogue": {
+    "name": "Crazy Couple",
+    "year": 2024,
+    "yearIsUpload": true,
+    "runtime": 117,
+    "country": "Nigeria/Africa (Nollywood channel ROCKCELLY NOLLYWOOD FILMS TV)",
+    "cast": [],
+    "channel": "ROCKCELLY NOLLYWOOD FILMS TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:26:09.388Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100008499",
+   "tubiUrl": "https://tubitv.com/movies/100008499",
+   "tubi": {
+    "name": "Flesh and Blood",
+    "year": 2017,
+    "runtime": 91,
+    "country": "United States",
+    "imdb": "tt4922524",
+    "actors": [
+     "Mark Webber",
+     "Cheri Honkala",
+     "Madeline Brewer",
+     "Rocco Rosanio",
+     "Tim Dowlin"
+    ],
+    "directors": [
+     "Mark Webber"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-flesh-and-blood-2023",
+   "catalogue": {
+    "name": "Flesh and Blood",
+    "year": 2023,
+    "yearIsUpload": false,
+    "runtime": 95,
+    "country": "Nigeria/Africa (Nollywood channel ROCKCELLY NOLLYWOOD FILMS TV)",
+    "cast": [],
+    "channel": "ROCKCELLY NOLLYWOOD FILMS TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (ROCKCELLY NOLLYWOOD FILMS TV)",
+    "year 2017 on Tubi, 2023 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:22:39.710Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100053958",
+   "tubiUrl": "https://tubitv.com/movies/100053958",
+   "tubi": {
+    "name": "Love in Strange Places",
+    "year": 2022,
+    "runtime": 118,
+    "country": "Nigeria",
+    "imdb": "tt26080692",
+    "actors": [
+     "Maurice Sam",
+     "Okawa Shaznay",
+     "Akeem Ogara",
+     "Moyo Lawal",
+     "Efe Henry"
+    ],
+    "directors": [
+     "Emmanuel Anyaka"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-love-in-strange-places-2025",
+   "catalogue": {
+    "name": "Love in Strange Places",
+    "year": 2025,
+    "yearIsUpload": true,
+    "runtime": 113,
+    "country": "Nigeria/Africa (Nollywood channel BTAtv)",
+    "cast": [],
+    "channel": "BTAtv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:21:29.702Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100050306",
+   "tubiUrl": "https://tubitv.com/movies/100050306",
+   "tubi": {
+    "name": "Mama Cash",
+    "year": 2026,
+    "runtime": 114,
+    "country": "United States",
+    "imdb": null,
+    "actors": [
+     "Roxy Antak",
+     "Sandra Samuel",
+     "Mike Ekezie",
+     "Angela Philips",
+     "Kingsley Okereke"
+    ],
+    "directors": [
+     "Isaac Matyns"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-mama-cash-2025",
+   "catalogue": {
+    "name": "Mama Cash",
+    "year": 2025,
+    "yearIsUpload": true,
+    "runtime": 113,
+    "country": "Nigeria/Africa (Nollywood channel BTAtv)",
+    "cast": [],
+    "channel": "BTAtv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Roxy Antak, Sandra Samuel"
+   ],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (BTAtv)"
+   ],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-yt-mama-cash-2025",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:13:43.158Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "585490",
+   "tubiUrl": "https://tubitv.com/movies/585490",
+   "tubi": {
+    "name": "Blind Date",
+    "year": 1984,
+    "runtime": 106,
+    "country": "United States",
+    "imdb": "tt0086978",
+    "actors": [
+     "Joseph Bottoms",
+     "Kirstie Alley",
+     "James Daughton",
+     "Lana Clarkson"
+    ],
+    "directors": [
+     "Nico Mastorakis"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-blind-date-2020",
+   "catalogue": {
+    "name": "Blind Date",
+    "year": 2020,
+    "yearIsUpload": false,
+    "runtime": 111,
+    "country": "Nigeria/Africa (Nollywood channel BTAtv)",
+    "cast": [],
+    "channel": "BTAtv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (BTAtv)",
+    "year 1984 on Tubi, 2020 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:29.285Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "371079",
+   "tubiUrl": "https://tubitv.com/movies/371079",
+   "tubi": {
+    "name": "Endless Love",
+    "year": 1981,
+    "runtime": 115,
+    "country": "United States",
+    "imdb": "tt0082329",
+    "actors": [
+     "Brooke Shields",
+     "Martin Hewitt",
+     "Shirley Knight",
+     "James Spader",
+     "Don Murray"
+    ],
+    "directors": [
+     "Franco Zeffirelli"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-endless-love-2022",
+   "catalogue": {
+    "name": "Endless Love",
+    "year": 2022,
+    "yearIsUpload": true,
+    "runtime": 121,
+    "country": "Nigeria/Africa (Nollywood channel BTAtv)",
+    "cast": [],
+    "channel": "BTAtv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (BTAtv)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:32.414Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100049747",
+   "tubiUrl": "https://tubitv.com/movies/100049747",
+   "tubi": {
+    "name": "Obsession",
+    "year": 1980,
+    "runtime": 95,
+    "country": "Canada",
+    "imdb": "tt0080536",
+    "actors": [
+     "Richard Burton",
+     "Tatum O'Neal",
+     "Nuala Fitzgerald",
+     "Robin Gammell",
+     "Patricia Collins"
+    ],
+    "directors": [
+     "Jules Dassin"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-obsession-2022",
+   "catalogue": {
+    "name": "Obsession",
+    "year": 2022,
+    "yearIsUpload": true,
+    "runtime": 92,
+    "country": "Nigeria/Africa (Nollywood channel BTAtv)",
+    "cast": [],
+    "channel": "BTAtv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Canada; the catalogue film is a Nollywood channel film (BTAtv)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:35.592Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "521979",
+   "tubiUrl": "https://tubitv.com/movies/521979",
+   "tubi": {
+    "name": "Love Birds",
+    "year": 2020,
+    "runtime": 70,
+    "country": "United States",
+    "imdb": "tt11737666",
+    "actors": [
+     "Kelsey Painter",
+     "Simon Hill",
+     "Sarah Taylor",
+     "Tina Shuster",
+     "Larry G. Jones"
+    ],
+    "directors": [
+     "Evan Tramel"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-love-birds-2020",
+   "catalogue": {
+    "name": "Love Birds",
+    "year": 2020,
+    "yearIsUpload": true,
+    "runtime": 73,
+    "country": "Nigeria/Africa (Nollywood channel BTAtv)",
+    "cast": [],
+    "channel": "BTAtv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (BTAtv)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:36.662Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100027987",
+   "tubiUrl": "https://tubitv.com/movies/100027987",
+   "tubi": {
+    "name": "Heartless",
+    "year": 2019,
+    "runtime": 81,
+    "country": "United States",
+    "imdb": "tt11778734",
+    "actors": [
+     "Kamiyah Barns",
+     "La'Cinda Trotter",
+     "Craig McLaren",
+     "Nina Pitkow",
+     "Shareef Renwick"
+    ],
+    "directors": [
+     "Jermaine Quick"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-heartless-2018",
+   "catalogue": {
+    "name": "Heartless",
+    "year": 2018,
+    "yearIsUpload": true,
+    "runtime": 79,
+    "country": "Nigeria/Africa (Nollywood channel BTAtv)",
+    "cast": [],
+    "channel": "BTAtv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (BTAtv)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:38.774Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100002033",
+   "tubiUrl": "https://tubitv.com/movies/100002033",
+   "tubi": {
+    "name": "You Never Know",
+    "year": 2023,
+    "runtime": 108,
+    "country": "United States",
+    "imdb": "tt6275990",
+    "actors": [
+     "Pershian Thompson",
+     "Bryony Brown",
+     "Karisha Dudley",
+     "Titus Ferrell",
+     "John Sims"
+    ],
+    "directors": [
+     "Barry Williams"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-you-never-know-2017",
+   "catalogue": {
+    "name": "You Never Know",
+    "year": 2017,
+    "yearIsUpload": true,
+    "runtime": 111,
+    "country": "Nigeria/Africa (Nollywood channel BTAtv)",
+    "cast": [],
+    "channel": "BTAtv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (BTAtv)",
+    "year 2023 on Tubi, 2017 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:21:32.993Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100053211",
+   "tubiUrl": "https://tubitv.com/movies/100053211",
+   "tubi": {
+    "name": "Wrong Number",
+    "year": 2025,
+    "runtime": 96,
+    "country": "United States",
+    "imdb": "tt38809569",
+    "actors": [
+     "Sheldon Bailey",
+     "Darrell Smith",
+     "Lovay Robinson",
+     "Letitia \"Tee Tee\" Tuggles",
+     "Shamere Reid"
+    ],
+    "directors": [
+     "Darrell Smith"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-wrong-number-2024",
+   "catalogue": {
+    "name": "Wrong Number",
+    "year": 2024,
+    "yearIsUpload": true,
+    "runtime": 94,
+    "country": "Nigeria/Africa (Nollywood channel OLUCHI AFUNDU TV)",
+    "cast": [],
+    "channel": "OLUCHI AFUNDU TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (OLUCHI AFUNDU TV)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:41.822Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100049691",
+   "tubiUrl": "https://tubitv.com/movies/100049691",
+   "tubi": {
+    "name": "In Between",
+    "year": 2022,
+    "runtime": 109,
+    "country": "Nigeria",
+    "imdb": null,
+    "actors": [
+     "Wole Ojo",
+     "Eberechukwu Nwizu",
+     "Mike Uchegbu",
+     "Sapphire Okereke",
+     "Sylvia Madufor"
+    ],
+    "directors": [
+     "Onyebuchi Stephen"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-in-between-2023",
+   "catalogue": {
+    "name": "In Between",
+    "year": 2023,
+    "yearIsUpload": true,
+    "runtime": 109,
+    "country": "Nigeria/Africa (Nollywood channel OLUCHI AFUNDU TV)",
+    "cast": [],
+    "channel": "OLUCHI AFUNDU TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:21:36.418Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100056339",
+   "tubiUrl": "https://tubitv.com/movies/100056339",
+   "tubi": {
+    "name": "Broken",
+    "year": 2026,
+    "runtime": 109,
+    "country": "United States",
+    "imdb": "tt37969114",
+    "actors": [
+     "Hayley Johnson",
+     "Ricky Quintana",
+     "Basia Maczka",
+     "Marshare Polk",
+     "KristleAnn Sims"
+    ],
+    "directors": [
+     "Nate Taylor"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-broken-2023",
+   "catalogue": {
+    "name": "Broken",
+    "year": 2023,
+    "yearIsUpload": true,
+    "runtime": 110,
+    "country": "Nigeria/Africa (Nollywood channel OLUCHI AFUNDU TV)",
+    "cast": [],
+    "channel": "OLUCHI AFUNDU TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (OLUCHI AFUNDU TV)",
+    "year 2026 on Tubi, 2023 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:45.047Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100009054",
+   "tubiUrl": "https://tubitv.com/movies/100009054",
+   "tubi": {
+    "name": "Mary Mary",
+    "year": 2023,
+    "runtime": 97,
+    "country": "Nigeria",
+    "imdb": "tt28283505",
+    "actors": [
+     "Eddie Watson",
+     "Ruth Kadiri",
+     "Ese Eriata",
+     "Queen Elizabeth Akuma"
+    ],
+    "directors": [
+     "Okey Ifeanyi"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-mary-mary-2023",
+   "catalogue": {
+    "name": "Mary Mary",
+    "year": 2023,
+    "yearIsUpload": false,
+    "runtime": 97,
+    "country": "Nigeria/Africa (Nollywood channel EDDIE WATSON TV)",
+    "cast": [],
+    "channel": "EDDIE WATSON TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Eddie Watson, Ruth Kadiri, Ese Eriata"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-yt-mary-mary-2023",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:22:42.978Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100055012",
+   "tubiUrl": "https://tubitv.com/movies/100055012",
+   "tubi": {
+    "name": "Love Trap",
+    "year": 2026,
+    "runtime": 128,
+    "country": "United States",
+    "imdb": "tt19495128",
+    "actors": [
+     "Brian Creary",
+     "Meco Hendrickson",
+     "Jennifer Franklin",
+     "Khalil Kain",
+     "Michelle Fitzpatrick"
+    ],
+    "directors": [
+     "Tiana Woods",
+     "Allen Lee Woods"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-love-trap-2025",
+   "catalogue": {
+    "name": "Love Trap",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 123,
+    "country": "Nigeria/Africa (Nollywood channel Uche Nancy tv)",
+    "cast": [],
+    "channel": "Uche Nancy tv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Uche Nancy tv)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:21:39.838Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100006955",
+   "tubiUrl": "https://tubitv.com/movies/100006955",
+   "tubi": {
+    "name": "Crazy Love",
+    "year": 2023,
+    "runtime": 109,
+    "country": "United States",
+    "imdb": "tt28488203",
+    "actors": [
+     "Beanie Ricks",
+     "LexyLexx",
+     "Katelyn Patterson",
+     "Chevaughn Lawrence",
+     "HeadHuncho"
+    ],
+    "directors": [
+     "Drxp"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-crazy-love-2025",
+   "catalogue": {
+    "name": "Crazy Love",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 113,
+    "country": "Nigeria/Africa (Nollywood channel Uche Nancy tv)",
+    "cast": [],
+    "channel": "Uche Nancy tv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Uche Nancy tv)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:21:26.296Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "724501",
+   "tubiUrl": "https://tubitv.com/movies/724501",
+   "tubi": {
+    "name": "The Surrogate",
+    "year": 2020,
+    "runtime": 93,
+    "country": "United States",
+    "imdb": "tt10239320",
+    "actors": [
+     "Jasmine Batchelor",
+     "Chris Perfetti",
+     "Sullivan Jones",
+     "Brooke Bloom",
+     "Eboni Booth"
+    ],
+    "directors": [
+     "Jeremy Hersh"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-the-surrogate-2024",
+   "catalogue": {
+    "name": "The Surrogate",
+    "year": 2024,
+    "yearIsUpload": false,
+    "runtime": 96,
+    "country": "Nigeria/Africa (Nollywood channel Uche Nancy tv)",
+    "cast": [
+     "Chinenye Nnebe",
+     "Chuks Omalicha"
+    ],
+    "channel": "Uche Nancy tv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Uche Nancy tv)",
+    "credited casts share no one (Chinenye Nnebe, Chuks Omalicha / Jasmine Batchelor, Chris Perfetti, Sullivan Jones)",
+    "year 2020 on Tubi, 2024 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:39.831Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100061938",
+   "tubiUrl": "https://tubitv.com/movies/100061938",
+   "tubi": {
+    "name": "When Love Ends",
+    "year": 2023,
+    "runtime": 95,
+    "country": "Nigeria",
+    "imdb": "tt29009965",
+    "actors": [
+     "Okawa Shaznay",
+     "Anthony Monjaro",
+     "Sandra Okunzuwa",
+     "Lydia Achebe",
+     "Eddy Oboh"
+    ],
+    "directors": [
+     "Emmanuel Anyaka"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-when-love-ends-2023",
+   "catalogue": {
+    "name": "When Love Ends",
+    "year": 2023,
+    "yearIsUpload": false,
+    "runtime": 165,
+    "country": "Nigeria/Africa (Nollywood channel Uche Nancy tv)",
+    "cast": [],
+    "channel": "Uche Nancy tv"
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [
+    "running time 95 min on Tubi, 165 min in the catalogue"
+   ],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": "snaija-tubi-100061938",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:13:46.557Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100021691",
+   "tubiUrl": "https://tubitv.com/movies/100021691",
+   "tubi": {
+    "name": "Entangled",
+    "year": 2021,
+    "runtime": 80,
+    "country": "Nigeria",
+    "imdb": "tt16493242",
+    "actors": [
+     "Efa Iwara",
+     "Timini Egbuson",
+     "Bimbo Ademoye",
+     "Olasunmo Aminat",
+     "Sharon Spiegel Wagner"
+    ],
+    "directors": [
+     "Ozioma B. Nwughala"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-entangled-2022",
+   "catalogue": {
+    "name": "Entangled",
+    "year": 2022,
+    "yearIsUpload": false,
+    "runtime": 168,
+    "country": "Nigeria/Africa (Nollywood channel Uche Nancy tv)",
+    "cast": [],
+    "channel": "Uche Nancy tv"
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [
+    "running time 80 min on Tubi, 168 min in the catalogue"
+   ],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": "snaija-tubi-100021691",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:19:53.690Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "507822",
+   "tubiUrl": "https://tubitv.com/movies/507822",
+   "tubi": {
+    "name": "Ignition",
+    "year": 2001,
+    "runtime": 95,
+    "country": "Canada, United Kingdom",
+    "imdb": "tt0247419",
+    "actors": [
+     "Bill Pullman",
+     "Lena Olin",
+     "Colm Feore",
+     "Peter Kent",
+     "Barbara Eve Harris"
+    ],
+    "directors": [
+     "Yves Simoneau"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-ignition-2022",
+   "catalogue": {
+    "name": "Ignition",
+    "year": 2022,
+    "yearIsUpload": true,
+    "runtime": 94,
+    "country": "Nigeria/Africa (Nollywood channel Damilola Mike-Bamiloye)",
+    "cast": [],
+    "channel": "Damilola Mike-Bamiloye"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Canada, United Kingdom; the catalogue film is a Nollywood channel film (Damilola Mike-Bamiloye)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:24:09.241Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "451361",
+   "tubiUrl": "https://tubitv.com/movies/451361",
+   "tubi": {
+    "name": "Legion",
+    "year": 1998,
+    "runtime": 97,
+    "country": "United States",
+    "imdb": "tt0126387",
+    "actors": [
+     "Parker Stevenson",
+     "Terry Farrell",
+     "Corey Feldman"
+    ],
+    "directors": [
+     "Jon Hess"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-legion-2021",
+   "catalogue": {
+    "name": "Legion",
+    "year": 2021,
+    "yearIsUpload": true,
+    "runtime": 93,
+    "country": "Nigeria/Africa (Nollywood channel Damilola Mike-Bamiloye)",
+    "cast": [],
+    "channel": "Damilola Mike-Bamiloye"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Damilola Mike-Bamiloye)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:25:29.615Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "557209",
+   "tubiUrl": "https://tubitv.com/movies/557209",
+   "tubi": {
+    "name": "InSight",
+    "year": 2011,
+    "runtime": 92,
+    "country": "United States",
+    "imdb": "tt1687277",
+    "actors": [
+     "Sean Patrick Flanery",
+     "Natalie Zea",
+     "Christopher Lloyd",
+     "Adam Baldwin",
+     "Angeline-Rose Troy"
+    ],
+    "directors": [
+     "Richard Gabai"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-insight-2026",
+   "catalogue": {
+    "name": "Insight",
+    "year": 2026,
+    "yearIsUpload": true,
+    "runtime": 93,
+    "country": "Nigeria/Africa (Nollywood channel AMCChannels)",
+    "cast": [],
+    "channel": "AMCChannels"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (AMCChannels)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:23:05.837Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100013829",
+   "tubiUrl": "https://tubitv.com/movies/100013829",
+   "tubi": {
+    "name": "What Lies Within",
+    "year": 2023,
+    "runtime": 71,
+    "country": "United States",
+    "imdb": "tt27726525",
+    "actors": [
+     "Erika Franklin",
+     "Jerald McClain",
+     "Brent Glover",
+     "Marcel Rogers",
+     "Robby Hardin"
+    ],
+    "directors": [
+     "Stanley Nunn"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-what-lies-within-2026",
+   "catalogue": {
+    "name": "What Lies Within",
+    "year": 2026,
+    "yearIsUpload": true,
+    "runtime": 73,
+    "country": "Nigeria/Africa (Nollywood channel AMCChannels)",
+    "cast": [],
+    "channel": "AMCChannels"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (AMCChannels)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:24:12.642Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "311756",
+   "tubiUrl": "https://tubitv.com/movies/311756",
+   "tubi": {
+    "name": "George!",
+    "year": 1972,
+    "runtime": 96,
+    "country": "United States",
+    "imdb": "tt0066660",
+    "actors": [
+     "Marshall Thompson",
+     "Jack Mullaney",
+     "Ingeborg Schöner",
+     "Ursula von Wiese",
+     "Linda Caroll"
+    ],
+    "directors": [
+     "Wallace C. Bennett"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-george-2026",
+   "catalogue": {
+    "name": "George",
+    "year": 2026,
+    "yearIsUpload": true,
+    "runtime": 99,
+    "country": "Nigeria/Africa (Nollywood channel AMCChannels)",
+    "cast": [],
+    "channel": "AMCChannels"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (AMCChannels)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:22:46.165Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "685728",
+   "tubiUrl": "https://tubitv.com/movies/685728",
+   "tubi": {
+    "name": "Surrogate",
+    "year": 2022,
+    "runtime": 95,
+    "country": "Australia",
+    "imdb": "tt18311162",
+    "actors": [
+     "Kestie Morassi",
+     "Jane Badler",
+     "Adam La Rosa",
+     "Brett Cousins",
+     "Roy Barker"
+    ],
+    "directors": [
+     "David Willing"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-surrogate-2024",
+   "catalogue": {
+    "name": "Surrogate",
+    "year": 2024,
+    "yearIsUpload": false,
+    "runtime": 93,
+    "country": "Nigeria/Africa (Nollywood channel AMCChannels)",
+    "cast": [],
+    "channel": "AMCChannels"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Australia; the catalogue film is a Nollywood channel film (AMCChannels)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:48.120Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100060802",
+   "tubiUrl": "https://tubitv.com/movies/100060802",
+   "tubi": {
+    "name": "The Intruder",
+    "year": 1962,
+    "runtime": 83,
+    "country": "United States",
+    "imdb": "tt0055019",
+    "actors": [
+     "William Shatner",
+     "Frank Maxwell",
+     "Beverly Lunsford",
+     "Robert Emhardt",
+     "Leo Gordon"
+    ],
+    "directors": [
+     "Roger Corman"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-the-intruder-2026",
+   "catalogue": {
+    "name": "The Intruder",
+    "year": 2026,
+    "yearIsUpload": false,
+    "runtime": 81,
+    "country": "Nigeria/Africa (Nollywood channel NollyReel)",
+    "cast": [],
+    "channel": "NollyReel"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (NollyReel)",
+    "year 1962 on Tubi, 2026 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:51.707Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "514306",
+   "tubiUrl": "https://tubitv.com/movies/514306",
+   "tubi": {
+    "name": "Love Birds",
+    "year": 2011,
+    "runtime": 102,
+    "country": "United States",
+    "imdb": "tt1636539",
+    "actors": [
+     "Sally Hawkins",
+     "Rhys Darby",
+     "Bryan Brown",
+     "Alvin Maharaj",
+     "Faye Smythe"
+    ],
+    "directors": [
+     "Paul Murphy"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-love-birds-2026",
+   "catalogue": {
+    "name": "Love Birds",
+    "year": 2026,
+    "yearIsUpload": false,
+    "runtime": 105,
+    "country": "Nigeria/Africa (Nollywood channel NollyReel)",
+    "cast": [],
+    "channel": "NollyReel"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (NollyReel)",
+    "year 2011 on Tubi, 2026 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:54.865Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "712845",
+   "tubiUrl": "https://tubitv.com/movies/712845",
+   "tubi": {
+    "name": "Meant to Be",
+    "year": 2012,
+    "runtime": 96,
+    "country": "United States",
+    "imdb": "tt2141833",
+    "actors": [
+     "Bradley Dorsey",
+     "Erika Eleniak",
+     "Dean Cain",
+     "Kristen Renton",
+     "Michael Gross"
+    ],
+    "directors": [
+     "Bradley Dorsey"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-meant-to-be-2026",
+   "catalogue": {
+    "name": "Meant to Be",
+    "year": 2026,
+    "yearIsUpload": false,
+    "runtime": 91,
+    "country": "Nigeria/Africa (Nollywood channel NollyReel)",
+    "cast": [],
+    "channel": "NollyReel"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (NollyReel)",
+    "year 2012 on Tubi, 2026 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:43.242Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "499603",
+   "tubiUrl": "https://tubitv.com/movies/499603",
+   "tubi": {
+    "name": "Till We Meet Again",
+    "year": 2015,
+    "runtime": 102,
+    "country": "United States, Thailand",
+    "imdb": "tt2461340",
+    "actors": [
+     "Johan Matton",
+     "Linnea Larsdotter",
+     "Emrhys Cooper"
+    ],
+    "directors": [
+     "Bank Tangjaitrong"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-till-we-meet-again-2026",
+   "catalogue": {
+    "name": "Till We Meet Again",
+    "year": 2026,
+    "yearIsUpload": true,
+    "runtime": 101,
+    "country": "Nigeria/Africa (Nollywood channel nollynetwork)",
+    "cast": [],
+    "channel": "nollynetwork"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States, Thailand; the catalogue film is a Nollywood channel film (nollynetwork)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:22:49.624Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100007661",
+   "tubiUrl": "https://tubitv.com/movies/100007661",
+   "tubi": {
+    "name": "Kiss and Tell",
+    "year": 2023,
+    "runtime": 79,
+    "country": "United States",
+    "imdb": null,
+    "actors": [
+     "Nelson J. Davis",
+     "Joe James",
+     "Arthur Moore",
+     "Lina Linden"
+    ],
+    "directors": [
+     "Nelson J. Davis"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-kiss-and-tell-2025",
+   "catalogue": {
+    "name": "Kiss and Tell",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 77,
+    "country": "Nigeria/Africa (Nollywood channel nollynetwork)",
+    "cast": [],
+    "channel": "nollynetwork"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (nollynetwork)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:18:58.159Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "516048",
+   "tubiUrl": "https://tubitv.com/movies/516048",
+   "tubi": {
+    "name": "Entanglement",
+    "year": 2017,
+    "runtime": 85,
+    "country": "Canada",
+    "imdb": "tt3534294",
+    "actors": [
+     "Thomas Middleditch",
+     "Jess Weixler",
+     "Diana Bang",
+     "Eric Keenleyside",
+     "Johannah Newmarch"
+    ],
+    "directors": [
+     "Jason James"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-entanglement-2025",
+   "catalogue": {
+    "name": "Entanglement",
+    "year": 2025,
+    "yearIsUpload": true,
+    "runtime": 81,
+    "country": "Nigeria/Africa (Nollywood channel nollynetwork)",
+    "cast": [],
+    "channel": "nollynetwork"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Canada; the catalogue film is a Nollywood channel film (nollynetwork)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:23:49.460Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "512559",
+   "tubiUrl": "https://tubitv.com/movies/512559",
+   "tubi": {
+    "name": "Checkmate",
+    "year": 2016,
+    "runtime": 94,
+    "country": "United States",
+    "imdb": "tt9104654",
+    "actors": [
+     "Fat Joe",
+     "Alex Maisonette",
+     "James Dinonno",
+     "Lazzarus Powell",
+     "Paul Rossi"
+    ],
+    "directors": [
+     "Alex Maisonette"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-checkmate-2025",
+   "catalogue": {
+    "name": "Checkmate",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 99,
+    "country": "Nigeria/Africa (Nollywood channel Mercyjohnsonokojie TV)",
+    "cast": [],
+    "channel": "Mercyjohnsonokojie TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Mercyjohnsonokojie TV)",
+    "year 2016 on Tubi, 2025 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:24:15.781Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "312921",
+   "tubiUrl": "https://tubitv.com/movies/312921",
+   "tubi": {
+    "name": "Boomerang",
+    "year": 1992,
+    "runtime": 117,
+    "country": "United States",
+    "imdb": "tt0103859",
+    "actors": [
+     "Eddie Murphy",
+     "Robin Givens",
+     "Halle Berry",
+     "David Alan Grier",
+     "Grace Jones"
+    ],
+    "directors": [
+     "Reginald Hudlin"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-boomerang-2023-2",
+   "catalogue": {
+    "name": "Boomerang",
+    "year": 2023,
+    "yearIsUpload": false,
+    "runtime": 118,
+    "country": "Nigeria/Africa (Nollywood channel KolawoleAjeyemi Channel)",
+    "cast": [],
+    "channel": "KolawoleAjeyemi Channel"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (KolawoleAjeyemi Channel)",
+    "year 1992 on Tubi, 2023 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:24:55.283Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100058531",
+   "tubiUrl": "https://tubitv.com/movies/100058531",
+   "tubi": {
+    "name": "Love Thy Neighbor",
+    "year": 2025,
+    "runtime": 87,
+    "country": "Nigeria",
+    "imdb": "tt40761430",
+    "actors": [
+     "Chioma Chukwuka",
+     "Eso Dike",
+     "Nkem Mbamalu",
+     "Janet Kirkpatrick",
+     "Chimamanda Onu"
+    ],
+    "directors": [
+     "Emem Isong Misodi"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-love-thy-neighbor-2025",
+   "catalogue": {
+    "name": "Love Thy Neighbor",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 87,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "synopses share 7 words (47%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-yt-love-thy-neighbor-2025",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:23:19.110Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "506536",
+   "tubiUrl": "https://tubitv.com/movies/506536",
+   "tubi": {
+    "name": "Love Thy Neighbor",
+    "year": 2006,
+    "runtime": 89,
+    "country": "United States",
+    "imdb": "tt0476293",
+    "actors": [
+     "Alexandra Paul",
+     "Shannon Lawson",
+     "Gary Hudson"
+    ],
+    "directors": [
+     "Paul Schneider"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-love-thy-neighbor-2025",
+   "catalogue": {
+    "name": "Love Thy Neighbor",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 87,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Royal Arts TV)",
+    "year 2006 on Tubi, 2025 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:24:19.219Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100057321",
+   "tubiUrl": "https://tubitv.com/movies/100057321",
+   "tubi": {
+    "name": "Forever Yours",
+    "year": 2025,
+    "runtime": 105,
+    "country": "Nigeria",
+    "imdb": "tt40761541",
+    "actors": [
+     "Daniel Etim Effiong",
+     "Ekama Etim-Inyang",
+     "Tersy Akpata",
+     "Christabel Agbor",
+     "Grace Tibi"
+    ],
+    "directors": [
+     "Ndifreke Mathew"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-forever-yours-2025",
+   "catalogue": {
+    "name": "Forever Yours",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 101,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "synopses share 7 words (58%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-yt-forever-yours-2025",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:24:22.410Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100057318",
+   "tubiUrl": "https://tubitv.com/movies/100057318",
+   "tubi": {
+    "name": "Love Stood Still",
+    "year": 2025,
+    "runtime": 111,
+    "country": "Nigeria",
+    "imdb": "tt40761533",
+    "actors": [
+     "Daniel Etim-Effiong",
+     "Ekama Etim-Inyang",
+     "Tinuade Jimiseye",
+     "Tega Leonard",
+     "Stephen Ade"
+    ],
+    "directors": [
+     "Uche Alexmoore"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-love-stood-still-2025",
+   "catalogue": {
+    "name": "Love Stood Still",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 106,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Daniel Etim-Effiong",
+    "synopses share 7 words (50%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-yt-love-stood-still-2025",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:14:23.697Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100056985",
+   "tubiUrl": "https://tubitv.com/movies/100056985",
+   "tubi": {
+    "name": "Situationship",
+    "year": 2025,
+    "runtime": 65,
+    "country": "Nigeria",
+    "imdb": "tt40761404",
+    "actors": [
+     "Chioma Chukwuka Akpotha",
+     "Uche Jombo",
+     "Cj Hancock"
+    ],
+    "directors": [
+     "Emem Isong"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-situationship-2025",
+   "catalogue": {
+    "name": "Situationship",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 62,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": "snaija-tubi-100056985",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:15:33.393Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100046167",
+   "tubiUrl": "https://tubitv.com/movies/100046167",
+   "tubi": {
+    "name": "Situationship",
+    "year": 2025,
+    "runtime": 63,
+    "country": "United Kingdom",
+    "imdb": "tt36916983",
+    "actors": [
+     "Helen Laurens",
+     "Sapphire Brewer-Marchant",
+     "Christina Baston",
+     "Rosa Armstrong"
+    ],
+    "directors": [
+     "Jade Winters"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-situationship-2025",
+   "catalogue": {
+    "name": "Situationship",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 62,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United Kingdom; the catalogue film is a Nollywood channel film (Royal Arts TV)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:25:33.028Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100057146",
+   "tubiUrl": "https://tubitv.com/movies/100057146",
+   "tubi": {
+    "name": "Grease to Grace",
+    "year": 2025,
+    "runtime": 109,
+    "country": "Nigeria",
+    "imdb": "tt40761472",
+    "actors": [
+     "Toosweet Annan",
+     "Pamela Okoye",
+     "Tersy Akpata",
+     "Obey Etok",
+     "Tony Beshel"
+    ],
+    "directors": [
+     "Abiodun Adegun"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-grease-to-grace-2025",
+   "catalogue": {
+    "name": "Grease to Grace",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 105,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "synopses share 9 words (56%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-yt-grease-to-grace-2025",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:14:53.358Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100056965",
+   "tubiUrl": "https://tubitv.com/movies/100056965",
+   "tubi": {
+    "name": "For the Love of Zaram",
+    "year": 2025,
+    "runtime": 110,
+    "country": "Nigeria",
+    "imdb": "tt40758694",
+    "actors": [
+     "Chioma Chukwuka Akpotha",
+     "Uche Jombo",
+     "Eso Dike"
+    ],
+    "directors": [
+     "Emem Isong"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-for-the-love-of-zaram-2025",
+   "catalogue": {
+    "name": "For the Love of Zaram",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 89,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": "snaija-tubi-100056965",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:15:55.753Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100057313",
+   "tubiUrl": "https://tubitv.com/movies/100057313",
+   "tubi": {
+    "name": "A Million Mercies",
+    "year": 2025,
+    "runtime": 173,
+    "country": "Nigeria",
+    "imdb": "tt40761527",
+    "actors": [
+     "Daniel Etim Effiong",
+     "Osereme Inegbenebor",
+     "Chinonso Arubayi",
+     "Tochi Obika"
+    ],
+    "directors": [
+     "Uche Alexmoore"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-a-million-mercies-2025",
+   "catalogue": {
+    "name": "A Million Mercies",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 166,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:23:42.836Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100057297",
+   "tubiUrl": "https://tubitv.com/movies/100057297",
+   "tubi": {
+    "name": "Chef for Hire",
+    "year": 2025,
+    "runtime": 107,
+    "country": "Nigeria",
+    "imdb": "tt37217158",
+    "actors": [
+     "Ayobami Akindele",
+     "Tersy Akpata",
+     "Bartholomew Bassey",
+     "Clarence Elijah",
+     "Afes Mike Longe"
+    ],
+    "directors": [
+     "Uche Alexmoore"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-chef-for-hire-2025",
+   "catalogue": {
+    "name": "Chef for Hire",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 103,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": "snaija-tubi-100057297",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:14:43.512Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100061795",
+   "tubiUrl": "https://tubitv.com/movies/100061795",
+   "tubi": {
+    "name": "Secrets of the Crown",
+    "year": 2025,
+    "runtime": 123,
+    "country": "Nigeria",
+    "imdb": "tt40758553",
+    "actors": [
+     "Debby Felix",
+     "John Tyler Ekanem",
+     "Ngozi Echems",
+     "Tinuade Jemiseye",
+     "Ette Mbakara"
+    ],
+    "directors": [
+     "Uche Alexmoore"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-secrets-of-the-crown-2025",
+   "catalogue": {
+    "name": "Secrets of the Crown",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 118,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "synopses share 6 words (40%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-yt-secrets-of-the-crown-2025",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:24:25.640Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100056800",
+   "tubiUrl": "https://tubitv.com/movies/100056800",
+   "tubi": {
+    "name": "Here Comes the Bride",
+    "year": 2025,
+    "runtime": 99,
+    "country": "Nigeria",
+    "imdb": "tt36885426",
+    "actors": [
+     "Bimbo Ademoye",
+     "Christabel Agbor",
+     "John Patrick Bernard",
+     "Onyi Dorcas",
+     "Daniel Etim Effiong"
+    ],
+    "directors": [
+     "Uche Alexmoore"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-here-comes-the-bride-2025",
+   "catalogue": {
+    "name": "Here Comes the Bride",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 95,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "synopses share 8 words (57%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-yt-here-comes-the-bride-2025",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:14:37.108Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100057507",
+   "tubiUrl": "https://tubitv.com/movies/100057507",
+   "tubi": {
+    "name": "A Ride to Love",
+    "year": 2024,
+    "runtime": 122,
+    "country": "Nigeria",
+    "imdb": "tt35547153",
+    "actors": [
+     "Liz Charleson",
+     "Joy Ifeanyi",
+     "Fibian Kamara",
+     "Emeka McPherson",
+     "Patrick Okiti"
+    ],
+    "directors": [
+     "Emmanuel Akaemeh"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-a-ride-to-love-2024",
+   "catalogue": {
+    "name": "A Ride to Love",
+    "year": 2024,
+    "yearIsUpload": false,
+    "runtime": 117,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "synopses share 6 words (46%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-yt-a-ride-to-love-2024",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:19:10.758Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100057417",
+   "tubiUrl": "https://tubitv.com/movies/100057417",
+   "tubi": {
+    "name": "Heartbeat",
+    "year": 2024,
+    "runtime": 93,
+    "country": "Nigeria",
+    "imdb": "tt40647178",
+    "actors": [
+     "Inem King",
+     "Michael Dappa",
+     "Amanda Iriekpen",
+     "Emem Ufot"
+    ],
+    "directors": [
+     "Ndifreke Mathew"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-heartbeat-2024",
+   "catalogue": {
+    "name": "Heartbeat",
+    "year": 2024,
+    "yearIsUpload": false,
+    "runtime": 93,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "synopses share 5 words (38%)",
+    "synopsis names on both: Zik, Dera"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-yt-heartbeat-2024",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:24:58.674Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100040546",
+   "tubiUrl": "https://tubitv.com/movies/100040546",
+   "tubi": {
+    "name": "Hidden Desires",
+    "year": 2024,
+    "runtime": 87,
+    "country": "Nigeria",
+    "imdb": "tt36501166",
+    "actors": [
+     "Pamela Okoye",
+     "Majid Micheal",
+     "Thelma Chinwe",
+     "Sir Chris Akwarandu",
+     "Matilda Ezemma"
+    ],
+    "directors": [
+     "Ndifreke Matthew"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-hidden-desires-2024-2",
+   "catalogue": {
+    "name": "Hidden Desires",
+    "year": 2024,
+    "yearIsUpload": false,
+    "runtime": 87,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:24:28.780Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100040596",
+   "tubiUrl": "https://tubitv.com/movies/100040596",
+   "tubi": {
+    "name": "One Night in Lagos",
+    "year": 2024,
+    "runtime": 121,
+    "country": "Nigeria",
+    "imdb": "tt36468192",
+    "actors": [
+     "Miwa Olorunfemi",
+     "Bryan Okoye",
+     "Chioma Okafor",
+     "Moses Efret",
+     "Chioma Matilda"
+    ],
+    "directors": [
+     "Ndifreke Mathew"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-one-night-in-lagos-2024",
+   "catalogue": {
+    "name": "One Night in Lagos",
+    "year": 2024,
+    "yearIsUpload": false,
+    "runtime": 116,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Miwa Olorunfemi, Bryan Okoye, Chioma Okafor"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-yt-one-night-in-lagos-2024",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:24:32.242Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100022355",
+   "tubiUrl": "https://tubitv.com/movies/100022355",
+   "tubi": {
+    "name": "No Way Out",
+    "year": 2015,
+    "runtime": 84,
+    "country": "United States",
+    "imdb": "tt1683919",
+    "actors": [
+     "Hector Echavarria",
+     "Estella Warren",
+     "Danny Trejo",
+     "Carlotta Elektra Bosch",
+     "Robert Miano"
+    ],
+    "directors": [
+     "Hector Echavarria"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-no-way-out-2020",
+   "catalogue": {
+    "name": "No Way Out",
+    "year": 2020,
+    "yearIsUpload": false,
+    "runtime": 80,
+    "country": "Nigeria/Africa (Nollywood channel Royal Arts TV)",
+    "cast": [],
+    "channel": "Royal Arts TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Royal Arts TV)",
+    "year 2015 on Tubi, 2020 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:25:36.297Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "705245",
+   "tubiUrl": "https://tubitv.com/movies/705245",
+   "tubi": {
+    "name": "Insatiable",
+    "year": 2023,
+    "runtime": 82,
+    "country": "United States",
+    "imdb": null,
+    "actors": [
+     "Socorro Jones",
+     "Dejia McCowan",
+     "Rachi Herring",
+     "Renee S. Warren-Peoples"
+    ],
+    "directors": [
+     "Bobby M. Peoples",
+     "Renee S. Warren-Peoples"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-insatiable-2026",
+   "catalogue": {
+    "name": "Insatiable",
+    "year": 2026,
+    "yearIsUpload": false,
+    "runtime": 82,
+    "country": "Nigeria/Africa (Nollywood channel AFOREVO MAX TV)",
+    "cast": [],
+    "channel": "AFOREVO MAX TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (AFOREVO MAX TV)",
+    "year 2023 on Tubi, 2026 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:25:39.489Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100051681",
+   "tubiUrl": "https://tubitv.com/movies/100051681",
+   "tubi": {
+    "name": "Blood & Betrayal",
+    "year": 2025,
+    "runtime": 96,
+    "country": "United Kingdom, United States",
+    "imdb": "tt36095172",
+    "actors": [
+     "Smith Omojoefodun",
+     "Reece Raymond",
+     "Louisa Warren",
+     "Nora Marzk",
+     "Eden Beluka"
+    ],
+    "directors": [
+     "Rowland Cutts"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-blood-betrayal-2026",
+   "catalogue": {
+    "name": "Blood Betrayal",
+    "year": 2026,
+    "yearIsUpload": false,
+    "runtime": 93,
+    "country": "Nigeria/Africa (Nollywood channel AFOREVO MAX TV)",
+    "cast": [],
+    "channel": "AFOREVO MAX TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United Kingdom, United States; the catalogue film is a Nollywood channel film (AFOREVO MAX TV)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:25:42.978Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100067139",
+   "tubiUrl": "https://tubitv.com/movies/100067139",
+   "tubi": {
+    "name": "Silent Night",
+    "year": 2023,
+    "runtime": 104,
+    "country": "United States, Mexico",
+    "imdb": "tt15799866",
+    "actors": [
+     "Joel Kinnaman",
+     "Kid Cudi",
+     "Harold Torres",
+     "Catalina Sandino Moreno",
+     "Yoko Hamamura"
+    ],
+    "directors": [
+     "John Woo"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-awon-igbeyanwo-jinle-2025",
+   "catalogue": {
+    "name": "Àwọn Ìgbéyànwò Jinle",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 105,
+    "country": "Nigeria/Africa (Nollywood channel Okiki Tv+)",
+    "cast": [],
+    "channel": "Okiki Tv+"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States, Mexico; the catalogue film is a Nollywood channel film (Okiki Tv+)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:25:19.243Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "611721",
+   "tubiUrl": "https://tubitv.com/movies/611721",
+   "tubi": {
+    "name": "The Inheritance",
+    "year": 2021,
+    "runtime": 87,
+    "country": "Ukraine, United States",
+    "imdb": "tt10204512",
+    "actors": [
+     "Natalia Ryumina",
+     "Nick Wittman",
+     "Valeria Dymova"
+    ],
+    "directors": [
+     "Chad Barager",
+     "Kevin Speckmaier"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-the-inheritance-2026",
+   "catalogue": {
+    "name": "The Inheritance",
+    "year": 2026,
+    "yearIsUpload": false,
+    "runtime": 88,
+    "country": "Nigeria/Africa (Nollywood channel Okiki Tv+)",
+    "cast": [],
+    "channel": "Okiki Tv+"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Ukraine, United States; the catalogue film is a Nollywood channel film (Okiki Tv+)",
+    "year 2021 on Tubi, 2026 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:25:02.338Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "367688",
+   "tubiUrl": "https://tubitv.com/movies/367688",
+   "tubi": {
+    "name": "Evil Eyes",
+    "year": 2004,
+    "runtime": 80,
+    "country": "United States",
+    "imdb": "tt0404031",
+    "actors": [
+     "Adam Baldwin",
+     "Udo Kier"
+    ],
+    "directors": [
+     "Mark Atkins"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-evil-eyes-2026",
+   "catalogue": {
+    "name": "Evil Eyes",
+    "year": 2026,
+    "yearIsUpload": false,
+    "runtime": 80,
+    "country": "Nigeria/Africa (Nollywood channel Okiki Tv+)",
+    "cast": [],
+    "channel": "Okiki Tv+"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Okiki Tv+)",
+    "year 2004 on Tubi, 2026 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:25:46.210Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "711212",
+   "tubiUrl": "https://tubitv.com/movies/711212",
+   "tubi": {
+    "name": "Valley of Death",
+    "year": 1989,
+    "runtime": 92,
+    "country": "United States",
+    "imdb": "tt0095611",
+    "actors": [
+     "Mark Caso",
+     "John Kerry",
+     "Mark Mears",
+     "Lesa Lee",
+     "William Smith"
+    ],
+    "directors": [
+     "Robert Hughes"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-valley-of-death-2026",
+   "catalogue": {
+    "name": "Valley of Death",
+    "year": 2026,
+    "yearIsUpload": false,
+    "runtime": 90,
+    "country": "Nigeria/Africa (Nollywood channel Okiki Tv+)",
+    "cast": [],
+    "channel": "Okiki Tv+"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Okiki Tv+)",
+    "year 1989 on Tubi, 2026 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:25:49.920Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "367684",
+   "tubiUrl": "https://tubitv.com/movies/367684",
+   "tubi": {
+    "name": "Dragon",
+    "year": 2006,
+    "runtime": 84,
+    "country": "United States",
+    "imdb": "tt0858436",
+    "actors": [
+     "Amelia Jackson Gray",
+     "Matt Wolf",
+     "Jon-Paul Gates",
+     "Jeff Denton",
+     "Eliza Swenson"
+    ],
+    "directors": [
+     "Leigh Scott"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-ogara-iku-2025",
+   "catalogue": {
+    "name": "Ogara Iku",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 84,
+    "country": "Nigeria/Africa (Nollywood channel Okiki Tv+)",
+    "cast": [],
+    "channel": "Okiki Tv+"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Okiki Tv+)",
+    "year 2006 on Tubi, 2025 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:25:53.145Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "675903",
+   "tubiUrl": "https://tubitv.com/movies/675903",
+   "tubi": {
+    "name": "Cursed",
+    "year": 2016,
+    "runtime": 84,
+    "country": "Australia",
+    "imdb": "tt4024312",
+    "actors": [
+     "Britt Kynde",
+     "Elora Wilson",
+     "Paul Tucker"
+    ],
+    "directors": [
+     "Britt Kynde"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-cursed-2025",
+   "catalogue": {
+    "name": "Cursed",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 87,
+    "country": "Nigeria/Africa (Nollywood channel Okiki Tv+)",
+    "cast": [],
+    "channel": "Okiki Tv+"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Australia; the catalogue film is a Nollywood channel film (Okiki Tv+)",
+    "year 2016 on Tubi, 2025 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:24:42.210Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100004404",
+   "tubiUrl": "https://tubitv.com/movies/100004404",
+   "tubi": {
+    "name": "Broken Vows",
+    "year": 1987,
+    "runtime": 95,
+    "country": "United States",
+    "imdb": "tt0092700",
+    "actors": [
+     "Tommy Lee Jones",
+     "Annette O'Toole",
+     "M. Emmet Walsh",
+     "Milo O'Shea",
+     "David Strathairn"
+    ],
+    "directors": [
+     "Jud Taylor"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-broken-vows-2025",
+   "catalogue": {
+    "name": "Broken Vows",
+    "year": 2025,
+    "yearIsUpload": false,
+    "runtime": 98,
+    "country": "Nigeria/Africa (Nollywood channel Okiki Tv+)",
+    "cast": [],
+    "channel": "Okiki Tv+"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (Okiki Tv+)",
+    "year 1987 on Tubi, 2025 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:26:12.833Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "694827",
+   "tubiUrl": "https://tubitv.com/movies/694827",
+   "tubi": {
+    "name": "Accident",
+    "year": 2017,
+    "runtime": 91,
+    "country": "South Africa, France",
+    "imdb": "tt3313054",
+    "actors": [
+     "Stephanie Schildknecht",
+     "Roxane Hayward",
+     "Tyrone Keogh",
+     "Keenan Arrison",
+     "Karl Thaning"
+    ],
+    "directors": [
+     "Dan Tondowski"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-accident-2020",
+   "catalogue": {
+    "name": "Accident",
+    "year": 2013,
+    "yearIsUpload": false,
+    "runtime": 49,
+    "country": "Nigeria/Africa (Nollywood channel TECO BENSON TV)",
+    "cast": [],
+    "channel": "TECO BENSON TV"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as South Africa, France; the catalogue film is a Nollywood channel film (TECO BENSON TV)",
+    "year 2017 on Tubi, 2013 in the catalogue",
+    "running time 91 min on Tubi, 49 min in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:25:05.773Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "449095",
+   "tubiUrl": "https://tubitv.com/movies/449095",
+   "tubi": {
+    "name": "The Curse",
+    "year": 2013,
+    "runtime": 95,
+    "country": "United States",
+    "imdb": "tt3778340",
+    "actors": [
+     "Michael Wright",
+     "Alex Maisonette",
+     "Felipe Luciano"
+    ],
+    "directors": [
+     "Alex Maisonette"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-the-curse-2025-2",
+   "catalogue": {
+    "name": "The Curse",
+    "year": 2025,
+    "yearIsUpload": true,
+    "runtime": 100,
+    "country": "Nigeria/Africa (Nollywood channel AdaKirikiriTv)",
+    "cast": [],
+    "channel": "AdaKirikiriTv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is a Nollywood channel film (AdaKirikiriTv)"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:25:56.601Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100010257",
+   "tubiUrl": "https://tubitv.com/movies/100010257",
+   "tubi": {
+    "name": "The Untamed",
+    "year": 2016,
+    "runtime": 99,
+    "country": "Mexico",
+    "imdb": "tt5265960",
+    "actors": [
+     "Ruth Ramos",
+     "Simone Bucio",
+     "Jesús Meza",
+     "Eden Villavicencio",
+     "Andrea Peláez"
+    ],
+    "directors": [
+     "Amat Escalante"
+    ]
+   },
+   "catalogueFilm": "snaija-yt-the-untamed-2024",
+   "catalogue": {
+    "name": "The Untamed",
+    "year": 2024,
+    "yearIsUpload": false,
+    "runtime": 102,
+    "country": "Nigeria/Africa (Nollywood channel AdaKirikiriTv)",
+    "cast": [],
+    "channel": "AdaKirikiriTv"
+   },
+   "route": "title-first (name + running time)",
+   "inOriginal63": true,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as Mexico; the catalogue film is a Nollywood channel film (AdaKirikiriTv)",
+    "year 2016 on Tubi, 2024 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:25:08.926Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100054434",
+   "tubiUrl": "https://tubitv.com/movies/100054434",
+   "tubi": {
+    "name": "Still Falling",
+    "year": 2021,
+    "runtime": 131,
+    "country": "Nigeria",
+    "imdb": "tt15149862",
+    "actors": [
+     "Frank Abumere",
+     "Charity Adamu",
+     "Liz Benson"
+    ],
+    "directors": [
+     "Dimbo Atiya",
+     "Karachi Atiya"
+    ]
+   },
+   "catalogueFilm": "tt15149862",
+   "catalogue": {
+    "name": "Still Falling",
+    "year": 2021,
+    "runtime": 135,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt15149862",
+    "synopses share 5 words (45%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt15149862",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:13:00.921Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "632806",
+   "tubiUrl": "https://tubitv.com/movies/632806",
+   "tubi": {
+    "name": "4th Republic",
+    "year": 2019,
+    "runtime": 125,
+    "country": "Nigeria",
+    "imdb": "tt10279102",
+    "actors": [
+     "Alfred 'Six Foot Plus' Atungu",
+     "Kate Henshaw-Nuttal",
+     "Linda Ejiofor",
+     "Kayode Aiyegbusi",
+     "Oladigbola Bukolu"
+    ],
+    "directors": [
+     "Ishaya Bako"
+    ]
+   },
+   "catalogueFilm": "tt10279102",
+   "catalogue": {
+    "name": "4th Republic",
+    "year": 2019,
+    "runtime": 120,
+    "country": "US",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt10279102"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt10279102",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:13:10.817Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "627987",
+   "tubiUrl": "https://tubitv.com/movies/627987",
+   "tubi": {
+    "name": "Sylvia",
+    "year": 2018,
+    "runtime": 109,
+    "country": "Nigeria",
+    "imdb": "tt8326250",
+    "actors": [
+     "Zainab Balogun",
+     "Chris Attoh",
+     "Ini Dima Okojie",
+     "Udoka Oyeka",
+     "Bolaji Ogunmola"
+    ],
+    "directors": [
+     "Daniel Oriahi"
+    ]
+   },
+   "catalogueFilm": "tt8326250",
+   "catalogue": {
+    "name": "Sylvia",
+    "year": 2018,
+    "runtime": 104,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt8326250"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt8326250",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:13:13.981Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100054255",
+   "tubiUrl": "https://tubitv.com/movies/100054255",
+   "tubi": {
+    "name": "Ada Omo Daddy",
+    "year": 2023,
+    "runtime": 123,
+    "country": "Nigeria",
+    "imdb": "tt30454010",
+    "actors": [
+     "Sola Sobowale",
+     "Omowunmi Dada",
+     "Dele Odule",
+     "Mercy Aigbe",
+     "Taiwo Adeyemi"
+    ],
+    "directors": [
+     "Akay Mason",
+     "Adebayo Tijani"
+    ]
+   },
+   "catalogueFilm": "tt30454010",
+   "catalogue": {
+    "name": "Ada Omo Daddy",
+    "year": 2023,
+    "runtime": 124,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt30454010"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt30454010",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:13:17.158Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100043824",
+   "tubiUrl": "https://tubitv.com/movies/100043824",
+   "tubi": {
+    "name": "Conversations in Transit",
+    "year": 2024,
+    "runtime": 101,
+    "country": "Nigeria",
+    "imdb": "tt18550692",
+    "actors": [
+     "Richard Mofe-Damijo",
+     "Osas Ighodaro",
+     "Rahama Sadau",
+     "Uzee Usman",
+     "Tana Adelana"
+    ],
+    "directors": [
+     "Robert Peters"
+    ]
+   },
+   "catalogueFilm": "snaija-tmdb-movie-1475290",
+   "catalogue": {
+    "name": "Conversations in transit",
+    "year": 2024,
+    "runtime": 101,
+    "country": "FR, NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "synopses share 13 words (100%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-tmdb-movie-1475290",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:13:26.796Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100056709",
+   "tubiUrl": "https://tubitv.com/movies/100056709",
+   "tubi": {
+    "name": "Dinner",
+    "year": 2016,
+    "runtime": 110,
+    "country": "Nigeria",
+    "imdb": "tt6137968",
+    "actors": [
+     "Okey Uzoeshi",
+     "Keira Hewatch",
+     "Richard Mofe-Damijo",
+     "Iretiola Doyle",
+     "Kehinde Bankole"
+    ],
+    "directors": [
+     "Jay Franklyn Jituboh"
+    ]
+   },
+   "catalogueFilm": "tt6137968",
+   "catalogue": {
+    "name": "Dinner",
+    "year": 2016,
+    "runtime": 110,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt6137968"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt6137968",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:13:53.147Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100021702",
+   "tubiUrl": "https://tubitv.com/movies/100021702",
+   "tubi": {
+    "name": "One Lagos Night",
+    "year": 2021,
+    "runtime": 103,
+    "country": "Nigeria",
+    "imdb": "tt14211236",
+    "actors": [
+     "Eniola Badmus",
+     "Ali Nuhu",
+     "Frank Donga",
+     "Ikponmwosa Gold",
+     "Ogbolor"
+    ],
+    "directors": [
+     "Ekene Som Mekwunye"
+    ]
+   },
+   "catalogueFilm": "tt14211236",
+   "catalogue": {
+    "name": "One Lagos Night",
+    "year": 2021,
+    "runtime": 103,
+    "country": "US",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt14211236",
+    "synopses share 12 words (100%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt14211236",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:13:56.536Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100052531",
+   "tubiUrl": "https://tubitv.com/movies/100052531",
+   "tubi": {
+    "name": "The Silent Intruder",
+    "year": 2024,
+    "runtime": 124,
+    "country": "Nigeria",
+    "imdb": "tt31925398",
+    "actors": [
+     "Pere Egbi",
+     "Uche Montana",
+     "Kachi Nnochiri",
+     "Venita Akpofure",
+     "Lucy Ameh"
+    ],
+    "directors": [
+     "Uyoyou Adia"
+    ]
+   },
+   "catalogueFilm": "snaija-tmdb-movie-1242837",
+   "catalogue": {
+    "name": "The Silent Intruder",
+    "year": 2024,
+    "runtime": 118,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "excluded (uncertain)",
+   "nowServedOn": "snaija-tubi-100052531",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:14:33.938Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100059194",
+   "tubiUrl": "https://tubitv.com/movies/100059194",
+   "tubi": {
+    "name": "Mama Drama",
+    "year": 2020,
+    "runtime": 109,
+    "country": "Nigeria",
+    "imdb": "tt12424356",
+    "actors": [
+     "Osas Ighodaro",
+     "Shaffy Bello",
+     "Kehinde Bankole",
+     "Femi Adebayo",
+     "Kunle Remi"
+    ],
+    "directors": [
+     "Seyi Babatope"
+    ]
+   },
+   "catalogueFilm": "tt12424356",
+   "catalogue": {
+    "name": "Mama Drama",
+    "year": 2020,
+    "runtime": 105,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt12424356",
+    "synopses share 5 words (45%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt12424356",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:14:56.726Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100058435",
+   "tubiUrl": "https://tubitv.com/movies/100058435",
+   "tubi": {
+    "name": "Living in Bondage: Breaking Free",
+    "year": 2019,
+    "runtime": 149,
+    "country": "Nigeria",
+    "imdb": "tt12539758",
+    "actors": [
+     "Jide Kene Achufusi",
+     "Ramsey Nouah",
+     "Kenneth Okonkwo",
+     "Enyinna Nwigwe",
+     "Shawn Faqua"
+    ],
+    "directors": [
+     "Ramsey Nouah"
+    ]
+   },
+   "catalogueFilm": "tt12539758",
+   "catalogue": {
+    "name": "Living in Bondage: Breaking Free",
+    "year": 2019,
+    "runtime": 140,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt12539758"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt12539758",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:15:23.342Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100066807",
+   "tubiUrl": "https://tubitv.com/movies/100066807",
+   "tubi": {
+    "name": "Who's the Boss",
+    "year": 2020,
+    "runtime": 111,
+    "country": "Nigeria",
+    "imdb": "tt13370858",
+    "actors": [
+     "Funke Akindele",
+     "Blossom Chukwujekwu",
+     "Sharon Ooja",
+     "Ini Dima Okojie",
+     "Segun Arinze"
+    ],
+    "directors": [
+     "Chinaza Onuzo"
+    ]
+   },
+   "catalogueFilm": "tt13370858",
+   "catalogue": {
+    "name": "Who's the Boss",
+    "year": 2020,
+    "runtime": 106,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt13370858",
+    "synopses share 11 words (92%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt13370858",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:16:09.288Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100054600",
+   "tubiUrl": "https://tubitv.com/movies/100054600",
+   "tubi": {
+    "name": "Timini",
+    "year": 2024,
+    "runtime": 122,
+    "country": "Nigeria",
+    "imdb": "tt33317105",
+    "actors": [
+     "Bimbo Ademoye",
+     "Jerry Amilo",
+     "Rock Las",
+     "Uche Montana",
+     "Deyemi Okanlawon"
+    ],
+    "directors": [
+     "Chibuike Ibe"
+    ]
+   },
+   "catalogueFilm": "tt33317105",
+   "catalogue": {
+    "name": "Timini",
+    "year": 2024,
+    "runtime": 120,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt33317105",
+    "synopses share 13 words (93%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt33317105",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:16:12.568Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100052995",
+   "tubiUrl": "https://tubitv.com/movies/100052995",
+   "tubi": {
+    "name": "Taxi Driver: Oko Ashewo",
+    "year": 2015,
+    "runtime": 98,
+    "country": "Nigeria",
+    "imdb": "tt5112438",
+    "actors": [
+     "Femi Jacobs",
+     "Odunlade Adekola",
+     "Hafiz Oyetoro",
+     "Ijeoma Grace Agu",
+     "Kelechi Udegbe"
+    ],
+    "directors": [
+     "Daniel Oriahi"
+    ]
+   },
+   "catalogueFilm": "tt5112438",
+   "catalogue": {
+    "name": "Taxi Driver: Oko Ashewo",
+    "year": 2015,
+    "runtime": 100,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt5112438"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt5112438",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:16:28.909Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100065869",
+   "tubiUrl": "https://tubitv.com/movies/100065869",
+   "tubi": {
+    "name": "Lisabi: The Uprising",
+    "year": 2024,
+    "runtime": 111,
+    "country": "Nigeria",
+    "imdb": "tt33255000",
+    "actors": [
+     "Lateef Adedimeji",
+     "Ibrahim Chatta",
+     "Adebowale Adedayo",
+     "Odunlade Adekola",
+     "Adebimpe Oyebade"
+    ],
+    "directors": [
+     "Niyi Akinmolayan"
+    ]
+   },
+   "catalogueFilm": "tt33255000",
+   "catalogue": {
+    "name": "Lisabi: The Uprising",
+    "year": 2024,
+    "runtime": 107,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt33255000"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt33255000",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:16:38.475Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "680822",
+   "tubiUrl": "https://tubitv.com/movies/680822",
+   "tubi": {
+    "name": "The Love Between Us",
+    "year": 2020,
+    "runtime": 106,
+    "country": "United States",
+    "imdb": "tt10198064",
+    "actors": [
+     "Raz Ayer",
+     "Ikenna Alily",
+     "Felix Omozusi",
+     "Keturah King",
+     "Segen Gebremariam"
+    ],
+    "directors": [
+     "Christian Igbinovia"
+    ]
+   },
+   "catalogueFilm": "tt10198064",
+   "catalogue": {
+    "name": "The Love Between Us",
+    "year": 2020,
+    "runtime": 106,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt10198064",
+    "synopses share 4 words (44%)"
+   ],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is from NG"
+   ],
+   "outcome": "preserved",
+   "nowServedOn": "tt10198064",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:16:41.891Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100067469",
+   "tubiUrl": "https://tubitv.com/movies/100067469",
+   "tubi": {
+    "name": "The Accidental Spy",
+    "year": 2026,
+    "runtime": 98,
+    "country": "United Kingdom, United States",
+    "imdb": "tt32915592",
+    "actors": [
+     "Blerim Skoro"
+    ],
+    "directors": [
+     "Anthony Wonke"
+    ]
+   },
+   "catalogueFilm": "tt6921426",
+   "catalogue": {
+    "name": "The Accidental Spy",
+    "year": 2017,
+    "runtime": 144,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi's IMDb ID tt32915592 is not tt6921426",
+    "Tubi lists the production country as United Kingdom, United States; the catalogue film is from NG",
+    "year 2026 on Tubi, 2017 in the catalogue",
+    "running time 98 min on Tubi, 144 min in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:16:51.414Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100056711",
+   "tubiUrl": "https://tubitv.com/movies/100056711",
+   "tubi": {
+    "name": "The Accidental Spy",
+    "year": 2017,
+    "runtime": 104,
+    "country": "Nigeria",
+    "imdb": "tt6921426",
+    "actors": [
+     "Ramsey Nouah",
+     "Christine Allado",
+     "Ayo Makun",
+     "Emmanuel Edunjobi"
+    ],
+    "directors": [
+     "Roger Russell"
+    ]
+   },
+   "catalogueFilm": "tt6921426",
+   "catalogue": {
+    "name": "The Accidental Spy",
+    "year": 2017,
+    "runtime": 144,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt6921426",
+    "synopses share 5 words (36%)"
+   ],
+   "conflicts": [
+    "running time 104 min on Tubi, 144 min in the catalogue"
+   ],
+   "outcome": "preserved",
+   "nowServedOn": "tt6921426",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:19:17.569Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "627666",
+   "tubiUrl": "https://tubitv.com/movies/627666",
+   "tubi": {
+    "name": "Moms at War",
+    "year": 2018,
+    "runtime": 88,
+    "country": "Nigeria",
+    "imdb": "tt8844480",
+    "actors": [
+     "Omoni Oboli",
+     "Funke Akindele",
+     "Yul Edochie",
+     "Eucharia Anunobi Ekwu",
+     "Michelle Dede"
+    ],
+    "directors": [
+     "Omoni Oboli"
+    ]
+   },
+   "catalogueFilm": "tt8844480",
+   "catalogue": {
+    "name": "Moms at War",
+    "year": 2018,
+    "runtime": null,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt8844480"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt8844480",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:16:58.053Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "519978",
+   "tubiUrl": "https://tubitv.com/movies/519978",
+   "tubi": {
+    "name": "The Big Fat Lie",
+    "year": 2018,
+    "runtime": 89,
+    "country": "New Zealand",
+    "imdb": "tt10874134",
+    "actors": [
+     "Grant Dixon",
+     "Mark Hyman"
+    ],
+    "directors": [
+     "Jennifer Isenhart"
+    ]
+   },
+   "catalogueFilm": "tt10348020",
+   "catalogue": {
+    "name": "The Big Fat Lie",
+    "year": 2019,
+    "runtime": null,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi's IMDb ID tt10874134 is not tt10348020",
+    "Tubi lists the production country as New Zealand; the catalogue film is from NG"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:01.293Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100062963",
+   "tubiUrl": "https://tubitv.com/movies/100062963",
+   "tubi": {
+    "name": "The Man for the Job",
+    "year": 2022,
+    "runtime": 127,
+    "country": "Nigeria",
+    "imdb": "tt19800436",
+    "actors": [
+     "Uzor Arukwe",
+     "Ini Edo",
+     "Temi Otedola",
+     "Ibrahim Suleiman",
+     "Nosa Rex"
+    ],
+    "directors": [
+     "Niyi Akinmolayan"
+    ]
+   },
+   "catalogueFilm": "tt19800436",
+   "catalogue": {
+    "name": "The Man for the Job",
+    "year": 2022,
+    "runtime": 75,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt19800436",
+    "synopses share 6 words (46%)"
+   ],
+   "conflicts": [
+    "running time 127 min on Tubi, 75 min in the catalogue"
+   ],
+   "outcome": "preserved",
+   "nowServedOn": "tt19800436",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:07.643Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100065514",
+   "tubiUrl": "https://tubitv.com/movies/100065514",
+   "tubi": {
+    "name": "Love You Me Single",
+    "year": 2023,
+    "runtime": 91,
+    "country": "Nigeria",
+    "imdb": "tt33087092",
+    "actors": [
+     "Mary Lazarus",
+     "Anthony Manjoro",
+     "Christian Prince Ochiagha",
+     "Ruth Jacob",
+     "Chioma Nwosu"
+    ],
+    "directors": [
+     "Saheed Apanpa"
+    ]
+   },
+   "catalogueFilm": "tt33087092",
+   "catalogue": {
+    "name": "LOVE YOU ME SINGLE",
+    "year": 2023,
+    "runtime": 83,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt33087092",
+    "synopses share 7 words (50%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt33087092",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:10.834Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100066811",
+   "tubiUrl": "https://tubitv.com/movies/100066811",
+   "tubi": {
+    "name": "Out of Luck",
+    "year": 2015,
+    "runtime": 112,
+    "country": "Nigeria",
+    "imdb": "tt9440450",
+    "actors": [
+     "Tope Tedela",
+     "Linda Ejiofor",
+     "Femi Branch",
+     "Adesua Etomi-Wellington",
+     "Jide Kosoko"
+    ],
+    "directors": [
+     "Niyi Akinmolayan"
+    ]
+   },
+   "catalogueFilm": "tt9440450",
+   "catalogue": {
+    "name": "Out of Luck",
+    "year": 2015,
+    "runtime": 106,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt9440450"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt9440450",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:20.269Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100022211",
+   "tubiUrl": "https://tubitv.com/movies/100022211",
+   "tubi": {
+    "name": "The Visit",
+    "year": 2015,
+    "runtime": 84,
+    "country": "Denmark, Austria, Ireland, Finland, Norway, Sweden, Netherlands",
+    "imdb": "tt3833746",
+    "actors": [
+     "Michael Dangl",
+     "Christian Reiner"
+    ],
+    "directors": [
+     "Michael Madsen"
+    ]
+   },
+   "catalogueFilm": "tt15119398",
+   "catalogue": {
+    "name": "The Visit",
+    "year": 2015,
+    "runtime": 130,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi's IMDb ID tt3833746 is not tt15119398",
+    "Tubi lists the production country as Denmark, Austria, Ireland, Finland, Norway, Sweden, Netherlands; the catalogue film is from NG",
+    "running time 84 min on Tubi, 130 min in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:23.739Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "627965",
+   "tubiUrl": "https://tubitv.com/movies/627965",
+   "tubi": {
+    "name": "Three Thieves",
+    "year": 2019,
+    "runtime": 108,
+    "country": "Nigeria",
+    "imdb": "tt11133472",
+    "actors": [
+     "Frank Donga",
+     "Koye Kekere Ekun",
+     "Shawn Faqua",
+     "Omotunde Adebowale David",
+     "Odunlade Adekola"
+    ],
+    "directors": [
+     "Udoka Oyeka"
+    ]
+   },
+   "catalogueFilm": "tt11133472",
+   "catalogue": {
+    "name": "Three Thieves",
+    "year": 2019,
+    "runtime": 108,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt11133472"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt11133472",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:26.881Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "633216",
+   "tubiUrl": "https://tubitv.com/movies/633216",
+   "tubi": {
+    "name": "Antique",
+    "year": 2008,
+    "runtime": 111,
+    "country": "Korea, Republic Of",
+    "imdb": "tt1205551",
+    "actors": [
+     "Ju Ji-hoon",
+     "Kim Jae-wook",
+     "Yoo Ah-In",
+     "Choi Ji-ho"
+    ],
+    "directors": [
+     "Min Kyu-dong"
+    ]
+   },
+   "catalogueFilm": "tt6794388",
+   "catalogue": {
+    "name": "The Antique",
+    "year": 2014,
+    "runtime": 105,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi's IMDb ID tt1205551 is not tt6794388",
+    "Tubi lists the production country as Korea, Republic Of; the catalogue film is from NG",
+    "year 2008 on Tubi, 2014 in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:17:36.584Z",
+    "ok": false,
+    "reason": "unavailable:content unavailable"
+   }
+  },
+  {
+   "tubiId": "100053306",
+   "tubiUrl": "https://tubitv.com/movies/100053306",
+   "tubi": {
+    "name": "The Arbitration",
+    "year": 2016,
+    "runtime": 105,
+    "country": "Nigeria",
+    "imdb": "tt5811182",
+    "actors": [
+     "Adesua Etomi-Wellington",
+     "O.C. Ukeje",
+     "Iretiola Doyle",
+     "Beverly Naya",
+     "Somkele Iyamah-Idhalama"
+    ],
+    "directors": [
+     "Niyi Akinmolayan"
+    ]
+   },
+   "catalogueFilm": "tt5811182",
+   "catalogue": {
+    "name": "The Arbitration",
+    "year": 2016,
+    "runtime": 100,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt5811182"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt5811182",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:19:04.516Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100055486",
+   "tubiUrl": "https://tubitv.com/movies/100055486",
+   "tubi": {
+    "name": "The Department",
+    "year": 2015,
+    "runtime": 103,
+    "country": "Nigeria",
+    "imdb": "tt3811544",
+    "actors": [
+     "Majid Michel",
+     "Osas Ighodaro",
+     "O.C. Ukeje",
+     "Jide Kosoko",
+     "Funky Mallam"
+    ],
+    "directors": [
+     "Remi Vaughan-Richards"
+    ]
+   },
+   "catalogueFilm": "tt3811544",
+   "catalogue": {
+    "name": "The Department",
+    "year": 2015,
+    "runtime": 98,
+    "country": "US",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt3811544"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt3811544",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:19:40.348Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100021478",
+   "tubiUrl": "https://tubitv.com/movies/100021478",
+   "tubi": {
+    "name": "Different Worlds",
+    "year": 2024,
+    "runtime": 43,
+    "country": "United States",
+    "imdb": null,
+    "actors": [
+     "Criminal Manne",
+     "Know YTW",
+     "P. London",
+     "Turkey Bag Chop",
+     "Bigg Antt"
+    ],
+    "directors": [
+     "Criminal Manne"
+    ]
+   },
+   "catalogueFilm": "tt9012782",
+   "catalogue": {
+    "name": "Different Worlds",
+    "year": 2020,
+    "runtime": 116,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "Tubi lists the production country as United States; the catalogue film is from NG",
+    "year 2024 on Tubi, 2020 in the catalogue",
+    "running time 43 min on Tubi, 116 min in the catalogue"
+   ],
+   "outcome": "removed (different film)",
+   "nowServedOn": null,
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:19:57.115Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100022915",
+   "tubiUrl": "https://tubitv.com/movies/100022915",
+   "tubi": {
+    "name": "Soft Work",
+    "year": 2020,
+    "runtime": 96,
+    "country": "Nigeria",
+    "imdb": "tt14274698",
+    "actors": [
+     "Alexx Ekubo",
+     "Frank Donga",
+     "Ik Ogbonna",
+     "Mofe Duncan",
+     "Rolake Faluyi"
+    ],
+    "directors": [
+     "Darasen Richards"
+    ]
+   },
+   "catalogueFilm": "tt14274698",
+   "catalogue": {
+    "name": "Soft Work",
+    "year": 2020,
+    "runtime": 100,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt14274698"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt14274698",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:00.287Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "632808",
+   "tubiUrl": "https://tubitv.com/movies/632808",
+   "tubi": {
+    "name": "Couple of Days",
+    "year": 2016,
+    "runtime": 106,
+    "country": "Nigeria",
+    "imdb": "tt9741588",
+    "actors": [
+     "Ademola Adedoyin",
+     "Unoaku Anyadike",
+     "Lilian Esoro",
+     "Adesua Etomi-Wellington",
+     "Falz"
+    ],
+    "directors": [
+     "Tolu Lordtanner"
+    ]
+   },
+   "catalogueFilm": "tt9741588",
+   "catalogue": {
+    "name": "Couple of Days",
+    "year": 2016,
+    "runtime": 103,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt9741588",
+    "synopses share 9 words (60%)",
+    "synopsis names on both: Trouble, Ibadan"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt9741588",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:03.416Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "627971",
+   "tubiUrl": "https://tubitv.com/movies/627971",
+   "tubi": {
+    "name": "Power of 1",
+    "year": 2018,
+    "runtime": 136,
+    "country": "Nigeria",
+    "imdb": "tt9220770",
+    "actors": [
+     "Padita Agu",
+     "Lucy Ameh",
+     "Jibola Dabo",
+     "Michelle Dede",
+     "Alexx Ekubo"
+    ],
+    "directors": [
+     "Izu Ojukwu"
+    ]
+   },
+   "catalogueFilm": "tt9220770",
+   "catalogue": {
+    "name": "Power of 1",
+    "year": 2018,
+    "runtime": 135,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt9220770",
+    "credited on both: Michelle Dede, Alexx Ekubo, Izu Ojukwu"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt9220770",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:13.654Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "574320",
+   "tubiUrl": "https://tubitv.com/movies/574320",
+   "tubi": {
+    "name": "Blood & Oil",
+    "year": 2019,
+    "runtime": 95,
+    "country": "Nigeria",
+    "imdb": "tt9149306",
+    "actors": [
+     "William R. Moses",
+     "Richard Mofe-Damijo",
+     "Dayton Sinkia"
+    ],
+    "directors": [
+     "Curtis Graham"
+    ]
+   },
+   "catalogueFilm": "snaija-tmdb-movie-597235",
+   "catalogue": {
+    "name": "Blood & Oil",
+    "year": 2019,
+    "runtime": 93,
+    "country": null,
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "synopses share 6 words (40%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "snaija-tmdb-movie-597235",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:20:56.770Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "576694",
+   "tubiUrl": "https://tubitv.com/movies/576694",
+   "tubi": {
+    "name": "Knockout Blessing",
+    "year": 2018,
+    "runtime": 105,
+    "country": "Nigeria",
+    "imdb": "tt9208732",
+    "actors": [
+     "Ade Laoye",
+     "Bucci Franklin",
+     "Ademola Adedoyin",
+     "Linda Ejiofor",
+     "Meg Otanwa"
+    ],
+    "directors": [
+     "Dare Olaitan"
+    ]
+   },
+   "catalogueFilm": "tt9208732",
+   "catalogue": {
+    "name": "Knockout Blessing",
+    "year": 2018,
+    "runtime": null,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "sitemap slug + name/year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt9208732",
+    "synopses share 6 words (43%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt9208732",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:22:16.103Z",
+    "ok": true,
+    "reason": null
+   }
+  },
+  {
+   "tubiId": "100044747",
+   "tubiUrl": "https://tubitv.com/movies/100044747",
+   "tubi": {
+    "name": "Memories Unforgotten",
+    "year": 2022,
+    "runtime": 124,
+    "country": "Nigeria",
+    "imdb": "tt24019236",
+    "actors": [
+     "Ebube Nwagbo",
+     "Eddie Watson",
+     "Chioma Nwosu",
+     "Ijeoma Richards",
+     "Lydia Achebe"
+    ],
+    "directors": [
+     "Emmanuel Anyaka"
+    ]
+   },
+   "catalogueFilm": "tt24019236",
+   "catalogue": {
+    "name": "Memories Unforgotten",
+    "year": 2022,
+    "runtime": 124,
+    "country": "NG",
+    "cast": []
+   },
+   "route": "collection name + year",
+   "inOriginal63": false,
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "same IMDb ID tt24019236",
+    "synopses share 9 words (69%)"
+   ],
+   "conflicts": [],
+   "outcome": "preserved",
+   "nowServedOn": "tt24019236",
+   "tubiLinkCheck": {
+    "at": "2026-12-05T18:22:59.308Z",
+    "ok": true,
+    "reason": null
+   }
+  }
+ ],
+ "extraListing": {
+  "tubiId": "488347",
+  "tubi": "One Good Turn (1996, United States)",
+  "was": "listed as a film of its own (snaija-tubi-488347) after its name-only match target disappeared",
+  "outcome": "removed"
+ },
+ "youtubeStreams": {
+  "tt13890834": [],
+  "tt24215588": [],
+  "tt37539115": [],
+  "tt15149712": [],
+  "tt38201042": [],
+  "tt11829884": [],
+  "tt32167216": [],
+  "tt23849124": [],
+  "tt33887354": [],
+  "tt14643640": [],
+  "tt15670174": [],
+  "tt34773041": [],
+  "tt37364062": [],
+  "tt26693465": [],
+  "snaija-tmdb-movie-1250484": [],
+  "tt3136112": [],
+  "snaija-yt-she-said-no-2026": [
+   "PqubFkp-R5Y"
+  ],
+  "snaija-yt-the-sisters-2025": [
+   "CRSgg1yL03E"
+  ],
+  "snaija-yt-i-met-a-girl-2024": [
+   "W12SyCI1WZM"
+  ],
+  "snaija-yt-lucky-star-2024": [
+   "_0gacz2-RXc"
+  ],
+  "snaija-yt-social-media-2023": [
+   "iGVALUOKKbY"
+  ],
+  "snaija-yt-no-way-out-2026": [
+   "IxWjMw6ClJQ"
+  ],
+  "snaija-yt-i-want-your-man-2025": [
+   "s2i9a9HeLvA"
+  ],
+  "snaija-yt-body-and-soul-2025": [
+   "o9-jd12ibKU"
+  ],
+  "snaija-yt-whatever-it-takes-2025": [
+   "5wTsoBB4Vx8"
+  ],
+  "snaija-yt-love-triangle-2024": [
+   "RLt63rOgjt4"
+  ],
+  "snaija-yt-kidnapped-2020": [
+   "oA9sSHrn7Rw",
+   "CeYrDd_xjiU",
+   "FSgT7UtjVpE"
+  ],
+  "snaija-yt-the-intruder-2025": [
+   "41NVHqdb6xg"
+  ],
+  "snaija-yt-beautiful-liar-2024": [
+   "lQltfHHVH64"
+  ],
+  "snaija-yt-a-second-chance-2024": [
+   "2idgs3B5nGA"
+  ],
+  "snaija-yt-first-love-2025": [
+   "FFF_cIVrWvg"
+  ],
+  "snaija-yt-finding-love-2023": [
+   "NTa_KPXGUhU"
+  ],
+  "snaija-yt-koko-2022": [
+   "q-sXa3iEgpo"
+  ],
+  "snaija-yt-the-best-men-2021": [
+   "rtbprd_QTkA"
+  ],
+  "snaija-yt-out-of-time-2026": [
+   "Etj3X7j--50"
+  ],
+  "snaija-yt-cruel-2025": [
+   "vOLEc0z6zmg"
+  ],
+  "snaija-yt-the-initiation-2015": [
+   "GTGXbJi8HmA"
+  ],
+  "snaija-yt-all-that-glitters-2024": [
+   "n4moMT4tnzk"
+  ],
+  "snaija-yt-two-sisters-2026": [
+   "RxXVdbgr4kY"
+  ],
+  "snaija-yt-boundaries-2025": [
+   "tTv14kYpdS8"
+  ],
+  "snaija-yt-falling-for-you-2025-2": [
+   "BhLzODzRnME",
+   "MSu3KkiG9Ts",
+   "MZgFRA22M0A"
+  ],
+  "snaija-yt-no-truer-love-2024": [
+   "0Gk5Yox58ZA"
+  ],
+  "snaija-yt-in-her-absence-2023": [
+   "tLfyht339as"
+  ],
+  "snaija-yt-playing-with-fire-2016": [
+   "aIL-hb5zzV4",
+   "MjJvkS9ohjY"
+  ],
+  "snaija-yt-entanglement-2015": [
+   "MHBAr1tQzYE",
+   "_sLvTxedwy8"
+  ],
+  "snaija-yt-now-and-forever-2015": [
+   "jfh1WjEfkfs",
+   "4Jgj1wsnPgc"
+  ],
+  "snaija-yt-betrayed-2026": [
+   "DjK5VwdHxEw"
+  ],
+  "snaija-yt-nora-2025": [
+   "ZDop-F9chS4"
+  ],
+  "snaija-yt-mara-2025": [
+   "ybPpalqjmw4"
+  ],
+  "snaija-yt-dead-end-2025": [
+   "JOD34Vj-ues"
+  ],
+  "snaija-yt-trapped-2024": [
+   "wXmZEtgIbN8"
+  ],
+  "snaija-yt-the-monster-2025": [
+   "rz8kYXlrLAY"
+  ],
+  "snaija-yt-not-my-blood-2024": [
+   "Dk6ST8lt0eY"
+  ],
+  "snaija-yt-my-kingdom-2025": [
+   "ss4X8rvl50E"
+  ],
+  "snaija-yt-crazy-couple-2024": [
+   "9XsmZ7plmJY"
+  ],
+  "snaija-yt-flesh-and-blood-2023": [
+   "ASHQePgyaa0"
+  ],
+  "snaija-yt-love-in-strange-places-2025": [
+   "jUvfaUIYlKU"
+  ],
+  "snaija-yt-mama-cash-2025": [
+   "rWqhPV71ioE"
+  ],
+  "snaija-yt-blind-date-2020": [
+   "5FPmlCm7Gfw",
+   "92HPjN1e17o"
+  ],
+  "snaija-yt-endless-love-2022": [
+   "fFFfEDfh4Wo"
+  ],
+  "snaija-yt-obsession-2022": [
+   "5KWOhIuWMyY"
+  ],
+  "snaija-yt-love-birds-2020": [
+   "3Oeb_8JNyTI"
+  ],
+  "snaija-yt-heartless-2018": [
+   "zRygfPED3C0"
+  ],
+  "snaija-yt-you-never-know-2017": [
+   "FzXx741s1Bo"
+  ],
+  "snaija-yt-wrong-number-2024": [
+   "33a8ddbJPSM"
+  ],
+  "snaija-yt-in-between-2023": [
+   "Vwou-_N2po8"
+  ],
+  "snaija-yt-broken-2023": [
+   "QOLmm1dmgoY"
+  ],
+  "snaija-yt-mary-mary-2023": [
+   "BgjIk6-Sn6U"
+  ],
+  "snaija-yt-love-trap-2025": [
+   "2wl1pnuoPrw"
+  ],
+  "snaija-yt-crazy-love-2025": [
+   "e4b_Mk_bzbo"
+  ],
+  "snaija-yt-the-surrogate-2024": [
+   "U5q0Kq9aRfY"
+  ],
+  "snaija-yt-when-love-ends-2023": [
+   "RqSFL9e1iX4",
+   "KERy9aQB59Y",
+   "8_iNDl9R8Js",
+   "fOvkjlMLebE"
+  ],
+  "snaija-yt-entangled-2022": [
+   "9yrbdK2Ix5g"
+  ],
+  "snaija-yt-ignition-2022": [
+   "qvw1zBfkrH0"
+  ],
+  "snaija-yt-legion-2021": [
+   "zJFeVvwTsK0"
+  ],
+  "snaija-yt-insight-2026": [
+   "sNywUET_7fg"
+  ],
+  "snaija-yt-what-lies-within-2026": [
+   "0-z20cGmrxA"
+  ],
+  "snaija-yt-george-2026": [
+   "YLw3v1CGNoM"
+  ],
+  "snaija-yt-surrogate-2024": [
+   "Uy8SjfizuhI"
+  ],
+  "snaija-yt-the-intruder-2026": [
+   "zXja2tCGYnw"
+  ],
+  "snaija-yt-love-birds-2026": [
+   "DYtcrNTK3GU"
+  ],
+  "snaija-yt-meant-to-be-2026": [
+   "q4OXkloXcWQ"
+  ],
+  "snaija-yt-till-we-meet-again-2026": [
+   "ZvlqtX7Meew"
+  ],
+  "snaija-yt-kiss-and-tell-2025": [
+   "TJdYS1ZQnT0"
+  ],
+  "snaija-yt-entanglement-2025": [
+   "VWoIOabzYO8"
+  ],
+  "snaija-yt-checkmate-2025": [
+   "FsSybBqRdcY"
+  ],
+  "snaija-yt-boomerang-2023-2": [
+   "fJl9wOEjYPk"
+  ],
+  "snaija-yt-love-thy-neighbor-2025": [
+   "e-CmCnURni8"
+  ],
+  "snaija-yt-forever-yours-2025": [
+   "_KFL0VJYJBc"
+  ],
+  "snaija-yt-love-stood-still-2025": [
+   "ScAcee_5Q4A"
+  ],
+  "snaija-yt-situationship-2025": [
+   "oknYax6hNHY"
+  ],
+  "snaija-yt-grease-to-grace-2025": [
+   "rLE0_2wL3J0"
+  ],
+  "snaija-yt-for-the-love-of-zaram-2025": [
+   "m6Y6B_zHV50"
+  ],
+  "snaija-yt-a-million-mercies-2025": [
+   "0ODz4emKdfU"
+  ],
+  "snaija-yt-chef-for-hire-2025": [
+   "TwsmoX5XdDQ"
+  ],
+  "snaija-yt-secrets-of-the-crown-2025": [
+   "9bTpc5VCiqs"
+  ],
+  "snaija-yt-here-comes-the-bride-2025": [
+   "qtj9_Fm3hik"
+  ],
+  "snaija-yt-a-ride-to-love-2024": [
+   "R-wFUPwmtv8"
+  ],
+  "snaija-yt-heartbeat-2024": [
+   "ONNUmIy7QU8"
+  ],
+  "snaija-yt-hidden-desires-2024-2": [
+   "leIbTT4sKiQ"
+  ],
+  "snaija-yt-one-night-in-lagos-2024": [
+   "rUCH5SfhT6g"
+  ],
+  "snaija-yt-no-way-out-2020": [
+   "DvFnLKjAZ8U"
+  ],
+  "snaija-yt-insatiable-2026": [
+   "2usm5nNxbc8"
+  ],
+  "snaija-yt-blood-betrayal-2026": [],
+  "snaija-yt-awon-igbeyanwo-jinle-2025": [
+   "W9iPQa4G5VI",
+   "THIH8FsTWAY",
+   "otPyWPouIL4",
+   "LuRGeuF5AJY"
+  ],
+  "snaija-yt-the-inheritance-2026": [
+   "GSzkYsS6JII",
+   "gtzcqUXJAFQ"
+  ],
+  "snaija-yt-evil-eyes-2026": [
+   "JdNQOUelPkU",
+   "oENr4ANV75I"
+  ],
+  "snaija-yt-valley-of-death-2026": [
+   "qy23xzwjcrE"
+  ],
+  "snaija-yt-ogara-iku-2025": [
+   "m12Ib7RToT0",
+   "VO22JcM9Fz8",
+   "JF0jlCANrfc"
+  ],
+  "snaija-yt-cursed-2025": [
+   "S1RgvsuuY1I"
+  ],
+  "snaija-yt-broken-vows-2025": [
+   "kf1OK79dclA"
+  ],
+  "snaija-yt-accident-2020": [
+   "l3IYRZbZlxM"
+  ],
+  "snaija-yt-the-curse-2025-2": [
+   "2NvYjFBYMdg"
+  ],
+  "snaija-yt-the-untamed-2024": [
+   "5-wx4ZU3CQU"
+  ],
+  "tt15149862": [],
+  "tt10279102": [],
+  "tt8326250": [],
+  "tt30454010": [],
+  "snaija-tmdb-movie-1475290": [],
+  "tt6137968": [],
+  "tt14211236": [],
+  "snaija-tmdb-movie-1242837": [],
+  "tt12424356": [],
+  "tt12539758": [],
+  "tt13370858": [],
+  "tt33317105": [],
+  "tt5112438": [],
+  "tt33255000": [],
+  "tt10198064": [],
+  "tt6921426": [],
+  "tt8844480": [],
+  "tt10348020": [],
+  "tt19800436": [],
+  "tt33087092": [],
+  "tt9440450": [],
+  "tt15119398": [],
+  "tt11133472": [],
+  "tt6794388": [],
+  "tt5811182": [],
+  "tt3811544": [],
+  "tt9012782": [],
+  "tt14274698": [],
+  "tt9741588": [],
+  "tt9220770": [],
+  "snaija-tmdb-movie-597235": [],
+  "tt9208732": [],
+  "tt24019236": []
+ }
+}

@@ -45,6 +45,9 @@ function entriesFrom(data, collection) {
       description: v.description || undefined,
       cast: (v.actors || []).slice(0, 8),
       director: (v.directors || []).slice(0, 3),
+      // 0.22.6: identity evidence (scripts/tubi-identity.js).
+      country: v.country || null,
+      imdbId: v.imdb_id || null,
       poster: https(v.posterarts?.[0]),
       background: https(v.backgrounds?.[0]),
       collection,
@@ -117,6 +120,7 @@ async function main() {
       .filter((e) => (e.offers || []).some((o) => /tubi/i.test(o.providerName || '')));
   } catch { /* none */ }
   const known = new Set([...byId.values()].map((t) => `${normalize(t.name)}|${t.year || ''}`));
+  const rejected = new Set(previous.rejected || []);
   let found = 0;
   // Tubi's public sitemap lists every film's address (/movies/<id>/<slug>): match wanted films by slug.
   const { slugify } = require('../src/text');
@@ -138,14 +142,24 @@ async function main() {
     console.error(`Tubi sitemap: ${err.message}`);
   }
   for (const e of wanted) {
-    const base = slugify(e.title.name);
-    const hitSlug = [base, base.replace(/^the-/, ''), `${base}-${e.title.year}`, base.replace(/-and-/g, '-'), base.replace(/-a-/g, '-')]
+    const slug = slugify(e.title.name);
+    const hitSlug = [slug, slug.replace(/^the-/, ''), `${slug}-${e.title.year}`, slug.replace(/-and-/g, '-'), slug.replace(/-a-/g, '-')]
       .map((k) => bySlug.get(k)).find(Boolean);
-    if (hitSlug && !known.has(`${normalize(e.title.name)}|${e.title.year || ''}`)) {
-      const t = e.title;
-      byId.set(hitSlug.id, { ...byId.get(hitSlug.id), tubiId: hitSlug.id, type: hitSlug.kind === 'series' ? 'series' : 'movie', name: t.name, year: t.year, languages: t.languages, genres: t.genres || [], runtime: t.runtime, description: t.description, poster: t.poster, background: t.background, collection: 'sitemap', firstSeen: byId.get(hitSlug.id)?.firstSeen || now, lastListed: now });
-      known.add(`${normalize(t.name)}|${t.year || ''}`);
-      found += 1;
+    if (hitSlug && !known.has(`${normalize(e.title.name)}|${e.title.year || ''}`) && !rejected.has(`sitemap|${hitSlug.id}`)) {
+      // 0.22.6: a slug only names a candidate. Store Tubi's own page data (IMDb ID, country, cast, synopsis) so
+      // scripts/tubi-identity.js can decide whether it is the film the catalogue lists; the slug alone matched
+      // Hollywood and other films of the same name before.
+      let entry = null;
+      try {
+        const page = await edgeGet(base, token, `https://tubitv.com/${hitSlug.kind}/${hitSlug.id}`);
+        const v = page?.video?.byId?.[hitSlug.id] || Object.values(page?.video?.byId || {}).find((x) => String(x?.id) === hitSlug.id);
+        if (v) [entry] = entriesFrom({ container: { containerChildrenIdMap: { sitemap: [hitSlug.id] } }, video: { byId: { [hitSlug.id]: v } } }, 'sitemap');
+      } catch { /* page not read: try again another night */ }
+      if (entry) {
+        byId.set(hitSlug.id, { ...byId.get(hitSlug.id), ...entry, poster: entry.poster || e.title.poster, wantedId: e.title.id, firstSeen: byId.get(hitSlug.id)?.firstSeen || now, lastListed: now });
+        known.add(`${normalize(e.title.name)}|${e.title.year || ''}`);
+        found += 1;
+      }
       continue;
     }
     if (bySlug.size) continue;
@@ -171,7 +185,12 @@ async function main() {
   try {
     const yt = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'youtube.json'), 'utf8')).titles || [];
     const linked = new Set([...byId.values()].map((t) => t.matchTitleId).filter(Boolean));
-    const rejected = new Set(previous.rejected || []);
+    const { identify } = require('../src/tubi-identity');
+    const { tubiMeta } = require('./tubi-identity');
+    let uploads = {};
+    try { uploads = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'youtube-videos.json'), 'utf8')); } catch { /* none */ }
+    const upText = new Map();
+    for (const c of Object.values(uploads)) for (const u of c.videos || []) upText.set(u.id, `${u.title || ''} ${u.description || ''}`);
     for (const t of yt) {
       if (checked >= 400) break;
       if (t.type !== 'movie' || linked.has(t.id)) continue;
@@ -186,11 +205,12 @@ async function main() {
         v = data?.video?.byId?.[hit.id] || Object.values(data?.video?.byId || {}).find((x) => String(x.id) === hit.id);
       } catch { continue; }
       if (!v?.duration) continue;
-      const tubiMin = v.duration / 60;
-      const diff = Math.abs(tubiMin - minutes);
-      const sharesCast = (v.actors || []).some((a) => (t.cast || []).some((c) => normalize(c) === normalize(a)));
-      if (diff <= Math.max(4, 0.05 * Math.max(tubiMin, minutes)) || (sharesCast && diff <= 0.15 * Math.max(tubiMin, minutes))) {
-        const [entry] = entriesFrom({ container: { containerChildrenIdMap: { match: [hit.id] } }, video: { byId: { [hit.id]: v } } }, 'match');
+      // 0.22.6: name and running time are not identity (they attached Eddie Murphy's Boomerang to a Nollywood
+      // Boomerang). Tubi's own page data must show the same film: src/tubi-identity.js.
+      const [entry] = entriesFrom({ container: { containerChildrenIdMap: { match: [hit.id] } }, video: { byId: { [hit.id]: v } } }, 'match');
+      const text = (t.parts || []).map((p) => upText.get(p.videoId) || '').join(' ');
+      const verdict = entry ? identify(tubiMeta(entry), t, text).verdict : 'uncertain';
+      if (verdict === 'same') {
         byId.set(hit.id, { ...byId.get(hit.id), ...entry, matchTitleId: t.id, firstSeen: byId.get(hit.id)?.firstSeen || now, lastListed: now });
         matched += 1;
       } else rejected.add(`${t.id}|${hit.id}`);
@@ -201,7 +221,23 @@ async function main() {
   }
   console.log(`Tubi title-first: ${checked} channel films checked against Tubi pages, ${matched} confirmed as the same film`);
   console.log(`Tubi UK: ${done.size} collections read; ${found} of ${wanted.length} catalogue films matched on Tubi search; ${byId.size} titles known`);
-  fs.writeFileSync(OUT, `${JSON.stringify({ generatedAt: now, titles: [...byId.values()], rejected: previous.rejected || [] }, null, 1)}\n`);
+  // 0.22.6: decide each Tubi title's catalogue film (if any) from evidence; a Tubi film found only by name that is
+  // a different film is dropped and remembered, so it is not fetched again.
+  const doc = { generatedAt: now, titles: [...byId.values()], rejected: [...rejected] };
+  try {
+    require('./tubi-identity').assignIdentities(doc, path.join(__dirname, '..', 'data'));
+    const keep = [];
+    for (const e of doc.titles) {
+      if (e.collection === 'match' && e.identity?.verdict === 'different') doc.rejected.push(`${e.matchTitleId}|${e.tubiId}`);
+      else if (e.collection === 'sitemap' && e.identity?.verdict === 'different') doc.rejected.push(`sitemap|${e.tubiId}`);
+      else keep.push(e);
+    }
+    doc.titles = keep;
+    doc.rejected = [...new Set(doc.rejected)];
+  } catch (err) {
+    console.error(`Tubi identity: ${err.message}`);
+  }
+  fs.writeFileSync(OUT, `${JSON.stringify(doc, null, 1)}\n`);
 }
 
 if (require.main === module) main();

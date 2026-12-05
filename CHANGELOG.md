@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.6
+- Tubi matching integrity (reports/tubi-identity-0.22.6.md and .json). Every Tubi page was read for its own IMDb ID, country, year, cast, directors, synopsis and running time (research/identity/tubi-pages.json) and compared with the catalogue film it was on. Of 151 Tubi links on catalogue films: 80 were a different film and are removed (60 of the 63 found in 0.22.5, plus 20 more), 17 are uncertain and no longer attached, 53 are verified and kept, and 1 hand-added link is unchanged. *One Good Turn* (1996, US), shown as a film of its own, is removed.
+- src/tubi-identity.js and scripts/tubi-identity.js: a Tubi link joins a catalogue film only with positive evidence (same IMDb ID, a credited person in common, or the same synopsis) and nothing against it (a different IMDb ID, a non-Nigerian/Ghanaian production for a Nollywood channel film, casts with no one in common). Name, name and year, or name and running time never attach one. src/data.js uses only these verdicts. Tubi titles are never merged with other films by name. Discovery (title-first and sitemap) stores Tubi's own page data and keeps only verified finds; proven-wrong finds are remembered in `rejected`.
+- YouTube, FaithStream, Plex and Prime Video links are unchanged. Tubi links still appear only with "other free sources" switched on, and open Tubi; they do not play in Nuvio.
+- Manual checks: scripts/tubi-pages.js (one-off Tubi page reader) and scripts/tubi-live-check.js.
+
 ## 0.22.5
 - Okiki Tv+ duplicate audit (reports/okiki-duplicates-0.22.5.md and .json): all 585 suspected duplicate entries compared upload by upload (YouTube automatic frames at 25/50/75%, running time to the second, part structure, credited cast and synopsis from the upload titles and descriptions). 543 confirmed duplicates, 42 probable, 0 different films, 0 unresolved.
 - The 543 confirmed duplicates are consolidated into 358 films (pinned same-film groups, evidence=frames). Each kept film keeps its own upload, year, cast and description; every upload of its copies is a backup stream; every other title is a search name; every old ID opens the kept film. Probable duplicates stay separate.

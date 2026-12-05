@@ -81,6 +81,8 @@ function mergeReason(a, b) {
   // Love", "The Man of God", "Turning Tables"). Same film under the same or another name: data/same-film.json only.
   const isUpload = (t) => /^snaija-(yt|dm)-/.test(t.id || '');
   if (a.type === 'movie' && (isUpload(a) || isUpload(b))) return null;
+  // A Tubi title joins another film only through scripts/tubi-identity.js, never by name (0.22.6).
+  if (/^snaija-tubi-/.test(a.id || '') || /^snaija-tubi-/.test(b.id || '')) return null;
   if (ma && mb) {
     const diff = Math.abs(ma - mb);
     const sharesCast = (a.cast || []).some((c) => (b.cast || []).includes(c));
@@ -309,17 +311,23 @@ function loadData(
     byId.set(lt.id, lt);
   }
 
-  // Tubi UK's own Nollywood collection (scripts/discover-tubi.js). Matched to a title already in the
-  // catalogue by name and year where possible; otherwise it becomes a title of its own. These links are
-  // checked every night through the London check point like any hand-added link.
+  // Tubi UK's own Nollywood collection (scripts/discover-tubi.js). A Tubi link joins a catalogue film only when
+  // scripts/tubi-identity.js found it to be the same film (identity.verdict "same": IMDb ID, credited people or
+  // synopsis, with nothing ruling it out). A shared name, or name and running time, never attaches it (0.22.6: 80
+  // wrong attachments that way, e.g. Eddie Murphy's Boomerang on a Nollywood Boomerang). Otherwise a title from
+  // Tubi's Nollywood collection stays a title of its own; a Tubi film found only by name (title-first, sitemap) is
+  // not shown unless it is Nigerian/Ghanaian and no catalogue film has its name. These links are checked every
+  // night through the London check point like any hand-added link.
   const tubi = readJson(path.join(dataDir, 'tubi.json'), { titles: [] });
-  const nameYear = new Map();
-  const key = (name, year) => `${normalizeName(name)}|${year || ''}`;
-  for (const t of titles) nameYear.set(key(t.name, t.year), t);
+  const moves = readJson(path.join(dataDir, 'id-moves.json'), {});
+  const names = new Set(titles.map((t) => normalizeName(t.name)));
   for (const e of tubi.titles || []) {
-    // matchTitleId: discover-tubi.js matched this Tubi film to a catalogue film by name and running time.
-    let t = (e.matchTitleId && byId.get(e.matchTitleId))
-      || nameYear.get(key(e.name, e.year)) || nameYear.get(key(e.name, e.year - 1)) || nameYear.get(key(e.name, e.year + 1));
+    const verified = e.identity?.verdict === 'same' && e.identity.titleId;
+    let t = verified ? byId.get(e.identity.titleId) || byId.get(moves[e.identity.titleId]) : null;
+    if (!t && e.collection !== 'nollywood_naija_tales') {
+      // Found by name only (title-first or sitemap): never a title of its own when the name is taken, never foreign.
+      if (e.collection === 'match' || names.has(normalizeName(e.name)) || !/nigeria|ghana/i.test(e.country || '')) continue;
+    }
     if (!t) {
       t = {
         id: `snaija-tubi-${e.tubiId}`,
@@ -341,7 +349,6 @@ function loadData(
       if (byId.has(t.id)) continue;
       titles.push(t);
       byId.set(t.id, t);
-      nameYear.set(key(t.name, t.year), t);
     }
     extraLinks.push({
       id: `tubi:${e.tubiId}`,

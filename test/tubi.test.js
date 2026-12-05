@@ -27,17 +27,24 @@ test('Tubi collection pages become entries with languages, runtime and https pos
   assert.deepEqual(e[1].languages, ['en', 'ha']);
 });
 
-test('Tubi titles match existing catalogue titles by name and year, or become their own', async () => {
+test('Tubi titles join a catalogue title only with verified identity (0.22.6), otherwise become their own', async () => {
   const dir = writeData();
   const entries = entriesFrom(page, 'nollywood_naija_tales');
+  // Name and year alone no longer attach (0.22.6): scripts/tubi-identity.js must have found the same film.
+  entries.find((e) => e.tubiId === '2').identity = { verdict: 'same', titleId: 'snaija-iyalode-2025' };
   fs.writeFileSync(path.join(dir, 'tubi.json'), JSON.stringify({ titles: entries }));
   const d = baseData();
   d.status.links['tubi:1'] = { lastOk: hoursAgo(1), lastCheck: hoursAgo(1), checks: [{ at: hoursAgo(1), ok: true }] };
   fs.writeFileSync(path.join(dir, 'status.json'), JSON.stringify(d.status));
   const data = loadData(dir, { now: NOW, freeOnly: true });
-  assert.ok(data.allLinks.some((l) => l.id === 'tubi:2' && l.titleId === 'snaija-iyalode-2025')); // matched by name+year
+  assert.ok(data.allLinks.some((l) => l.id === 'tubi:2' && l.titleId === 'snaija-iyalode-2025')); // verified identity
   assert.equal(data.byId.get('snaija-tubi-1').name, 'Iwo');
   const streams = await buildStreams('movie', 'snaija-tubi-1', data, { now: NOW });
   assert.deepEqual(streams.map((s) => s.externalUrl), ['https://tubitv.com/movies/1']);
   assert.deepEqual(await buildStreams('movie', 'snaija-tubi-2', data, { now: NOW }), []);
+  // The same entry without a verified identity stays a title of its own, even with the same name and year.
+  delete entries.find((e) => e.tubiId === '2').identity;
+  fs.writeFileSync(path.join(dir, 'tubi.json'), JSON.stringify({ titles: entries }));
+  const plain = loadData(dir, { now: NOW, freeOnly: true });
+  assert.ok(plain.allLinks.some((l) => l.id === 'tubi:2' && l.titleId === 'snaija-tubi-2'));
 });
