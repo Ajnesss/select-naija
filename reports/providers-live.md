@@ -1,23 +1,23 @@
-# Live providers — 2026-12-04T05:25:02.691Z
+# Live providers — 2026-12-05T13:31:53.287Z
 
 ## Coverage
 
 - **archive**: 200 title(s)
-  - programa 29_08_2011 (?) — CC0
-  - FLOODS WIND VIRUS FOR CARP CONTROL #WEATHER WARFARE LIVE !! (2020) — CC BY-NC-ND 4.0
-  - VCWA: New Media Delegation - Africa's Political Contributions To The World (2025) — CC BY-NC-SA 4.0
-  - Tech News Today 68: Lag-on*Con (2010) — CC BY-NC-SA 3.0
-  - The great Lagos crusade with Archbishop Benson Idahosa (?) — CC BY-ND 3.0
-  - Journeys through food, faith and culture - Jimi Famurewa I RSA REPLAY (2022) — CC BY-NC-ND 4.0
-  - C4I Nov 15Dr Wm Mount and Patricia discuss issues (2016) — CC BY-NC-ND 3.0
-  - EKEREAGWU/AGBOROGWỤ DANCE (2022) — CC BY-NC-ND 4.0
-  - Sunday Magazine [Labaran Al'umma], [NTA Daura, December 1, 2015] (2015) — CC BY-ND 4.0
+  - Hospital Euthanasia Agenda Revealed (2023) — CC BY-NC-ND 4.0
+  - Sex Show 03 Julio 2012 (?) — CC BY-ND 3.0
+  - Should Museums Return Their Stolen Objects Empires Of Dirt (2020) — CC0
   - EN-HB(MM) (?) — CC BY 3.0
   - Katsina State Television Service Livestream [December 7, 2020] (2020) — CC BY-ND 4.0
   - Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0
-  - Chinua Achebe addresses the inaugural Palestine Festival of Literature (2009) — CC BY 3.0
-  - Taraba Television Live Stream [September 14, 2018] (2018) — CC BY-ND 4.0
+  - Nigerian soldiers clashes with ISIS/Daesh militants in the Alagarno forest in Borno state (?) — Public domain
+  - Chris Abani on the stories of Africa (2007) — CC BY-NC-ND 3.0
   - Internet Society Early Career Fellowship Symposium 2026 (2026) — CC BY-SA 4.0
+  - NEW YEAR' S EVE 2024 (2025) — CC0
+  - Politics and Religion in a Kanuri Festival (1979) — CC BY-NC-SA 3.0
+  - Military intel /// Police intel /// 2022/10/14 /// No redemption, no GCR, no bank code, without Kimberley Ann Goguen /// See the important video in the description, a «remote viewing» session (?) — CC BY-NC 4.0
+  - ADANMA DANCE (2022) — CC BY-NC-ND 4.0
+  - The Path towards Growing Community Networks in Africa | (2020) — CC BY-SA 4.0
+  - Beauty and the Beast: Two Igbo Masquerades (1985) — CC BY-NC-ND 3.0
 - **commons**: 0 title(s)
 - **faithstream**: 16 title(s) · types {"series_episode/null":10,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":25,"PrayerStreams/Prayer-room":27}
   - BREAKING POINT (61 min)
