@@ -1,8 +1,8 @@
 {
- "playable": 16041,
+ "playable": 16040,
  "youtubeOnly": 15868,
  "youtubeShare": 98.9,
- "nonYoutube": 173,
+ "nonYoutube": 172,
  "nonYoutubeBySource": {
   "Plex": 14,
   "Tubi": 155,
@@ -127,8 +127,8 @@
   "YouTube: PNATV": 3,
   "YouTube: Obi Emelonye PhD": 3
  },
- "generatedAt": "2026-12-05T23:38:16.336Z",
- "statusGeneratedAt": "2026-12-05T23:38:16.272Z",
+ "generatedAt": "2026-12-05T23:57:01.199Z",
+ "statusGeneratedAt": "2026-12-05T23:57:01.138Z",
  "groups": {
   "classics": {
    "total": 1,
@@ -143,22 +143,22 @@
  },
  "languages": {
   "en": {
-   "catalogued": 14466,
-   "covered": 12812,
-   "withoutTmdb": 14268,
+   "catalogued": 14460,
+   "covered": 12811,
+   "withoutTmdb": 14262,
    "coverage": 88.6
   },
   "yo": {
    "catalogued": 2809,
-   "covered": 2678,
+   "covered": 2679,
    "withoutTmdb": 2762,
-   "coverage": 95.3
+   "coverage": 95.4
   },
   "ig": {
    "catalogued": 30,
-   "covered": 10,
+   "covered": 11,
    "withoutTmdb": 17,
-   "coverage": 33.3
+   "coverage": 36.7
   },
   "ha": {
    "catalogued": 708,
@@ -197,28 +197,28 @@
    "reliability30d": 94,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 3859
+   "checks30d": 4021
   },
   "plex": {
    "score": 96,
    "reliability30d": 94,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 48
+   "checks30d": 49
   },
   "selftest": {
    "score": 100,
    "reliability30d": 100,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 50
+   "checks30d": 51
   },
   "youtube": {
    "score": 98,
    "reliability30d": 97,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 35
+   "checks30d": 36
   }
  },
  "gaps": [

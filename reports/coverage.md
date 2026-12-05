@@ -1,6 +1,6 @@
 # Select Naija coverage report
 
-Generated 2026-12-05T23:38:16.336Z. Links last verified 2026-12-05T23:38:16.272Z.
+Generated 2026-12-05T23:57:01.199Z. Links last verified 2026-12-05T23:57:01.138Z.
 A title counts as covered only if a verified Select Naija link is shown for it.
 
 ## Test catalogue by group
@@ -14,9 +14,9 @@ A title counts as covered only if a verified Select Naija link is shown for it.
 
 | Language | Catalogued | Covered | Coverage | Without TMDB/IMDb ID |
 | --- | --- | --- | --- | --- |
-| English | 14466 | 12812 | 88.6% | 14268 |
-| Yoruba | 2809 | 2678 | 95.3% | 2762 |
-| Igbo | 30 | 10 | 33.3% | 17 |
+| English | 14460 | 12811 | 88.6% | 14262 |
+| Yoruba | 2809 | 2679 | 95.4% | 2762 |
+| Igbo | 30 | 11 | 36.7% | 17 |
 | Hausa | 708 | 703 | 99.3% | 702 |
 | fr | 1 | 1 | 100% | 1 |
 | de | 1 | 1 | 100% | 0 |
@@ -25,7 +25,7 @@ A title counts as covered only if a verified Select Naija link is shown for it.
 
 ## Stream health (YouTube)
 
-Videos checked through the official API: 34871 (2026-12-05T23:27:08.444Z).
+Videos checked through the official API: 34871 (2026-12-05T23:45:43.067Z).
 | API status | Videos |
 | --- | --- |
 | ok | 34799 |
@@ -38,9 +38,9 @@ Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTub
 
 ## Source breakdown (plays inside Nuvio)
 
-16041 playable titles; 15868 (98.9%) rely on YouTube alone.
+16040 playable titles; 15868 (98.9%) rely on YouTube alone.
 
-**Unique non-YouTube playable titles: 173** (titles with a working source other than YouTube: a file that plays in Nuvio, or the film's own page in a free UK service's app; searches, live channels, trailers and YouTube duplicates are not counted).
+**Unique non-YouTube playable titles: 172** (titles with a working source other than YouTube: a file that plays in Nuvio, or the film's own page in a free UK service's app; searches, live channels, trailers and YouTube duplicates are not counted).
 
 | Independent provider | Playable titles |
 | --- | --- |
@@ -173,10 +173,10 @@ Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTub
 
 | Provider | Score | Reliability 30d | Accuracy | Freshness | Checks 30d |
 | --- | --- | --- | --- | --- | --- |
-| Tubi | 96 | 94% | 100% | 100% | 3859 |
-| Plex | 96 | 94% | 100% | 100% | 48 |
-| Select Naija test file | 100 | 100% | 100% | 100% | 50 |
-| YouTube | 98 | 97% | 100% | 100% | 35 |
+| Tubi | 96 | 94% | 100% | 100% | 4021 |
+| Plex | 96 | 94% | 100% | 100% | 49 |
+| Select Naija test file | 100 | 100% | 100% | 100% | 51 |
+| YouTube | 98 | 97% | 100% | 100% | 36 |
 
 ## Gaps: test titles with no verified source
 
