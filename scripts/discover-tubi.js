@@ -45,13 +45,19 @@ function entriesFrom(data, collection) {
       description: v.description || undefined,
       cast: (v.actors || []).slice(0, 8),
       director: (v.directors || []).slice(0, 3),
-      // 0.22.6: identity evidence (scripts/tubi-identity.js).
-      country: v.country || null,
-      imdbId: v.imdb_id || null,
       poster: https(v.posterarts?.[0]),
       background: https(v.backgrounds?.[0]),
       collection,
+      // 0.22.6: identity evidence (scripts/tubi-identity.js). Collection listings carry less than a film's own page,
+      // so a field is only set when present: a refresh never blanks country, IMDb ID or credits read earlier.
+      ...(v.country ? { country: v.country } : {}),
+      ...(v.imdb_id ? { imdbId: v.imdb_id } : {}),
     });
+    const e = out[out.length - 1];
+    if (!e.cast.length) delete e.cast;
+    if (!e.director.length) delete e.director;
+    if (!e.description) delete e.description;
+    if (!e.runtime) delete e.runtime;
   }
   return out;
 }

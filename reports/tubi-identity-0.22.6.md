@@ -15,7 +15,7 @@ A Tubi link opens the film in the Tubi app or on Tubi's website, and is shown on
 | Uncertain associations excluded (not attached) | **17** (3 of them among the 63) |
 | Valid associations preserved | **54** (53 verified by evidence + 1 hand-added) |
 | Additional wrong *listing* removed | 1: *One Good Turn* (1996, US) was shown as a film of its own after its name-only match target disappeared |
-| New attachments | 0 |
+| New attachments | 0 in the audit. The first nightly run with the new code then found the right Tubi film for *Different Worlds* (tt9012782, tubi 586400, same IMDb ID), in place of the wrong one removed (tubi 100021478, US 2024). |
 
 Of the 63 from 0.22.5: 60 are proven different films and 3 are uncertain. All 63 are gone. The 20 extra wrong ones came from the same two routes: 12 name-plus-running-time matches that the 0.22.5 check missed because the years were close (for example *Social Media*, 2022, US, on a 2023 Nollywood film), and 8 links found by matching Tubi's URL slug to an IMDb-listed Nigerian film's name (for example *Antique*, 2008, Korea, and *The Big Fat Lie*, 2018, New Zealand).
 
@@ -233,4 +233,8 @@ The hand-added link (*Buddy Goes to Nollywood*, tt8355352, data/links.json) is u
   - the 18 FaithStream titles unchanged;
   - Plex and Prime Video links unchanged;
   - Tubi links 251 → 161 (89 removed from catalogue films, 1 wrong own listing removed).
+- **Nightly discovery, first run with the new code** (run 47582099928):
+  - title-first checked 21 more channel films against Tubi pages and accepted none;
+  - the sitemap route found *Different Worlds* by its IMDb ID;
+  - the run showed one bug: Tubi's collection listing has no country or IMDb ID, so the refresh blanked those fields and 7 verified links fell back to "uncertain". Fixed in the follow-up commit: a refresh never blanks a field read earlier, and the fields were restored from the page data. All 54 verified links are "same" again.
 - LIVE

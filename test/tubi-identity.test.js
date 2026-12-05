@@ -67,7 +67,7 @@ test('every Tubi link on a catalogue film has identity "same" for that film (han
       n += 1;
     }
   }
-  assert.equal(n, 53);
+  assert.ok(n >= 53, `${n} verified Tubi links`);
 });
 
 const nolly = { id: 'snaija-yt-boomerang-2023-2', name: 'Boomerang', year: 2023, yearIsUpload: false, channelName: 'KolawoleAjeyemi Channel', cast: ['Kolawole Ajeyemi', 'Toyin Abraham'], runtime: '118 min' };
