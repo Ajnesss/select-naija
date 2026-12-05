@@ -48,6 +48,11 @@ const ids = async (id) => ((await get(`/stream/movie/${encodeURIComponent(id)}.j
     const sameSet = a.length === b.length && a.every((v) => b.includes(v));
     check(a.length > 0 && b.length > 0 && !sameSet, 'probable kept separate', `${r.entryA.id} / ${r.entryB.id}: ${a.length} and ${b.length} stream(s)`);
   });
+  for (const [from, to] of Object.entries(audit.redirects || {})) {
+    const a = await ids(from);
+    const b = await ids(to);
+    check(a.length > 0 && a.join() === b.join(), 'redirected ID', `${from} → ${to}: ${a.length} stream(s)`);
+  }
   let n = 0;
   await pool([...seen], 6, async (v) => {
     const res = await fetch(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(`https://www.youtube.com/watch?v=${v}`)}`, { signal: AbortSignal.timeout(20000) });

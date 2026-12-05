@@ -68,3 +68,15 @@ test('the 63 Yoruba films added in 0.22.4 are untouched', () => {
     for (const v of [...a.videoIds, ...a.backupStreams]) assert.ok(got.includes(v), `${a.id} serves ${v}`);
   }
 });
+
+test('old IDs whose film lost its kept upload upstream (4–5 Dec deletions) open the surviving copy', () => {
+  for (const [from, upload] of [
+    ['snaija-yt-clara-everyone-called-me-broke-and-hungry-but-god-shocked-them-with-my-testimony-2025', '2UDpq6FMfoY'],
+    ['snaija-yt-grace-the-powerful-ghost-of-my-mother-came-to-save-me-from-my-evil-heartless-boss-2025', 'rxpCspZz6AY'],
+    ['snaija-yt-oosa-my-spirit-2025', 'R8-xNgOpFF8'],
+  ]) {
+    const to = data.alias.get(from);
+    assert.ok(to && data.byId.get(to), from);
+    assert.ok(streams(to).includes(upload), `${from} → ${to} serves ${upload}`);
+  }
+});

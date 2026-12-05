@@ -6,6 +6,7 @@
 - Confirmed standard: every part of both entries matches with at least 2 distinctive frames within 10 bits and running times within 10 seconds (or all 3 frames within 2%), and the parts line up one to one. When the credits in the upload titles disagree, only all 3 frames and the same running time to the second confirm a match.
 - Okiki Tv+ now lists 1,526 films (was 2,068). No YouTube stream lost: 34,866 served before and after.
 - In Her Shoes (AFOREVO MAX TV) moved to the plain ID after AFOREVO STAGE deleted its other film of that name on 5 Dec; the old ID redirects. Tests updated for that and for Woman King (Okiki), now also holding its "Oba Ologbon" copy.
+- Five old IDs that stopped opening after channels deleted uploads on 4–5 Dec now redirect to the surviving copy of the same film (earlier same-film groups whose kept upload was deleted, and Oosa (My Spirit) re-yeared by the refresh).
 - Manual live check for the consolidations (scripts/okiki-live-check.js). The live merge check may run up to 4 hours (it now covers 1,096 absorbed entries).
 
 ## 0.22.4
