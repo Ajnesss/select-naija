@@ -12,7 +12,7 @@ const OUT = path.join(__dirname, '..', 'research', 'identity', 'tubi-pages.json'
 const pick = (v) => ({
   title: v.title, year: v.year || null, actors: v.actors || [], directors: v.directors || [], description: v.description || '',
   seconds: v.duration || null, lang: v.lang || null, country: v.country || v.countries || null, tags: v.tags || [],
-  rating: (v.ratings || [])[0]?.value || null, keys: Object.keys(v).slice(0, 60),
+  rating: (v.ratings || [])[0]?.value || null, imdb: v.imdb_fields || null, gracenote: v.gn_fields || null, keys: Object.keys(v).slice(0, 80),
 });
 
 (async () => {
