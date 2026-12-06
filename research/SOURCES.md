@@ -689,3 +689,10 @@ TK OPOMULERO (Tunde Kelani) is already approved; the 0.22.8.1 suggestion to add 
 - Anike Ami TV: approve (channel "of Anike Ami Studios", uploads "Produced by @anike_ami"; biography lists YouTube channel Anike Ami TV and Instagram @anike_ami).
 - Funmilayo Omikunle TV: investigate further (channel credits her company FMDestiny Productions; no independent link to this channel; uncredited films by other producers, interview clips, a copied description).
 - Details: research/r44-ownership.md. Next: frame/identity check and parsing rules before any activation.
+
+## Round 45 (6 Dec 2026): frame check and proposed rules for MRLATINTV and Anike Ami TV (research only)
+- Frames (YouTube automatic frames, dHash; research/identity/r45-frames.json) for both channels and the catalogue uploads in their runtime windows; full API descriptions/tags (research/identity/evidence.json).
+- MRLATINTV: 108 complete films (10 joined from parts), 0 duplicates, 0 probable, 1 uncertain resolved as different; Yoruba confirmed at film level for 5. Talongbemu not a series (broken run). 34 uploads excluded (compilations, under-30-minute uploads, sketches, trailers).
+- Anike Ami TV: 14 complete films (Onte 4 chapters; Okiri Oko, Emi Kan 2 parts), all Yoruba, 0 duplicates; Okiki Tv+ "Onte ( Stamp )" kept separate (uncertain). Ajumobi and Maso Maro carry no production credit or cast list.
+- GbaradaTv+ playlist "MR LATIN MOVIES" (PLdbBK2mkoUSSa5-CEQvIjz-HBDm3uZOLB) read in a browser: films with Mr Latin in the cast, mostly other producers' films; re-uploads of Okiki Tv+ catalogue films and retitled duplicates; no MRLATINTV upload; not usable.
+- Details: research/r45-frame-check.md; proposed rules research/r45-proposed-rules.json (approved: false). Nothing activated.

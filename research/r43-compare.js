@@ -48,7 +48,8 @@ for (const c of Object.values(vids)) for (const v of c.videos) meta.set(v.id, { 
 // Candidates.
 const inv = J(R('research', 'out', 'inventory.json'));
 const classes = J(R('research', 'out', 'r40-classes.json'));
-const lookup = {}; for (const c of J(R('research', 'out', 'channels.json'))) for (const f of c.found || []) lookup[f.handle] = f;
+// Handle → channel id from the inventory itself (channels.json is overwritten by later lookups).
+const lookup = {}; for (const [id, c] of Object.entries(inv)) if (c.handle) lookup[c.handle] = { id };
 const candCh = Object.keys(classes.approve).map((h) => ({ handle: h, id: lookup[h].id, title: inv[lookup[h].id].title }));
 for (const c of candCh) for (const v of inv[c.id].videos) meta.set(v.id, { s: v.duration, title: v.title, desc: v.description || '', ch: c.title, cand: c.handle, private: v.private });
 
