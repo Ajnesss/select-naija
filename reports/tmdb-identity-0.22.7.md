@@ -9,7 +9,7 @@ This is about **metadata**: the year, poster, synopsis, genres, running time and
 | | Count |
 |---|---|
 | Catalogue entries carrying TMDB details (associations audited) | **100** (63 YouTube, 12 Dailymotion, 25 Tubi titles) |
-| Confirmed correct, details kept | **54** |
+| Confirmed correct, details kept | **54** (55 after the first nightly run: *Withered* on Tubi) |
 | Proven wrong, details removed | **21** |
 | Uncertain, details no longer imported | **25** |
 | Films or entries deleted, merged or renamed | 0 |
@@ -198,7 +198,12 @@ Several of these are probably right, for example *Living in Bondage* (1992) on P
   - credit, director and production-house reading;
   - rejected titles keep their YouTube streams.
 - The 0.22.6 Tubi tests are unchanged and pass.
-- LIVE
+- Nightly verification run with the new code (47636004012): TMDB matching looked up 3 new titles and found 1 candidate. Its identity was checked and accepted: *Withered* (Tubi, 2020), with five credited actors on both and the same synopsis. The total is now 55 verified, 21 different and 25 uncertain.
+- Provider check on the release branch: passed.
+- Live server (0.22.7, commit b62e9bb, the nightly data commit on top of the release):
+  - TMDB check (47637578469): for all 46 served titles from the audit, verified TMDB details are shown; all 46 rejected or uncertain titles show no TMDB poster; 61 of 61 films still return all their available YouTube streams; 2 of 2 YouTube series still list their episodes.
+  - Tubi check (47637580353, 0.22.6 rules): 50 of 50 available verified Tubi links shown; 97 of 97 wrong or uncertain ones absent; 147 of 147 films keep their YouTube streams; no Tubi link with "other free sources" off.
+  - General live check (47638057510) and language check (47638060399): passed. Their first runs (47637582019, 47637583873) got HTTP 502 from the server in the same minute while it restarted for the nightly data deploy. Both passed when repeated a few minutes later.
 
 ## Limitations
 
