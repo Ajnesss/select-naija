@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.25.0
+- Catalogue ID continuity (research/r46-id-continuity.md). Nuvio saves a film by its ID, so an ID now keeps opening the same film:
+  - A rebuild keeps an entry's ID while it holds that entry's uploads (same channel and type), even when its name or year changes (Nomakueyo: a backup upload promoted after the channel deleted the parts used to turn snaija-yt-nomakueyo-2025 into -2026).
+  - An ID no entry keeps redirects only when all its surviving uploads (or a frame-confirmed copy) are in exactly one entry. Split, ambiguous or uncertain cases get no redirect and are recorded for review.
+  - No issued ID is reused for other uploads. data/id-registry.json records every ID (seeded from the committed history since 11/12 Nov 2026; earlier or never-committed IDs are not covered).
+  - A rebuild stops before writing if an ID would disappear unaccounted; the register is written atomically, and a missing or damaged register stops a build or a data reload (previous data kept).
+  - Redirects are served only while the target still holds the old film's uploads. A reply to an old saved ID keeps that ID, so Nuvio keeps the saved state and progress.
+  - Covers the YouTube (scheduled and offline) and Dailymotion builds. Dailymotion is tested with sample data only, not against the live service. FaithStream unchanged.
+- The 11 older merges without verified identity are separate again (research/r46c-older-redirects.md): 8 cast-based same-film groups removed, and the Muna Onye, Gidan Danger and Ana Barin Halak series merges stopped. Each old ID now opens exactly its own uploads. Titles 18,185 → 18,196, links unchanged (38,504), no upload lost.
+- Series are no longer merged by name and episode lengths, and only frame-confirmed groups merge (a series needs every episode verified). Films keep the strict standard.
+- Phase 2 (historical redirects) is a dry run only (research/r46-phase2-dryrun.md); none written. The 40 split cases stay review-only.
+
 ## 0.24.0
 - Two rights-holder YouTube channels (research rounds 44 and 45; reports/channels-0.24.0.md): MRLATINTV (Bolaji Amusan, "Mr Latin") and Anike Ami TV (Anike Ami Studios).
 - 120 new complete films: MRLATINTV 108 (10 joined from parts), Anike Ami TV 12 (Onte as one film of four chapters; Okiri Oko and Emi Kan in two parts). Frame check against all catalogue uploads in their runtime windows: no copies; nothing merged.

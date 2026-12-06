@@ -280,3 +280,36 @@ test('register failures are loud, never silent: a truncated or missing register 
   assert.deepStrictEqual(fs.readdirSync(dir).filter((f) => f.includes('.tmp-')), []);
   JSON.parse(fs.readFileSync(file, 'utf8'));
 });
+
+test('the 11 unverified older merges are separate again; only frame-confirmed groups merge; series need verified episodes', () => {
+  const data = loadData(path.join(root, 'data'));
+  const pairs = [
+    ['snaija-yt-oba-aderinwale-2026', 'snaija-yt-oba-aderinwale-2025'], ['snaija-yt-aje-ilu-2026', 'snaija-yt-aje-ilu-2025'],
+    ['snaija-yt-ona-eburu-2026', 'snaija-yt-ona-eburu-2024'], ['snaija-yt-pelewura-2026', 'snaija-yt-pelewura-2023'],
+    ['snaija-yt-ayogo-2026', 'snaija-yt-ayogo-2025'], ['snaija-yt-in-her-head-2026-2', 'snaija-yt-in-her-head-2026'],
+    ['snaija-yt-perfect-match-2026-2', 'snaija-yt-perfect-match-2026'], ['snaija-yt-partial-blindness-2026-2', 'snaija-yt-partial-blindness-2026'],
+    ['snaija-yt-muna-onye-2015', 'snaija-dm-muna-onye-2018'], ['snaija-yt-gidan-danger-2021-2', 'snaija-yt-gidan-danger-2021'],
+    ['snaija-yt-ana-barin-halak-2021-2', 'snaija-yt-ana-barin-halak-2021'],
+  ];
+  for (const [a, b] of pairs) {
+    assert.ok(data.byId.has(a) && data.byId.has(b), `${a} and ${b} both listed`);
+    assert.ok(!data.alias.has(a) && !data.alias.has(b), `${a} not merged`);
+    assert.strictEqual(metaFor(a, data).name, data.byId.get(a).name);
+  }
+  // Each entry offers only its own uploads: no Sani Danja Tv episode is offered as a backup for 2EFFECT's Gidan Danger.
+  const own = (id) => new Set(data.allLinks.filter((l) => l.titleId === id).map((l) => l.id));
+  const sani = own('snaija-yt-gidan-danger-2021-2'); const effect = own('snaija-yt-gidan-danger-2021');
+  assert.ok(sani.size > 0 && effect.size > 0);
+  assert.ok(![...sani].some((l) => effect.has(l)));
+  const raw = JSON.parse(fs.readFileSync(path.join(root, 'data', 'youtube.json'), 'utf8')).titles.find((t) => t.id === 'snaija-yt-gidan-danger-2021-2');
+  for (const e of raw.episodes) assert.ok(!effect.has(`yt:${e.videoId}`), `Sani Danja S${e.season}E${e.episode} not offered on the 2EFFECT entry`);
+  // A cast-based group, or a series group without verified episodes, no longer merges.
+  const film = (id, v, extra = {}) => ({ id, type: 'movie', name: id, channel: 'UCx', channelName: 'X', languages: ['en'], parts: [{ part: 1, videoId: v, minutes: 90 }], ...extra });
+  const show = (id, v) => ({ id, type: 'series', name: 'Show', channel: id, channelName: id, languages: ['ha'], episodes: [{ season: 1, episode: 1, videoId: v, minutes: 40 }], videos: [{ season: 1, episode: 1 }] });
+  const d1 = loadData(dataDir({ titles: [film('snaija-yt-a', 'va'), film('snaija-yt-b', 'vb')], groups: [{ titles: ['snaija-yt-a', 'snaija-yt-b'], evidence: 'cast+synopsis' }] }));
+  assert.ok(d1.byId.has('snaija-yt-a') && d1.byId.has('snaija-yt-b'));
+  const d2 = loadData(dataDir({ titles: [show('snaija-yt-s1', 'e1'), show('snaija-yt-s2', 'e2')], groups: [{ titles: ['snaija-yt-s1', 'snaija-yt-s2'], evidence: 'frames' }] }));
+  assert.ok(d2.byId.has('snaija-yt-s1') && d2.byId.has('snaija-yt-s2'), 'series group without verified episodes stays apart');
+  const d3 = loadData(dataDir({ titles: [film('snaija-yt-a', 'va'), film('snaija-yt-b', 'vb')], groups: [{ titles: ['snaija-yt-a', 'snaija-yt-b'], evidence: 'frames' }] }));
+  assert.strictEqual(d3.alias.get('snaija-yt-b'), 'snaija-yt-a', 'a frame-confirmed group still merges');
+});

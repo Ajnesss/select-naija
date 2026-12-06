@@ -94,12 +94,10 @@ function mergeReason(a, b) {
     if (diff <= 0.15 * Math.max(ma, mb)) return sharesCast ? 'cast + runtime within 15%' : sameStory(a.description, b.description) ? 'synopsis + runtime within 15%' : null;
     return null;
   }
-  if (a.episodes?.length && b.episodes?.length) {
-    const len = new Map(a.episodes.map((e) => [`${e.season}:${e.episode}`, e.minutes]));
-    const shared = b.episodes.filter((e) => len.has(`${e.season}:${e.episode}`));
-    const matching = shared.filter((e) => Math.abs((len.get(`${e.season}:${e.episode}`) || 0) - (e.minutes || 0)) <= 2);
-    return shared.length >= 2 && matching.length >= 0.6 * shared.length ? 'episode lengths' : null;
-  }
+  // Series are never merged by name and episode lengths: two channels' uploads of a show can number or cut episodes
+  // differently, and a merge offers one channel's episode as a backup for the other's (6 Dec 2026: Gidan Danger, 10
+  // of 34 episode pairs looked different). Only episode-by-episode verified identity may join two series.
+  if (a.episodes?.length && b.episodes?.length) return null;
   // Without running times, only matching release years confirm it. A missing year is not evidence: Nollywood reuses
   // names so often that "same name, unknown year" merged different films (e.g. two unrelated "Stranded" films).
   return a.year && b.year && Math.abs(a.year - b.year) <= 1 ? 'year' : null;
@@ -431,6 +429,10 @@ function loadData(
       return own.some((v) => pin.includes(v));
     };
     for (const g of sameFilm) {
+      // Strict identity only: at least two distinctive matching frames (evidence=frames). Shared cast, a synopsis or a
+      // single frame never joins two entries. A series joins only with every episode pair verified (g.episodesVerified).
+      if (g.evidence !== 'frames') continue;
+      if (g.titles.some((id) => byId.get(id)?.type === 'series') && !g.episodesVerified) continue;
       if (g.keep && byId.get(g.keep) && !holdsPinned(g, byId.get(g.keep))) continue;
       const list = g.titles.map((id) => byId.get(id)).filter((t) => t && !gone.has(t.id) && holdsPinned(g, t));
       if (list.length < 2) continue;

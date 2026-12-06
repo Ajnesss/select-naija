@@ -52,7 +52,8 @@ test('YouTube uploads of the same film merge; same-named different films do not'
   assert.ok(!sameWork(a, c));
   assert.ok(sameWork({ parts: [{ minutes: 100 }], cast: ['Odunlade Adekola'] }, { parts: [{ minutes: 112 }], cast: ['Odunlade Adekola'] }));
   const s1 = { episodes: [{ season: 1, episode: 1, minutes: 22 }, { season: 1, episode: 2, minutes: 23 }] };
-  assert.ok(sameWork(s1, { episodes: [{ season: 1, episode: 1, minutes: 22 }, { season: 1, episode: 2, minutes: 24 }] }));
+  // Series never merge by name and episode lengths (6 Dec 2026): only verified episode identity may join them.
+  assert.ok(!sameWork(s1, { episodes: [{ season: 1, episode: 1, minutes: 22 }, { season: 1, episode: 2, minutes: 24 }] }));
   assert.ok(!sameWork(s1, { episodes: [{ season: 1, episode: 1, minutes: 45 }, { season: 1, episode: 2, minutes: 44 }] }));
 });
 
