@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T10:04:57.705Z",
+ "generatedAt": "2026-12-06T18:05:32.706Z",
  "titles": {
   "snaija-yt-japa-2023": {
    "tmdbId": 1267757,
@@ -667,6 +667,59 @@
     "credited on both: Obi Emelonye"
    ],
    "conflicts": []
+  },
+  "snaija-yt-between-silence-and-truth-2026": {
+   "tmdbId": 1757485,
+   "key": "movie|between silence and truth|2026",
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "synopses share 23 words"
+   ],
+   "conflicts": []
+  },
+  "snaija-yt-butterflies-2024": {
+   "tmdbId": 1677252,
+   "key": "movie|butterflie|2024",
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Bolaji Ogunmola, Pere Egbi, Biodun Stephen",
+    "synopses share 4 words"
+   ],
+   "conflicts": []
+  },
+  "snaija-yt-tit-for-tat-2025": {
+   "tmdbId": 1242923,
+   "key": "movie|tit for tat|2025",
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: SARIAN MARTIN, DESTINY ETIKO, EDDIE WATSON; TMDB: Aregbeshola Ahmed, Segun Arinze, Olujimi Emmanuel Ayomide)"
+   ]
+  },
+  "snaija-yt-terms-and-conditions-2025": {
+   "tmdbId": 1722004,
+   "key": "movie|term and condition|2025",
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "TMDB release 2026-06-15 is after the upload (2025-10-09)",
+    "running time 9 min on TMDB, 105 min uploaded"
+   ]
+  },
+  "snaija-yt-joint-venture-2025": {
+   "tmdbId": 1337723,
+   "key": "movie|joint venture|2025",
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: MRLATINTV Bolaji Amusan, Adewale Alebiosu, Muyiwa Oladimeji; TMDB: Adebayo Salami, Femi Adebayo, Ibrahim Chatta)",
+    "running time 116 min on TMDB, 68 min uploaded"
+   ]
   },
   "snaija-dm-fight-for-freedom-2018": {
    "tmdbId": 1444007,
