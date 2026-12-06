@@ -11,6 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const { buildTitles } = require('./discover-dailymotion');
+const { continuityStep } = require('./id-continuity');
 const { normalize } = require('../src/text');
 
 const ROOT = path.join(__dirname, '..');
@@ -213,22 +214,16 @@ async function main() {
       console.error(`${channel.name}: ${err.message}; kept ${kept.length} (from stored uploads)`);
     }
   }
-  // Subtitle-identity channels (Nigerian Movies Plus) rename their films; an entry keeps the ID it had when its first
-  // upload is the same, so saved library items keep pointing at the same film and other channels' IDs do not shift.
-  if (fs.existsSync(OUT)) {
-    const prev = JSON.parse(fs.readFileSync(OUT, 'utf8')).titles || [];
-    const subtitleChannels = new Set(channels.filter((c) => c.subtitleIdentity).map((c) => c.name));
-    const firstOf = (t) => (t.parts || [])[0]?.videoId;
-    const prevBy = new Map(prev.filter((t) => subtitleChannels.has(t.channelName) && firstOf(t)).map((t) => [firstOf(t), t.id]));
-    const taken = new Set();
-    for (const t of result.titles) {
-      if (!subtitleChannels.has(t.channelName)) continue;
-      const old = prevBy.get(firstOf(t)) || (t.alternates || []).flatMap((a) => a.parts.map((p) => prevBy.get(p.videoId))).find(Boolean);
-      if (old && !taken.has(old)) { t.id = old; taken.add(old); }
-    }
-  }
-  uniqueIds(result.titles);
+  // ID continuity (scripts/id-continuity.js): an entry that holds a previous entry's uploads keeps its ID (this also
+  // covers Nigerian Movies Plus, whose films are renamed by subtitle), an ID no entry keeps is redirected only to the
+  // single entry now holding its uploads, and no ID is handed to a different film. Throws before anything is written
+  // if an ID would disappear unaccounted.
+  const available = new Set(Object.values(videoCache).flatMap((c) => (c.videos || []).map((v) => v.id)));
+  const builtChannels = new Set(Object.entries(result.channels).filter(([, c]) => c && !c.skipped).map(([id]) => id));
+  const continuity = continuityStep(previous?.titles || [], result.titles, { prefix: 'snaija-yt-', available, builtChannels });
   fs.writeFileSync(OUT, `${JSON.stringify(result, null, 1)}\n`);
+  const added = continuity.commit();
+  if (added) console.log(`ID continuity: ${added} old IDs now redirect to the entry holding their uploads`);
   fs.writeFileSync(RESOLVED, `${JSON.stringify(cache, null, 1)}\n`);
   fs.writeFileSync(VIDEO_CACHE, JSON.stringify(videoCache));
 }

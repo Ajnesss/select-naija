@@ -400,6 +400,7 @@ function loadData(
   // years at most a year apart) becomes one title carrying every stream. The kept title is the best
   // described one: an IMDb title first, then TMDB, Tubi, hand-curated, then the source with most streams.
   const alias = new Map();
+  const rejectedMoves = []; // old IDs not served (see the id-moves block)
   const mergeLog = []; // same-name merges, with the rule that allowed each
   // What a kept entry takes from an entry merged into it, so nothing useful is lost: other names (searchable),
   // languages, cast, synopsis, poster, genres where the kept entry has at most one, and the earlier year when the
@@ -476,8 +477,42 @@ function loadData(
         }
       }
     }
-    // Entries replaced by a re-parse (data/id-moves.json) keep their old IDs working.
-    for (const [from, to] of Object.entries(readJson(path.join(dataDir, 'id-moves.json'), {}))) if (!byId.has(from) && byId.has(to)) alias.set(from, to);
+    // Old IDs (data/id-moves.json) keep opening their film, but only while the film they point to still holds one of
+    // the old ID's recognised uploads: its own uploads over its life (data/id-registry.json) or the pinned uploads of a
+    // frame-confirmed copy (data/same-film.json). Otherwise the old ID is not served (no film rather than a wrong one).
+    // A redirect to an ID that itself moved is followed.
+    {
+      const moves = readJson(path.join(dataDir, 'id-moves.json'), {});
+      const registry = readJson(path.join(dataDir, 'id-registry.json'), { ids: {} }).ids || {};
+      const copies = new Map();
+      for (const g of readJson(path.join(dataDir, 'same-film.json'), { groups: [] }).groups || []) {
+        if (g.evidence !== 'frames' || !g.pinned) continue;
+        const all = Object.values(g.pinned).flat();
+        for (const id of g.titles) copies.set(id, [...(copies.get(id) || []), ...all]);
+      }
+      const final = (id) => { const seen = new Set(); while (alias.has(id) && !seen.has(id)) { seen.add(id); id = alias.get(id); } return id; };
+      let held = null; // final entry ID -> uploads it serves (its own and those of entries merged into it)
+      const holds = (id, uploads) => {
+        if (!held) {
+          held = new Map();
+          for (const l of extraLinks) {
+            const m = /^(?:yt|dm):(.+)$/.exec(l.id || ''); if (!m) continue;
+            const k = final(l.titleId); if (!held.has(k)) held.set(k, new Set()); held.get(k).add(m[1]);
+          }
+        }
+        const h = held.get(id); return Boolean(h) && uploads.some((v) => h.has(v));
+      };
+      rejectedMoves.length = 0;
+      for (const from of Object.keys(moves)) {
+        if (byId.has(from)) continue;
+        let to = moves[from]; const seen = new Set([from]);
+        while (!byId.has(to) && moves[to] && !seen.has(to)) { seen.add(to); to = moves[to]; }
+        if (!byId.has(to)) continue;
+        const recognised = [...((registry[from] || {}).u || []), ...(copies.get(from) || [])];
+        if (holds(final(to), recognised)) alias.set(from, to);
+        else rejectedMoves.push({ from, to: moves[from], reason: recognised.length ? 'target no longer holds a recognised upload' : 'no recognised uploads on record' });
+      }
+    }
     // An entry absorbed above may point at one that was itself merged by name: follow to the final entry.
     for (const [k] of alias) { let v = alias.get(k); const seen = new Set([k]); while (alias.has(v) && !seen.has(v)) { seen.add(v); v = alias.get(v); } alias.set(k, v); }
     if (alias.size) {
@@ -547,6 +582,7 @@ function loadData(
     linksByTitle,
     allLinks,
     alias,
+    rejectedMoves,
     mergeLog,
     freeOnly,
     inAppOnly,

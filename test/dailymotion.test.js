@@ -198,7 +198,9 @@ test('the same film from several channels becomes one title with every stream on
   assert.equal(streams.length, 2);
   assert.ok(streams.some((s) => /BTAtv/.test(s.title)) && streams.some((s) => /RealnollyTV/.test(s.title)));
   assert.equal((await buildStreams('movie', 'snaija-yt-ikemba-2024', data, { now: NOW })).length, 2);
-  assert.equal(metaFor('snaija-yt-ikemba-2024', data).id, kept);
+  // The old ID opens the kept film; the reply keeps the ID that was asked for (Nuvio's saved item and progress).
+  assert.equal(metaFor('snaija-yt-ikemba-2024', data).name, metaFor(kept, data).name);
+  assert.equal(metaFor('snaija-yt-ikemba-2024', data).id, 'snaija-yt-ikemba-2024');
 });
 
 test('TMDB matching accepts only the same Nigerian title in a fitting year', async () => {

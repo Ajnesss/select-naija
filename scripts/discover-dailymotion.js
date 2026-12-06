@@ -814,9 +814,11 @@ async function main() {
   } catch {
     /* first run */
   }
+  const available = new Set();
   for (const channel of channels) {
     try {
       const videos = await channelVideos(channel, fetch);
+      for (const v of videos) available.add(v.id);
       const titles = buildTitles(channel, videos);
       result.channels[channel.user] = { videos: videos.length, titles: titles.length };
       result.titles.push(...titles);
@@ -829,7 +831,13 @@ async function main() {
       console.error(`${channel.name}: ${err.message}; kept ${kept.length} titles from the previous run`);
     }
   }
+  // ID continuity (scripts/id-continuity.js), as for YouTube: entries keep their IDs by shared uploads; an ID no entry
+  // keeps is redirected only to the one entry holding its uploads; nothing disappears unaccounted (throws first).
+  const builtChannels = new Set(Object.keys(result.channels));
+  const continuity = require('./id-continuity').continuityStep(previous?.titles || [], result.titles, { prefix: 'snaija-dm-', available, builtChannels });
   fs.writeFileSync(OUT, `${JSON.stringify(result, null, 1)}\n`);
+  const added = continuity.commit();
+  if (added) console.log(`ID continuity: ${added} old IDs now redirect to the entry holding their uploads`);
 }
 
 if (require.main === module) main();

@@ -59,7 +59,9 @@ test('old IDs keep working: streams and metadata of an absorbed entry resolve to
   const viaOld = (await buildStreams('movie', 'stage-a', data, { fallback: false })).map((s) => s.ytId).sort();
   const viaKept = (await buildStreams('movie', 'max', data, { fallback: false })).map((s) => s.ytId).sort();
   assert.deepEqual(viaOld, viaKept);
-  assert.equal(metaFor('stage-b', data).id, 'max');
+  // Resolves to the kept film; the reply keeps the requested ID (Nuvio keys saved items and progress on meta.id).
+  assert.equal(metaFor('stage-b', data).name, metaFor('max', data).name);
+  assert.equal(metaFor('stage-b', data).id, 'stage-b');
 });
 
 test('old titles stay searchable and find the one kept entry; the preferred title finds it once; no duplicates reappear', () => {
@@ -176,8 +178,11 @@ test('old entry IDs replaced by a re-parse keep working (data/id-moves.json)', a
   const b = base();
   const { dir } = fixture(b);
   fs.writeFileSync(path.join(dir, 'id-moves.json'), JSON.stringify({ 'snaija-yt-who-owns-the-child-1-malik-milton-2020': 'max' }));
+  // The old ID's own upload (registry) is now held by the kept film: the redirect is served.
+  fs.writeFileSync(path.join(dir, 'id-registry.json'), JSON.stringify({ ids: { 'snaija-yt-who-owns-the-child-1-malik-milton-2020': { s: 'moved', to: 'max', u: ['s1b'] } } }));
   const data = loadData(dir);
-  assert.equal(metaFor('snaija-yt-who-owns-the-child-1-malik-milton-2020', data).id, 'max');
+  assert.equal(metaFor('snaija-yt-who-owns-the-child-1-malik-milton-2020', data).name, 'The Test of Love');
+  assert.equal(metaFor('snaija-yt-who-owns-the-child-1-malik-milton-2020', data).id, 'snaija-yt-who-owns-the-child-1-malik-milton-2020');
   assert.deepEqual((await buildStreams('movie', 'snaija-yt-who-owns-the-child-1-malik-milton-2020', data, { fallback: false })).map((s) => s.ytId).sort(), ['m1', 's1', 's1b']);
 });
 

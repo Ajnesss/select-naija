@@ -209,11 +209,14 @@ function queryCatalog(type, id, extra, data, now = Date.now(), cfg = ALL) {
   return list.slice(skip, skip + PAGE_SIZE).map(toPreview);
 }
 
+// An old ID (merged entry or data/id-moves.json redirect) opens the current film, but the reply keeps the ID that was
+// asked for: Nuvio keys a saved film, its "saved" state and its watch progress on meta.id.
 function metaFor(id, data) {
   const t = data.byId.get(data.alias?.get(id) || id);
   if (!t) return null;
   const meta = {
     ...toPreview(t),
+    id,
     background: t.background || undefined,
     runtime: t.runtime || undefined,
     language: (t.languages || []).map((l) => LANGUAGES[l] || l).join(', ') || undefined,
@@ -223,7 +226,7 @@ function metaFor(id, data) {
   };
   if (t.type === 'series') {
     meta.videos = (t.videos || []).map((v) => ({
-      id: `${t.id}:${v.season}:${v.episode}`,
+      id: `${id}:${v.season}:${v.episode}`,
       title: v.title || `Episode ${v.episode}`,
       season: v.season,
       episode: v.episode,
