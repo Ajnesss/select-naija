@@ -1,0 +1,6457 @@
+{
+ "generatedAt": "2026-12-06T09:51:50.165Z",
+ "version": "0.22.7",
+ "counts": {
+  "audited": 100,
+  "different": 21,
+  "uncertain": 25,
+  "same": 54,
+  "cachedCandidates": 178
+ },
+ "rows": [
+  {
+   "id": "snaija-yt-japa-2023",
+   "servedAs": "snaija-yt-japa-2023",
+   "source": "youtube",
+   "channel": "APATATV+",
+   "name": "Japa",
+   "uploadDate": "2023-12-02",
+   "uploads": [
+    {
+     "id": "cKjhsBD-hmE",
+     "title": "Japa Latest Yoruba Movie 2023 Drama | Okunnu | Sisi Quadri | Babatee | Iyabadan | Olaide Oyedeji",
+     "date": "2023-12-02"
+    }
+   ],
+   "tmdb": {
+    "id": 1267757,
+    "title": "Japa!",
+    "date": "2024-03-07",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Adesua Etomi-Wellington",
+     "Bolaji Ogunmola",
+     "Seun Ajayi",
+     "Layi Wasabi",
+     "Mofe Duncan",
+     "Chinyere Wilfred"
+    ],
+    "directors": [
+     "Isioma Osaje"
+    ],
+    "companies": [],
+    "imdbId": "tt32175239"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: Sisi Quadri, Olaide Oyedeji; TMDB: Adesua Etomi-Wellington, Bolaji Ogunmola, Seun Ajayi)",
+    "TMDB release 2024-03-07 is after the upload (2023-12-02)"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2023,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/cKjhsBD-hmE/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "cKjhsBD-hmE"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-flower-girl-2024",
+   "servedAs": "snaija-yt-flower-girl-2024",
+   "source": "youtube",
+   "channel": "RuthKadiri247",
+   "name": "Flower Girl",
+   "uploadDate": "2024-09-02",
+   "uploads": [
+    {
+     "id": "6eZSCf0Ag1E",
+     "title": "FLOWER GIRL- DERA OSADEBE VIVIAN GABRIEL JIDE OYEGBILE",
+     "date": "2024-09-02"
+    }
+   ],
+   "tmdb": {
+    "id": 224185,
+    "title": "Flower Girl",
+    "date": "2013-02-14",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Damilola Adegbite",
+     "Chris Attoh",
+     "Blossom Chukwujekwu",
+     "Eku Edewor",
+     "Angela Adiele",
+     "Ahide Adum"
+    ],
+    "directors": [
+     "Michelle Bello"
+    ],
+    "companies": [
+     "Blue Star Entertainment"
+    ],
+    "imdbId": "tt2662230"
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2024,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/6eZSCf0Ag1E/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "6eZSCf0Ag1E"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-win-or-lose-2023",
+   "servedAs": "snaija-yt-win-or-lose-2023",
+   "source": "youtube",
+   "channel": "RuthKadiri247",
+   "name": "Win Or Lose",
+   "uploadDate": "2023-12-21",
+   "uploads": [
+    {
+     "id": "SiyCJA0jtqE",
+     "title": "WIN OR LOSE - RUTH KADIRI, DEZA THE GREAT, (REUPLOAD)",
+     "date": "2023-12-21"
+    }
+   ],
+   "tmdb": {
+    "id": 1042884,
+    "title": "Win or Lose",
+    "date": "2022-10-21",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Odunlade Adekola",
+     "Funky Mallam",
+     "Erica Nlewedim",
+     "Dave Ogbeni",
+     "Rachael Okonkwo",
+     "Gregory Ojefua"
+    ],
+    "directors": [
+     "James Amuta"
+    ],
+    "companies": [],
+    "imdbId": "tt22801082"
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2023,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/SiyCJA0jtqE/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "SiyCJA0jtqE"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-a-father-s-love-2024",
+   "servedAs": "snaija-yt-a-father-s-love-2024",
+   "source": "youtube",
+   "channel": "Uchenna Mbunabo Tv",
+   "name": "A Father's Love",
+   "uploadDate": "2024-04-29",
+   "uploads": [
+    {
+     "id": "DhwwHsl6thA",
+     "title": "A FATHER'S LOVE - FREDERICK LEONARD, CLINTON JOSHUA, LINDA OSIFO latest 2024 nigerian movies",
+     "date": "2024-04-29"
+    }
+   ],
+   "tmdb": {
+    "id": 1300911,
+    "title": "A Father's Love",
+    "date": "2024-05-31",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Yvonne Jegede",
+     "Uche Jombo",
+     "David Jones David",
+     "Funny Bone",
+     "Beloved Osagie",
+     "Darasimi Nadi"
+    ],
+    "directors": [
+     "Sebastian Ukwa"
+    ],
+    "companies": [
+     "Natives Filmworks",
+     "Michelangelo Productions"
+    ],
+    "imdbId": "tt32515701"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: FREDERICK LEONARD, CLINTON JOSHUA, LINDA OSIFO; TMDB: Yvonne Jegede, Uche Jombo, David Jones David)",
+    "TMDB release 2024-05-31 is after the upload (2024-04-29)"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2024,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/DhwwHsl6thA/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "DhwwHsl6thA"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-treasure-in-the-sky-2024",
+   "servedAs": "snaija-yt-treasure-in-the-sky-2024",
+   "source": "youtube",
+   "channel": "Uchenna Mbunabo Tv",
+   "name": "Treasure in the Sky",
+   "uploadDate": "2024-01-31",
+   "uploads": [
+    {
+     "id": "Q3OQK9QmZEc",
+     "title": "TREASURE IN THE SKY - CLINTON JOSHUA, CHINENYE NNEBE, MIWA OLORUNFEMI latest 2024 nigerian movie",
+     "date": "2024-01-31"
+    }
+   ],
+   "tmdb": {
+    "id": 1258368,
+    "title": "Treasure in the sky",
+    "date": "2023-06-01",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [],
+    "directors": [],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "synopsis names on both: Clinton, Joshua"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2023,
+    "tmdbId": 1258368,
+    "poster": "https://image.tmdb.org/t/p/w342/tmkMXxLxFiJFtikzwRKQLp8IEGP.jpg"
+   },
+   "youtubeStreams": [
+    "Q3OQK9QmZEc"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-in-her-shoes-2025",
+   "servedAs": "snaija-yt-in-her-shoes-2025",
+   "source": "youtube",
+   "channel": "Maurice Sam TV",
+   "name": "In Her Shoes",
+   "uploadDate": "2025-01-07",
+   "uploads": [
+    {
+     "id": "lBpI2AimadM",
+     "title": "IN HER SHOES - MAURICE SAM, RUTH KADIRI LATEST FULL NIGERIAN MOVIE",
+     "date": "2025-01-07"
+    }
+   ],
+   "tmdb": {
+    "id": 882940,
+    "title": "In Her Shoes",
+    "date": "2013-05-25",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Oge Okoye",
+     "Yemi Blaq",
+     "Rukky Sanda",
+     "David McKenzie",
+     "Chinyere Nwabueze",
+     "IK Ogbonna"
+    ],
+    "directors": [
+     "Rukky Sanda"
+    ],
+    "companies": [
+     "Rukky Sanda Studios"
+    ],
+    "imdbId": null
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: MAURICE SAM, RUTH KADIRI; TMDB: Oge Okoye, Yemi Blaq, Rukky Sanda)"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2025,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/lBpI2AimadM/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "lBpI2AimadM"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-omo-ghetto-the-saga-2026",
+   "servedAs": "snaija-yt-omo-ghetto-the-saga-2026",
+   "source": "youtube",
+   "channel": "FAAN TV",
+   "name": "Omo Ghetto the Saga",
+   "uploadDate": "2026-05-23",
+   "uploads": [
+    {
+     "id": "yhuSzTn0ijE",
+     "title": "OMO GHETTO THE SAGA (part  1) | Funke Akindele, Chioma Akpotha, Eniola Badmus| Bimbo Thomas",
+     "date": "2026-05-23"
+    }
+   ],
+   "tmdb": {
+    "id": 790682,
+    "title": "Omo Ghetto: The Saga",
+    "date": "2020-12-25",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Funke Akindele",
+     "Chioma Chukwuka",
+     "Eniola Badmus",
+     "Bimbo Thomas",
+     "Akah Nnani",
+     "Abati Adeotan Abidemi"
+    ],
+    "directors": [
+     "Funke Akindele"
+    ],
+    "companies": [],
+    "imdbId": "tt14099462"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Funke Akindele, Eniola Badmus, Bimbo Thomas"
+   ],
+   "conflicts": [
+    "running time 110 min on TMDB, 76 min uploaded"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2020,
+    "tmdbId": 790682,
+    "poster": "https://image.tmdb.org/t/p/w342/yAFYuGRA9D1phwDvEfzVZKAJYkF.jpg"
+   },
+   "youtubeStreams": [
+    "yhuSzTn0ijE"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-where-love-lives-2025",
+   "servedAs": "snaija-yt-where-love-lives-2025",
+   "source": "youtube",
+   "channel": "Bimbo Ademoye TV",
+   "name": "Where Love Lives",
+   "uploadDate": "2025-12-24",
+   "uploads": [
+    {
+     "id": "we7pr8gDCn8",
+     "title": "WHERE LOVE LIVES. STARRING UZOR ARUKWE,BIMBO ADEMOYE, CHIOMA NWOSU,OSAS IGHODARO. 2025 LATEST ROMCOM",
+     "date": "2025-12-24"
+    }
+   ],
+   "tmdb": {
+    "id": 1604635,
+    "title": "Where Love Lives",
+    "date": "2025-12-24",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Uzor Arukwe",
+     "Bimbo Ademoye",
+     "Chioma Nwosu",
+     "Osas Ighodaro",
+     "Emem Udonquak",
+     "Bryan Nonso Okoye"
+    ],
+    "directors": [
+     "Great Valentine Edochie"
+    ],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Uzor Arukwe, Bimbo Ademoye, Chioma Nwosu, Osas Ighodaro"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2025,
+    "tmdbId": 1604635,
+    "poster": "https://image.tmdb.org/t/p/w342/tUSG8Od5QEM1i12NZfUNEXbwhy8.jpg"
+   },
+   "youtubeStreams": [
+    "we7pr8gDCn8"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-shining-star-2024",
+   "servedAs": "snaija-yt-shining-star-2024",
+   "source": "youtube",
+   "channel": "Bimbo Ademoye TV",
+   "name": "Shining Star",
+   "uploadDate": "2024-06-14",
+   "uploads": [
+    {
+     "id": "yUoTDiFmQts",
+     "title": "Shining Star -  Bimbo Ademoye, Chioma Akpotha, Kunle Remi, Ernest Obi star in this Nollywood film.",
+     "date": "2024-06-14"
+    }
+   ],
+   "tmdb": {
+    "id": 1535722,
+    "title": "Shining Star",
+    "date": "2024-06-14",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Fiyinfoluwa Asenuga",
+     "Ernest Obi",
+     "Isha Abubakar",
+     "Bimbo Ademoye"
+    ],
+    "directors": [
+     "Great Valentine Edochie"
+    ],
+    "companies": [
+     "A3 Productions"
+    ],
+    "imdbId": "tt32731212"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Ernest Obi, Bimbo Ademoye"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2024,
+    "tmdbId": 1535722,
+    "poster": "https://image.tmdb.org/t/p/w342/aM8hKfUD4fYqrVgrQSoMcCvoVWa.jpg"
+   },
+   "youtubeStreams": [
+    "yUoTDiFmQts"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-someone-special-2023",
+   "servedAs": "snaija-yt-someone-special-2023",
+   "source": "youtube",
+   "channel": "Uduak Isong TV",
+   "name": "Someone Special",
+   "uploadDate": "2023-03-16",
+   "uploads": [
+    {
+     "id": "p4Cp1n8ybrM",
+     "title": "SOMEONE SPECIAL - New Nollywood Romantic Movie featuring Ego Nwosu and IK Ogbonna",
+     "date": "2023-03-16"
+    }
+   ],
+   "tmdb": {
+    "id": 1475300,
+    "title": "Someone special",
+    "date": null,
+    "countries": [
+     "NG"
+    ],
+    "cast": [],
+    "directors": [
+     "Seun \"Sheffy\" Sonoiki"
+    ],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "the uploader credits director Michael Olowojaiye; TMDB lists Seun \"Sheffy\" Sonoiki"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2023,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/p4Cp1n8ybrM/hqdefault.jpg"
+   },
+   "youtubeStreams": [
+    "p4Cp1n8ybrM"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-hire-a-woman-2026",
+   "servedAs": "snaija-yt-hire-a-woman-2026",
+   "source": "youtube",
+   "channel": "ChinneyLoveEze Tv",
+   "name": "Hire a Woman",
+   "uploadDate": "2026-02-11",
+   "uploads": [
+    {
+     "id": "x-gw7sI5hb4",
+     "title": "HIRE A WOMAN - Uche Montana / Nancy Isime / uzo Arukwe / Erica nlewedim ",
+     "date": "2026-02-11"
+    }
+   ],
+   "tmdb": {
+    "id": 1007845,
+    "title": "Hire a Woman",
+    "date": "2019-03-29",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Uzor Arukwe",
+     "Grace-Charis Bassey",
+     "Alexx Ekubo",
+     "Ifu Ennada",
+     "Mike Godson",
+     "Taiwo Hassan"
+    ],
+    "directors": [
+     "Ifeanyi Ikpoenyi"
+    ],
+    "companies": [],
+    "imdbId": "tt10279104"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Nancy Isime, Erica Nlewedim"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2019,
+    "tmdbId": 1007845,
+    "poster": "https://image.tmdb.org/t/p/w342/9kKgenMVXKxAIh0Q5QTVdiXYMTH.jpg"
+   },
+   "youtubeStreams": [
+    "x-gw7sI5hb4"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-the-hidden-truth-2022",
+   "servedAs": "snaija-yt-the-hidden-truth-2022",
+   "source": "youtube",
+   "channel": "Nollywood RealnollyTV",
+   "name": "The Hidden Truth",
+   "uploadDate": "2022-08-24",
+   "uploads": [
+    {
+     "id": "-6gjDT23i_I",
+     "title": "THE HIDDEN TRUTH (SEASON 1) {NEW TRENDING MOVIE} - 2022 LATEST NIGERIAN NOLLYWOOD MOVIES",
+     "date": "2022-08-24"
+    },
+    {
+     "id": "qffySivM4jI",
+     "title": "THE HIDDEN TRUTH (SEASON 2) {NEW TRENDING MOVIE} - 2022 LATEST NIGERIAN NOLLYWOOD MOVIES",
+     "date": "2022-08-24"
+    },
+    {
+     "id": "-IQFjgzWIb4",
+     "title": "THE HIDDEN TRUTH (SEASON 3) {NEW TRENDING MOVIE} - 2022 LATEST NIGERIAN NOLLYWOOD MOVIES",
+     "date": "2022-08-27"
+    },
+    {
+     "id": "WSisH2OBprM",
+     "title": "THE HIDDEN TRUTH (SEASON 4) {NEW TRENDING MOVIE} - 2022 LATEST NIGERIAN NOLLYWOOD MOVIES",
+     "date": "2022-08-27"
+    },
+    {
+     "id": "LL-rQfbDkDg",
+     "title": "THE HIDDEN TRUTH (SEASON 5) {NEW TRENDING MOVIE} - 2022 LATEST NIGERIAN NOLLYWOOD MOVIES",
+     "date": "2022-08-30"
+    },
+    {
+     "id": "ALcOtiebZkk",
+     "title": "THE HIDDEN TRUTH (SEASON 6) {NEW TRENDING MOVIE} - 2022 LATEST NIGERIAN NOLLYWOOD MOVIES",
+     "date": "2022-08-30"
+    },
+    {
+     "id": "KQuR7W58DyQ",
+     "title": "THE HIDDEN TRUTH (SEASON 7) {NEW TRENDING MOVIE} - 2022 LATEST NIGERIAN NOLLYWOOD MOVIES",
+     "date": "2022-09-03"
+    },
+    {
+     "id": "hT_WthdzjgA",
+     "title": "THE HIDDEN TRUTH (SEASON 8) {NEW TRENDING MOVIE} - 2022 LATEST NIGERIAN NOLLYWOOD MOVIES",
+     "date": "2022-09-03"
+    },
+    {
+     "id": "gMKhaSMbkBI",
+     "title": "THE HIDDEN TRUTH (SEASON 9) {NEW TRENDING MOVIE} - 2022 LATEST NIGERIAN NOLLYWOOD MOVIES",
+     "date": "2022-09-07"
+    },
+    {
+     "id": "N9ugioxwaKs",
+     "title": "THE HIDDEN TRUTH (SEASON 10) {NEW TRENDING MOVIE} - 2022 LATEST NIGERIAN NOLLYWOOD MOVIES",
+     "date": "2022-09-07"
+    }
+   ],
+   "tmdb": {
+    "id": 1400530,
+    "title": "The Hidden Truth",
+    "date": "2021-05-24",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Akin Lewis",
+     "Dolapo Orisajobi",
+     "Yinka Smart",
+     "Kemi Afolabi",
+     "Ibrahim Chatta"
+    ],
+    "directors": [
+     "Oladele Matti"
+    ],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2022,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/-6gjDT23i_I/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "-6gjDT23i_I",
+    "qffySivM4jI",
+    "-IQFjgzWIb4",
+    "WSisH2OBprM",
+    "LL-rQfbDkDg",
+    "ALcOtiebZkk",
+    "KQuR7W58DyQ",
+    "hT_WthdzjgA",
+    "gMKhaSMbkBI",
+    "N9ugioxwaKs"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-pretty-liars-2014",
+   "servedAs": "snaija-yt-pretty-liars-2014",
+   "source": "youtube",
+   "channel": "Nollywood RealnollyTV",
+   "name": "Pretty Liars",
+   "uploadDate": "2014-05-30",
+   "uploads": [
+    {
+     "id": "AoPss15LjcQ",
+     "title": "Pretty Liars 1 - 2014 Latest Nigerian Nollywood Movies",
+     "date": "2014-05-30"
+    },
+    {
+     "id": "JXPSzsr7L4U",
+     "title": "Pretty Liars 2 - 2014 Latest Nigerian Nollywood Movies",
+     "date": "2014-05-30"
+    }
+   ],
+   "tmdb": {
+    "id": 744786,
+    "title": "Pretty Liars",
+    "date": "2014-05-30",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Funke Akindele",
+     "Queen Nwokoye",
+     "Kse Ikpe Etim",
+     "Solomon Akiyesi",
+     "Emeka Amakeze"
+    ],
+    "directors": [
+     "Tchidi Chikere"
+    ],
+    "companies": [
+     "RealnollyTV",
+     "P. Collins Productions"
+    ],
+    "imdbId": "tt18115714"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Funke Akindele, Queen Nwokoye",
+    "synopses share 21 words",
+    "synopsis names on both: Cleo, Funke, Akindele, Alice, Nwokoye, Shania, Nse, Ikpe, Etim",
+    "TMDB production company RealnollyTV is the channel"
+   ],
+   "conflicts": [
+    "running time 66 min on TMDB, 117 min uploaded"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2014,
+    "tmdbId": 744786,
+    "poster": "https://image.tmdb.org/t/p/w342/hwXOwuJiVsunCh2rxYK0auNOQ1v.jpg"
+   },
+   "youtubeStreams": [
+    "AoPss15LjcQ",
+    "JXPSzsr7L4U"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-secret-adventure-2012",
+   "servedAs": "snaija-yt-secret-adventure-2012",
+   "source": "youtube",
+   "channel": "Nollywood RealnollyTV",
+   "name": "Secret Adventure",
+   "uploadDate": "2012-05-14",
+   "uploads": [
+    {
+     "id": "mcayrFzBuQE",
+     "title": "Secret Adventure",
+     "date": "2012-05-14"
+    },
+    {
+     "id": "nRXXSpSSOOc",
+     "title": "Secret Adventure 2",
+     "date": "2012-05-14"
+    }
+   ],
+   "tmdb": {
+    "id": 976164,
+    "title": "Secret Adventure",
+    "date": "2005-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Osita Iheme",
+     "Chinedu Ikedieze",
+     "Leo Mezie",
+     "Georgina Onuoha"
+    ],
+    "directors": [
+     "Andy Amenechi"
+    ],
+    "companies": [
+     "P. Collins Productions"
+    ],
+    "imdbId": "tt1037142"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Chinedu Ikedieze",
+    "synopses share 21 words",
+    "synopsis names on both: Ikenga, Amanze, Akabo, Mgbada, Eneh"
+   ],
+   "conflicts": [
+    "running time 82 min on TMDB, 167 min uploaded"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2005,
+    "tmdbId": 976164,
+    "poster": "https://i.ytimg.com/vi/mcayrFzBuQE/hqdefault.jpg"
+   },
+   "youtubeStreams": [
+    "mcayrFzBuQE",
+    "nRXXSpSSOOc"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-my-blood-2021",
+   "servedAs": "snaija-yt-my-blood-2021",
+   "source": "youtube",
+   "channel": "Nollywoodpicturestv",
+   "name": "My Blood",
+   "uploadDate": "2021-04-16",
+   "uploads": [
+    {
+     "id": "Q7bBqVm_G_8",
+     "title": "MY BLOOD SEASON 1 -  (Trending Movie) Uju Okoli 2021 Latest Nigerian Nollywood Movie Full HD",
+     "date": "2021-04-16"
+    },
+    {
+     "id": "Q63okIYBCuo",
+     "title": "MY BLOOD SEASON 2 -  (Trending Movie) Uju Okoli 2021 Latest Nigerian Nollywood Movie Full HD",
+     "date": "2021-04-16"
+    },
+    {
+     "id": "2HpmVDe3rkM",
+     "title": "MY BLOOD SEASON 3 -  (Trending Movie) Uju Okoli 2021 Latest Nigerian Nollywood Movie Full HD",
+     "date": "2021-04-19"
+    },
+    {
+     "id": "McsSJD1ImLw",
+     "title": "MY BLOOD SEASON 4 - (Trending Movie) Uju Okoli 2021 Latest Nigerian Nollywood Movie Full HD",
+     "date": "2021-04-19"
+    },
+    {
+     "id": "gO2UBFlanEU",
+     "title": "MY BLOOD SEASON 5 -  (Trending Movie) Uju Okoli 2021 Latest Nigerian Nollywood Movie Full HD",
+     "date": "2021-04-22"
+    },
+    {
+     "id": "O_oTYRJHdRk",
+     "title": "MY BLOOD SEASON 6 - (Trending Movie) Uju Okoli 2021 Latest Nigerian Nollywood Movie Full HD",
+     "date": "2021-04-22"
+    },
+    {
+     "id": "jAnKrW1bXDQ",
+     "title": "MY BLOOD SEASON 7 -  (Trending Movie) Uju Okoli 2021 Latest Nigerian Nollywood Movie Full HD",
+     "date": "2021-04-26"
+    },
+    {
+     "id": "uCyCh6KKXBc",
+     "title": "MY BLOOD SEASON 8 -  (Trending Movie) Uju Okoli 2021 Latest Nigerian Nollywood Movie Full HD",
+     "date": "2021-04-26"
+    }
+   ],
+   "tmdb": {
+    "id": 1018288,
+    "title": "My Blood",
+    "date": "2022-08-26",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Nancy Isime",
+     "Bolanle Ninalowo",
+     "Deyemi Okanlawon",
+     "Bolaji Ogunmola",
+     "Nkem Owoh",
+     "Onyeka Onwenu"
+    ],
+    "directors": [
+     "Kayode Kasum"
+    ],
+    "companies": [],
+    "imdbId": "tt21711610"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "TMDB release 2022-08-26 is after the upload (2021-04-16)",
+    "running time 100 min on TMDB, 249 min uploaded"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2021,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/Q7bBqVm_G_8/hqdefault.jpg"
+   },
+   "youtubeStreams": [
+    "Q7bBqVm_G_8",
+    "Q63okIYBCuo",
+    "2HpmVDe3rkM",
+    "McsSJD1ImLw",
+    "gO2UBFlanEU",
+    "O_oTYRJHdRk",
+    "jAnKrW1bXDQ",
+    "uCyCh6KKXBc"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-critical-decision-2015",
+   "servedAs": "snaija-yt-critical-decision-2015",
+   "source": "youtube",
+   "channel": "Nollywoodpicturestv",
+   "name": "Critical Decision",
+   "uploadDate": "2015-07-27",
+   "uploads": [
+    {
+     "id": "MXlNQ-_mbuo",
+     "title": "Critical Decision  - Nigerian Nollywood  Movie",
+     "date": "2015-07-27"
+    },
+    {
+     "id": "Boc6sZsbT3k",
+     "title": "Critical Decision 2   - Nigerian Nollywood  Movie",
+     "date": "2015-07-27"
+    },
+    {
+     "id": "8rsCbMT2PPw",
+     "title": "Critical Decision 3   - Nigerian Nollywood  Movie",
+     "date": "2015-07-27"
+    }
+   ],
+   "tmdb": {
+    "id": 1747484,
+    "title": "Critical Decision",
+    "date": "2004-06-14",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Genevieve Nnaji",
+     "Richard Mofe-Damijo",
+     "Mike Ezuruonye",
+     "Stephanie Okereke-Linus"
+    ],
+    "directors": [
+     "Lancelot Oduwa Imasuen"
+    ],
+    "companies": [
+     "Remy Jes Production"
+    ],
+    "imdbId": "tt0495982"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "synopses share 18 words",
+    "synopsis names on both: Coker, Jacqueline, Christian, Victor"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2004,
+    "tmdbId": 1747484,
+    "poster": "https://image.tmdb.org/t/p/w342/d3uNMv370joN21011C81fKM1yXb.jpg"
+   },
+   "youtubeStreams": [
+    "MXlNQ-_mbuo",
+    "Boc6sZsbT3k",
+    "8rsCbMT2PPw"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-royal-covenant-2015",
+   "servedAs": "snaija-yt-royal-covenant-2015",
+   "source": "youtube",
+   "channel": "Nollywoodpicturestv",
+   "name": "Royal Covenant",
+   "uploadDate": "2015-06-08",
+   "uploads": [
+    {
+     "id": "Kh3DEufjK2s",
+     "title": "Royal Covenant    - Nigerian Nollywood  Movie",
+     "date": "2015-06-08"
+    },
+    {
+     "id": "s7xNlB-6d2U",
+     "title": "Royal Covenant 2     - Nigerian Nollywood  Movie",
+     "date": "2015-06-08"
+    }
+   ],
+   "tmdb": {
+    "id": 1542573,
+    "title": "Royal Covenant",
+    "date": "2008-01-01",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Pat Asore",
+     "Jim Iyke",
+     "Nkechi Nnaji",
+     "Vitalis Ndubuisi",
+     "John Paul Nwadike",
+     "Kingsley Obilor"
+    ],
+    "directors": [
+     "Prince Emeka Ani"
+    ],
+    "companies": [
+     "Wazico Movies"
+    ],
+    "imdbId": "tt1547490"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Jim Iyke",
+    "synopses share 15 words",
+    "synopsis names on both: Prince, Arinze, Kasie, However, Just"
+   ],
+   "conflicts": [
+    "running time 74 min on TMDB, 156 min uploaded"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2008,
+    "tmdbId": 1542573,
+    "poster": "https://image.tmdb.org/t/p/w342/3xiVXHQvpeCbB3czRBCJ7hXX1Mf.jpg"
+   },
+   "youtubeStreams": [
+    "Kh3DEufjK2s",
+    "s7xNlB-6d2U"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-painful-victory-2015",
+   "servedAs": "snaija-yt-painful-victory-2015",
+   "source": "youtube",
+   "channel": "Nollywoodpicturestv",
+   "name": "Painful Victory",
+   "uploadDate": "2015-03-11",
+   "uploads": [
+    {
+     "id": "g_i2Cl0lUpg",
+     "title": "Painful Victory  - Nigerian Nollywood Movie",
+     "date": "2015-03-11"
+    },
+    {
+     "id": "ojfIh39zUd8",
+     "title": "Painful Victory 2    - Nigerian Nollywood Movie",
+     "date": "2015-03-11"
+    }
+   ],
+   "tmdb": {
+    "id": 1772065,
+    "title": "Painful Victory",
+    "date": "2011-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Mercy Johnson Okojie"
+    ],
+    "directors": [
+     "Okey-Zubelu Okoh"
+    ],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2015,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/g_i2Cl0lUpg/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "g_i2Cl0lUpg",
+    "ojfIh39zUd8"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-stolen-will-2015",
+   "servedAs": "snaija-yt-stolen-will-2015",
+   "source": "youtube",
+   "channel": "Nollywoodpicturestv",
+   "name": "Stolen Will",
+   "uploadDate": "2015-01-16",
+   "uploads": [
+    {
+     "id": "P6het5bBSqI",
+     "title": "Stolen Will    - Newest Nigerian Nollywood Movie",
+     "date": "2015-01-16"
+    },
+    {
+     "id": "WS3DElWOsVI",
+     "title": "Stolen Will 2   - Newest Nigerian Nollywood Movie",
+     "date": "2015-01-16"
+    }
+   ],
+   "tmdb": {
+    "id": 985896,
+    "title": "Stolen Will",
+    "date": "2015-01-16",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Jim Iyke",
+     "Ngozi Ezeonu",
+     "Tonto Dike",
+     "Jibola Dabo",
+     "Nse Ikpe-Etim",
+     "Obi Dike"
+    ],
+    "directors": [
+     "Ugezu J. Ugezu"
+    ],
+    "companies": [
+     "Kaystones Studios"
+    ],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Jim Iyke, Van Vicker",
+    "synopses share 29 words",
+    "synopsis names on both: Kiss, Umejesi, Dan, Van, Vicker, Victor, Jim, Iyke, Now"
+   ],
+   "conflicts": [
+    "running time 57 min on TMDB, 116 min uploaded"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2015,
+    "tmdbId": 985896,
+    "poster": "https://image.tmdb.org/t/p/w342/9Mx56RPOrRlP0HOmetZfz2I9gNa.jpg"
+   },
+   "youtubeStreams": [
+    "P6het5bBSqI",
+    "WS3DElWOsVI"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-cold-revenge-2014",
+   "servedAs": "snaija-yt-cold-revenge-2014",
+   "source": "youtube",
+   "channel": "Nollywoodpicturestv",
+   "name": "Cold Revenge",
+   "uploadDate": "2014-09-20",
+   "uploads": [
+    {
+     "id": "P5QPa5vIdzQ",
+     "title": "Cold Revenge  - Nigerian Nollywood Movie",
+     "date": "2014-09-20"
+    }
+   ],
+   "tmdb": {
+    "id": 1420684,
+    "title": "Cold Revenge",
+    "date": "2010-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Sam Dede",
+     "John Dumelo",
+     "Gentle Jack",
+     "Emma Ehumadu",
+     "Ken Erics",
+     "Biola Ige"
+    ],
+    "directors": [
+     "Ugezu J. Ugezu"
+    ],
+    "companies": [
+     "Demek Movies"
+    ],
+    "imdbId": null
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [
+    "running time 61 min on TMDB, 44 min uploaded"
+   ],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2014,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/P5QPa5vIdzQ/hqdefault.jpg"
+   },
+   "youtubeStreams": [
+    "P5QPa5vIdzQ"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-soul-of-a-maiden-2013",
+   "servedAs": "snaija-yt-soul-of-a-maiden-2013",
+   "source": "youtube",
+   "channel": "Nollywoodpicturestv",
+   "name": "Soul of a Maiden",
+   "uploadDate": "2013-01-22",
+   "uploads": [
+    {
+     "id": "_3SQCIXsGTw",
+     "title": "soul of a maiden 1 - Nigerian Nollywood movie",
+     "date": "2013-01-22"
+    },
+    {
+     "id": "uN-L7MOtyLM",
+     "title": "soul of a maiden pt 2  -   Nigeria Nollywood movie",
+     "date": "2013-02-02"
+    }
+   ],
+   "tmdb": {
+    "id": 435395,
+    "title": "Soul of a Maiden",
+    "date": null,
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Mike Ezuruonye",
+     "Mercy Johnson",
+     "Laz Ekwueme",
+     "Ini Edo"
+    ],
+    "directors": [
+     "Tchidi Chikere"
+    ],
+    "companies": [
+     "Okija Amaka Pictures"
+    ],
+    "imdbId": null
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2013,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/_3SQCIXsGTw/hqdefault.jpg"
+   },
+   "youtubeStreams": [
+    "_3SQCIXsGTw",
+    "uN-L7MOtyLM"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-yahoo-millionaire-2013",
+   "servedAs": "snaija-yt-yahoo-millionaire-2013",
+   "source": "youtube",
+   "channel": "Nollywoodpicturestv",
+   "name": "Yahoo Millionaire",
+   "uploadDate": "2013-01-26",
+   "uploads": [
+    {
+     "id": "zgVUSBTBLRo",
+     "title": "Yahoo millionaire  -   Nigerian Nollywood movie",
+     "date": "2013-01-26"
+    },
+    {
+     "id": "bnZYTpULU1I",
+     "title": "Yahoo millionaire 2  -   Nigeria Nollywood movie",
+     "date": "2013-01-26"
+    }
+   ],
+   "tmdb": {
+    "id": 778613,
+    "title": "Yahoo Millionaire",
+    "date": "2007-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Uche Jombo",
+     "Rita Dominic",
+     "Fred Aresoma",
+     "Ini Ikpe",
+     "Emma Ayalogu",
+     "Omoni Oboli"
+    ],
+    "directors": [
+     "Lancelot Oduwa Imasuen"
+    ],
+    "companies": [
+     "Okija Amaka Pictures"
+    ],
+    "imdbId": "tt1080878"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Desmond Elliot",
+    "synopses share 26 words",
+    "synopsis names on both: Jerry, Desmond, Elliot, Chizy, Fred, Aseroma, Oyinda, And, Find, Compelling"
+   ],
+   "conflicts": [
+    "running time 64 min on TMDB, 173 min uploaded"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2007,
+    "tmdbId": 778613,
+    "poster": "https://i.ytimg.com/vi/zgVUSBTBLRo/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "zgVUSBTBLRo",
+    "bnZYTpULU1I"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-guli-2024",
+   "servedAs": "snaija-yt-guli-2024",
+   "source": "youtube",
+   "channel": "Neptune3 Studios",
+   "name": "Guli",
+   "uploadDate": "2024-11-09",
+   "uploads": [
+    {
+     "id": "iT3EjieqFME",
+     "title": "guli | Jeiel Damina, David Ezekiel, Symphony Biosah, SixFootPlus…",
+     "date": "2024-11-09"
+    }
+   ],
+   "tmdb": {
+    "id": 1385804,
+    "title": "Guli",
+    "date": "2024-11-09",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Jeiel Damina",
+     "David Ezekiel",
+     "Amina Umokoro",
+     "Comfort Isimguzo",
+     "Symphony Biosah",
+     "Anthonieta Kalunta"
+    ],
+    "directors": [
+     "Jemima Damina"
+    ],
+    "companies": [
+     "Neptune3 Studios"
+    ],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Jeiel Damina, David Ezekiel, Symphony Biosah",
+    "synopses share 20 words",
+    "TMDB production company Neptune3 Studios is the channel"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2024,
+    "tmdbId": 1385804,
+    "poster": "https://image.tmdb.org/t/p/w342/6RVdTXM9CYrTN9OnQzEyyVEvU0p.jpg"
+   },
+   "youtubeStreams": [
+    "iT3EjieqFME"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-mother-s-love-2026",
+   "servedAs": "snaija-yt-mother-s-love-2026",
+   "source": "youtube",
+   "channel": "ROCKCELLY NOLLYWOOD FILMS TV",
+   "name": "Mother's Love",
+   "uploadDate": "2026-02-20",
+   "uploads": [
+    {
+     "id": "iUjQRa_yeaQ",
+     "title": "MOTHER'S LOVE | OMOTOLA | IFEANYI KALU | THRILLER/ MFA/",
+     "date": "2026-02-20"
+    }
+   ],
+   "tmdb": {
+    "id": 1532700,
+    "title": "Mother's Love",
+    "date": "2025-09-06",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Omotola Jalade-Ekeinde",
+     "Ifeanyi Kalu",
+     "Nosa Rex",
+     "Noray Nehita",
+     "Olumide Oworu",
+     "Lilian Afegbai"
+    ],
+    "directors": [
+     "Omotola Jalade-Ekeinde"
+    ],
+    "companies": [
+     "RedHot Concepts"
+    ],
+    "imdbId": "tt37658528"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Ifeanyi Kalu"
+   ],
+   "conflicts": [
+    "the uploader names the production house ROCKCELLY FILMS LTD; TMDB lists RedHot Concepts",
+    "running time 102 min on TMDB, 288 min uploaded"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2026,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/iUjQRa_yeaQ/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "iUjQRa_yeaQ"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-chief-daddy-2025",
+   "servedAs": "snaija-yt-chief-daddy-2025",
+   "source": "youtube",
+   "channel": "ROCKCELLY NOLLYWOOD FILMS TV",
+   "name": "Chief Daddy",
+   "uploadDate": "2025-03-01",
+   "uploads": [
+    {
+     "id": "hyG5-3XSK8Y",
+     "title": "CHIEF DADDY | KANAYO O KANAYO | DESTINY ETIKO | ADAEZE ELUKE | LUCHY DONALD | LATEST NIGERIAN MOVIES",
+     "date": "2025-03-01"
+    }
+   ],
+   "tmdb": {
+    "id": 588346,
+    "title": "Chief Daddy",
+    "date": "2018-12-14",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Dakore Egbuson",
+     "Funke Akindele",
+     "Zainab Balogun",
+     "Bisola Aiyeola",
+     "Shaffy Bello",
+     "Chioma Omeruah"
+    ],
+    "directors": [
+     "Niyi Akinmolayan"
+    ],
+    "companies": [
+     "EbonyLife Films"
+    ],
+    "imdbId": "tt9652322"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: KANAYO O KANAYO, DESTINY ETIKO, ADAEZE ELUKE; TMDB: Dakore Egbuson, Funke Akindele, Zainab Balogun)",
+    "the uploader names the production house ROCKCELLY FILMS LTD; TMDB lists EbonyLife Films",
+    "running time 98 min on TMDB, 179 min uploaded"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2025,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/hyG5-3XSK8Y/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "hyG5-3XSK8Y"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-last-burial-2025",
+   "servedAs": "snaija-yt-last-burial-2025",
+   "source": "youtube",
+   "channel": "ROCKCELLY NOLLYWOOD FILMS TV",
+   "name": "Last Burial",
+   "uploadDate": "2025-01-11",
+   "uploads": [
+    {
+     "id": "qRDMJNT0JQI",
+     "title": "LAST BURIAL | KANAYO O. KANAYO | ZUBBY MICHAEL | ADAEZE ELUKE | LATEST NIGERIAN MOVIES",
+     "date": "2025-01-11"
+    }
+   ],
+   "tmdb": {
+    "id": 1052633,
+    "title": "Last Burial",
+    "date": "2000-12-23",
+    "countries": [
+     "NG"
+    ],
+    "cast": [],
+    "directors": [
+     "Lancelot Oduwa Imasuen"
+    ],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [
+    "running time 102 min on TMDB, 183 min uploaded"
+   ],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2025,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/qRDMJNT0JQI/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "qRDMJNT0JQI"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-money-power-2024",
+   "servedAs": "snaija-yt-money-power-2024",
+   "source": "youtube",
+   "channel": "ROCKCELLY NOLLYWOOD FILMS TV",
+   "name": "Money & Power",
+   "uploadDate": "2024-02-01",
+   "uploads": [
+    {
+     "id": "tM9MC2bizZE",
+     "title": "MONEY & POWER | KEN RICS | YUL EDOCHIE | KANAYO O. KANAYO | CHIOMA NWAOHA | NOLLYWOOD MOVIES",
+     "date": "2024-02-01"
+    }
+   ],
+   "tmdb": {
+    "id": 352778,
+    "title": "Money Power",
+    "date": "1984-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Mary Folake Adejumo",
+     "Funsho Adeolu",
+     "Jab Adu",
+     "Clarion Chukwura Abiola",
+     "Jumoke Coker",
+     "Jimmy Johnson"
+    ],
+    "directors": [
+     "Ola Balogun"
+    ],
+    "companies": [
+     "Alawada Movies ltd"
+    ],
+    "imdbId": "tt0087740"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: KEN RICS, YUL EDOCHIE, KANAYO O. KANAYO; TMDB: Mary Folake Adejumo, Funsho Adeolu, Jab Adu)",
+    "the uploader names the production house ROCKCELLY FILMS LTD; TMDB lists Alawada Movies ltd",
+    "running time 150 min on TMDB, 209 min uploaded"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2024,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/tM9MC2bizZE/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "tM9MC2bizZE"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-king-of-thieves-2023",
+   "servedAs": "snaija-yt-king-of-thieves-2023",
+   "source": "youtube",
+   "channel": "ROCKCELLY NOLLYWOOD FILMS TV",
+   "name": "King of Thieves",
+   "uploadDate": "2023-11-05",
+   "uploads": [
+    {
+     "id": "zhu85HPgP4Y",
+     "title": "KING OF THIEVES | ZUBBY MICHAEL | JERRY WILLIAMS | NGOZI EZEONU | HACHU HAYEZ | NIGERIAN MOVIES 2023",
+     "date": "2023-11-05"
+    }
+   ],
+   "tmdb": {
+    "id": 1008308,
+    "title": "King Of Thieves",
+    "date": "2022-04-08",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Femi Adebayo",
+     "Odunlade Adekola",
+     "Toyin Abraham",
+     "Azeez adebowale",
+     "Lateef Adedimeji",
+     "Toyosin adesanya"
+    ],
+    "directors": [
+     "Tope Adebayo",
+     "Adebayo Tijani"
+    ],
+    "companies": [
+     "Anthill Studios",
+     "Euphoria 360"
+    ],
+    "imdbId": "tt19309370"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: ZUBBY MICHAEL, JERRY WILLIAMS, NGOZI EZEONU; TMDB: Femi Adebayo, Odunlade Adekola, Toyin Abraham)",
+    "the uploader names the production house ROCKCELLY FILMS LTD; TMDB lists Anthill Studios, Euphoria 360"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2023,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/zhu85HPgP4Y/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "zhu85HPgP4Y"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-gangs-of-lagos-2023",
+   "servedAs": "snaija-yt-gangs-of-lagos-2023",
+   "source": "youtube",
+   "channel": "ROCKCELLY NOLLYWOOD FILMS TV",
+   "name": "Gangs of Lagos",
+   "uploadDate": "2023-06-05",
+   "uploads": [
+    {
+     "id": "H6xV3E-tKFY",
+     "title": "GANGS OF LAGOS (FULL MOVIE) QUEEN NWOKOYE  LATEST 2023 NOLLYWOOD MOVIE || FULL HD",
+     "date": "2023-06-05"
+    }
+   ],
+   "tmdb": {
+    "id": 1104040,
+    "title": "Gangs of Lagos",
+    "date": "2023-04-07",
+    "countries": [
+     "NG",
+     "GB"
+    ],
+    "cast": [
+     "Demi Banwo",
+     "Adesua Etomi-Wellington",
+     "Tobi Bakre",
+     "Alabi Pasuma",
+     "Olarotimi Fakunle",
+     "Adebowale Adedayo"
+    ],
+    "directors": [
+     "Jadesola Osiberu"
+    ],
+    "companies": [
+     "Greoh Studios",
+     "Amazon Studios"
+    ],
+    "imdbId": "tt19704612"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "the uploader names the production house ROCKCELLY FILMS LTD; TMDB lists Greoh Studios, Amazon Studios",
+    "running time 124 min on TMDB, 234 min uploaded"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2023,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/H6xV3E-tKFY/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "H6xV3E-tKFY"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-a-kitchen-affair-2025",
+   "servedAs": "snaija-yt-a-kitchen-affair-2025",
+   "source": "youtube",
+   "channel": "BTAtv",
+   "name": "A Kitchen Affair",
+   "uploadDate": "2025-05-09",
+   "uploads": [
+    {
+     "id": "n7LMGQqfQoQ",
+     "title": "A KITCHEN AFFAIR  - OKEY UZOESHI, QUEENETH AGBOR, JUDE ORHORAH LATEST NOLLYWOOD TRENDING MOVIE",
+     "date": "2025-05-09"
+    }
+   ],
+   "tmdb": {
+    "id": 1618868,
+    "title": "A kitchen affair",
+    "date": null,
+    "countries": [
+     "NG"
+    ],
+    "cast": [],
+    "directors": [
+     "Chima Okoroju"
+    ],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2025,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/n7LMGQqfQoQ/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "n7LMGQqfQoQ"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-the-man-of-god-2021",
+   "servedAs": "snaija-yt-the-man-of-god-2021",
+   "source": "youtube",
+   "channel": "BTAtv",
+   "name": "The Man of God",
+   "uploadDate": "2021-12-05",
+   "uploads": [
+    {
+     "id": "IQoqUSIh1JI",
+     "title": "THE MAN OF GOD - LATEST NOLLYWOOD TRENDING MOVIE",
+     "date": "2021-12-05"
+    }
+   ],
+   "tmdb": {
+    "id": 952464,
+    "title": "The Man of God",
+    "date": "2022-04-16",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Akah Nnani",
+     "Osas Ighodaro",
+     "Atlanta Bridget Johnson",
+     "Dorcas Shola Fapson",
+     "Jude Chukwuma",
+     "Binta Ayo Mogaji"
+    ],
+    "directors": [
+     "Bolanle Austen-Peters"
+    ],
+    "companies": [
+     "BAP Productions"
+    ],
+    "imdbId": "tt14990030"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "TMDB release 2022-04-16 is after the upload (2021-12-05)"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2021,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/IQoqUSIh1JI/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "IQoqUSIh1JI"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-mr-and-mrs-2020",
+   "servedAs": "snaija-yt-mr-and-mrs-2020",
+   "source": "youtube",
+   "channel": "BTAtv",
+   "name": "Mr and Mrs",
+   "uploadDate": "2020-07-17",
+   "uploads": [
+    {
+     "id": "OoznuUtGvag",
+     "title": "MR AND  MRS - LATEST EXCLUSIVE NOLLYWOOD BLOCKBUSTER",
+     "date": "2020-07-17"
+    }
+   ],
+   "tmdb": {
+    "id": 398109,
+    "title": "Mr. and Mrs.",
+    "date": "2012-03-17",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Nse Ikpe-Etim",
+     "Joseph Benjamin",
+     "Nonye Ike",
+     "Barbara Soky",
+     "Paul Sambo"
+    ],
+    "directors": [
+     "Ikechukwu Onyeka"
+    ],
+    "companies": [],
+    "imdbId": "tt5465742"
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2020,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/OoznuUtGvag/hqdefault.jpg"
+   },
+   "youtubeStreams": [
+    "OoznuUtGvag"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-not-good-enough-2019",
+   "servedAs": "snaija-yt-not-good-enough-2019",
+   "source": "youtube",
+   "channel": "BTAtv",
+   "name": "Not Good Enough",
+   "uploadDate": "2019-09-18",
+   "uploads": [
+    {
+     "id": "TvwwZioh0DU",
+     "title": "NOT GOOD ENOUGH - LATEST NOLLYWOOD FULL MOVIE",
+     "date": "2019-09-18"
+    }
+   ],
+   "tmdb": {
+    "id": 689793,
+    "title": "Not Good Enough",
+    "date": "2017-02-11",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Daniel Llyod",
+     "Chelsea Eze",
+     "Tina Mba"
+    ],
+    "directors": [],
+    "companies": [
+     "Aflik TV"
+    ],
+    "imdbId": null
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2019,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/TvwwZioh0DU/hqdefault.jpg"
+   },
+   "youtubeStreams": [
+    "TvwwZioh0DU"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-treasure-2018",
+   "servedAs": "snaija-yt-treasure-2018",
+   "source": "youtube",
+   "channel": "BTAtv",
+   "name": "Treasure",
+   "uploadDate": "2018-08-12",
+   "uploads": [
+    {
+     "id": "SpAbsd7e3Zk",
+     "title": "TREASURE - LATEST  NOLLYWOOD MOVIE",
+     "date": "2018-08-12"
+    },
+    {
+     "id": "cYkyY2O4akQ",
+     "title": "TREASURE  2  - NOLLYWOOD LATEST MOVIE",
+     "date": "2018-08-12"
+    }
+   ],
+   "tmdb": {
+    "id": 454740,
+    "title": "Treasure",
+    "date": "2017-03-04",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Yul Edochie",
+     "Cha Cha Eke Faani",
+     "Evelyn Esin"
+    ],
+    "directors": [],
+    "companies": [
+     "Iroko Films"
+    ],
+    "imdbId": null
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2018,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/SpAbsd7e3Zk/hqdefault.jpg"
+   },
+   "youtubeStreams": [
+    "SpAbsd7e3Zk",
+    "cYkyY2O4akQ"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-chief-daddy-2019",
+   "servedAs": "snaija-yt-chief-daddy-2019",
+   "source": "youtube",
+   "channel": "EbonyLife Films",
+   "name": "Chief Daddy",
+   "uploadDate": "2019-01-08",
+   "uploads": [
+    {
+     "id": "zq_BMLXLV6E",
+     "title": "Chief Daddy Movie - Premiere Event",
+     "date": "2019-01-08"
+    }
+   ],
+   "tmdb": {
+    "id": 588346,
+    "title": "Chief Daddy",
+    "date": "2018-12-14",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Dakore Egbuson",
+     "Funke Akindele",
+     "Zainab Balogun",
+     "Bisola Aiyeola",
+     "Shaffy Bello",
+     "Chioma Omeruah"
+    ],
+    "directors": [
+     "Niyi Akinmolayan"
+    ],
+    "companies": [
+     "EbonyLife Films"
+    ],
+    "imdbId": "tt9652322"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "synopses share 23 words",
+    "TMDB production company EbonyLife Films is the channel"
+   ],
+   "conflicts": [
+    "running time 98 min on TMDB, 65 min uploaded"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2018,
+    "tmdbId": 588346,
+    "poster": "https://image.tmdb.org/t/p/w342/rzPxqPcmhjvRU8WtIqwbW95EPQ4.jpg"
+   },
+   "youtubeStreams": [
+    "zq_BMLXLV6E"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-love-and-sham-2024",
+   "servedAs": "snaija-yt-love-and-sham-2024",
+   "source": "youtube",
+   "channel": "OLUCHI AFUNDU TV",
+   "name": "Love and Sham",
+   "uploadDate": "2024-01-19",
+   "uploads": [
+    {
+     "id": "pVLbDiGFTKw",
+     "title": "LOVE AND SHAM - FREDERICK LEONARD, SARIAN MARTIN, FEMI KAYODE",
+     "date": "2024-01-19"
+    }
+   ],
+   "tmdb": {
+    "id": 1258050,
+    "title": "Love and Sham",
+    "date": null,
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Frederick Leonard."
+    ],
+    "directors": [],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "credited on both: Frederick Leonard."
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2024,
+    "tmdbId": 1258050,
+    "poster": "https://i.ytimg.com/vi/pVLbDiGFTKw/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "pVLbDiGFTKw"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-pretty-liar-2023",
+   "servedAs": "snaija-yt-pretty-liar-2023",
+   "source": "youtube",
+   "channel": "OLUCHI AFUNDU TV",
+   "name": "Pretty Liar",
+   "uploadDate": "2023-08-11",
+   "uploads": [
+    {
+     "id": "fvtyGqUA7kQ",
+     "title": "PRETTY LIAR - MAURICE SAM, STELLA UDEZE, KINGSLEY NWACHUKWU, OBEY ETUK CHIMA, JENNIFER NNORUGA",
+     "date": "2023-08-11"
+    }
+   ],
+   "tmdb": {
+    "id": 744786,
+    "title": "Pretty Liars",
+    "date": "2014-05-30",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Funke Akindele",
+     "Queen Nwokoye",
+     "Kse Ikpe Etim",
+     "Solomon Akiyesi",
+     "Emeka Amakeze"
+    ],
+    "directors": [
+     "Tchidi Chikere"
+    ],
+    "companies": [
+     "RealnollyTV",
+     "P. Collins Productions"
+    ],
+    "imdbId": "tt18115714"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: MAURICE SAM, STELLA UDEZE, KINGSLEY NWACHUKWU; TMDB: Funke Akindele, Queen Nwokoye, Kse Ikpe Etim)",
+    "running time 66 min on TMDB, 142 min uploaded"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2023,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/fvtyGqUA7kQ/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "fvtyGqUA7kQ"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-my-blood-2022",
+   "servedAs": "snaija-yt-my-blood-2022",
+   "source": "youtube",
+   "channel": "Uche Nancy tv",
+   "name": "My Blood",
+   "uploadDate": "2022-06-02",
+   "uploads": [
+    {
+     "id": "D4oEcznLagI",
+     "title": "MY BLOOD (Full Movie) Ebube Obio/Sambasa Nzeribe/Ebube Nwaguru 2022 Movies | Nigerian Movies",
+     "date": "2022-06-02"
+    }
+   ],
+   "tmdb": {
+    "id": 1018288,
+    "title": "My Blood",
+    "date": "2022-08-26",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Nancy Isime",
+     "Bolanle Ninalowo",
+     "Deyemi Okanlawon",
+     "Bolaji Ogunmola",
+     "Nkem Owoh",
+     "Onyeka Onwenu"
+    ],
+    "directors": [
+     "Kayode Kasum"
+    ],
+    "companies": [],
+    "imdbId": "tt21711610"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: Ebube Obio, Sambasa Nzeribe, Ebube Nwaguru; TMDB: Nancy Isime, Bolanle Ninalowo, Deyemi Okanlawon)",
+    "TMDB release 2022-08-26 is after the upload (2022-06-02)",
+    "running time 100 min on TMDB, 168 min uploaded"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2022,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/D4oEcznLagI/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "D4oEcznLagI"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-turning-tables-2022",
+   "servedAs": "snaija-yt-turning-tables-2022",
+   "source": "youtube",
+   "channel": "Uche Nancy tv",
+   "name": "Turning Tables",
+   "uploadDate": "2022-04-04",
+   "uploads": [
+    {
+     "id": "aGkFYYKy63E",
+     "title": "TURNING TABLES (New Movie) Chinenye Nnebe/Ray Emodi/Sonia Uche Latest 2022 Nigerian Nollywood Movie",
+     "date": "2022-04-04"
+    }
+   ],
+   "tmdb": {
+    "id": 1562291,
+    "title": "Turning Tables",
+    "date": null,
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Temitope Adeeko",
+     "Chinenye Aniemenam",
+     "Hamzat Babatunde",
+     "Uche Montana",
+     "Chima Okafor",
+     "Vincent Okonkwo"
+    ],
+    "directors": [
+     "Austin Nwaolie"
+    ],
+    "companies": [],
+    "imdbId": "tt22888926"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: Chinenye Nnebe, Ray Emodi, Sonia Uche; TMDB: Temitope Adeeko, Chinenye Aniemenam, Hamzat Babatunde)"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2022,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/aGkFYYKy63E/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "aGkFYYKy63E"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-vanity-2021",
+   "servedAs": "snaija-yt-vanity-2021",
+   "source": "youtube",
+   "channel": "Uche Nancy tv",
+   "name": "Vanity",
+   "uploadDate": "2021-01-27",
+   "uploads": [
+    {
+     "id": "nZS1F-espKo",
+     "title": "VANITY (Full Movie) Chinenye Nnebe/Sonia Uche & Eddie Watson 2021 Latest Nigerian Nollywood Movie",
+     "date": "2021-01-27"
+    }
+   ],
+   "tmdb": {
+    "id": 1002436,
+    "title": "Vanity",
+    "date": "2022-07-15",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Uzor Arukwe",
+     "Patrick Diabuah",
+     "Kachi Nnochiri",
+     "Victor Achor",
+     "Charity Agbiriogu",
+     "Humphrey Amulu"
+    ],
+    "directors": [
+     "Emeka Bishop Nwabunze"
+    ],
+    "companies": [
+     "North Star Studios"
+    ],
+    "imdbId": "tt21262258"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: Chinenye Nnebe, Sonia Uche, Eddie Watson; TMDB: Uzor Arukwe, Patrick Diabuah, Kachi Nnochiri)",
+    "TMDB release 2022-07-15 is after the upload (2021-01-27)",
+    "running time 116 min on TMDB, 270 min uploaded"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2021,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/nZS1F-espKo/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "nZS1F-espKo"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-the-narrow-path-2026",
+   "servedAs": "snaija-yt-the-narrow-path-2026",
+   "source": "youtube",
+   "channel": "TK ÒPÓMÚLÉRÓ",
+   "name": "The Narrow Path",
+   "uploadDate": "2026-10-06",
+   "uploads": [
+    {
+     "id": "BlXk25UDg3c",
+     "title": "THE NARROW PATH. Full movie | Remastered  NIGERIAN Classic by Tunde KELANI written by Bayo Adebowale",
+     "date": "2026-10-06"
+    }
+   ],
+   "tmdb": {
+    "id": 386328,
+    "title": "The Narrow Path",
+    "date": "2006-01-01",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [],
+    "directors": [
+     "Tunde Kelani"
+    ],
+    "companies": [],
+    "imdbId": "tt1775366"
+   },
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "credited on both: Tunde Kelani"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2006,
+    "tmdbId": 386328,
+    "poster": "https://i.ytimg.com/vi/BlXk25UDg3c/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "BlXk25UDg3c"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-saworoide-2026",
+   "servedAs": "snaija-yt-saworoide-2026",
+   "source": "youtube",
+   "channel": "TK ÒPÓMÚLÉRÓ",
+   "name": "Saworoide",
+   "uploadDate": "2026-08-19",
+   "uploads": [
+    {
+     "id": "8_P5CbuYz-s",
+     "title": "SAWOROIDE — FULL MOVIE | REMASTERED NIGERIAN CLASSIC By TUNDE KELANI returns in a new presentation!",
+     "date": "2026-08-19"
+    }
+   ],
+   "tmdb": {
+    "id": 195836,
+    "title": "Saworoide",
+    "date": "1999-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Kola Oyewo",
+     "Bukky Wright",
+     "Kunle Bamtefa",
+     "Ayantunji Amoo",
+     "Kayode Olaiya",
+     "Lere Paimo"
+    ],
+    "directors": [
+     "Tunde Kelani"
+    ],
+    "companies": [
+     "Mainframe Film and Television Productions"
+    ],
+    "imdbId": "tt0489553"
+   },
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "credited on both: Tunde Kelani"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 1999,
+    "tmdbId": 195836,
+    "poster": "https://i.ytimg.com/vi/8_P5CbuYz-s/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "8_P5CbuYz-s"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-efunsetan-aniwura-2025",
+   "servedAs": "snaija-yt-efunsetan-aniwura-2025",
+   "source": "youtube",
+   "channel": "TK ÒPÓMÚLÉRÓ",
+   "name": "Efunsetan Aniwura",
+   "uploadDate": "2025-04-10",
+   "uploads": [
+    {
+     "id": "6dk03hht3VU",
+     "title": "EFUNSETAN ANIWURA – The Rise and Tragic Fall of a Powerful Yoruba Woman | Full Original Classic Film",
+     "date": "2025-04-10"
+    }
+   ],
+   "tmdb": {
+    "id": 1492170,
+    "title": "Efunsetan Aniwura",
+    "date": "2005-01-31",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Kareem Adepoju",
+     "Deji Aderemi",
+     "Saidi Balogun",
+     "Iyabo Ogunsola",
+     "Kola Oyewo",
+     "Laide Adewale"
+    ],
+    "directors": [
+     "Tunde Kelani"
+    ],
+    "companies": [],
+    "imdbId": "tt3995596"
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2025,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/6dk03hht3VU/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "6dk03hht3VU"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-abattoir-2020",
+   "servedAs": "snaija-yt-abattoir-2020",
+   "source": "youtube",
+   "channel": "Damilola Mike-Bamiloye",
+   "name": "Abattoir",
+   "uploadDate": "2023-09-10",
+   "uploads": [
+    {
+     "id": "rPGo6C1kOLU",
+     "title": "ABATTOIR SEASON 5 || EPISODE ONE",
+     "date": "2024-06-16"
+    },
+    {
+     "id": "-5VCuGBIzBc",
+     "title": "ABATTOIR SEASON 4 || EPISODE TWO",
+     "date": "2023-09-10"
+    },
+    {
+     "id": "ZIq4QBYjAtc",
+     "title": "ABATTOIR SEASON 4 || EPISODE THREE",
+     "date": "2023-09-17"
+    },
+    {
+     "id": "zeDNUZGh6ac",
+     "title": "ABATTOIR SEASON 6 || EPISODE 4",
+     "date": "2026-07-05"
+    },
+    {
+     "id": "u85-gA7jk7U",
+     "title": "ABATTOIR SEASON 4 || EPISODE FIVE",
+     "date": "2023-10-01"
+    },
+    {
+     "id": "XN_nGN7mMkE",
+     "title": "ABATTOIR SEASON 5 || EPISODE SIX",
+     "date": "2024-07-21"
+    },
+    {
+     "id": "lp5_vTmDq2I",
+     "title": "ABATTOIR SEASON 6 || EPISODE 7",
+     "date": "2026-07-26"
+    },
+    {
+     "id": "Ru80jiYi5Zg",
+     "title": "ABATTOIR SEASON 4 || EPISODE EIGHT",
+     "date": "2023-10-22"
+    },
+    {
+     "id": "XAy0qOEGqlw",
+     "title": "ABATTOIR SEASON 4 || EPISODE NINE",
+     "date": "2023-10-29"
+    },
+    {
+     "id": "j0y6XgNycj8",
+     "title": "ABATTOIR SEASON 5 || EPISODE TEN",
+     "date": "2024-08-18"
+    },
+    {
+     "id": "xtSvIWemLEg",
+     "title": "ABATTOIR SEASON 6 || EPISODE 11",
+     "date": "2026-08-23"
+    },
+    {
+     "id": "WtOmSqVvuUs",
+     "title": "ABATTOIR SEASON 6 || EPISODE 12",
+     "date": "2026-08-30"
+    },
+    {
+     "id": "9BmWYnUQTKo",
+     "title": "ABATTOIR SEASON 6 || EPISODE 13",
+     "date": "2026-09-06"
+    },
+    {
+     "id": "dE1EWkTYPAw",
+     "title": "ABATTOIR SEASON 6 || EPISODE 14",
+     "date": "2026-09-13"
+    },
+    {
+     "id": "C8jrdOtk3P0",
+     "title": "ABATTOIR SEASON 6 || EPISODE 15 || SEASON FINALE",
+     "date": "2026-09-21"
+    }
+   ],
+   "tmdb": {
+    "id": 262412,
+    "title": "Abattoir",
+    "date": "2020-07-05",
+    "countries": [
+     "NG"
+    ],
+    "cast": [],
+    "directors": [],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "synopsis names on both: Mike, Bamiloye"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2020,
+    "tmdbId": 262412,
+    "poster": "https://i.ytimg.com/vi/rPGo6C1kOLU/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "rPGo6C1kOLU",
+    "-5VCuGBIzBc",
+    "ZIq4QBYjAtc",
+    "zeDNUZGh6ac",
+    "u85-gA7jk7U",
+    "XN_nGN7mMkE",
+    "lp5_vTmDq2I",
+    "Ru80jiYi5Zg",
+    "XAy0qOEGqlw",
+    "j0y6XgNycj8",
+    "xtSvIWemLEg",
+    "WtOmSqVvuUs",
+    "9BmWYnUQTKo",
+    "dE1EWkTYPAw",
+    "C8jrdOtk3P0",
+    "CbSTTuS679c",
+    "De4uexHcTDo",
+    "wxrtOLpkXaI"
+   ],
+   "type": "series"
+  },
+  {
+   "id": "snaija-yt-labarina-2021",
+   "servedAs": "snaija-yt-labarina-2021",
+   "source": "youtube",
+   "channel": "Saira Movies",
+   "name": "Labarina",
+   "uploadDate": "2021-07-02",
+   "uploads": [
+    {
+     "id": "x3OUO98FOJo",
+     "title": "LABARINA SEASON 1 EPISODE 1",
+     "date": "2022-07-10"
+    },
+    {
+     "id": "YclV-J1XYUs",
+     "title": "LABARINA SEASON 2 EPISODE 1O",
+     "date": "2023-06-23"
+    },
+    {
+     "id": "cuJrcJxVHHs",
+     "title": "LABARINA SEASON 1 EPISODE 3",
+     "date": "2022-07-15"
+    },
+    {
+     "id": "z_aJ1M9X9Qg",
+     "title": "LABARINA SEASON 1 EPISODE 4",
+     "date": "2022-07-18"
+    },
+    {
+     "id": "w0h7js0nWCE",
+     "title": "LABARINA SEASON 1 EPISODE 5",
+     "date": "2022-07-22"
+    },
+    {
+     "id": "VNC5t6HUoyg",
+     "title": "LABARINA SEASON 1 EPISODE 6",
+     "date": "2022-07-26"
+    },
+    {
+     "id": "nxCRDFZzk8s",
+     "title": "LABARINA SEASON 1 EPISODE 7",
+     "date": "2022-07-29"
+    },
+    {
+     "id": "VQ9LNHZchrw",
+     "title": "LABARINA SEASON 1 EPISODE 8",
+     "date": "2022-08-01"
+    },
+    {
+     "id": "bUjhV_8n_z4",
+     "title": "LABARINA SEASON 1 EPISODE 9",
+     "date": "2022-08-03"
+    },
+    {
+     "id": "kqJdLy2UfxM",
+     "title": "LABARINA SEASON 1 EPISODE 10",
+     "date": "2022-08-05"
+    },
+    {
+     "id": "1hfvK01du3g",
+     "title": "LABARINA SEASON 1 EPISODE 11",
+     "date": "2022-08-08"
+    },
+    {
+     "id": "ess-O0KLo8g",
+     "title": "LABARINA SEASON 1 EPISODE 12",
+     "date": "2022-08-10"
+    },
+    {
+     "id": "eRT40VTRquM",
+     "title": "LABARINA SEASON 1 EPISODE 13",
+     "date": "2022-08-12"
+    },
+    {
+     "id": "VKyhzkdwFyY",
+     "title": "LABARINA SEASON 2 EPISODE 1",
+     "date": "2023-05-22"
+    },
+    {
+     "id": "qSczyJTUzdQ",
+     "title": "LABARINA SEASON 2 EPISODE 2",
+     "date": "2023-05-26"
+    },
+    {
+     "id": "47QsfhMGniY",
+     "title": "LABARINA SEASON 2 EPISODE 3",
+     "date": "2023-05-29"
+    },
+    {
+     "id": "dev-kFY31YQ",
+     "title": "LABARINA SEASON 2 EPISODE 4",
+     "date": "2023-06-02"
+    },
+    {
+     "id": "KPfhLIxILDI",
+     "title": "LABARINA SEASON 2 EPISODE 5",
+     "date": "2023-06-05"
+    },
+    {
+     "id": "V58jZ-0p3qA",
+     "title": "LABARINA SEASON 2 EPISODE 6",
+     "date": "2023-06-09"
+    },
+    {
+     "id": "hFGOQH5aY5c",
+     "title": "LABARINA SEASON 2 EPISODE 7",
+     "date": "2023-06-12"
+    },
+    {
+     "id": "Xao175RM8zM",
+     "title": "LABARINA SEASON 2 EPISODE 8",
+     "date": "2023-06-16"
+    },
+    {
+     "id": "kN5FrPzcqBw",
+     "title": "LABARINA SEASON 2 EPISODE 9",
+     "date": "2023-06-20"
+    },
+    {
+     "id": "JrjQ9sHgWcM",
+     "title": "LABARINA SEASON 2 EPISODE 11",
+     "date": "2023-06-26"
+    },
+    {
+     "id": "CyT3h_xtDAc",
+     "title": "LABARINA SEASON 2 EPISODE 12",
+     "date": "2023-06-30"
+    },
+    {
+     "id": "Vw9b0gTvCs0",
+     "title": "LABARINA SEASON 2 EPISODE 13",
+     "date": "2023-07-03"
+    },
+    {
+     "id": "OxyHDPo9X4Y",
+     "title": "LABARINA SEASON 3 EPISODE 1",
+     "date": "2021-07-02"
+    },
+    {
+     "id": "_msKwtV4biw",
+     "title": "LABARINA SEASON 3 EPISODE 2",
+     "date": "2021-07-09"
+    },
+    {
+     "id": "ReZJUugWH9s",
+     "title": "LABARINA SEASON 3 EPISODE 3",
+     "date": "2021-07-16"
+    },
+    {
+     "id": "e-Z0WhODKJk",
+     "title": "LABARINA SEASON 3 EPISODE 4",
+     "date": "2021-07-23"
+    },
+    {
+     "id": "4THcup3vc4s",
+     "title": "LABARINA SEASON 3 EPISODE 5",
+     "date": "2021-07-30"
+    },
+    {
+     "id": "Y0ZJjX4A-9Y",
+     "title": "LABARINA SEASON 3 EPISODE 6",
+     "date": "2021-08-06"
+    },
+    {
+     "id": "6Oa6GZ54ByY",
+     "title": "LABARINA SEASON 3 EPISODE 7",
+     "date": "2021-08-13"
+    },
+    {
+     "id": "VJILhSs0lU8",
+     "title": "LABARINA SEASON 3 EPISODE 8",
+     "date": "2021-08-20"
+    },
+    {
+     "id": "L_zW0HJv71Y",
+     "title": "LABARINA SEASON 3 EPISODE 9",
+     "date": "2021-08-27"
+    },
+    {
+     "id": "Y44iaiq63uQ",
+     "title": "LABARINA SEASON 3 EPISODE 10",
+     "date": "2021-09-03"
+    },
+    {
+     "id": "wjJhcxEOElc",
+     "title": "LABARINA SEASON 3 EPISODE 11",
+     "date": "2021-09-10"
+    },
+    {
+     "id": "xfAwvMQcLis",
+     "title": "LABARINA SEASON 3 EPISODE 12",
+     "date": "2021-09-17"
+    },
+    {
+     "id": "TjcvKQaa9bg",
+     "title": "LABARINA SEASON 3 EPISODE 13",
+     "date": "2021-09-24"
+    },
+    {
+     "id": "V7qKmzS-Fwo",
+     "title": "LABARINA SEASON 4 EPISODE 1",
+     "date": "2021-10-08"
+    },
+    {
+     "id": "0JlOcIi6UW8",
+     "title": "LABARINA SEASON 4 EPISODE 2",
+     "date": "2021-10-15"
+    },
+    {
+     "id": "GSAPuouW7ko",
+     "title": "LABARINA SEASON 4 EPISODE 3",
+     "date": "2021-10-22"
+    },
+    {
+     "id": "eKt6zDjX3Ek",
+     "title": "LABARINA SEASON 4 EPISODE 4",
+     "date": "2021-10-29"
+    },
+    {
+     "id": "Q32aZ--LTE4",
+     "title": "LABARINA SEASON 4 EPISODE 5",
+     "date": "2021-11-05"
+    },
+    {
+     "id": "wqb2yMueM6I",
+     "title": "LABARINA SEASON 4 EPISODE 6",
+     "date": "2021-11-12"
+    },
+    {
+     "id": "n6jaMNvFtoA",
+     "title": "LABARINA SEASON 4 EPISODE 7",
+     "date": "2021-11-19"
+    },
+    {
+     "id": "m1mwSJD2a-Y",
+     "title": "LABARINA SEASON 4 EPISODE 8",
+     "date": "2021-11-26"
+    },
+    {
+     "id": "gNK4eyjL-F4",
+     "title": "LABARINA SEASON 4 EPISODE 9",
+     "date": "2021-12-03"
+    },
+    {
+     "id": "fEzThg6vlOU",
+     "title": "LABARINA SEASON 4 EPISODE 10",
+     "date": "2021-12-10"
+    },
+    {
+     "id": "8becmW9OoJw",
+     "title": "LABARINA SEASON 4  EPISODE 11",
+     "date": "2021-12-17"
+    },
+    {
+     "id": "vvmOgpe5KGk",
+     "title": "LABARINA SEASON 4 EPISODE 12",
+     "date": "2021-12-24"
+    },
+    {
+     "id": "q654WYY84OA",
+     "title": "LABARINA SEASON 4 EPISODE 13",
+     "date": "2021-12-31"
+    },
+    {
+     "id": "thBVMhnnJaQ",
+     "title": "LABARINA SEASON 5 EPISODE 1",
+     "date": "2022-09-02"
+    },
+    {
+     "id": "aDqmJclIJoY",
+     "title": "LABARINA SEASON 5 EPISODE 2",
+     "date": "2022-09-09"
+    },
+    {
+     "id": "_gLZViM_KKk",
+     "title": "LABARINA SEASON 5 EPISODE 4",
+     "date": "2022-09-23"
+    },
+    {
+     "id": "X_F8IFnrP0U",
+     "title": "LABARINA SEASON 5 EPISODE 5",
+     "date": "2022-09-30"
+    },
+    {
+     "id": "DERgVXlJy34",
+     "title": "LABARINA SEASON 5 EPISODE 6",
+     "date": "2022-10-07"
+    },
+    {
+     "id": "86eag_9Kt9g",
+     "title": "LABARINA SEASON 5 EPISODE 7",
+     "date": "2022-10-14"
+    },
+    {
+     "id": "W6JXsed90Sc",
+     "title": "LABARINA SEASON 5 EPISODE 8",
+     "date": "2022-10-21"
+    },
+    {
+     "id": "k1i7KCYldmQ",
+     "title": "LABARINA SEASON 5 EPISODE 9",
+     "date": "2022-10-28"
+    },
+    {
+     "id": "36-EdALYO5Q",
+     "title": "LABARINA SEASON 5 EPISODE 10",
+     "date": "2022-11-04"
+    },
+    {
+     "id": "jhgmL2pPPqY",
+     "title": "LABARINA SEASON 5 EPISODE 11",
+     "date": "2022-11-11"
+    },
+    {
+     "id": "5b-vDNnscIQ",
+     "title": "LABARINA SEASON 5 EPISODE 12",
+     "date": "2022-11-18"
+    },
+    {
+     "id": "i4yhOxAAa5w",
+     "title": "LABARINA SEASON 5 EPISODE 13",
+     "date": "2022-11-25"
+    },
+    {
+     "id": "CdZ2Z7ZZXv0",
+     "title": "LABARINA SEASON 6 EPISODE 1",
+     "date": "2022-12-16"
+    },
+    {
+     "id": "7Emr_0tNBAY",
+     "title": "LABARINA SEASON 6 EPISODE 2",
+     "date": "2022-12-23"
+    },
+    {
+     "id": "b8sPoZnBo88",
+     "title": "LABARINA SEASON 6 EPISODE 3",
+     "date": "2022-12-30"
+    },
+    {
+     "id": "Naz9Ng3tVQY",
+     "title": "LABARINA SEASON 6 EPISODE 4",
+     "date": "2023-01-06"
+    },
+    {
+     "id": "vGxYhciwFPk",
+     "title": "LABARINA SEASON 6 EPISODE 5",
+     "date": "2023-01-13"
+    },
+    {
+     "id": "q2zTkLlagwk",
+     "title": "LABARINA SEASON 6 EPISODE 6",
+     "date": "2023-01-20"
+    },
+    {
+     "id": "MR74_8OrPTk",
+     "title": "LABARINA SEASON 6 EPISODE 7",
+     "date": "2023-01-27"
+    },
+    {
+     "id": "Gm9ocAn_Df4",
+     "title": "LABARINA SEASON 6 EPISODE 8",
+     "date": "2023-02-03"
+    },
+    {
+     "id": "CgWi6pGRWao",
+     "title": "LABARINA SEASON 6  EPISODE 9",
+     "date": "2023-02-10"
+    },
+    {
+     "id": "U4BlkeVYZSo",
+     "title": "LABARINA SEASON 6  EPISODE 10",
+     "date": "2023-02-17"
+    },
+    {
+     "id": "djTtMLTdKCs",
+     "title": "LABARINA SEASON 6 EPISODE 11",
+     "date": "2023-02-24"
+    },
+    {
+     "id": "3Jmoh-uy4tY",
+     "title": "LABARINA SEASON 6 EPISODE 12",
+     "date": "2023-03-03"
+    },
+    {
+     "id": "nNOtDNXIXPk",
+     "title": "LABARINA SEASON 6 EPISODE 13",
+     "date": "2023-03-10"
+    },
+    {
+     "id": "myMufThfJh4",
+     "title": "LABARINA SEASON 7 EPISODE 1",
+     "date": "2023-09-08"
+    },
+    {
+     "id": "R17H27vuccY",
+     "title": "LABARINA SEASON 7 EPISODE 2",
+     "date": "2023-09-15"
+    },
+    {
+     "id": "PsZ3mLXLgPs",
+     "title": "LABARINA SEASON 7 EPISODE 3",
+     "date": "2023-09-22"
+    },
+    {
+     "id": "1pXL0CTtcw0",
+     "title": "LABARINA SEASON 7 EPISODE 4",
+     "date": "2023-09-29"
+    },
+    {
+     "id": "2LIdRYTTp68",
+     "title": "LABARINA SEASON 7 EPISODE 5",
+     "date": "2023-10-06"
+    },
+    {
+     "id": "FV_ylR3stkw",
+     "title": "LABARINA SEASON 7 EPISODE 6",
+     "date": "2023-10-13"
+    },
+    {
+     "id": "afRI1Q0iHSA",
+     "title": "LABARINA SEASON 7 EPISODE 7",
+     "date": "2023-10-20"
+    },
+    {
+     "id": "DCI_5YWU0GI",
+     "title": "LABARINA SEASON 7 EPISODE 8",
+     "date": "2023-10-27"
+    },
+    {
+     "id": "F7arAif6kw8",
+     "title": "LABARINA SEASON 7 EPISODE 9",
+     "date": "2023-11-03"
+    },
+    {
+     "id": "DfJsZe_EnOc",
+     "title": "LABARINA SEASON 7 EPISODE 10",
+     "date": "2023-11-10"
+    },
+    {
+     "id": "K0lY4dxSudA",
+     "title": "LABARINA SEASON 7 EPISODE 11",
+     "date": "2023-11-17"
+    },
+    {
+     "id": "an9qWnwVXls",
+     "title": "LABARINA SEASON 7 EPISODE 12",
+     "date": "2023-11-24"
+    },
+    {
+     "id": "FXNoo4BjNOE",
+     "title": "LABARINA SEASON 8 EPISODE 1",
+     "date": "2023-12-01"
+    },
+    {
+     "id": "I5NHdo-Ta1g",
+     "title": "LABARINA SEASON 8 EPISODE 2",
+     "date": "2023-12-08"
+    },
+    {
+     "id": "ZH2zBF-bzmg",
+     "title": "LABARINA SEASON 8 EPISODE 3",
+     "date": "2023-12-15"
+    },
+    {
+     "id": "ycAhM-Ugnmk",
+     "title": "LABARINA SEASON 8 EPISODE 4",
+     "date": "2023-12-22"
+    },
+    {
+     "id": "KxYo2Qe0XPA",
+     "title": "LABARINA SEASON 8 EPISODE 5",
+     "date": "2023-12-29"
+    },
+    {
+     "id": "Ids-YiZSrGY",
+     "title": "LABARINA SEASON 8 EPISODE 6",
+     "date": "2024-01-05"
+    },
+    {
+     "id": "6ML6FDLbtnc",
+     "title": "LABARINA SEASON 8 EPISODE 7",
+     "date": "2024-01-12"
+    },
+    {
+     "id": "XnLSzOYjFc4",
+     "title": "LABARINA SEASON 8 EPISODE 8",
+     "date": "2024-01-19"
+    },
+    {
+     "id": "bCS_3bE7xJU",
+     "title": "LABARINA SEASON 8 EPISODE 9",
+     "date": "2024-01-26"
+    },
+    {
+     "id": "doso0XTqeXI",
+     "title": "LABARINA SEASON 8 EPISODE 10",
+     "date": "2024-02-02"
+    },
+    {
+     "id": "1ZePx-_KKtk",
+     "title": "LABARINA SEASON 8 EPISODE 11",
+     "date": "2024-02-09"
+    },
+    {
+     "id": "OPlB0_4QNT0",
+     "title": "LABARINA SEASON 8 EPISODE 12",
+     "date": "2024-02-16"
+    },
+    {
+     "id": "7Vod-HKxuIs",
+     "title": "LABARINA SEASON 8 EPISODE 13",
+     "date": "2024-02-23"
+    },
+    {
+     "id": "ek9EormVMlw",
+     "title": "LABARINA SEASON 9 EPISODE 1",
+     "date": "2024-05-03"
+    },
+    {
+     "id": "_qxhVSdmO3M",
+     "title": "LABARINA SEASON 9 EPISODE 2",
+     "date": "2024-05-10"
+    },
+    {
+     "id": "vwJQzl43Gpg",
+     "title": "LABARINA SEASON 9 EPISODE 3",
+     "date": "2024-05-17"
+    },
+    {
+     "id": "UBrU1W69PUE",
+     "title": "LABARINA SEASON 9 EPISODE 4",
+     "date": "2024-05-24"
+    },
+    {
+     "id": "EHM0EOz1sro",
+     "title": "LABARINA SEASON 9 EPISODE 5",
+     "date": "2024-05-31"
+    },
+    {
+     "id": "q8mk7SAQk2o",
+     "title": "LABARINA SEASON 9 EPISODE 6",
+     "date": "2024-06-07"
+    },
+    {
+     "id": "x3n7LVx5aPQ",
+     "title": "LABARINA SEASON 9 EPISODE 7",
+     "date": "2024-06-14"
+    },
+    {
+     "id": "O-NzzOYpnEk",
+     "title": "LABARINA SEASON 9 EPISODE 8",
+     "date": "2024-06-21"
+    },
+    {
+     "id": "l6LCVhP7its",
+     "title": "LABARINA SEASON 9 EPISODE 9",
+     "date": "2024-06-28"
+    },
+    {
+     "id": "PwjXvS5Bj9o",
+     "title": "LABARINA SEASON 9 EPISODE 10",
+     "date": "2024-07-05"
+    },
+    {
+     "id": "WG5o0_mqk74",
+     "title": "LABARINA SEASON 9 EPISODE 11",
+     "date": "2024-07-12"
+    },
+    {
+     "id": "3E6W11Y68WM",
+     "title": "LABARINA SEASON 9 EPISODE 12",
+     "date": "2024-07-19"
+    },
+    {
+     "id": "5evUkdAjtD8",
+     "title": "LABARINA SEASON 9 EPISODE 13",
+     "date": "2024-07-26"
+    },
+    {
+     "id": "trb5i5dXgBo",
+     "title": "LABARINA SEASON 10 EPISODE 1",
+     "date": "2024-08-02"
+    },
+    {
+     "id": "hvQmX6IrXFQ",
+     "title": "LABARINA SEASON 10 EPISODE 2",
+     "date": "2024-08-09"
+    },
+    {
+     "id": "Id5D0ClENA4",
+     "title": "LABARINA SEASON 10 EPISODE 3",
+     "date": "2024-08-16"
+    },
+    {
+     "id": "az6ylP_Gxvo",
+     "title": "LABARINA SEASON 10 EPISODE 4",
+     "date": "2024-08-23"
+    },
+    {
+     "id": "lIcb_Is8JeI",
+     "title": "LABARINA SEASON 10 EPISODE 5",
+     "date": "2024-08-30"
+    },
+    {
+     "id": "7HDMPF558FA",
+     "title": "LABARINA SEASON 10 EPISODE 6",
+     "date": "2024-09-06"
+    },
+    {
+     "id": "z8VIcrsqS_U",
+     "title": "LABARINA SEASON 10 EPISODE 7",
+     "date": "2024-09-13"
+    },
+    {
+     "id": "M0hTibnVD-w",
+     "title": "LABARINA SEASON 10 EPISODE 8",
+     "date": "2024-09-20"
+    },
+    {
+     "id": "MBjaH0hckjQ",
+     "title": "LABARINA SEASON 10 EPISODE 9",
+     "date": "2024-09-27"
+    },
+    {
+     "id": "Ks-tzn5d1So",
+     "title": "LABARINA SEASON 10 EPISODE 10",
+     "date": "2024-10-04"
+    },
+    {
+     "id": "GitAO2AVUjw",
+     "title": "LABARINA SEASON 10 EPISODE 11",
+     "date": "2024-10-11"
+    },
+    {
+     "id": "sYERM2hj2ho",
+     "title": "LABARINA SEASON 10 EPISODE 12",
+     "date": "2024-10-18"
+    },
+    {
+     "id": "zzPRmx-TOVE",
+     "title": "LABARINA SEASON 10 EPISODE 13",
+     "date": "2024-10-25"
+    },
+    {
+     "id": "idm0MPGIjeI",
+     "title": "LABARINA SEASON 11 EPISODE 1",
+     "date": "2024-11-01"
+    },
+    {
+     "id": "jLJKU0CbVGw",
+     "title": "LABARINA SEASON 11 EPISODE 2",
+     "date": "2024-11-08"
+    },
+    {
+     "id": "UMcHpsu8L_A",
+     "title": "LABARINA SEASON 11 EPISODE 3",
+     "date": "2024-11-15"
+    },
+    {
+     "id": "kARAvOddtFA",
+     "title": "LABARINA SEASON 11 EPISODE 4",
+     "date": "2024-11-22"
+    },
+    {
+     "id": "WhDcY1FWGNw",
+     "title": "LABARINA SEASON 11 EPISODE 5",
+     "date": "2024-11-29"
+    },
+    {
+     "id": "atd7nd0xYaY",
+     "title": "LABARINA SEASON 11 EPISODE 6",
+     "date": "2024-12-06"
+    },
+    {
+     "id": "Brs4qj9PNus",
+     "title": "LABARINA SEASON 11 EPISODE 7",
+     "date": "2024-12-13"
+    },
+    {
+     "id": "SAkUnh7gmFk",
+     "title": "LABARINA SEASON 11 EPISODE 8",
+     "date": "2024-12-20"
+    },
+    {
+     "id": "WRc-I0QkrKA",
+     "title": "LABARINA SEASON 11 EPISODE 9",
+     "date": "2024-12-27"
+    },
+    {
+     "id": "prq3UJZ0xkY",
+     "title": "LABARINA SEASON 11 EPISODE 10",
+     "date": "2025-01-03"
+    },
+    {
+     "id": "DJQKWPKm3yE",
+     "title": "LABARINA SEASON 11 EPISODE 11",
+     "date": "2025-01-10"
+    },
+    {
+     "id": "IpeUboOqay4",
+     "title": "LABARINA SEASON 11 EPISODE 12",
+     "date": "2025-01-17"
+    },
+    {
+     "id": "Lw0VOauD9y0",
+     "title": "LABARINA SEASON 11 EPISODE 13",
+     "date": "2025-01-24"
+    },
+    {
+     "id": "iD95xxwE0vA",
+     "title": "LABARINA SEASON 12 EPISODE 1",
+     "date": "2025-04-25"
+    },
+    {
+     "id": "Lbe6V5F1quk",
+     "title": "LABARINA SEASON 12 EPISODE 2",
+     "date": "2025-05-02"
+    },
+    {
+     "id": "Ggq6LmXJZg8",
+     "title": "LABARINA SEASON 12 EPISODE 3",
+     "date": "2025-05-09"
+    },
+    {
+     "id": "_Qzwg6jFXJU",
+     "title": "LABARINA SEASON 12 EPISODE 4",
+     "date": "2025-05-16"
+    },
+    {
+     "id": "2DIwb8Khl9A",
+     "title": "LABARINA SEASON 12 EPISODE 5",
+     "date": "2025-05-23"
+    },
+    {
+     "id": "-pOfQ2mios0",
+     "title": "LABARINA SEASON 12 EPISODE 6",
+     "date": "2025-05-30"
+    },
+    {
+     "id": "cYZnXW6ChBs",
+     "title": "LABARINA SEASON 12 EPISODE 7",
+     "date": "2025-06-06"
+    },
+    {
+     "id": "yzXNqtHfYGg",
+     "title": "LABARINA SEASON 12 EPISODE 8",
+     "date": "2025-06-13"
+    },
+    {
+     "id": "mGZhmOEHyaA",
+     "title": "LABARINA SEASON 12 EPISODE 9",
+     "date": "2025-06-20"
+    },
+    {
+     "id": "wQNuRIdweK0",
+     "title": "LABARINA SEASON 12 EPISODE 10",
+     "date": "2025-06-27"
+    },
+    {
+     "id": "11EolwpFjs4",
+     "title": "LABARINA SEASON 12 EPISODE 11",
+     "date": "2025-07-04"
+    },
+    {
+     "id": "ayAawqhb8E4",
+     "title": "LABARINA SEASON 12 EPISODE 12",
+     "date": "2025-07-11"
+    },
+    {
+     "id": "X8gwsGidGPU",
+     "title": "LABARINA SEASON 12 EPISODE 13",
+     "date": "2025-07-18"
+    },
+    {
+     "id": "9-hZePMj5zs",
+     "title": "LABARINA SEASON 13 EPISODE 1",
+     "date": "2025-07-25"
+    },
+    {
+     "id": "QBoqHsp6U3k",
+     "title": "LABARINA SEASON 13 EPISODE 2",
+     "date": "2025-08-01"
+    },
+    {
+     "id": "n6tdbnxzs9A",
+     "title": "LABARINA SEASON 13 EPISODE 3",
+     "date": "2025-08-08"
+    },
+    {
+     "id": "YyETG7ZURAc",
+     "title": "LABARINA SEASON 13 EPISODE 4",
+     "date": "2025-08-15"
+    },
+    {
+     "id": "BjNxehpt9ew",
+     "title": "LABARINA SEASON 13 EPISODE 5",
+     "date": "2025-08-22"
+    },
+    {
+     "id": "bbx14TsSisQ",
+     "title": "LABARINA SEASON 13 EPISODE 6",
+     "date": "2025-08-29"
+    },
+    {
+     "id": "qfEmiMx5Oug",
+     "title": "LABARINA SEASON 13 EPISODE 7",
+     "date": "2025-09-05"
+    },
+    {
+     "id": "o6001hZHtc4",
+     "title": "LABARINA SEASON 13 EPISODE 8",
+     "date": "2025-09-12"
+    },
+    {
+     "id": "MR1UshzNqco",
+     "title": "LABARINA SEASON 13 EPISODE 9",
+     "date": "2025-09-19"
+    },
+    {
+     "id": "llhbfvPOLco",
+     "title": "LABARINA SEASON 13 EPISODE 10",
+     "date": "2025-09-26"
+    },
+    {
+     "id": "_BwDaKFiHwo",
+     "title": "LABARINA SEASON 13 EPISODE 11",
+     "date": "2025-10-03"
+    },
+    {
+     "id": "Wuf5V5qkPBA",
+     "title": "LABARINA SEASON 13 EPISODE 12",
+     "date": "2025-10-10"
+    },
+    {
+     "id": "gd2wiYjecSA",
+     "title": "LABARINA SEASON 13 EPISODE 13 ",
+     "date": "2025-10-17"
+    },
+    {
+     "id": "2n5XS5WfgKs",
+     "title": "LABARINA SEASON 14 EPISODE 1 ",
+     "date": "2025-10-24"
+    },
+    {
+     "id": "RvQOF0CFBWw",
+     "title": "LABARINA SEASON 14 EPISODE 2 ",
+     "date": "2025-10-31"
+    },
+    {
+     "id": "tUOHOd_0-r0",
+     "title": "LABARINA SEASON 14 EPISODE 3 ",
+     "date": "2025-11-07"
+    },
+    {
+     "id": "Y3HIcxirEeY",
+     "title": "LABARINA SEASON 14 EPISODE 4 ",
+     "date": "2025-11-14"
+    },
+    {
+     "id": "LVR9EN1LH08",
+     "title": "LABARINA SEASON 14 EPISODE 5",
+     "date": "2025-11-21"
+    },
+    {
+     "id": "LmnoN9591-A",
+     "title": "LABARINA SEASON 14 EPISODE 6",
+     "date": "2025-11-28"
+    },
+    {
+     "id": "RP7Jfj6oDow",
+     "title": "LABARINA SEASON 14 EPISODE 7 ",
+     "date": "2025-12-05"
+    },
+    {
+     "id": "MiXKnWlTROQ",
+     "title": "LABARINA SEASON 14 EPISODE 8",
+     "date": "2025-12-12"
+    },
+    {
+     "id": "HKaoyhQDAu0",
+     "title": "LABARINA SEASON 14 EPISODE 9",
+     "date": "2025-12-19"
+    },
+    {
+     "id": "ueBY148Zgf8",
+     "title": "LABARINA SEASON 14 EPISODE 10",
+     "date": "2025-12-26"
+    },
+    {
+     "id": "WAaYiH94Vo0",
+     "title": "LABARINA SEASON 14 EPISODE 11",
+     "date": "2026-01-02"
+    },
+    {
+     "id": "RNJsrDIqyLQ",
+     "title": "LABARINA SEASON 14 EPISODE 12",
+     "date": "2026-01-09"
+    },
+    {
+     "id": "-LRsMGGhQq0",
+     "title": "LABARINA SEASON 14 EPISODE 13",
+     "date": "2026-01-16"
+    },
+    {
+     "id": "-3u0jz82jQI",
+     "title": "LABARINA SEASON 15 EPISODE 1 ",
+     "date": "2026-05-08"
+    },
+    {
+     "id": "kzvdWlztnO4",
+     "title": "LABARINA SEASON 15 EPISODE 2",
+     "date": "2026-05-15"
+    },
+    {
+     "id": "1MobdhjdK4I",
+     "title": "LABARINA SEASON 15 EPISODE 3",
+     "date": "2026-05-22"
+    },
+    {
+     "id": "puTXp5CWC8g",
+     "title": "LABARINA SEASON 15 EPISODE 4",
+     "date": "2026-05-29"
+    },
+    {
+     "id": "xw6dymmx0aQ",
+     "title": "LABARINA SEASON 15 EPISODE 5",
+     "date": "2026-06-05"
+    },
+    {
+     "id": "cd22sTmgWuY",
+     "title": "LABARINA SEASON 15 EPISODE 6",
+     "date": "2026-06-12"
+    },
+    {
+     "id": "upkg47dWtwE",
+     "title": "LABARINA SEASON 15 EPISODE 7",
+     "date": "2026-06-19"
+    },
+    {
+     "id": "d-IYtpzreNI",
+     "title": "LABARINA SEASON 15 EPISODE 8",
+     "date": "2026-06-26"
+    },
+    {
+     "id": "KpHuz-CYK-Q",
+     "title": "LABARINA SEASON 15 EPISODE 9",
+     "date": "2026-07-03"
+    },
+    {
+     "id": "re3A3LTmrkY",
+     "title": "LABARINA SEASON 15 EPISODE 10",
+     "date": "2026-07-10"
+    },
+    {
+     "id": "tAvWzVKvdG0",
+     "title": "LABARINA SEASON 15 EPISODE 11",
+     "date": "2026-07-17"
+    },
+    {
+     "id": "dFFLu4kTyzE",
+     "title": "LABARINA SEASON 15 EPISODE 12",
+     "date": "2026-07-24"
+    },
+    {
+     "id": "Ra6DVs3EdA0",
+     "title": "LABARINA SEASON 15 EPISODE 13",
+     "date": "2026-07-31"
+    },
+    {
+     "id": "jdyi8avaTwI",
+     "title": "LABARINA SEASON 16 EPISODE 1",
+     "date": "2026-08-07"
+    },
+    {
+     "id": "7_3LI6oSuts",
+     "title": "LABARINA SEASON 16 EPISODE 2",
+     "date": "2026-08-14"
+    },
+    {
+     "id": "kCPJmnaZK7o",
+     "title": "LABARINA SEASON 16 EPISODE 3",
+     "date": "2026-08-21"
+    },
+    {
+     "id": "B3ckFpgfWwE",
+     "title": "LABARINA SEASON 16 EPISODE 4",
+     "date": "2026-08-28"
+    },
+    {
+     "id": "mwbMe5HXwUQ",
+     "title": "LABARINA SEASON 16 EPISODE 5",
+     "date": "2026-09-04"
+    },
+    {
+     "id": "l2aVtP8oQuc",
+     "title": "LABARINA SEASON 16 EPISODE 6",
+     "date": "2026-09-11"
+    },
+    {
+     "id": "3wOk5LvXP2s",
+     "title": "LABARINA SEASON 16 EPISODE 7",
+     "date": "2026-09-18"
+    },
+    {
+     "id": "qs4MDO9SVo0",
+     "title": "LABARINA SEASON 16 EPISODE 8",
+     "date": "2026-09-25"
+    },
+    {
+     "id": "Y71Ys-AmStE",
+     "title": "LABARINA SEASON 16 EPISODE 9 ",
+     "date": "2026-10-02"
+    },
+    {
+     "id": "jdvv7u2REgI",
+     "title": "LABARINA SEASON 16 EPISODE 10 ",
+     "date": "2026-10-09"
+    },
+    {
+     "id": "_njJjqI21LU",
+     "title": "LABARINA SEASON 16 EPISODE 11",
+     "date": "2026-10-16"
+    },
+    {
+     "id": "nzQpWH0M-JA",
+     "title": "LABARINA SEASON 16 EPISODE 12",
+     "date": "2026-10-23"
+    }
+   ],
+   "tmdb": {
+    "id": 251844,
+    "title": "Labarina",
+    "date": null,
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Nafisa Abdullahi"
+    ],
+    "directors": [],
+    "companies": [
+     "saira movies"
+    ],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "TMDB production company saira movies is the channel"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2021,
+    "tmdbId": 251844,
+    "poster": "https://i.ytimg.com/vi/x3OUO98FOJo/hqdefault.jpg"
+   },
+   "youtubeStreams": [
+    "x3OUO98FOJo",
+    "YclV-J1XYUs",
+    "cuJrcJxVHHs",
+    "z_aJ1M9X9Qg",
+    "w0h7js0nWCE",
+    "VNC5t6HUoyg",
+    "nxCRDFZzk8s",
+    "VQ9LNHZchrw",
+    "bUjhV_8n_z4",
+    "kqJdLy2UfxM",
+    "1hfvK01du3g",
+    "ess-O0KLo8g",
+    "eRT40VTRquM",
+    "VKyhzkdwFyY",
+    "qSczyJTUzdQ",
+    "47QsfhMGniY",
+    "dev-kFY31YQ",
+    "KPfhLIxILDI",
+    "V58jZ-0p3qA",
+    "hFGOQH5aY5c",
+    "Xao175RM8zM",
+    "kN5FrPzcqBw",
+    "JrjQ9sHgWcM",
+    "CyT3h_xtDAc",
+    "Vw9b0gTvCs0",
+    "OxyHDPo9X4Y",
+    "_msKwtV4biw",
+    "ReZJUugWH9s",
+    "e-Z0WhODKJk",
+    "4THcup3vc4s",
+    "Y0ZJjX4A-9Y",
+    "6Oa6GZ54ByY",
+    "VJILhSs0lU8",
+    "L_zW0HJv71Y",
+    "Y44iaiq63uQ",
+    "wjJhcxEOElc",
+    "xfAwvMQcLis",
+    "TjcvKQaa9bg",
+    "V7qKmzS-Fwo",
+    "0JlOcIi6UW8",
+    "GSAPuouW7ko",
+    "eKt6zDjX3Ek",
+    "Q32aZ--LTE4",
+    "wqb2yMueM6I",
+    "n6jaMNvFtoA",
+    "m1mwSJD2a-Y",
+    "gNK4eyjL-F4",
+    "fEzThg6vlOU",
+    "8becmW9OoJw",
+    "vvmOgpe5KGk",
+    "q654WYY84OA",
+    "thBVMhnnJaQ",
+    "aDqmJclIJoY",
+    "_gLZViM_KKk",
+    "X_F8IFnrP0U",
+    "DERgVXlJy34",
+    "86eag_9Kt9g",
+    "W6JXsed90Sc",
+    "k1i7KCYldmQ",
+    "36-EdALYO5Q",
+    "jhgmL2pPPqY",
+    "5b-vDNnscIQ",
+    "i4yhOxAAa5w",
+    "CdZ2Z7ZZXv0",
+    "7Emr_0tNBAY",
+    "b8sPoZnBo88",
+    "Naz9Ng3tVQY",
+    "vGxYhciwFPk",
+    "q2zTkLlagwk",
+    "MR74_8OrPTk",
+    "Gm9ocAn_Df4",
+    "CgWi6pGRWao",
+    "U4BlkeVYZSo",
+    "djTtMLTdKCs",
+    "3Jmoh-uy4tY",
+    "nNOtDNXIXPk",
+    "myMufThfJh4",
+    "R17H27vuccY",
+    "PsZ3mLXLgPs",
+    "1pXL0CTtcw0",
+    "2LIdRYTTp68",
+    "FV_ylR3stkw",
+    "afRI1Q0iHSA",
+    "DCI_5YWU0GI",
+    "F7arAif6kw8",
+    "DfJsZe_EnOc",
+    "K0lY4dxSudA",
+    "an9qWnwVXls",
+    "FXNoo4BjNOE",
+    "I5NHdo-Ta1g",
+    "ZH2zBF-bzmg",
+    "ycAhM-Ugnmk",
+    "KxYo2Qe0XPA",
+    "Ids-YiZSrGY",
+    "6ML6FDLbtnc",
+    "XnLSzOYjFc4",
+    "bCS_3bE7xJU",
+    "doso0XTqeXI",
+    "1ZePx-_KKtk",
+    "OPlB0_4QNT0",
+    "7Vod-HKxuIs",
+    "ek9EormVMlw",
+    "_qxhVSdmO3M",
+    "vwJQzl43Gpg",
+    "UBrU1W69PUE",
+    "EHM0EOz1sro",
+    "q8mk7SAQk2o",
+    "x3n7LVx5aPQ",
+    "O-NzzOYpnEk",
+    "l6LCVhP7its",
+    "PwjXvS5Bj9o",
+    "WG5o0_mqk74",
+    "3E6W11Y68WM",
+    "5evUkdAjtD8",
+    "trb5i5dXgBo",
+    "hvQmX6IrXFQ",
+    "Id5D0ClENA4",
+    "az6ylP_Gxvo",
+    "lIcb_Is8JeI",
+    "7HDMPF558FA",
+    "z8VIcrsqS_U",
+    "M0hTibnVD-w",
+    "MBjaH0hckjQ",
+    "Ks-tzn5d1So",
+    "GitAO2AVUjw",
+    "sYERM2hj2ho",
+    "zzPRmx-TOVE",
+    "idm0MPGIjeI",
+    "jLJKU0CbVGw",
+    "UMcHpsu8L_A",
+    "kARAvOddtFA",
+    "WhDcY1FWGNw",
+    "atd7nd0xYaY",
+    "Brs4qj9PNus",
+    "SAkUnh7gmFk",
+    "WRc-I0QkrKA",
+    "prq3UJZ0xkY",
+    "DJQKWPKm3yE",
+    "IpeUboOqay4",
+    "Lw0VOauD9y0",
+    "iD95xxwE0vA",
+    "Lbe6V5F1quk",
+    "Ggq6LmXJZg8",
+    "_Qzwg6jFXJU",
+    "2DIwb8Khl9A",
+    "-pOfQ2mios0",
+    "cYZnXW6ChBs",
+    "yzXNqtHfYGg",
+    "mGZhmOEHyaA",
+    "wQNuRIdweK0",
+    "11EolwpFjs4",
+    "ayAawqhb8E4",
+    "X8gwsGidGPU",
+    "9-hZePMj5zs",
+    "QBoqHsp6U3k",
+    "n6tdbnxzs9A",
+    "YyETG7ZURAc",
+    "BjNxehpt9ew",
+    "bbx14TsSisQ",
+    "qfEmiMx5Oug",
+    "o6001hZHtc4",
+    "MR1UshzNqco",
+    "llhbfvPOLco",
+    "_BwDaKFiHwo",
+    "Wuf5V5qkPBA",
+    "gd2wiYjecSA",
+    "2n5XS5WfgKs",
+    "RvQOF0CFBWw",
+    "tUOHOd_0-r0",
+    "Y3HIcxirEeY",
+    "LVR9EN1LH08",
+    "LmnoN9591-A",
+    "RP7Jfj6oDow",
+    "MiXKnWlTROQ",
+    "HKaoyhQDAu0",
+    "ueBY148Zgf8",
+    "WAaYiH94Vo0",
+    "RNJsrDIqyLQ",
+    "-LRsMGGhQq0",
+    "-3u0jz82jQI",
+    "kzvdWlztnO4",
+    "1MobdhjdK4I",
+    "puTXp5CWC8g",
+    "xw6dymmx0aQ",
+    "cd22sTmgWuY",
+    "upkg47dWtwE",
+    "d-IYtpzreNI",
+    "KpHuz-CYK-Q",
+    "re3A3LTmrkY",
+    "tAvWzVKvdG0",
+    "dFFLu4kTyzE",
+    "Ra6DVs3EdA0",
+    "jdyi8avaTwI",
+    "7_3LI6oSuts",
+    "kCPJmnaZK7o",
+    "B3ckFpgfWwE",
+    "mwbMe5HXwUQ",
+    "l2aVtP8oQuc",
+    "3wOk5LvXP2s",
+    "qs4MDO9SVo0",
+    "Y71Ys-AmStE",
+    "jdvv7u2REgI",
+    "_njJjqI21LU",
+    "nzQpWH0M-JA"
+   ],
+   "type": "series"
+  },
+  {
+   "id": "snaija-yt-ruwan-dare-2018",
+   "servedAs": "snaija-yt-ruwan-dare-2018",
+   "source": "youtube",
+   "channel": "Saira Movies",
+   "name": "Ruwan Dare",
+   "uploadDate": "2018-12-15",
+   "uploads": [
+    {
+     "id": "bZbTvUblY8w",
+     "title": "RUWAN DARE 1 |",
+     "date": "2018-12-15"
+    },
+    {
+     "id": "y12a2E8LKDY",
+     "title": "RUWAN DARE 2",
+     "date": "2018-12-15"
+    }
+   ],
+   "tmdb": {
+    "id": 1430480,
+    "title": "RUWAN DARE",
+    "date": "2018-07-20",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "sadiq sani sadiq",
+     "aminu sharif momo",
+     "Rahama Sadau",
+     "Baballe Hayatu",
+     "Rikadawa Rabiu",
+     "Ladidi fagge"
+    ],
+    "directors": [
+     "Yaseen auwal"
+    ],
+    "companies": [
+     "Yamsa multimedia"
+    ],
+    "imdbId": "tt21849078"
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [
+    "running time 66 min on TMDB, 107 min uploaded"
+   ],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2018,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/bZbTvUblY8w/hqdefault.jpg"
+   },
+   "youtubeStreams": [
+    "bZbTvUblY8w",
+    "y12a2E8LKDY"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-breaking-cord-2025",
+   "servedAs": "snaija-yt-breaking-cord-2025",
+   "source": "youtube",
+   "channel": "nollynetwork",
+   "name": "Breaking Cord",
+   "uploadDate": "2025-04-21",
+   "uploads": [
+    {
+     "id": "UUO_8UpjEnM",
+     "title": "BREAKING CORD  ( QUEENETH AGBOR, HARRY B, CHINYERE NWABUEZE) - LATEST NOLLYWOOD TRENDING MOVIE",
+     "date": "2025-04-21"
+    }
+   ],
+   "tmdb": {
+    "id": 1574048,
+    "title": "Breaking Cord",
+    "date": "2023-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Queeneth Agbor",
+     "Maureen O. Asogwa"
+    ],
+    "directors": [
+     "Chima Okoroji"
+    ],
+    "companies": [],
+    "imdbId": "tt37044712"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Queeneth Agbor",
+    "synopsis names on both: Tonna, Emelia"
+   ],
+   "conflicts": [
+    "running time 53 min on TMDB, 100 min uploaded"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2023,
+    "tmdbId": 1574048,
+    "poster": "https://image.tmdb.org/t/p/w342/hCGExGHQQOPlQ83NlROoq6qgsq0.jpg"
+   },
+   "youtubeStreams": [
+    "UUO_8UpjEnM"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-broken-mirror-2024",
+   "servedAs": "snaija-yt-broken-mirror-2024",
+   "source": "youtube",
+   "channel": "nollynetwork",
+   "name": "Broken Mirror",
+   "uploadDate": "2024-02-23",
+   "uploads": [
+    {
+     "id": "cP3pqJWIvDg",
+     "title": "Broken Mirror - || NEW TRENDING NIGERIA MOVIE",
+     "date": "2024-02-23"
+    }
+   ],
+   "tmdb": {
+    "id": 1772005,
+    "title": "Broken Mirror",
+    "date": "2013-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [],
+    "directors": [
+     "Okey-Zubelu Okoh"
+    ],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "the uploader credits director Charles Ugo; TMDB lists Okey-Zubelu Okoh",
+    "running time 165 min on TMDB, 99 min uploaded"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2024,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/cP3pqJWIvDg/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "cP3pqJWIvDg"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-put-a-ring-on-it-2024",
+   "servedAs": "snaija-yt-put-a-ring-on-it-2024",
+   "source": "youtube",
+   "channel": "Ini Edo Tv",
+   "name": "Put a Ring on It",
+   "uploadDate": "2024-12-25",
+   "uploads": [
+    {
+     "id": "IR4eNBF0zQ0",
+     "title": "PUT A RING ON IT - INI EDO, UZOR ARUKWE, CHIKE DANIELS",
+     "date": "2024-12-25"
+    }
+   ],
+   "tmdb": {
+    "id": 514785,
+    "title": "Put A Ring On It",
+    "date": "2017-03-28",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Michael Godson",
+     "Theresa Edem",
+     "Sunkanmi Adebayo"
+    ],
+    "directors": [
+     "Akin Balogun"
+    ],
+    "companies": [
+     "Closer Pictures"
+    ],
+    "imdbId": null
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: INI EDO, UZOR ARUKWE, CHIKE DANIELS; TMDB: Michael Godson, Theresa Edem, Sunkanmi Adebayo)",
+    "running time 84 min on TMDB, 118 min uploaded"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2024,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/IR4eNBF0zQ0/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "IR4eNBF0zQ0"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-monica-2024",
+   "servedAs": "snaija-yt-monica-2024",
+   "source": "youtube",
+   "channel": "wapTVchannel",
+   "name": "Monica",
+   "uploadDate": "2024-11-05",
+   "uploads": [
+    {
+     "id": "YwPj4nScvE4",
+     "title": "Monica - Maurice Sam | Chioma Okafor | Regina Chukwu - Latest Nigerian Movie",
+     "date": "2024-11-05"
+    }
+   ],
+   "tmdb": {
+    "id": 1690171,
+    "title": "MONICA",
+    "date": null,
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Uche Montana"
+    ],
+    "directors": [],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2024,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/YwPj4nScvE4/hqdefault.jpg"
+   },
+   "youtubeStreams": [
+    "YwPj4nScvE4"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-iyalode-2026",
+   "servedAs": "snaija-yt-iyalode-2026",
+   "source": "youtube",
+   "channel": "Okiki Tv+",
+   "name": "Iyalode",
+   "uploadDate": "2026-04-11",
+   "uploads": [
+    {
+     "id": "B231Op8gGQY",
+     "title": "IYALODE - Yoruba Movie 2026 Drama Odunlade Adekola, Ronke Odusanya, Tosin Oladiran, Sanyeri",
+     "date": "2026-04-11"
+    }
+   ],
+   "tmdb": {
+    "id": 1514507,
+    "title": "Ìyálóde",
+    "date": "2025-06-06",
+    "countries": [
+     "NG"
+    ],
+    "cast": [],
+    "directors": [
+     "Adebayo Tijani"
+    ],
+    "companies": [],
+    "imdbId": "tt37055263"
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2026,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/B231Op8gGQY/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "B231Op8gGQY"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-iyawo-ore-mi-2026",
+   "servedAs": "snaija-yt-iyawo-ore-mi-2026",
+   "source": "youtube",
+   "channel": "Okiki Tv+",
+   "name": "Iyawo Ore Mi",
+   "uploadDate": "2026-04-06",
+   "uploads": [
+    {
+     "id": "Kw7H2HCrCqA",
+     "title": "IYAWO ORE MI - Yoruba Movie 2026 Drama Jide Awobina, Juliet Jatto, Michelle Onamade, Anike Ami",
+     "date": "2026-04-06"
+    }
+   ],
+   "tmdb": {
+    "id": 1610052,
+    "title": "Wife of my Friend",
+    "date": null,
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Odunlade Adekola",
+     "Ronke Odusanya",
+     "Ireti Osayemi-Bakare"
+    ],
+    "directors": [],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: Juliet Jatto, Michelle Onamade, Anike Ami; TMDB: Odunlade Adekola, Ronke Odusanya, Ireti Osayemi-Bakare)"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2026,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/Kw7H2HCrCqA/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "N0VxlUkRCxU",
+    "Kw7H2HCrCqA",
+    "vIzxSCNITAk"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-alive-till-dawn-2026",
+   "servedAs": "snaija-yt-apata-werey-2025",
+   "source": "youtube",
+   "channel": "Okiki Tv+",
+   "name": "Alive Till Dawn",
+   "uploadDate": "2026-02-15",
+   "uploads": [
+    {
+     "id": "igzqwW84NOU",
+     "title": "ALIVE TILL DAWN - Yoruba Movie 2026 Drama Odunlade Adekola, Kelvin Ikeduba, Itele D Icon",
+     "date": "2026-02-15"
+    }
+   ],
+   "tmdb": {
+    "id": 1653672,
+    "title": "Alive Till Dawn",
+    "date": null,
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Chisom Agoawuike",
+     "Uzor Arukwe",
+     "Michael Dappa",
+     "Sani Mu'azu",
+     "Leo Obienyi",
+     "Sunshine Rosman"
+    ],
+    "directors": [],
+    "companies": [],
+    "imdbId": "tt39050239"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: Kelvin Ikeduba, Itele D Icon, Odunlade Adekola; TMDB: Chisom Agoawuike, Uzor Arukwe, Michael Dappa)",
+    "running time 90 min on TMDB, 125 min uploaded"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2025,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/GvuYc4jyASE/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "igzqwW84NOU",
+    "mvyMGvcc_ac",
+    "GvuYc4jyASE"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-oversabi-aunty-2025",
+   "servedAs": "snaija-yt-saloya-2025",
+   "source": "youtube",
+   "channel": "Okiki Tv+",
+   "name": "Oversabi Aunty",
+   "uploadDate": "2025-10-05",
+   "uploads": [
+    {
+     "id": "7Vcak-H4c9c",
+     "title": "OVERSABI AUNTY - Yoruba Movie 2025 Drama Toyin Abraham, Mercy Aigbe, Ninolowo Bolanle,Ibrahim Chatta",
+     "date": "2025-10-05"
+    }
+   ],
+   "tmdb": {
+    "id": 1594952,
+    "title": "Oversabi Aunty",
+    "date": "2025-12-19",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Toyin Abraham",
+     "Tana Egbo-Adelana",
+     "Enioluwa Adeoluwa",
+     "Toyin Afolayan",
+     "Ngozi Ezeonu",
+     "Mike Ezuruonye"
+    ],
+    "directors": [
+     "Toyin Abraham"
+    ],
+    "companies": [],
+    "imdbId": "tt38999905"
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Toyin Abraham"
+   ],
+   "conflicts": [
+    "TMDB release 2025-12-19 is after the upload (2025-10-05)"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2025,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/BrNP4lC1OIo/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "643Q24h_Qyo",
+    "7Vcak-H4c9c",
+    "BrNP4lC1OIo"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-gingerrr-2025",
+   "servedAs": "snaija-yt-gingerrr-2025",
+   "source": "youtube",
+   "channel": "Okiki Tv+",
+   "name": "Gingerrr",
+   "uploadDate": "2025-09-11",
+   "uploads": [
+    {
+     "id": "jISeCJPPg54",
+     "title": "GINGERRR - Latest Yoruba Movie 2025 Drama Jamiu Azeez Biola Adebayo, Fausat Balogun, Juliet Jatto",
+     "date": "2025-09-11"
+    }
+   ],
+   "tmdb": {
+    "id": 1553894,
+    "title": "Gingerrr",
+    "date": "2025-09-26",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Bisola Aiyeola",
+     "Adebowale Adedayo",
+     "Lateef Adedimeji",
+     "Shaffy Bello",
+     "Bukunmi Adeaga-Ilori",
+     "Olu Deno Adebamowo"
+    ],
+    "directors": [
+     "Yemi Morafa"
+    ],
+    "companies": [
+     "Creative Catalyst",
+     "COTS Productions"
+    ],
+    "imdbId": "tt38061242"
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2025,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/jISeCJPPg54/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "jISeCJPPg54"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-the-beginning-of-the-end-2025",
+   "servedAs": "snaija-yt-ogun-ibile-2025",
+   "source": "youtube",
+   "channel": "Okiki Tv+",
+   "name": "The Beginning of the End",
+   "uploadDate": "2025-09-02",
+   "uploads": [
+    {
+     "id": "YbmS1_SibhI",
+     "title": "THE BEGINNING OF THE END  - ROTIMI SALAMI, KIKI BAKARE, YINKA SOLOMON Yoruba Movie 2025 Drama",
+     "date": "2025-09-02"
+    }
+   ],
+   "tmdb": {
+    "id": 1395378,
+    "title": "The Beginning of the End",
+    "date": null,
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [],
+    "directors": [
+     "Damilola Mike-Bamiloye"
+    ],
+    "companies": [
+     "Mount Zion Faith Ministries"
+    ],
+    "imdbId": null
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [
+    "running time 91 min on TMDB, 197 min uploaded"
+   ],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2025,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/Ux2pRhAKQrc/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "w3DXVs9WI5k",
+    "YbmS1_SibhI",
+    "Ux2pRhAKQrc"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-iyawo-ore-mi-2026-wzo4hz",
+   "servedAs": "snaija-yt-iyawo-ore-mi-2026-wzo4hz",
+   "source": "youtube",
+   "channel": "Okiki Tv+",
+   "name": "Iyawo Ore Mi",
+   "uploadDate": "2026-03-01",
+   "uploads": [
+    {
+     "id": "wzO4hztvSgQ",
+     "title": "IYAWO ORE MI - Yoruba Movie 2026 Drama Ibrahim Yekin Itele D Icon, Mide FM Abiodun, Fathia Williams",
+     "date": "2026-03-01"
+    }
+   ],
+   "tmdb": {
+    "id": 1610052,
+    "title": "Wife of my Friend",
+    "date": null,
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Odunlade Adekola",
+     "Ronke Odusanya",
+     "Ireti Osayemi-Bakare"
+    ],
+    "directors": [],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: Mide FM Abiodun, Fathia Williams; TMDB: Odunlade Adekola, Ronke Odusanya, Ireti Osayemi-Bakare)"
+   ],
+   "outcome": "removed (different film)",
+   "served": {
+    "year": 2026,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/wzO4hztvSgQ/maxresdefault.jpg"
+   },
+   "youtubeStreams": [
+    "wzO4hztvSgQ"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-mission-to-nowhere-2020",
+   "servedAs": "snaija-yt-mission-to-nowhere-2020",
+   "source": "youtube",
+   "channel": "TECO BENSON TV",
+   "name": "Mission to Nowhere",
+   "uploadDate": "2020-11-24",
+   "uploads": [
+    {
+     "id": "6yyCsBeIJ0w",
+     "title": "MISSION TO NOWHERE -Award winning movie by TECO BENSON starring SAM DEDE and STEPHANIE OKEREKE",
+     "date": "2020-11-24"
+    }
+   ],
+   "tmdb": {
+    "id": 975457,
+    "title": "Mission to Nowhere",
+    "date": null,
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Tunde Adeyemo",
+     "Michael Amosu",
+     "Yahseph Ananaba",
+     "Nze C.O.C.",
+     "Anayo Chimereze",
+     "Peter Chioma"
+    ],
+    "directors": [
+     "Teco Benson"
+    ],
+    "companies": [
+     "TFP"
+    ],
+    "imdbId": "tt1337355"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Sam Dede, Teco Benson",
+    "synopses share 18 words",
+    "synopsis names on both: Mrs, Naomi, Adams, Coincidentally"
+   ],
+   "conflicts": [
+    "running time 68 min on TMDB, 109 min uploaded"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2020,
+    "tmdbId": 975457,
+    "poster": "https://image.tmdb.org/t/p/w342/6aMtetvWmZPu6o1XHfvRuFgR2ek.jpg"
+   },
+   "youtubeStreams": [
+    "6yyCsBeIJ0w"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-accident-2020",
+   "servedAs": "snaija-yt-accident-2020",
+   "source": "youtube",
+   "channel": "TECO BENSON TV",
+   "name": "Accident",
+   "uploadDate": "2020-07-09",
+   "uploads": [
+    {
+     "id": "l3IYRZbZlxM",
+     "title": "ACCIDENT - FREDERICK LEONARD Award Winning Nollywood Full Movie by Teco Benson",
+     "date": "2020-07-09"
+    }
+   ],
+   "tmdb": {
+    "id": 975044,
+    "title": "Accident",
+    "date": "2013-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Chioma Chukwuka",
+     "Kalu Ikeagwu",
+     "Frederick Leonard",
+     "Wale Macaulay",
+     "Cassandra Odita"
+    ],
+    "directors": [
+     "Teco Benson"
+    ],
+    "companies": [
+     "TFP"
+    ],
+    "imdbId": "tt21442442"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Frederick Leonard, Teco Benson"
+   ],
+   "conflicts": [
+    "running time 49 min on TMDB, 92 min uploaded"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2013,
+    "tmdbId": 975044,
+    "poster": "https://image.tmdb.org/t/p/w342/lTbjY2vNQV3D41r4Ce7wJaD5oP2.jpg"
+   },
+   "youtubeStreams": [
+    "l3IYRZbZlxM"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-this-very-christmas-2024",
+   "servedAs": "snaija-yt-this-very-christmas-2024",
+   "source": "youtube",
+   "channel": "AdaKirikiriTv",
+   "name": "This Very Christmas",
+   "uploadDate": "2024-12-20",
+   "uploads": [
+    {
+     "id": "EtTf5-YE8Gc",
+     "title": "THIS VERY CHRISTMAS - PATIENCE OZOKWOR, TOOSWEET ANNAN, UCHECHI TREASURE OKONKWO, CHINAZA EZE, CHIDI",
+     "date": "2024-12-20"
+    },
+    {
+     "id": "fsETyfF7b3c",
+     "title": "THIS VERY CHRISTMAS Part2 - TOOSWEET ANNAN, PATIENCE OZOKWOR, UCHECHI TREASURE, CHINENYE ANIEMENA",
+     "date": "2024-12-27"
+    }
+   ],
+   "tmdb": {
+    "id": 1479149,
+    "title": "This Very Christmas",
+    "date": "2024-12-20",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Uchechi Treasure Okonkwo",
+     "Mama G. (Patience Ozokwor)",
+     "Chidy Nwachukwu",
+     "Fidelis Ogbonnaya",
+     "Toosweet Annan",
+     "Pavel Agboire"
+    ],
+    "directors": [
+     "John Osemeke"
+    ],
+    "companies": [
+     "Boldline Entertainment"
+    ],
+    "imdbId": "tt36831869"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Uchechi Treasure Okonkwo, Toosweet Annan",
+    "synopsis names on both: Kathie, Biancay"
+   ],
+   "conflicts": [
+    "running time 105 min on TMDB, 213 min uploaded"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2024,
+    "tmdbId": 1479149,
+    "poster": "https://image.tmdb.org/t/p/w342/4zfBsSC3PL9po97OpQ0buKJNypM.jpg"
+   },
+   "youtubeStreams": [
+    "EtTf5-YE8Gc",
+    "fsETyfF7b3c"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-glamour-girls-1994",
+   "servedAs": "snaija-yt-glamour-girls-1994",
+   "source": "youtube",
+   "channel": "PNATV",
+   "name": "Glamour Girls",
+   "uploadDate": "2021-01-11",
+   "uploads": [
+    {
+     "id": "BGdS1M3xPK0",
+     "title": "Glamour Girls Nigerian Movie (1994)",
+     "date": "2021-01-11"
+    }
+   ],
+   "tmdb": {
+    "id": 477101,
+    "title": "Glamour Girls",
+    "date": "1994-01-07",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Liz Benson",
+     "Jennifer Okere",
+     "Gloria Anozie",
+     "Ngozi Ezeonu",
+     "Barbara Odoh",
+     "Sola Fosudo"
+    ],
+    "directors": [
+     "Chika Onukwafor"
+    ],
+    "companies": [],
+    "imdbId": "tt0765064"
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [
+    "running time 125 min on TMDB, 225 min uploaded"
+   ],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 1994,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/BGdS1M3xPK0/hqdefault.jpg"
+   },
+   "youtubeStreams": [
+    "BGdS1M3xPK0"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-living-in-bondage-1992",
+   "servedAs": "snaija-yt-living-in-bondage-1992",
+   "source": "youtube",
+   "channel": "PNATV",
+   "name": "Living in Bondage",
+   "uploadDate": "2019-10-26",
+   "uploads": [
+    {
+     "id": "aIOl2zOngFk",
+     "title": "OLD Living in Bondage Movie Part 1 & 2 - Full Movie",
+     "date": "2019-10-26"
+    }
+   ],
+   "tmdb": {
+    "id": 365021,
+    "title": "Living in Bondage",
+    "date": "1992-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Francis Agu",
+     "Grace Ayozie",
+     "Kanayo O. Kanayo",
+     "Ngozi Nwaneto",
+     "Kenneth Okonkwo",
+     "Nnenna Nwabueze"
+    ],
+    "directors": [
+     "Chris Obi Rapu"
+    ],
+    "companies": [],
+    "imdbId": "tt0489511"
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [
+    "running time 163 min on TMDB, 319 min uploaded"
+   ],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 1992,
+    "tmdbId": null,
+    "poster": "https://i.ytimg.com/vi/aIOl2zOngFk/hqdefault.jpg"
+   },
+   "youtubeStreams": [
+    "aIOl2zOngFk"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-yt-the-mirror-boy-2011",
+   "servedAs": "snaija-yt-the-mirror-boy-2011",
+   "source": "youtube",
+   "channel": "Obi Emelonye PhD",
+   "name": "The Mirror Boy",
+   "uploadDate": "2020-01-03",
+   "uploads": [
+    {
+     "id": "ZRQSHLNkkXU",
+     "title": "THE MIRROR BOY",
+     "date": "2020-01-03"
+    }
+   ],
+   "tmdb": {
+    "id": 491179,
+    "title": "The Mirror Boy",
+    "date": "2011-06-10",
+    "countries": [
+     "NG",
+     "GB",
+     "GM"
+    ],
+    "cast": [
+     "Genevieve Nnaji",
+     "Edward Kagutuzi",
+     "Osita Iheme",
+     "Trew Sider",
+     "Fatima Jabbe",
+     "Emma Fletcher"
+    ],
+    "directors": [
+     "Obi Emelonye"
+    ],
+    "companies": [
+     "Nollywood Film Factory"
+    ],
+    "imdbId": "tt1730705"
+   },
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "credited on both: Obi Emelonye"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2011,
+    "tmdbId": 491179,
+    "poster": "https://image.tmdb.org/t/p/w342/63gnr3eGHJqRNGLwsY670RNoZM8.jpg"
+   },
+   "youtubeStreams": [
+    "ZRQSHLNkkXU"
+   ],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-dm-fight-for-freedom-2018",
+   "servedAs": "snaija-dm-fight-for-freedom-2018",
+   "source": "dailymotion",
+   "channel": null,
+   "name": "Fight for Freedom",
+   "uploadDate": null,
+   "uploads": [
+    {
+     "id": "x6upnst"
+    },
+    {
+     "id": "x6upr3r"
+    }
+   ],
+   "tmdb": {
+    "id": 1444007,
+    "title": "Fight for Freedom",
+    "date": "1979-01-01",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Ade-Love"
+    ],
+    "directors": [
+     "Ola Balogun"
+    ],
+    "companies": [],
+    "imdbId": "tt0079325"
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2018,
+    "tmdbId": null,
+    "poster": "https://s2.dmcdn.net/v/Oilgz1grFVpZdXiAT/x720"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-dm-sister-s-love-2018",
+   "servedAs": "snaija-dm-sister-s-love-2018",
+   "source": "dailymotion",
+   "channel": null,
+   "name": "Sister's Love",
+   "uploadDate": null,
+   "uploads": [
+    {
+     "id": "x6uo7d9"
+    },
+    {
+     "id": "x6uodca"
+    }
+   ],
+   "tmdb": {
+    "id": 435396,
+    "title": "Sister's Love",
+    "date": "2008-01-01",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Genevieve Nnaji",
+     "Olu Jacobs",
+     "Omotola Jalade-Ekeinde",
+     "Joke Silva",
+     "Fred Aresoma",
+     "Jennifer Eliogu"
+    ],
+    "directors": [
+     "Lancelot Oduwa Imasuen"
+    ],
+    "companies": [
+     "Elonel International Ltd."
+    ],
+    "imdbId": "tt1598835"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Olu Jacobs",
+    "synopsis names on both: Senator, Nancy, Whitney"
+   ],
+   "conflicts": [
+    "the upload title says 2018, TMDB 2008"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2008,
+    "tmdbId": 435396,
+    "poster": "https://s1.dmcdn.net/v/OiV5D1eoyJiOjYokv/x720"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-dm-i-have-a-dream-2018",
+   "servedAs": "snaija-dm-i-have-a-dream-2018",
+   "source": "dailymotion",
+   "channel": null,
+   "name": "I Have a Dream",
+   "uploadDate": null,
+   "uploads": [
+    {
+     "id": "x6uogqe"
+    },
+    {
+     "id": "x6uoh10"
+    }
+   ],
+   "tmdb": {
+    "id": 1747470,
+    "title": "I Have a Dream",
+    "date": "2003-06-10",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Omotola Jalade-Ekeinde",
+     "Bob-Manuel Udokwu",
+     "Emeka Enyiocha",
+     "Ifeoma Anyiam"
+    ],
+    "directors": [
+     "Reginald Ebere"
+    ],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2018,
+    "tmdbId": null,
+    "poster": "https://s1.dmcdn.net/v/OiY2s1eoi2eZ_AoAT/x720"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-dm-intervention-2018",
+   "servedAs": "snaija-dm-intervention-2018",
+   "source": "dailymotion",
+   "channel": null,
+   "name": "Intervention",
+   "uploadDate": null,
+   "uploads": [
+    {
+     "id": "x6uo8e5"
+    },
+    {
+     "id": "x6uob1p"
+    }
+   ],
+   "tmdb": {
+    "id": 882946,
+    "title": "Intervention",
+    "date": "2017-11-16",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Chelsea Eze",
+     "Bolanle Ninalowo",
+     "Francis Onwochei",
+     "Jennifer Eliogu",
+     "Frankincense Eche-Ben"
+    ],
+    "directors": [
+     "Kabat Esosa Egbon"
+    ],
+    "companies": [
+     "ROK Studios"
+    ],
+    "imdbId": null
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2018,
+    "tmdbId": null,
+    "poster": "https://s1.dmcdn.net/v/OiVPz1emnlrwJ0ye1/x720"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-dm-pretty-liars-2014",
+   "servedAs": "snaija-dm-pretty-liars-2014",
+   "source": "dailymotion",
+   "channel": null,
+   "name": "Pretty Liars",
+   "uploadDate": null,
+   "uploads": [
+    {
+     "id": "x6uoa11"
+    },
+    {
+     "id": "x6uob9j"
+    }
+   ],
+   "tmdb": {
+    "id": 744786,
+    "title": "Pretty Liars",
+    "date": "2014-05-30",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Funke Akindele",
+     "Queen Nwokoye",
+     "Kse Ikpe Etim",
+     "Solomon Akiyesi",
+     "Emeka Amakeze"
+    ],
+    "directors": [
+     "Tchidi Chikere"
+    ],
+    "companies": [
+     "RealnollyTV",
+     "P. Collins Productions"
+    ],
+    "imdbId": "tt18115714"
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [
+    "running time 66 min on TMDB, 118 min uploaded"
+   ],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2014,
+    "tmdbId": null,
+    "poster": "https://s1.dmcdn.net/v/OiVx51gsZ3NBtCdIr/x720"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-dm-hitler-2018",
+   "servedAs": "snaija-dm-hitler-2018",
+   "source": "dailymotion",
+   "channel": null,
+   "name": "Hitler",
+   "uploadDate": null,
+   "uploads": [
+    {
+     "id": "x6uo572"
+    },
+    {
+     "id": "x6uo5ry"
+    }
+   ],
+   "tmdb": {
+    "id": 218986,
+    "title": "Hitler",
+    "date": "2007-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [],
+    "directors": [
+     "Simi Opeoluwa"
+    ],
+    "companies": [
+     "Danga Movies International"
+    ],
+    "imdbId": null
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2018,
+    "tmdbId": null,
+    "poster": "https://s1.dmcdn.net/v/OiUPE1eoC-OwZWE-D/x720"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-dm-cat-rat-2018",
+   "servedAs": "snaija-dm-cat-rat-2018",
+   "source": "dailymotion",
+   "channel": null,
+   "name": "Cat & Rat",
+   "uploadDate": null,
+   "uploads": [
+    {
+     "id": "x6uo4be"
+    },
+    {
+     "id": "x6uo86o"
+    }
+   ],
+   "tmdb": {
+    "id": 432520,
+    "title": "Cat & Rat",
+    "date": "2006-01-01",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Osita Iheme",
+     "Chinedu Ikedieze",
+     "Chiwetalu Agu",
+     "Stella Ikwuegbu"
+    ],
+    "directors": [
+     "Charles Inojie"
+    ],
+    "companies": [
+     "Elonel International Ltd."
+    ],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Osita Iheme, Chinedu Ikedieze"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2006,
+    "tmdbId": 432520,
+    "poster": "https://s1.dmcdn.net/v/OiU7Q1g49TJnLpN8i/x720"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-dm-the-wrath-of-god-2018",
+   "servedAs": "snaija-dm-the-wrath-of-god-2018",
+   "source": "dailymotion",
+   "channel": null,
+   "name": "The Wrath of God",
+   "uploadDate": null,
+   "uploads": [
+    {
+     "id": "x6uo3xs"
+    },
+    {
+     "id": "x6uo3yc"
+    }
+   ],
+   "tmdb": {
+    "id": 1292470,
+    "title": "The Wrath of God",
+    "date": "2001-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Ejike Asiegbu",
+     "Femi Fatoba",
+     "Larry Briggs",
+     "Gentle Jack",
+     "Rufina Ochiawuma",
+     "Christy Emejoluwa"
+    ],
+    "directors": [
+     "Simi Opeoluwa"
+    ],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Ejike Asiegbu",
+    "synopses share 26 words",
+    "synopsis names on both: Ejike, Asiegbu, Anti, Christ, Satan"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2001,
+    "tmdbId": 1292470,
+    "poster": "https://image.tmdb.org/t/p/w342/809BgOb4VwirR1PJpR24fpCHreT.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-dm-market-seller-2018",
+   "servedAs": "snaija-dm-market-seller-2018",
+   "source": "dailymotion",
+   "channel": null,
+   "name": "Market Seller",
+   "uploadDate": null,
+   "uploads": [
+    {
+     "id": "x6uo06q"
+    },
+    {
+     "id": "x6unzy3"
+    }
+   ],
+   "tmdb": {
+    "id": 1747524,
+    "title": "Market Seller",
+    "date": "2003-04-12",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Omotola Jalade-Ekeinde",
+     "Bob-Manuel Udokwu",
+     "Patience Ozokwor",
+     "Lilian Bach",
+     "Stella Damasus"
+    ],
+    "directors": [
+     "Tchidi Chikere"
+    ],
+    "companies": [
+     "Great Movies Ind. Ltd."
+    ],
+    "imdbId": "tt0757265"
+   },
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "credited on both: Patience Ozokwor"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2003,
+    "tmdbId": 1747524,
+    "poster": "https://image.tmdb.org/t/p/w342/9M89u7k0TRoScXyXRomuEV4RIgR.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-dm-secret-adventure-2018",
+   "servedAs": "snaija-dm-secret-adventure-2018",
+   "source": "dailymotion",
+   "channel": null,
+   "name": "Secret Adventure",
+   "uploadDate": null,
+   "uploads": [
+    {
+     "id": "x6unyaj"
+    },
+    {
+     "id": "x6unzqa"
+    }
+   ],
+   "tmdb": {
+    "id": 976164,
+    "title": "Secret Adventure",
+    "date": "2005-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Osita Iheme",
+     "Chinedu Ikedieze",
+     "Leo Mezie",
+     "Georgina Onuoha"
+    ],
+    "directors": [
+     "Andy Amenechi"
+    ],
+    "companies": [
+     "P. Collins Productions"
+    ],
+    "imdbId": "tt1037142"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Osita Iheme, Chinedu Ikedieze",
+    "synopses share 26 words",
+    "synopsis names on both: Ikenga, Amanze, Akabo, Mgbada, Eneh"
+   ],
+   "conflicts": [
+    "running time 82 min on TMDB, 167 min uploaded"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2005,
+    "tmdbId": 976164,
+    "poster": "https://s2.dmcdn.net/v/OiSDR1gqoAfZSoRu2/x720"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-dm-the-python-2018",
+   "servedAs": "snaija-dm-the-python-2018",
+   "source": "dailymotion",
+   "channel": null,
+   "name": "The Python",
+   "uploadDate": null,
+   "uploads": [
+    {
+     "id": "x6uny1e"
+    }
+   ],
+   "tmdb": {
+    "id": 439384,
+    "title": "The Python",
+    "date": "2003-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Stephen Ahanaonu",
+     "Pete Edochie",
+     "Rita Edochie",
+     "Philip Emeniko",
+     "Diewait Ikpechukwu",
+     "Amayo Uzo Philips"
+    ],
+    "directors": [
+     "Amayo Uzo Philips"
+    ],
+    "companies": [
+     "Danga Movies International"
+    ],
+    "imdbId": "tt2177775"
+   },
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [
+    "running time 60 min on TMDB, 89 min uploaded"
+   ],
+   "outcome": "not imported (uncertain)",
+   "served": {
+    "year": 2018,
+    "tmdbId": null,
+    "poster": "https://s1.dmcdn.net/v/OiS8I1g498jdHLDy2/x720"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-dm-golden-moon-2018",
+   "servedAs": "snaija-dm-golden-moon-2018",
+   "source": "dailymotion",
+   "channel": null,
+   "name": "Golden Moon",
+   "uploadDate": null,
+   "uploads": [
+    {
+     "id": "x6unwxx"
+    },
+    {
+     "id": "x6unxbl"
+    }
+   ],
+   "tmdb": {
+    "id": 974493,
+    "title": "Golden Moon",
+    "date": "2005-01-01",
+    "countries": [
+     "NG"
+    ],
+    "cast": [],
+    "directors": [
+     "Andy Amenechi"
+    ],
+    "companies": [],
+    "imdbId": "tt1001504"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "synopses share 22 words",
+    "synopsis names on both: Saint, Obi, Monalisa, Chinda, Oby, Edozie"
+   ],
+   "conflicts": [
+    "running time 79 min on TMDB, 164 min uploaded"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2005,
+    "tmdbId": 974493,
+    "poster": "https://s1.dmcdn.net/v/OiRo51gvkbOWuL62i/x720"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100061282",
+   "servedAs": null,
+   "source": "tubi",
+   "channel": null,
+   "name": "Rattlesnake: The Ahanna Story",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 800415,
+    "title": "Rattlesnake: The Ahanna Story",
+    "date": "2020-11-13",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Stan Nze",
+     "Osas Ighodaro",
+     "Bucci Franklin",
+     "Odera Adimorah",
+     "Efa Iwara",
+     "Emeka Nwagbaraocha"
+    ],
+    "directors": [
+     "Ramsey Nouah"
+    ],
+    "companies": [],
+    "imdbId": "tt13890834"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Stan Nze, Osas Ighodaro, Bucci Franklin, Odera Adimorah, Efa Iwara"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": null,
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100055846",
+   "servedAs": "snaija-tubi-100055846",
+   "source": "tubi",
+   "channel": null,
+   "name": "Brotherhood",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1042978,
+    "title": "Brotherhood",
+    "date": "2022-09-23",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Jide Kene Achufusi",
+     "Dorathy Bachor",
+     "Basketmouth",
+     "Sam Dede",
+     "Falz",
+     "Zubby Michael"
+    ],
+    "directors": [
+     "Loukman Ali"
+    ],
+    "companies": [],
+    "imdbId": "tt19704920"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Jide Kene Achufusi, Loukman Ali",
+    "synopses share 8 words"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2022,
+    "tmdbId": 1042978,
+    "poster": "https://image.tmdb.org/t/p/w342/t1tRYdnDvv8wWB9gsFUV8pRqRFf.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100054255",
+   "servedAs": null,
+   "source": "tubi",
+   "channel": null,
+   "name": "Ada Omo Daddy",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1220047,
+    "title": "Ada Omo Daddy",
+    "date": "2023-12-15",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Taiwo Adeyemi",
+     "Chiwetalu Agu",
+     "Fred Amata",
+     "Nkechi Blessing",
+     "Omowunmi Dada",
+     "Mercy Aigbe"
+    ],
+    "directors": [
+     "Akay Mason",
+     "Kazim S. Adeoti",
+     "Mercy Aigbe"
+    ],
+    "companies": [
+     "Mercy Aigbe Productions"
+    ],
+    "imdbId": "tt30454010"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Taiwo Adeyemi, Chiwetalu Agu, Omowunmi Dada, Mercy Aigbe, Akay Mason"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": null,
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100050088",
+   "servedAs": "snaija-tubi-100050088",
+   "source": "tubi",
+   "channel": null,
+   "name": "When I See You",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1618451,
+    "title": "When I See You",
+    "date": null,
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Inem King",
+     "Blessing Jessica Obasi-Nze",
+     "Chris Okagbue"
+    ],
+    "directors": [
+     "Uche Alexmoore"
+    ],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Inem King, Chris Okagbue, Uche Alexmoore"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2025,
+    "tmdbId": 1618451,
+    "poster": "https://image.tmdb.org/t/p/w342/aQtO0Q8lQ9YBPy1ZyjSItUcT2He.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100059229",
+   "servedAs": "snaija-tubi-100059229",
+   "source": "tubi",
+   "channel": null,
+   "name": "Abujaa",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1495726,
+    "title": "Abujaa",
+    "date": null,
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Allwell Ademola",
+     "Muyiwa Ademola",
+     "Omowunmi Dada",
+     "Medinat Olawumi Jimoh",
+     "SOLA SOBOWALE",
+     "MUYIWA ADEMOLA"
+    ],
+    "directors": [
+     "Adebayo Tijani",
+     "Allwell Ademola"
+    ],
+    "companies": [
+     "MADES FILM PRODUCTION LTD"
+    ],
+    "imdbId": "tt37187588"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Muyiwa Ademola, Omowunmi Dada, SOLA SOBOWALE, MUYIWA ADEMOLA, Adebayo Tijani",
+    "synopses share 12 words"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2025,
+    "tmdbId": 1495726,
+    "poster": "https://image.tmdb.org/t/p/w342/mBKM7PCpsz2mySSQBpx6NA40ym8.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100021702",
+   "servedAs": null,
+   "source": "tubi",
+   "channel": null,
+   "name": "One Lagos Night",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 831150,
+    "title": "One Lagos Night",
+    "date": "2021-05-29",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Frank Donga",
+     "Gold Ikponmwosa"
+    ],
+    "directors": [
+     "Ekene Som Mekwunye"
+    ],
+    "companies": [
+     "We Entertainment Production",
+     "Riverside Productions",
+     "Bukana Motion Pictures"
+    ],
+    "imdbId": "tt14211236"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Frank Donga, Ekene Som Mekwunye",
+    "synopses share 12 words"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": null,
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100052531",
+   "servedAs": "snaija-tubi-100052531",
+   "source": "tubi",
+   "channel": null,
+   "name": "The Silent Intruder",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1242837,
+    "title": "The Silent Intruder",
+    "date": "2024-02-09",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Uche Montana",
+     "Onyekachi Nnochiri",
+     "Lucy Francesca Amen",
+     "Venita Akpofure",
+     "Pere Egbi",
+     "Dotun Oloniyo"
+    ],
+    "directors": [
+     "Uyoyou Adia"
+    ],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Uche Montana, Venita Akpofure, Pere Egbi, Dotun Oloniyo, Lydia Achebe"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2024,
+    "tmdbId": 1242837,
+    "poster": "https://image.tmdb.org/t/p/w342/rm2qqji3s5IyV1sqrm8Ua5BLJfI.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100060292",
+   "servedAs": "snaija-tubi-100060292",
+   "source": "tubi",
+   "channel": null,
+   "name": "Goodluck Charm",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1654957,
+    "title": "Goodluck Charm",
+    "date": "2026-11-12",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Linda Osifo",
+     "Mofe Duncan",
+     "Ruth Jacob",
+     "Obehi Aburime",
+     "EMERALD NWANI"
+    ],
+    "directors": [
+     "EMMANUEL JEFF OKHUELEGBE"
+    ],
+    "companies": [
+     "Ruth Jacobs Production"
+    ],
+    "imdbId": "tt40631134"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Linda Osifo, Mofe Duncan, Ruth Jacob",
+    "synopses share 8 words"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2026,
+    "tmdbId": 1654957,
+    "poster": "https://image.tmdb.org/t/p/w342/vbroUyL5RnRccmYap4HWgltz3zD.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100052484",
+   "servedAs": "snaija-tubi-100052484",
+   "source": "tubi",
+   "channel": null,
+   "name": "Devil in Disguise",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1677234,
+    "title": "Devil In Disguise",
+    "date": "2025-01-10",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Uzor Arukwe",
+     "Omowunmi Dada",
+     "Efa Iwara",
+     "Jide Kosoko",
+     "Ebosele Mercy",
+     "Efa Iwara"
+    ],
+    "directors": [
+     "Moyinoluwa Ezekiel"
+    ],
+    "companies": [],
+    "imdbId": "tt38120074"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Uzor Arukwe, Omowunmi Dada, Efa Iwara, Jide Kosoko, Ebosele Mercy"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2025,
+    "tmdbId": 1677234,
+    "poster": "https://image.tmdb.org/t/p/w342/sltg1BykDP32KDlfYkGnzDEVlAu.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100058435",
+   "servedAs": null,
+   "source": "tubi",
+   "channel": null,
+   "name": "Living in Bondage: Breaking Free",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 648041,
+    "title": "Living in Bondage: Breaking Free",
+    "date": "2019-11-08",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Ramsey Nouah",
+     "Kanayo O. Kanayo",
+     "Swanky J.K.A.",
+     "Kenneth Okonkwo",
+     "Enyinna Nwigwe",
+     "Shawn Faqua"
+    ],
+    "directors": [
+     "Ramsey Nouah"
+    ],
+    "companies": [
+     "Michelangelo Productions"
+    ],
+    "imdbId": "tt12539758"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Ramsey Nouah, Kenneth Okonkwo, Enyinna Nwigwe, Shawn Faqua"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": null,
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100050071",
+   "servedAs": "snaija-tubi-100050071",
+   "source": "tubi",
+   "channel": null,
+   "name": "Mothers in Love",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1328812,
+    "title": "Mothers In Love",
+    "date": null,
+    "countries": [
+     "IN",
+     "NG"
+    ],
+    "cast": [
+     "Stan Nze",
+     "Chioma Nwosu",
+     "Osereme Inegbenebor",
+     "Harriet Akinola"
+    ],
+    "directors": [
+     "Michel Babatunde Oduwole"
+    ],
+    "companies": [
+     "Pellicule Visuals"
+    ],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Stan Nze, Chioma Nwosu, Osereme Inegbenebor, Harriet Akinola, Inem King",
+    "synopses share 8 words"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2024,
+    "tmdbId": 1328812,
+    "poster": "https://image.tmdb.org/t/p/w342/iPNxiZkwjrkdKcJzpODmwDCIAps.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100064942",
+   "servedAs": "snaija-tubi-100064942",
+   "source": "tubi",
+   "channel": null,
+   "name": "Turning Tables",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1562291,
+    "title": "Turning Tables",
+    "date": null,
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Temitope Adeeko",
+     "Chinenye Aniemenam",
+     "Hamzat Babatunde",
+     "Uche Montana",
+     "Chima Okafor",
+     "Vincent Okonkwo"
+    ],
+    "directors": [
+     "Austin Nwaolie"
+    ],
+    "companies": [],
+    "imdbId": "tt22888926"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Temitope Adeeko, Chinenye Aniemenam, Hamzat Babatunde, Uche Montana, Austin Nwaolie"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2020,
+    "tmdbId": 1562291,
+    "poster": "https://image.tmdb.org/t/p/w342/46jt627zBnmpdMOnY0eMehZpviS.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100061659",
+   "servedAs": "snaija-tubi-100061659",
+   "source": "tubi",
+   "channel": null,
+   "name": "Lily's Voice",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1594933,
+    "title": "Lily’s Voice",
+    "date": null,
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Benita Onyiuke",
+     "Benita Onyiuke",
+     "Ray Emodi",
+     "Tochukwu Ezeonodo",
+     "Tochukwu Ezeonodo"
+    ],
+    "directors": [
+     "Diamond Akater Boshi"
+    ],
+    "companies": [],
+    "imdbId": "tt39139860"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Benita Onyiuke, Ray Emodi, Diamond Akater Boshi",
+    "synopses share 14 words"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2025,
+    "tmdbId": 1594933,
+    "poster": "https://image.tmdb.org/t/p/w342/pHWzkLI1zmhqk88waxKtdLwaYc8.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-0300008372",
+   "servedAs": "snaija-tubi-0300008372",
+   "source": "tubi",
+   "channel": null,
+   "name": "Halita",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 302585,
+    "title": "Halita",
+    "date": "2019-04-02",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Chisom Agoawuike"
+    ],
+    "directors": [],
+    "companies": [
+     "Familiar Grounds Media"
+    ],
+    "imdbId": "tt12885410"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Chisom Agoawuike",
+    "synopses share 11 words"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2019,
+    "tmdbId": 302585,
+    "poster": "https://image.tmdb.org/t/p/w342/pJ3bn9iaVnaW9Hv7LT0jvD9RgzW.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "series"
+  },
+  {
+   "id": "snaija-tubi-100054600",
+   "servedAs": null,
+   "source": "tubi",
+   "channel": null,
+   "name": "Timini",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1522566,
+    "title": "Timini",
+    "date": "2024-09-08",
+    "countries": [
+     "NG"
+    ],
+    "cast": [],
+    "directors": [
+     "Chibuike Ibe"
+    ],
+    "companies": [],
+    "imdbId": "tt33317105"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Chibuike Ibe",
+    "synopses share 13 words"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": null,
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100026684",
+   "servedAs": "snaija-tubi-100026684",
+   "source": "tubi",
+   "channel": null,
+   "name": "Agabala: Goddess of Justice",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1806819,
+    "title": "Agabala: Goddess of Justice",
+    "date": "2022-06-01",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Chiwetalu Agu",
+     "Christopher Omenyi",
+     "Cy Standard Igwe",
+     "Emeka Onu",
+     "Elvis Chukwubuike",
+     "Favor Nwachukwu"
+    ],
+    "directors": [
+     "Mario Emmanuel"
+    ],
+    "companies": [
+     "Netwood Pictures Production"
+    ],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Christopher Omenyi, Cy Standard Igwe, Elvis Chukwubuike, Mario Emmanuel",
+    "synopses share 12 words"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2022,
+    "tmdbId": 1806819,
+    "poster": "https://canvas-lb.tubitv.com/opts/jMoiDYAm0xBHQA==/9019f1c9-54e2-41ae-897d-cb138a790141/CJgDEMcEOgUxLjEuOQ=="
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100052995",
+   "servedAs": null,
+   "source": "tubi",
+   "channel": null,
+   "name": "Taxi Driver: Oko Ashewo",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 412195,
+    "title": "Taxi Driver: Oko Ashewo",
+    "date": "2015-11-13",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Odunlade Adekola",
+     "Ijeoma Grace Agu"
+    ],
+    "directors": [
+     "Daniel Emeke Oriahi"
+    ],
+    "companies": [],
+    "imdbId": "tt5112438"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Odunlade Adekola, Ijeoma Grace Agu"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": null,
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100065869",
+   "servedAs": null,
+   "source": "tubi",
+   "channel": null,
+   "name": "Lisabi: The Uprising",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1362418,
+    "title": "Lisabi: The Uprising",
+    "date": "2024-09-27",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Boma Akpore",
+     "Adebowale Adedayo",
+     "Gabriel Afolayan",
+     "Ibrahim Chatta",
+     "Lateef Adedimeji",
+     "Odunlade Adekola"
+    ],
+    "directors": [
+     "Niyi Akinmolayan"
+    ],
+    "companies": [],
+    "imdbId": "tt33255000"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Adebowale Adedayo, Ibrahim Chatta, Lateef Adedimeji, Odunlade Adekola, Adebimpe Oyebade"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": null,
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100021910",
+   "servedAs": "snaija-tubi-100021910",
+   "source": "tubi",
+   "channel": null,
+   "name": "Light in the Dark",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 706753,
+    "title": "Light in the Dark",
+    "date": "2020-05-18",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Rita Dominic",
+     "Kalu Ikeagwu",
+     "Kiki Omeili",
+     "Bimbo Ademoye"
+    ],
+    "directors": [
+     "Ekene Som Mekwunye"
+    ],
+    "companies": [],
+    "imdbId": "tt8530796"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Rita Dominic, Kalu Ikeagwu, Kiki Omeili, Ekene Som Mekwunye"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2020,
+    "tmdbId": 706753,
+    "poster": "https://image.tmdb.org/t/p/w342/o1sSFyrcidccSmbYcUgbFOzkv6z.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100055487",
+   "servedAs": "snaija-tubi-100055487",
+   "source": "tubi",
+   "channel": null,
+   "name": "A Ride With Forever",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1594935,
+    "title": "A Ride with Forever",
+    "date": null,
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Benita Onyiuke",
+     "Ben Toui Tou",
+     "Kamdi Ugochukwu"
+    ],
+    "directors": [
+     "Benita Onyiuke Ugochukwu"
+    ],
+    "companies": [],
+    "imdbId": "tt37281470"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Benita Onyiuke, Kamdi Ugochukwu",
+    "synopses share 7 words"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2025,
+    "tmdbId": 1594935,
+    "poster": "https://image.tmdb.org/t/p/w342/hAYAdl1zZswo5uxoCCVhZHT98U8.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100048276",
+   "servedAs": "snaija-tubi-100048276",
+   "source": "tubi",
+   "channel": null,
+   "name": "Just the Two of Us",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1313509,
+    "title": "Just the two of Us",
+    "date": "2024-01-15",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Uche Montana",
+     "Uzor Arukwe"
+    ],
+    "directors": [
+     "Best Okoduwa"
+    ],
+    "companies": [],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Uche Montana, Uzor Arukwe, Best Okoduwa",
+    "synopses share 8 words"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2024,
+    "tmdbId": 1313509,
+    "poster": "https://image.tmdb.org/t/p/w342/h3kSjASNEwpC3m205aV2wknh0tp.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100022915",
+   "servedAs": null,
+   "source": "tubi",
+   "channel": null,
+   "name": "Soft Work",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1007388,
+    "title": "Soft Work",
+    "date": "2020-03-27",
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Alexx Ekubo",
+     "Frank Donga",
+     "Akin Lewis",
+     "Shaffy Bello",
+     "Adedayo Davies",
+     "Mofe Duncan"
+    ],
+    "directors": [
+     "Darasen Richards"
+    ],
+    "companies": [
+     "Darasen Richards Films"
+    ],
+    "imdbId": "tt14274698"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Alexx Ekubo, Frank Donga, Mofe Duncan, Rolake Faluyi, Darasen Richards"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": null,
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100058445",
+   "servedAs": "snaija-tubi-100058445",
+   "source": "tubi",
+   "channel": null,
+   "name": "The Bling Lagosians",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 638691,
+    "title": "The Bling Lagosians",
+    "date": "2019-06-28",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Bunmi Aboderin",
+     "Toyin Abraham",
+     "Tana Egbo-Adelana",
+     "Osas Ighodaro",
+     "Joyce Akabogu",
+     "Samuel Animashaun"
+    ],
+    "directors": [
+     "Bolanle Austen-Peters"
+    ],
+    "companies": [
+     "BAP Productions",
+     "B2B Integrated Media",
+     "Misa Productions",
+     "Ornaments Production",
+     "Swirl Films",
+     "Volit Development"
+    ],
+    "imdbId": "tt10410186"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Toyin Abraham, Osas Ighodaro, Bisola Aiyeola, Alexx Ekubo, Bolanle Austen-Peters"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2019,
+    "tmdbId": 638691,
+    "poster": "https://image.tmdb.org/t/p/w342/4NCiklPuQR0A93Cm2RWluO5ZYeR.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100061776",
+   "servedAs": "snaija-tubi-100061776",
+   "source": "tubi",
+   "channel": null,
+   "name": "Guilty Pleasures",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 515754,
+    "title": "Guilty Pleasures",
+    "date": "2009-04-13",
+    "countries": [
+     "NG",
+     "US"
+    ],
+    "cast": [
+     "Mercy Johnson",
+     "Desmond Elliot",
+     "Majid Michel",
+     "Ramsey Nouah",
+     "Rukky Sanda",
+     "Omoni Oboli"
+    ],
+    "directors": [
+     "Daniel Ademinokan",
+     "Desmond Elliot"
+    ],
+    "companies": [
+     "Royal Arts Entertainment Network"
+    ],
+    "imdbId": null
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Mercy Johnson, Desmond Elliot, Majid Michel, Ramsey Nouah, Daniel Ademinokan"
+   ],
+   "conflicts": [
+    "running time 133 min on TMDB, 68 min uploaded"
+   ],
+   "outcome": "kept",
+   "served": {
+    "year": 2009,
+    "tmdbId": 515754,
+    "poster": "https://image.tmdb.org/t/p/w342/vI6tBiLBsOPr8iDSm5AvRmeXBnP.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  },
+  {
+   "id": "snaija-tubi-100059238",
+   "servedAs": "snaija-tubi-100059238",
+   "source": "tubi",
+   "channel": null,
+   "name": "Contention",
+   "uploadDate": null,
+   "uploads": [],
+   "tmdb": {
+    "id": 1501336,
+    "title": "Contention",
+    "date": null,
+    "countries": [
+     "NG"
+    ],
+    "cast": [
+     "Desmond Elliot",
+     "Chinyere Wilfred",
+     "Jibola Dabo",
+     "Neo Akpofure",
+     "Lina Idoko",
+     "Roxy Antak"
+    ],
+    "directors": [
+     "Uduak-Obong Patrick"
+    ],
+    "companies": [
+     "RamKay Productions Ltd"
+    ],
+    "imdbId": "tt37377825"
+   },
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Chinyere Wilfred, Neo Akpofure, Lina Idoko, Uduak-Obong Patrick"
+   ],
+   "conflicts": [],
+   "outcome": "kept",
+   "served": {
+    "year": 2025,
+    "tmdbId": 1501336,
+    "poster": "https://image.tmdb.org/t/p/w342/3NPYOd1LySYngUaNQEIHCJv0NVS.jpg"
+   },
+   "youtubeStreams": [],
+   "type": "movie"
+  }
+ ]
+}

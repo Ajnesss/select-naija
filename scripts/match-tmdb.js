@@ -1,11 +1,14 @@
 #!/usr/bin/env node
 'use strict';
 
-// Finds each channel film or series on TMDB, for its real release year, a proper poster, genres and an IMDb ID.
-// A match must have the same name (ignoring accents, punctuation and "Season"), be a Nigerian production
-// (TMDB production/origin country NG), and fit the year: within a year of a year stated in the upload title, or
-// released no later than the upload. Results, including "no match", are kept in data/tmdb-matches.json so
-// each title is looked up once (no-match entries are retried after 30 days). Runs nightly with TMDB_API_KEY.
+// Finds a TMDB candidate for each channel film or series, for its real release year, a proper poster, genres and an
+// IMDb ID. A candidate has the same name (ignoring accents, punctuation and "Season"), is a Nigerian production
+// (TMDB production/origin country NG), and fits the year: within a year of a year stated in the upload title, or
+// released no later than the upload. Results, including "no match", are kept in data/tmdb-matches.json so each
+// title is looked up once (no-match entries are retried after 30 days). Runs nightly with TMDB_API_KEY.
+// 0.22.7: a name match is only a candidate. Each candidate keeps TMDB's own record (cast, directors, producers,
+// companies, release date, synopsis, running time) and scripts/tmdb-identity.js decides per title whether it is
+// the same film (data/tmdb-identity.json); only then does src/data.js import its details.
 
 const fs = require('fs');
 const path = require('path');
@@ -42,7 +45,7 @@ async function findMatch(title, key, lookup = tmdb) {
     return names.includes(want) && ['en', 'yo', 'ig', 'ha', 'pcm'].includes(r.original_language);
   });
   for (const c of candidates.slice(0, 3)) {
-    const d = await lookup(`/${kind}/${c.id}?append_to_response=external_ids`, key);
+    const d = await lookup(`/${kind}/${c.id}?append_to_response=external_ids,credits`, key);
     const countries = [...(d.production_countries || []).map((x) => x.iso_3166_1), ...(d.origin_country || [])];
     if (!countries.includes('NG')) continue;
     const date = d.release_date || d.first_air_date || '';
@@ -59,9 +62,26 @@ async function findMatch(title, key, lookup = tmdb) {
       description: d.overview || null,
       genres: (d.genres || []).map((g) => g.name),
       runtime: d.runtime ? `${d.runtime} min` : null,
+      evidence: evidenceOf(d),
     };
   }
   return null;
+}
+
+/** TMDB's own record, kept for the identity check (scripts/tmdb-identity.js). */
+function evidenceOf(d) {
+  const date = d.release_date || d.first_air_date || null;
+  return {
+    date,
+    year: date ? Number(date.slice(0, 4)) : null,
+    countries: [...new Set([...(d.production_countries || []).map((x) => x.iso_3166_1), ...(d.origin_country || [])])],
+    companies: (d.production_companies || []).map((x) => x.name),
+    cast: (d.credits?.cast || []).slice(0, 20).map((x) => x.name),
+    directors: (d.credits?.crew || []).filter((x) => x.job === 'Director').map((x) => x.name),
+    producers: (d.credits?.crew || []).filter((x) => /Producer/.test(x.job)).map((x) => x.name).slice(0, 8),
+    overview: d.overview || '',
+    runtime: d.runtime || (d.episode_run_time || [])[0] || null,
+  };
 }
 
 async function main() {
@@ -96,10 +116,30 @@ async function main() {
     done++;
     await sleep(30);
   }
+  // Candidates found before 0.22.7 have no TMDB record yet: read it once.
+  let backfilled = 0;
+  for (const [k, v] of Object.entries(cache)) {
+    if (!v.match || v.match.evidence) continue;
+    try {
+      const d = await tmdb(`/${k.startsWith('series|') ? 'tv' : 'movie'}/${v.match.tmdbId}?append_to_response=credits`, key);
+      v.match.evidence = evidenceOf(d);
+      backfilled++;
+    } catch (err) {
+      console.warn(`${k}: ${err.message}`);
+    }
+    await sleep(30);
+  }
   fs.writeFileSync(OUT, JSON.stringify(cache));
-  console.log(`TMDB matching: ${done} looked up, ${matched} matched, ${Math.max(0, todo.length - done)} left for later runs`);
+  console.log(`TMDB matching: ${done} looked up, ${matched} candidates, ${backfilled} records read, ${Math.max(0, todo.length - done)} left for later runs`);
+  // 0.22.7: decide per title whether the candidate is the same film.
+  const { assignTmdbIdentities } = require('./tmdb-identity');
+  const titles = assignTmdbIdentities(path.join(ROOT, 'data'));
+  fs.writeFileSync(path.join(ROOT, 'data', 'tmdb-identity.json'), `${JSON.stringify({ generatedAt: new Date().toISOString(), titles }, null, 1)}\n`);
+  const c = {};
+  for (const v of Object.values(titles)) c[v.verdict] = (c[v.verdict] || 0) + 1;
+  console.log('TMDB identity:', c);
 }
 
 if (require.main === module) main();
 
-module.exports = { findMatch };
+module.exports = { findMatch, evidenceOf };

@@ -368,12 +368,18 @@ function loadData(
 
   const linksByStreamId = new Map();
   const linksByTitle = new Map();
-  // TMDB details for channel titles (scripts/match-tmdb.js): real release year, poster, genres, IMDb ID.
+  // TMDB details for channel titles (scripts/match-tmdb.js): real release year, poster, genres, IMDb ID. 0.22.7: a
+  // TMDB record found by name is only a candidate; its details are imported only when scripts/tmdb-identity.js found
+  // it to be the same film (data/tmdb-identity.json, verdict "same": shared credits, synopsis or producing company,
+  // and nothing against it). Before, a name match alone gave e.g. a Rockcelly "Chief Daddy" EbonyLife's poster and year.
   const matches = readJson(path.join(dataDir, 'tmdb-matches.json'), {});
+  const tmdbIdentity = readJson(path.join(dataDir, 'tmdb-identity.json'), { titles: {} }).titles || {};
   for (const t of titles) {
     if (!/^snaija-(yt|dm|tubi)-/.test(t.id)) continue;
     const m = matches[`${t.type}|${groupKey(t.name)}|${t.year || ''}`]?.match;
     if (!m) continue;
+    const verdict = tmdbIdentity[t.id];
+    if (verdict?.verdict !== 'same' || verdict.tmdbId !== m.tmdbId) continue;
     if (m.year) {
       t.year = m.year;
       t.yearIsUpload = false;

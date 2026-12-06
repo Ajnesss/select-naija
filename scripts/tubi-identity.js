@@ -28,7 +28,8 @@ const tubiMeta = (e) => ({ name: e.name, year: e.year, country: e.country, imdbI
  * @param dataDir  directory with the catalogue data (catalogue, youtube, discovered, ...)
  * @returns rows for a report; sets e.identity on every entry of doc.titles
  */
-function assignIdentities(doc, dataDir) {
+function assignIdentities(doc, dataDir0) {
+  const dataDir = path.resolve(dataDir0);
   const { loadData } = require('../src/data');
   // The catalogue as served, without any Tubi link: Tubi titles must not be candidates for each other.
   const empty = fs.mkdtempSync(path.join(require('os').tmpdir(), 'tubi-id-'));
