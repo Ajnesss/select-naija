@@ -670,3 +670,16 @@ EbonyLife film (119 min, in cinemas); "Five Figurines" on the same channel is al
 Candidates for owner verification: research/channel-candidates-r40.json (87; 19 aggregator-style names expected to fail).
 FilmFlux lists 1,543 films across 39 of the owner/studio-named candidates (its curated subset; channels hold more).
 TK OPOMULERO (Tunde Kelani) is already approved; the 0.22.8.1 suggestion to add it was redundant.
+
+### Round 40b (6 Dec 2026): lookup and inventory of the 87 aggregator-found channels
+- Runs 47648880151 (lookup) and 47649060713 (inventory, 77 in-scope channels, 50,169 uploads). Counted offline with buildTitles (research/r40-assess.js).
+- 33,314 complete films in total, but 31,008 sit on 45 rejected channels (no named owner; 22 publish >10 complete films/month, up to ~100).
+- Approve-ready (owner named + outside confirmation): Fespris TV (Iyabo Ojo), Apankufor TV (Sanusi Izihaq), Bolaji Ogunmola TV, The Damilola Oni TV, SeilatTV, Tana Adelana TV, Sarian Martin TV, Uche Jombo TV, One And Two Films TV (Uchenna Mbunabo), BabarexTV (Nosa Rex): 271 complete films, 12 series / 42 episodes.
+- Investigate: 22 channels incl. MRLATINTV, Funmilayo Omikunle TV, Anike Ami TV, TvNolly (claims licensed rights). Details: research/r40-channel-assessment.md. Nothing activated.
+
+### Round 43 (6 Dec 2026): frame check of the 10 approval candidates (no activation)
+- Hashed 25,999 of 26,022 uploads (run 47651764007; fixed-crop YouTube frames 25/50/75%) -> research/identity/r43-frames.json. Pool: 41,958 hashed uploads (41,851 of the 42,486 approved-channel uploads of 20+ min).
+- Comparison: research/r43-compare.js (each candidate upload vs every catalogue/candidate upload within max(3 min, 5%) runtime). Controls (research/r43-control.js): 816 known same-film pairs -> 377 confirmed, 185 probable, 241 uncertain, 13 none; 18,833 impossible pairs (runtime 10%+ apart) -> 0 with two distinctive matching frames.
+- Result: 0 confirmed duplicates, 0 probable, 2 uncertain (Uche Jombo "Salt & Honey" vs Nigerian Movies Plus "Benita…", 1 frame, 0.6%; "Bad Faith" vs a Neptune3 episode, 1 frame, 4.7%) kept separate. 47 same-title pairs: all frames differ (different films).
+- Related channels: One And Two vs Uchenna Mbunabo Tv 763 pairs, 0 distinctive frames; BabarexTV vs Sandra Okunzuwa TV 122 pairs, 0; both vs Uche Nancy tv 0.
+- New: 270 complete films (Fespris "And Love Came Knocking" + "Conclusion" = one film), 2 more uncertain; ~7 series / ~39 episodes after minEpisodes 2. Yoruba-tagged new films: 40 (Apankufor 20, Damilola Oni 12, SeilatTV 8).

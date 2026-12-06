@@ -1898,6 +1898,197 @@
      "BellaNaija: 'performed exclusively in the Igbo language ... and subtitled in English'; Wikipedia: Language: Igbo; AMVCA 2015 Best Indigenous Language (Igbo)"
     ]
    ]
+  },
+  {
+   "platform": "youtube",
+   "name": "Apankufor TV",
+   "languages": [
+    "yo"
+   ],
+   "owner": "Sanusi Izihaq Adekunle (Apankufor), Yoruba actor-director-producer; channel: 'APANKUFOR TV+ OFFICIAL YOUTUBE CHANNEL OF SANUSI IZIHAQ'; biographies (thecityceleb)",
+   "approved": true,
+   "handle": "@apankufortv1071",
+   "skip": "\\b(trailer|teaser|skit|gist|interview|live stream|livestream)\\b",
+   "why": "round 40/43 (6 Dec 2026): owner confirmed; frame check found no copy in the catalogue (research/r43-frame-check.md)",
+   "replace": [
+    [
+     "^(BOLODEOKU|ENIYAN|LAGBONDOKO)( [23])?\\s+(?:YORUBA\\s+)?(?:LATEST\\s+)?(?:20\\d\\d\\s*)?(?:-\\s*)?",
+     "$1$2 | "
+    ],
+    [
+     "^(ALARA IRE)\\s+2026\\b",
+     "$1 | 2026"
+    ],
+    [
+     "^(GANUSI FAMILY)\\s+LATEST",
+     "$1 | Latest"
+    ]
+   ],
+   "partsNote": "Round 43: the channel numbers continuations 'X 2', 'X 3' (Gbotiku 1-3, Okuku Onile Ina 1-3); Eniyan 2 repeats Eniyan's synopsis and followed six days later. Bolodeoku, Eniyan and Lagbondoko are joined like the others."
+  },
+  {
+   "platform": "youtube",
+   "name": "The Damilola Oni TV",
+   "languages": [
+    "yo"
+   ],
+   "owner": "Damilola Oni, Yoruba actress-producer; biography names her channel 'The Damilola Oni TV' (thecityceleb)",
+   "approved": true,
+   "handle": "@thedamilolaoni",
+   "skip": "\\b(trailer|teaser|bts|behind the scenes?|live stream|livestream)\\b",
+   "why": "round 40/43 (6 Dec 2026): owner confirmed; frame check found no copy in the catalogue (research/r43-frame-check.md)"
+  },
+  {
+   "platform": "youtube",
+   "name": "SeilatTV",
+   "languages": [
+    "yo"
+   ],
+   "owner": "Seilat Adebowale Adeyemo, Yoruba actress-producer; channel 'my cinematic universe'; FilmFlux credits her as producer of the channel's films",
+   "approved": true,
+   "handle": "@seilattv",
+   "skip": "\\b(trailer|teaser|live stream|livestream)\\b",
+   "why": "round 40/43 (6 Dec 2026): owner confirmed; frame check found no copy in the catalogue (research/r43-frame-check.md)"
+  },
+  {
+   "platform": "youtube",
+   "name": "Fespris TV",
+   "languages": [
+    "en"
+   ],
+   "owner": "Iyabo Ojo / Fespris Limited (Fespris Production: film production and distribution); channel: 'coming personally from your favourite actress, Iyabo Ojo'",
+   "approved": true,
+   "handle": "@fespris-tv",
+   "skip": "\\b(agbako twins|slap of the century|streams today|trailer|teaser|live stream|livestream)\\b",
+   "replace": [
+    [
+     "\\s*\\|\\s*S1\\s*EPS?\\s*(\\d+)\\s*$",
+     " | Episode $1"
+    ],
+    [
+     "^(AND LOVE CAME KNOCKING),\\s*",
+     "$1 part 1 | "
+    ],
+    [
+     "^(.+?)\\s+CONCLUDING PART\\b,?\\s*",
+     "$1 part 2 | "
+    ]
+   ],
+   "partsNote": "Round 43: 'And Love Came Knocking' + '… Concluding Part' are parts 1 and 2 of one film. Mama Gold Empire '| S1 EPSn' uploads are episodes. Agbako Twins left out: most episodes run 6-10 minutes, under the episode floor, so only 3 of 12 would list.",
+   "why": "round 40/43 (6 Dec 2026): owner confirmed; frame check found no copy in the catalogue (research/r43-frame-check.md)"
+  },
+  {
+   "platform": "youtube",
+   "name": "Bolaji Ogunmola TV",
+   "languages": [
+    "en"
+   ],
+   "owner": "Bolaji Ogunmola, actress-producer; BellaNaija/Legit.ng: her films premiere on Bolaji Ogunmola TV",
+   "approved": true,
+   "handle": "@bolajiogunmolatv",
+   "skip": "\\b(questions tag|tag challenge|vlog|is live|live stream|livestream|trailer|teaser)\\b",
+   "why": "round 40/43 (6 Dec 2026): owner confirmed; frame check found no copy in the catalogue (research/r43-frame-check.md)"
+  },
+  {
+   "platform": "youtube",
+   "name": "Tana Adelana TV",
+   "languages": [
+    "en"
+   ],
+   "owner": "Tana Adelana, actress-producer; Vanguard: released Tender Edges on YouTube",
+   "approved": true,
+   "handle": "@tanaadelanatv",
+   "skip": "\\b(trailer|teaser|bts|behind the scenes?|vlog|live stream|livestream)\\b",
+   "why": "round 40/43 (6 Dec 2026): owner confirmed; frame check found no copy in the catalogue (research/r43-frame-check.md)"
+  },
+  {
+   "platform": "youtube",
+   "name": "Sarian Martin TV",
+   "languages": [
+    "en"
+   ],
+   "owner": "Sarian Martin, actress-producer; Legit.ng: 'runs a YouTube channel, Sarian Martin TV'",
+   "approved": true,
+   "handle": "@sarianmartintv.",
+   "skip": "\\b(trailer|teaser|bts|behind the scenes?|vlog|live stream|livestream)\\b",
+   "why": "round 40/43 (6 Dec 2026): owner confirmed; frame check found no copy in the catalogue (research/r43-frame-check.md)"
+  },
+  {
+   "platform": "youtube",
+   "name": "Uche Jombo TV",
+   "languages": [
+    "en"
+   ],
+   "owner": "Uche Jombo, actress-producer; Leadership: her series 'Bye Baby' streams on Uche Jombo TV",
+   "approved": true,
+   "handle": "@uchejombotv",
+   "skip": "\\b(trailer|teaser|bts|behind the scenes?|vlog|live stream|livestream)\\b",
+   "replace": [
+    [
+     "^(BAD FAITH)\\s+UCHE JOMBO\\s*/",
+     "$1 /"
+    ],
+    [
+     "^(MYSTERY MAN 2)\\s*/",
+     "$1 (sequel) | "
+    ],
+    [
+     "^([^/|]+?)\\s*/\\s*",
+     "$1 | "
+    ]
+   ],
+   "identityNote": "Round 43: 'Salt & Honey' (MAakTOzSo2Q) and 'Bad Faith' (NdWzyRN5meQ) each share one frame with another catalogue upload (Nigerian Movies Plus 'Benita…'; a Neptune3 episode). Uncertain: kept as separate films, not merged.",
+   "why": "round 40/43 (6 Dec 2026): owner confirmed; frame check found no copy in the catalogue (research/r43-frame-check.md)",
+   "partsNote": "Mystery Man (2023) and Mystery Man 2 (2024) are a film and its sequel, not two parts."
+  },
+  {
+   "platform": "youtube",
+   "name": "One And Two Films TV",
+   "languages": [
+    "en"
+   ],
+   "owner": "Uchenna Mbunabo (One and Two productions; Leadership: 'Uchenna Mbunabo (CEO of One and Two productions)'), same owner as Uchenna Mbunabo TV",
+   "approved": true,
+   "handle": "@oneandtwofilmstv",
+   "family": "mbunabo",
+   "skip": "\\b(trailer|teaser|bts|behind the scenes?|live stream|livestream)\\b",
+   "why": "round 40/43 (6 Dec 2026): owner confirmed; frame check found no copy in the catalogue (research/r43-frame-check.md); 763 comparisons with Uchenna Mbunabo TV: no shared film"
+  },
+  {
+   "platform": "youtube",
+   "name": "BabarexTV",
+   "languages": [
+    "en"
+   ],
+   "owner": "Nosa Rex (Nosa Rex Okunzuwa), actor-producer; channel: 'Welcome to NOSA REX YouTube channel'",
+   "approved": true,
+   "handle": "@babarextv",
+   "minEpisodes": 2,
+   "skip": "\\b(trailer|the making|behind the scenes?|burial|anniversary|dinner|is my wife a ghost|kenya girl|hotel wahala|room service|my angel and i)\\b|oga osas.*complete|my last house help \\(episode|cursed bodyguard \\(ep",
+   "replace": [
+    [
+     "^:?\\s*Nosa Rex(?:,\\s*[^-]+?)?\\s+-\\s+",
+     ""
+    ],
+    [
+     "\\s*⎯\\s*Nosa Rex.*$",
+     ""
+    ],
+    [
+     "^(MAD NEIGHBOURS 2)\\s*:",
+     "$1 |"
+    ],
+    [
+     "^OGA OSAS 2 \\(Episode (\\d+)\\)",
+     "OGA OSAS Season 2 Episode $1"
+    ],
+    [
+     "^OGA OSAS \\(NEXT TO LAST\\) Episode \\((\\d+)\\)",
+     "OGA OSAS Episode $1"
+    ]
+   ],
+   "partsNote": "Round 43: Oga Osas season 1 and 2 are listed by episode (the two 'complete season' compilations are left out); '(Next to Last) Episode (13)' is episode 13. 'Nosa Rex - <title>' uploads are separate films. My Last House Help is listed as its complete season 1 upload (most single episodes are missing); The Cursed Bodyguard as its full movie. Skits, event and family videos left out. Mad Neighbours 2 'continues the story' of Part 1 (upload description): joined as part 2.",
+   "why": "round 40/43 (6 Dec 2026): owner confirmed; frame check found no copy in the catalogue (research/r43-frame-check.md); no shared film with Sandra Okunzuwa TV (122 comparisons)"
   }
  ]
 }
