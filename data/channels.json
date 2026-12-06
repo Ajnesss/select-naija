@@ -2089,6 +2089,166 @@
    ],
    "partsNote": "Round 43: Oga Osas season 1 and 2 are listed by episode (the two 'complete season' compilations are left out); '(Next to Last) Episode (13)' is episode 13. 'Nosa Rex - <title>' uploads are separate films. My Last House Help is listed as its complete season 1 upload (most single episodes are missing); The Cursed Bodyguard as its full movie. Skits, event and family videos left out. Mad Neighbours 2 'continues the story' of Part 1 (upload description): joined as part 2.",
    "why": "round 40/43 (6 Dec 2026): owner confirmed; frame check found no copy in the catalogue (research/r43-frame-check.md); no shared film with Sandra Okunzuwa TV (122 comparisons)"
+  },
+  {
+   "platform": "youtube",
+   "name": "MRLATINTV",
+   "handle": "@mrlatin1510",
+   "approved": true,
+   "languages": [],
+   "owner": "Bolaji Amusan (Mr Latin), CEO of Mr. Latin TV; YouTube handle @mrlatin1510 is the handle of his official Instagram/TikTok/Threads; Threads @mrlatin1510: 'Stupid decision now showing on MRLATINTV' (round 44)",
+   "skip": "\\b(trailer|teaser|bts|behind the scenes?|live stream|livestream|best of)\\b|\\beeru eke\\b",
+   "replace": [
+    [
+     "^SUPRISE BIRTHDAY",
+     "SURPRISE BIRTHDAY"
+    ],
+    [
+     "^(SURPRISE BIRTHDAY)\\s*2\\s*/",
+     "$1 part 2 | "
+    ],
+    [
+     "^(IDA OBA)\\s*2\\s*/",
+     "$1 part 2 | "
+    ],
+    [
+     "^(ADO AGBARA)\\s*\\(2026\\)",
+     "$1 | 2026"
+    ],
+    [
+     "^(ADO AGBARA)\\s*2\\s*/",
+     "$1 part 2 | "
+    ],
+    [
+     "^(THE CROWN PRINCE)\\s+PART\\s*2\\s*:",
+     "$1 part 2 | "
+    ],
+    [
+     "^(THE CROWN PRINCE)\\s*:",
+     "$1 | "
+    ],
+    [
+     "^(MY FATHER)\\s+PART\\s*2\\s*/",
+     "$1 part 2 | "
+    ],
+    [
+     "^(BOBAGUNWA)\\s+Part\\s*2\\s*/",
+     "$1 part 2 | "
+    ],
+    [
+     "^(BABA INSURANCE)\\s*/",
+     "$1 | "
+    ],
+    [
+     "^(Baba insurance)\\s+2$",
+     "$1 part 2"
+    ],
+    [
+     "^(AJAGUNTA NI WA)\\s+2\\s+\\(Full Movie\\)",
+     "$1 part 2 | "
+    ],
+    [
+     "^(BOBAGUNWA)\\s*/",
+     "$1 | "
+    ],
+    [
+     "^(SURPRISE BIRTHDAY)\\s*/",
+     "$1 | "
+    ],
+    [
+     "^(MY FATHER)\\s*/",
+     "$1 | "
+    ],
+    [
+     "^(IDA OBA)\\s*/",
+     "$1 | "
+    ],
+    [
+     "^(AJAGUNTA NI WA)\\s+\\(Full Movie\\)",
+     "$1 | "
+    ],
+    [
+     "^MRLATINTV/TALONGBEMU 2021 COMEDY SERIES EPISODE 8\\W+MY PAST",
+     "TALONGBEMU: MY PAST | 2021"
+    ],
+    [
+     "^TALONGBEMU/MRLATINTV ATUNSE \\(CORRECTION\\) 2021 COMEDY SERIES EPISODE 9",
+     "TALONGBEMU: ATUNSE (CORRECTION) | 2021"
+    ],
+    [
+     "^TALONGBEMU/MR LATIN TV - ATENUJE",
+     "TALONGBEMU: ATENUJE |"
+    ],
+    [
+     "^MR LATIN/Talongbemu 2021 old film series\\s+Episode 1 OMO ODO \\(HOUSEHELP\\)",
+     "OMO ODO (HOUSEHELP) | 2021"
+    ],
+    [
+     "^MR LATIN/TALONGBEMU 2021 series Episode 2 .*\\(ASAN LAYE\\)",
+     "ASAN LAYE | 2021"
+    ],
+    [
+     "^(.+?)\\s*(?:/\\s*|\\.\\s*)?MR\\s*LATIN\\s*TV.*$",
+     "$1"
+    ],
+    [
+     "^(.+?)\\s+COMEDY SERIES\\s+20\\d\\d\\s*$",
+     "$1"
+    ],
+    [
+     "^(.+?)\\s+20\\d\\d\\s+COMEDY SERIES\\s*$",
+     "$1"
+    ]
+   ],
+   "partsNote": "Round 45: 10 films join parts (Bobagunwa, Surprise Birthday, My Father, Ida Oba, Ado Agbara, The Crown Prince, Ajagunta Ni Wa, Baba Insurance, Eru Owo = 2 parts; Baba Gomina = 3). Weekly 'COMEDY SERIES' uploads are standalone stories = films, not episodes. Talongbemu (2021-23 anthology) is not listed as a series: episodes 3-6, 10, 11 are missing and episode 7 (Eeru Eke) is a concluding part without its first part; only its two feature-length episodes (Omo Odo, Asan Laye) list, as films. Compilations ('Best of') are skipped. Uploads of 20-29 minutes are left out by the existing 30-minute film minimum. Language (0.24.0): no channel default. Yoruba only where the film itself says so: Ajagunta Ni Wa, Eru Owo, Baba Gomina (upload titles) and Asan Laye, Omo Odo (titleLanguages, from the uploads' own descriptions); the other films' language is unconfirmed.",
+   "why": "round 44 owner evidence; round 45 frame check (research/r45-frame-check.md): no copy of any of the 108 films in the catalogue. The Crown Prince part 2 shares one frame with Whispers of Betrayal (Mercyjohnsonokojie TV): kept separate (uncertain, two other frames differ).",
+   "titleLanguages": [
+    [
+     "^MR LATIN/TALONGBEMU 2021 series Episode 2 .*\\(ASAN LAYE\\)",
+     "yo",
+     "Round 45: the upload's own description: '#yorubamovie2021'"
+    ],
+    [
+     "^MR LATIN/Talongbemu 2021 old film series\\s+Episode 1 OMO ODO",
+     "yo",
+     "Round 45: the upload's own description: '#yorubacomedy'"
+    ]
+   ]
+  },
+  {
+   "platform": "youtube",
+   "name": "Anike Ami TV",
+   "handle": "@anikeamitv",
+   "approved": true,
+   "languages": [
+    "yo"
+   ],
+   "owner": "Anike Ami (Temitope Shukurah Anike Olaniyi), Anike Ami Studios; channel 'ANIKE AMI TV of Anike Ami Studios'; uploads 'Produced by @anike_ami'; biography lists YouTube 'Anike Ami TV' and Instagram @anike_ami (round 44)",
+   "skip": "\\b(trailer|teaser|clip|interview|celebration|shorts?)\\b|^(?:ajumobi|maso maro)\\b",
+   "replace": [
+    [
+     "^Onte\\s*\\(\\s*Stamp\\s*\\)",
+     "Onte part 1 |"
+    ],
+    [
+     "^Onte\\s+Chapter\\s+(\\d)",
+     "Onte part $1 |"
+    ],
+    [
+     "^Onte\\s+Final\\s+Chapter",
+     "Onte part 4 |"
+    ],
+    [
+     "^(EMI KAN)\\s+Pt\\s*2",
+     "$1 part 2"
+    ],
+    [
+     "^(Okiri Oko)\\s+pt\\s*2",
+     "$1 part 2"
+    ]
+   ],
+   "partsNote": "Round 45: Onte = one film in 4 chapters (May-Oct 2026; chapter 1 untitled-numbered 'Onte ( Stamp )', 'Final Chapter' = 4), 376 min, following the addon's existing convention that chapters are parts. Okiri Oko and Emi Kan = 2 parts. Okiki Tv+ 'Onte ( Stamp )' (174 min, catalogue) is a separate entry: frames and runtime do not match any chapter; kept apart, uncertain. Held out (0.24.0): Ajumobi and Maso Maro carry no production credit or cast list in their own descriptions; skipped until stronger ownership evidence.",
+   "why": "round 44 owner evidence; round 45 frame check: no copy of any of the films in the catalogue. Okiki Tv+ 'Onte ( Stamp )' is a separate entry (no frame or runtime match; not merged)."
   }
  ]
 }

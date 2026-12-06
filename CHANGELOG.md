@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.24.0
+- Two rights-holder YouTube channels (research rounds 44 and 45; reports/channels-0.24.0.md): MRLATINTV (Bolaji Amusan, "Mr Latin") and Anike Ami TV (Anike Ami Studios).
+- 120 new complete films: MRLATINTV 108 (10 joined from parts), Anike Ami TV 12 (Onte as one film of four chapters; Okiri Oko and Emi Kan in two parts). Frame check against all catalogue uploads in their runtime windows: no copies; nothing merged.
+- Language from the film itself only: 17 Yoruba (Anike Ami 12; MRLATINTV 5). MRLATINTV has no channel language, so its other 103 films carry no language label.
+- Held out: Anike Ami "Ajumobi" and "Maso Maro" (no production credit). Not listed: compilations, uploads under the film minimum, sketches, trailers; no Talongbemu series from the incomplete run.
+- Kept separate: The Crown Prince part 2 / Whispers of Betrayal; Anike Ami "Onte" / Okiki Tv+ "Onte ( Stamp )".
+- Nothing else changes: all 17,276 existing YouTube entries, IDs, aliases, streams and alternative uploads are identical. Tests: test/channels-0.24.test.js.
+
 ## 0.23.0
 - Ten rights-holder YouTube channels added (research rounds 40 and 43; reports/channels-0.23.0.md). Found through two YouTube index sites (Vuma+, FilmFlux); owner named by the channel and confirmed by a second source. Yoruba first: Apankufor TV (Sanusi Izihaq), The Damilola Oni TV, SeilatTV (Seilat Adebowale); then Fespris TV (Iyabo Ojo), Bolaji Ogunmola TV, Tana Adelana TV, Sarian Martin TV, Uche Jombo TV, One And Two Films TV (Uchenna Mbunabo), BabarexTV (Nosa Rex).
 - 266 new films (264 confirmed new by frame evidence, 2 uncertain) and 4 series with 53 episodes. 44 of the films are Yoruba. Every film's uploads were compared with all 41,851 hashed catalogue uploads and the other new channels (YouTube automatic frames at 25/50/75%; research/identity/r43-frames.json): no copy of any of them is in the catalogue, and none is shared between the new channels.
