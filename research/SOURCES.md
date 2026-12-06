@@ -632,3 +632,41 @@ Igbo search (YouTube API: 12 name/handle lookups ≈1,200 units, 5 inventories; 
   but no film states its language; NNE-KA, an AMVCA Igbo winner, is only a 5-minute teaser); Infinitynollywood TV
   (aggregator); EBOXoffice9ja (3 uploads, none full-length); Steph Nora Okere, Flavour's Ada Bekee, Diana Nyeche, Ugezu J
   Ugezu, Natives Filmworks, Ofeke, Onyeka Nwelue (no channel or no full films).
+
+## Round 39 (6 Dec 2026): wider provider discovery for mum's watchlist (0.22.8.1, research only)
+
+Scope: Nigerian/African film sites not covered in rounds 1–38, plus a web-wide search for the 15 watchlist titles.
+Unlicensed download/streaming sites (netnaija-type) remain excluded by the standing no-piracy rule and were not searched for titles.
+
+| Lead | Finding | Verdict |
+| --- | --- | --- |
+| Bebuzee (bebuzee.com; relaunched as a "super app", Lagos, Sept 2026) | /streaming redirects to a login page (email, Google, Apple); no public catalogue; partnerships with Nollywood actors announced, not titles | No: account wall (no accounts allowed) |
+| "Yoruba Movies - Download" (Android, Mar 2026, com.lizush.yorubadownload) | App-store listing only; publisher not a known rights holder; no web catalogue | No: app-only, rights unestablished |
+| Trybe TV (CMA Group) | Linear Nollywood channel on DStv/GOtv | No: live pay-TV |
+| ITVX, 5, Channel 4, Rakuten TV free | Nigerian content limited to Iyanu (animated series, ITVX) and FAST channels; none of the 15 titles | Already reached via TMDB where present |
+| PartyJollof Africa | Discovery/ratings site, not a player | No |
+| Kava (new evidence for Ori: Rebirth) | Review site African Folder: "Stream 'Ori Rebirth' on KAVA" | Ori: Rebirth = paid (Kava) |
+| IROKOtv, Showmax | Reported closed in 2026 | Remove from future checks |
+
+Watchlist result: none of the 15 titles found free on any new provider. No new provider passes (free, no account, UK, no DRM, authorised).
+
+## Round 40 (6 Dec 2026): ecosystem map incl. unofficial sites; aggregator channel mining (0.23.0 research, no deployment)
+
+Method: built-in browser on the user's computer (UK) for Vuma+ and FilmFlux; web/press sources for the unofficial
+download ecosystem. Unofficial sites were classified from published evidence; no stream extraction was attempted and
+none were searched for watchlist titles. The workspace cannot reach these sites; GitHub probe workflows were not run
+because they push to main.
+
+| Site | Tested | Finding | Rating |
+| --- | --- | --- | --- |
+| Vuma+ (vumaplus.com) | Browser, UK | Supabase-backed index of 36,358 YouTube uploads ("streamed from their rights holders' own channels"); no account; AdSense; 112 channels on browse, 87 not in our register | Discovery source (not a provider) |
+| FilmFlux (filmflux.app) | Browser, UK | YouTube-creator index with cast/synopsis metadata; 203 channels (top 60 listed, 40 not in our register); box-office page lists current cinema titles | Discovery source |
+| NG Movies (ng-movies.piccmaq.com) | Browser | TLS certificate not trusted (ERR_CERT_AUTHORITY_INVALID) | D (security) |
+| NetNaija, MovieBox, Nkiri, Fzmovies, O2tvseries, Tvshows4mobile, Onstream, Telegram channels | Press/regulator evidence | Named as unauthorised platforms (BusinessDay 2026); NetNaija founder arraigned by NCC (Mar 2026); MovieBox.ng suspended (Jul 2025); NCC blocked 7 sites (Dec 2025); NCC warns of malware/fraud risk | D (unauthorised) |
+| Naijaprey TV (TikTok) | Press | Seller of pirated Owambe Thieves and ThinLine; arrested after FilmOne petition (2025) | D |
+
+Watchlist on Vuma+: none of the 15 found. Misleading uploads: "THE SECRET LIVES OF BABA SEGI'S WIVES" (NollyPlanetTV, 3h09) vs the
+EbonyLife film (119 min, in cinemas); "Five Figurines" on the same channel is also a current cinema title -> NollyPlanetTV rejected.
+Candidates for owner verification: research/channel-candidates-r40.json (87; 19 aggregator-style names expected to fail).
+FilmFlux lists 1,543 films across 39 of the owner/studio-named candidates (its curated subset; channels hold more).
+TK OPOMULERO (Tunde Kelani) is already approved; the 0.22.8.1 suggestion to add it was redundant.

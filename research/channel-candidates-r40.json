@@ -1,0 +1,448 @@
+{
+ "round": 40,
+ "why": "Channels indexed by YouTube aggregators Vuma+ and FilmFlux that are not in data/channels.json. Lookup only; approval stays manual.",
+ "rejectedWithoutLookup": {
+  "NollywoodMoviesTV": "aggregator, not approved in round 34",
+  "Nollywood_African_Movies": "aggregator, earlier rejected",
+  "adekazpremiumtvee": "owner unconfirmed in round 22",
+  "sunyrichynollytv": "aggregator, not added in round 34",
+  "NollyPlanetTV": "uploads under titles of current cinema films (Baba Segi 3h09 vs 119-min film; Five Figurines) - reject"
+ },
+ "candidates": [
+  {
+   "q": "AfricanVillage TV",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@tvnolly",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@NOLLYWOODYOUTUBETV",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@purpleflowertv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@chinemelutv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@uchenancyupdatetv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@sarianmartintv.",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@chizzyflix",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@globalcrowntv5294",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@onyiialextv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@templemoviestv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@starkingstv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@nosarexfamtv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@larrygeefilmtv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@oneandtwofilmstv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@chiomanwaohatv_",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@uchejombotv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@topnollytv88",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@vicmatt5",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@blessingobasitv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@chinedubenjamintv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@enyinnajonastv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@purenollypremiumtv",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@blackmoviestvplus",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@ChukwudubeTv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@ivorynolly_tv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@chymelontv9254",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@awelehanseltv365",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@africanheritagetv1",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@mraloytv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@pamelaokoyetv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@21stcenturynollywood",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@excitingnollywoodmovies",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@twifilms8295",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@vstaenttv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@nollywoodhits",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@beckyfilms07",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@rhandymovies",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@syprofilmstv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@MovieMacTv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@nollytouchstudios",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@timemovies7",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@adamleotv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@nollywoodtvee",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@AfricanVillageeTV",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@mobtvstudiosnollywoodmovie3063",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@ivorysparktv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@exclusivenollyflix",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@nollywoodoriginaltv",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@UchebNollytv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@moviesstage1996",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@divinetouchtv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@blackbronzetv422",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@friendlynollytv007",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@nollywoodcinematv6456",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@nollysteezetv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@yellowpebblestv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@magic_theatre_tv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@stadommedia",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@nkbstudios4799",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@KODAMEDIAFILMS",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@NollywoodHeartTv",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@hollyimagezfilms",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@yummynolly",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "African Stars TV",
+   "note": "aggregator-style name: expect rejection unless owner proven",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@nollyfamilytv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@mrlatin1510",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@Threetv03",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@bolajiogunmolatv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@funmilayoomikunletv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@promisebonproduction1",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@bdanielstv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@apankufortv1071",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@munmediaentertainment9692",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@babarextv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@THEDAMILOLAONI",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@chikaikenancy",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@selassieibrahimtv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@fespris-tv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@dashingfilmtv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@dezathegreat",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@storybirduniverse",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@myelroitv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@Anikeamitv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@tanaadelanatv",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "@lovestorymedia247",
+   "note": "owner/studio-named; found via Vuma+/FilmFlux 6 Dec 2026",
+   "from": "vumaplus/filmflux"
+  },
+  {
+   "q": "SeilatTv",
+   "note": "Seilat Adebowale (actress/producer, Yoruba); found via FilmFlux channel spotlight",
+   "from": "filmflux"
+  }
+ ]
+}
