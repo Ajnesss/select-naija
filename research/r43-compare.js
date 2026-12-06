@@ -94,7 +94,7 @@ function compare(a, b) {
   return { a, b, close, distinct, far, measured, pct: Math.round(pct * 10) / 10, shared, castConflict, cls };
 }
 
-module.exports = { compare, F, meta, home, pool, J, R };
+module.exports = { compare, F, meta, home, pool, J, R, generic };
 if (require.main === module) {
 const out = { channels: {}, films: [], sameTitleChecks: [] };
 const rank = { confirmed: 4, probable: 3, uncertain: 2, different: 1, 'no-evidence': 0 };
