@@ -31,15 +31,22 @@ const get = async (p) => {
     console.log(`server ${health.version}, commit ${String(health.commit || '').slice(0, 7)}`);
     const films = [...new Set(audit.rows.map((r) => r.catalogueFilm))];
     const streams = {};
-    for (const f of films) streams[f] = (await get(`/${on}/stream/movie/${encodeURIComponent(f)}.json`)).streams || [];
+    for (const f of films) {
+      try { streams[f] = (await get(`/${on}/stream/movie/${encodeURIComponent(f)}.json`)).streams || []; } catch (e) {
+        // One retry after a pause, then count it as a failed request and go on with the rest.
+        await new Promise((s) => setTimeout(s, 10000));
+        try { streams[f] = (await get(`/${on}/stream/movie/${encodeURIComponent(f)}.json`)).streams || []; } catch (e2) { check(false, 'request', String(e2.message || e2)); streams[f] = null; }
+      }
+    }
     for (const r of audit.rows) {
       const s = streams[r.catalogueFilm];
+      if (!s) continue;
       const has = s.some((x) => new RegExp(`tubitv\\.com/(en-gb/)?movies/${r.tubiId}(/|$)`).test(x.externalUrl || ''));
       if (r.outcome === 'preserved' && r.tubiLinkCheck?.ok === false) check(!has, 'verified but unavailable on Tubi: hidden', `${r.tubi.name} (tubi ${r.tubiId}) shown though Tubi reports it unavailable`);
       else if (r.outcome === 'preserved') check(has, 'verified Tubi link shown', `${r.tubi.name} (tubi ${r.tubiId}) on ${r.catalogueFilm}`);
       else check(!has, 'wrong or uncertain Tubi link absent', `${r.tubi.name} (tubi ${r.tubiId}) still on ${r.catalogueFilm}`);
     }
-    for (const f of films) {
+    for (const f of films.filter((x) => streams[x])) {
       const yt = streams[f].map((x) => x.ytId).filter(Boolean);
       const expected = audit.youtubeStreams[f] || [];
       check(expected.every((v) => yt.includes(v)), 'YouTube streams unchanged', `${f}: ${yt.length} YouTube streams, expected ${expected.length}`);
