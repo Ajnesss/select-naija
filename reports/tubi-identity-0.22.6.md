@@ -237,4 +237,25 @@ The hand-added link (*Buddy Goes to Nollywood*, tt8355352, data/links.json) is u
   - title-first checked 21 more channel films against Tubi pages and accepted none;
   - the sitemap route found *Different Worlds* by its IMDb ID;
   - the run showed one bug: Tubi's collection listing has no country or IMDb ID, so the refresh blanked those fields and 7 verified links fell back to "uncertain". Fixed in the follow-up commit: a refresh never blanks a field read earlier, and the fields were restored from the page data. All 54 verified links are "same" again.
-- LIVE
+- Second nightly run (47583824843): all 173 Tubi titles kept their country and IMDb fields; the 54 verified links are still "same".
+- Provider check on the release branch: passed. General live check (47585278706): passed.
+- Live Tubi check (run 47585645475; server 0.22.6, commit e487612, the nightly data commit on top of the release), with "other free sources" switched on:
+  - 50 of 50 verified links that Tubi currently reports available are shown;
+  - the 3 verified links that Tubi reports unavailable (The Best Men, No Truer Love, One Night in Lagos) are hidden, as before, until Tubi has them again;
+  - 97 of 97 removed or uncertain links are absent from the films they were on;
+  - 147 of 147 audited films still return all their available YouTube streams;
+  - with the setting off, 20 of 20 films checked show no Tubi link;
+  - *One Good Turn* is no longer listed.
+  - An earlier run of the same check stopped after a single request timed out; that request returns normally, and the check now retries and carries on.
+
+## Limitations
+
+- **Missing evidence leaves a link off.** 17 Tubi links that were probably right in some cases (Royal Arts TV films with the same name, year and running time) are not attached, because neither Tubi's credits nor the uploads' own text show a person or plot in common. They come back automatically if the evidence later appears.
+- **Credit data is uneven.** The identity check compares only what is written down. A YouTube upload that names no actors can only be confirmed through its synopsis.
+- **TMDB matching of YouTube uploads is still by name.** TMDB details (year, synopsis, poster) are attached to channel uploads by name, year and Nigerian origin (scripts/match-tmdb.js). That route can pick another film of the same name (*Turning Tables*). The Tubi check ignores those details, but the catalogue still shows them. Not changed here.
+- **Tubi's own collection.** Tubi's own Nollywood collection includes two non-Nigerian films (*Payday*, *Roses Capsule*). They are listed as Tubi titles of their own.
+- **Not tested on a device.** No Tubi link was opened on a phone or TV in this release; "shown" means the addon offers it, and "available" means the nightly check reached the Tubi page.
+
+## Deployment
+
+Version 0.22.6. Release commit e0534fc; follow-up cc099d7 (refreshes keep the identity evidence); the server reports 0.22.6 at commit e487612 (nightly data on top).
