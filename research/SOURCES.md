@@ -683,3 +683,9 @@ TK OPOMULERO (Tunde Kelani) is already approved; the 0.22.8.1 suggestion to add 
 - Result: 0 confirmed duplicates, 0 probable, 2 uncertain (Uche Jombo "Salt & Honey" vs Nigerian Movies Plus "Benita…", 1 frame, 0.6%; "Bad Faith" vs a Neptune3 episode, 1 frame, 4.7%) kept separate. 47 same-title pairs: all frames differ (different films).
 - Related channels: One And Two vs Uchenna Mbunabo Tv 763 pairs, 0 distinctive frames; BabarexTV vs Sandra Okunzuwa TV 122 pairs, 0; both vs Uche Nancy tv 0.
 - New: 270 complete films (Fespris "And Love Came Knocking" + "Conclusion" = one film), 2 more uncertain; ~7 series / ~39 episodes after minEpisodes 2. Yoruba-tagged new films: 40 (Apankufor 20, Damilola Oni 12, SeilatTV 8).
+
+## Round 44 (6 Dec 2026): ownership of three Yoruba-heavy channels (research only)
+- MRLATINTV: approve (handle @mrlatin1510 = Mr Latin's official Instagram/TikTok/Threads; Threads post points to a film on this channel; Wikipedia: CEO of Mr. Latin TV).
+- Anike Ami TV: approve (channel "of Anike Ami Studios", uploads "Produced by @anike_ami"; biography lists YouTube channel Anike Ami TV and Instagram @anike_ami).
+- Funmilayo Omikunle TV: investigate further (channel credits her company FMDestiny Productions; no independent link to this channel; uncredited films by other producers, interview clips, a copied description).
+- Details: research/r44-ownership.md. Next: frame/identity check and parsing rules before any activation.
