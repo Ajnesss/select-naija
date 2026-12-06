@@ -1,6 +1,6 @@
 # Select Naija coverage report
 
-Generated 2026-12-05T23:57:01.199Z. Links last verified 2026-12-05T23:57:01.138Z.
+Generated 2026-12-06T10:13:57.073Z. Links last verified 2026-12-06T10:13:57.023Z.
 A title counts as covered only if a verified Select Naija link is shown for it.
 
 ## Test catalogue by group
@@ -14,7 +14,7 @@ A title counts as covered only if a verified Select Naija link is shown for it.
 
 | Language | Catalogued | Covered | Coverage | Without TMDB/IMDb ID |
 | --- | --- | --- | --- | --- |
-| English | 14460 | 12811 | 88.6% | 14262 |
+| English | 14463 | 12814 | 88.6% | 14265 |
 | Yoruba | 2809 | 2679 | 95.4% | 2762 |
 | Igbo | 30 | 11 | 36.7% | 17 |
 | Hausa | 708 | 703 | 99.3% | 702 |
@@ -25,33 +25,33 @@ A title counts as covered only if a verified Select Naija link is shown for it.
 
 ## Stream health (YouTube)
 
-Videos checked through the official API: 34871 (2026-12-05T23:45:43.067Z).
+Videos checked through the official API: 34873 (2026-12-06T10:03:13.407Z).
 | API status | Videos |
 | --- | --- |
-| ok | 34799 |
+| ok | 34801 |
 | age | 36 |
 | gone | 36 |
 
-HD (720p or better, as YouTube reports it): 29951; SD: 4920.
-Playback in YouTube's official embedded player: played 0, failed 0, inconclusive 0, not yet tested 34799.
+HD (720p or better, as YouTube reports it): 29953; SD: 4920.
+Playback in YouTube's official embedded player: played 0, failed 0, inconclusive 0, not yet tested 34801.
 Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTube asks the test server to sign in ("confirm you are not a bot"), so playback cannot be confirmed from GitHub.
 
 ## Source breakdown (plays inside Nuvio)
 
-16040 playable titles; 15868 (98.9%) rely on YouTube alone.
+16043 playable titles; 15868 (98.9%) rely on YouTube alone.
 
-**Unique non-YouTube playable titles: 172** (titles with a working source other than YouTube: a file that plays in Nuvio, or the film's own page in a free UK service's app; searches, live channels, trailers and YouTube duplicates are not counted).
+**Unique non-YouTube playable titles: 175** (titles with a working source other than YouTube: a file that plays in Nuvio, or the film's own page in a free UK service's app; searches, live channels, trailers and YouTube duplicates are not counted).
 
 | Independent provider | Playable titles |
 | --- | --- |
-| Tubi | 155 |
+| Tubi | 158 |
 | Prime Video | 20 |
 | Plex | 14 |
 
 | Provider | Playable titles |
 | --- | --- |
 | YouTube | 15878 |
-| Tubi | 155 |
+| Tubi | 158 |
 | Prime Video | 20 |
 | Plex | 14 |
 
@@ -74,7 +74,7 @@ Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTub
 | YouTube: RuthKadiri247 | 178 |
 | YouTube: LibraTv | 170 |
 | YouTube: Uchenna Mbunabo Tv | 166 |
-| Tubi: - | 155 |
+| Tubi: - | 158 |
 | YouTube: Global Update Movies Nollywood | 142 |
 | YouTube: OrjiTv | 120 |
 | YouTube: nollynetwork | 115 |
@@ -173,10 +173,10 @@ Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTub
 
 | Provider | Score | Reliability 30d | Accuracy | Freshness | Checks 30d |
 | --- | --- | --- | --- | --- | --- |
-| Tubi | 96 | 94% | 100% | 100% | 4021 |
-| Plex | 96 | 94% | 100% | 100% | 49 |
-| Select Naija test file | 100 | 100% | 100% | 100% | 51 |
-| YouTube | 98 | 97% | 100% | 100% | 36 |
+| Tubi | 96 | 94% | 100% | 100% | 4186 |
+| Plex | 96 | 94% | 100% | 100% | 50 |
+| Select Naija test file | 100 | 100% | 100% | 100% | 52 |
+| YouTube | 98 | 97% | 100% | 100% | 37 |
 
 ## Gaps: test titles with no verified source
 
