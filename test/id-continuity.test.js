@@ -148,16 +148,26 @@ test('6. same-name films: removing one does not move the other\'s "-2" ID; an is
   assert.strictEqual(back[2].id, 'snaija-yt-woman-king-2026');
 });
 
-test('7. a split keeps the ID with the piece holding the old first part; the other piece is new', () => {
-  const ep = (videoId, episode) => ({ season: 1, episode, videoId, minutes: 40 });
-  const old = { id: 'snaija-yt-two-lives-season-2022', type: 'series', name: 'Two Lives Season', channel: 'UCx', episodes: [ep('t1', 1), ep('t2', 2), ep('t3', 3), ep('t7', 7)] };
-  const main = { id: 'snaija-yt-two-lives-2022', type: 'series', name: 'Two Lives', channel: 'UCx', episodes: [ep('t1', 1), ep('t2', 2), ep('t3', 3)] };
-  const fin = { id: 'snaija-yt-two-lives-7-8-final-2022', type: 'series', name: 'Two Lives 7-8 Final', channel: 'UCx', episodes: [ep('t7', 1)] };
-  const next = [fin, main];
-  const r = carryIds([old], next, { registry: { ids: {} }, prefix: 'snaija-yt-', builtChannels: new Set(['UCx']) });
-  assert.strictEqual(main.id, 'snaija-yt-two-lives-season-2022');
+test('7. a split: no piece keeps the old ID (a piece may lack the rest of the film); no redirect; the ID is reserved and recorded for review', () => {
+  // The real pattern (Two Lives Season, 12-29 Nov): the old entry counted the "7&8 Final" upload as part 4; a rule fix
+  // moved it to its own entry, so the main piece now lacks the ending.
+  const pt = (videoId, part) => ({ part, videoId, minutes: 30 });
+  const old = { id: 'snaija-yt-two-lives-season-2022', type: 'movie', name: 'Two Lives Season', channel: 'UCx', parts: [pt('t1', 1), pt('t2', 2), pt('t3', 3), pt('t78', 4)] };
+  const main = { id: 'snaija-yt-two-lives-season-2022', type: 'movie', name: 'Two Lives', channel: 'UCx', parts: [pt('t1', 1), pt('t2', 2), pt('t3', 3), pt('t4', 4)] };
+  const fin = { id: 'snaija-yt-two-lives-7-8-final-2022', type: 'movie', name: 'Two Lives 7-8 Final', channel: 'UCx', parts: [pt('t78', 1)] };
+  const registry = { ids: {} };
+  const r = carryIds([old], [main, fin], { registry, prefix: 'snaija-yt-', builtChannels: new Set(['UCx']) });
+  assert.notStrictEqual(main.id, 'snaija-yt-two-lives-season-2022', 'the main piece computed the old ID but may not take it');
   assert.strictEqual(fin.id, 'snaija-yt-two-lives-7-8-final-2022');
   assert.deepStrictEqual(r.moves, {});
+  assert.match(r.accounted['snaija-yt-two-lives-season-2022'], /^review/);
+  assert.strictEqual(registry.ids['snaija-yt-two-lives-season-2022'].s, 'gone');
+  // A series whose episodes all stay together keeps its ID.
+  const ep = (videoId, episode) => ({ season: 1, episode, videoId, minutes: 40 });
+  const s1 = { id: 'snaija-yt-show-2022', type: 'series', name: 'Show', channel: 'UCx', episodes: [ep('e1', 1), ep('e2', 2)] };
+  const s2 = { ...s1, id: 'snaija-yt-show-renamed-2022', episodes: [ep('e1', 1), ep('e2', 2), ep('e3', 3)] };
+  carryIds([s1], [s2], { registry: { ids: {} }, prefix: 'snaija-yt-' });
+  assert.strictEqual(s2.id, 'snaija-yt-show-2022');
 });
 
 test('8. two old entries joined into one: one keeps its ID, the other redirects; old uploads elsewhere make it ambiguous (no redirect)', () => {
@@ -251,4 +261,22 @@ test('the 0.24.0 films and the live catalogue keep their IDs through a rebuild f
   const next = JSON.parse(JSON.stringify(sample)).map((t) => ({ ...t, id: `${t.id}-recomputed` }));
   carryIds(sample, next, { registry: { ids: {} }, prefix: 'snaija-yt-' });
   assert.deepStrictEqual(next.map((t) => t.id), sample.map((t) => t.id));
+});
+
+test('register failures are loud, never silent: a truncated or missing register stops a reload (previous data kept) and a build', () => {
+  const film = { id: 'snaija-yt-target-2026', type: 'movie', name: 'Target', channel: 'UCx', channelName: 'X', languages: ['en'], parts: [{ part: 1, videoId: 'v-old', minutes: 90 }] };
+  const dir = dataDir({ titles: [film], moves: { 'snaija-yt-old-2025': 'snaija-yt-target-2026' }, registry: { ids: { 'snaija-yt-old-2025': { s: 'moved', u: ['v-old'] } } } });
+  assert.ok(metaFor('snaija-yt-old-2025', loadData(dir)));
+  const file = path.join(dir, 'id-registry.json');
+  const good = fs.readFileSync(file, 'utf8');
+  fs.writeFileSync(file, good.slice(0, Math.floor(good.length / 2))); // truncated
+  assert.throws(() => loadData(dir), /id-registry\.json/);
+  assert.throws(() => continuityStep([], [], { prefix: 'snaija-yt-', dataDir: dir }));
+  fs.unlinkSync(file);
+  assert.throws(() => loadData(dir), /id-registry\.json/);
+  // Writes go through a temporary file and a rename: no partial file, no leftovers.
+  fs.writeFileSync(file, good);
+  continuityStep([film], [film], { prefix: 'snaija-yt-', dataDir: dir }).commit();
+  assert.deepStrictEqual(fs.readdirSync(dir).filter((f) => f.includes('.tmp-')), []);
+  JSON.parse(fs.readFileSync(file, 'utf8'));
 });

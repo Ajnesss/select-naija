@@ -483,7 +483,9 @@ function loadData(
     // A redirect to an ID that itself moved is followed.
     {
       const moves = readJson(path.join(dataDir, 'id-moves.json'), {});
-      const registry = readJson(path.join(dataDir, 'id-registry.json'), { ids: {} }).ids || {};
+      // With redirects to check, an unreadable register is an error like any other core file: a reload keeps the
+      // previous data instead of silently dropping the redirects it verifies (scripts/id-continuity.js).
+      const registry = Object.keys(moves).length ? readJson(path.join(dataDir, 'id-registry.json')).ids || {} : {};
       const copies = new Map();
       for (const g of readJson(path.join(dataDir, 'same-film.json'), { groups: [] }).groups || []) {
         if (g.evidence !== 'frames' || !g.pinned) continue;

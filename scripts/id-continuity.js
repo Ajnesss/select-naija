@@ -3,9 +3,10 @@
 //
 // A film is known by its recognised uploads (its own parts, backup uploads and episodes), never by its title, year,
 // running time or a single frame. On every rebuild:
-//  1. Keep: an entry that holds a previous entry's uploads (same channel, same type) keeps that entry's ID. The entry
-//     holding the previous main upload wins; then the one with most shared uploads. A computed name/year ID only
-//     applies to entries that hold no previous entry's uploads.
+//  1. Keep: an entry that holds a previous entry's uploads (same channel, same type) keeps that entry's ID, provided
+//     all the previous entry's surviving uploads are in that one entry. If they are spread over several entries, no
+//     entry keeps the ID (recorded for review, never handed to a piece). Where several previous entries meet in one
+//     entry, the one whose main upload it holds wins, then the one with most shared uploads.
 //  2. Redirect: a previous ID that no entry keeps, whose recognised uploads now sit in exactly one entry, is recorded
 //     in data/id-moves.json (never removed). Recognised uploads are the ID's own uploads over its life
 //     (data/id-registry.json) and the pinned uploads of frame-confirmed copies (data/same-film.json, evidence=frames).
@@ -66,13 +67,21 @@ function readRegistry(file = REGISTRY_FILE) {
   return reg;
 }
 
+// Writes to a temporary file in the same folder, then renames it over the old one: a build killed mid-write leaves
+// the previous file intact, never a truncated one.
+function writeAtomic(file, text) {
+  const tmp = `${file}.tmp-${process.pid}`;
+  fs.writeFileSync(tmp, text);
+  fs.renameSync(tmp, file);
+}
+
 // One ID per line, sorted: small, reviewable diffs.
 function writeRegistry(reg, file = REGISTRY_FILE) {
   const keys = Object.keys(reg.ids).sort();
   const head = { ...reg }; delete head.ids;
   const lines = keys.map((k) => `  ${JSON.stringify(k)}: ${JSON.stringify(reg.ids[k])}`);
   const top = Object.keys(head).length ? `${JSON.stringify(head, null, 1).replace(/\n}$/, '')},\n` : '{\n';
-  fs.writeFileSync(file, `${top} "ids": {\n${lines.join(',\n')}\n }\n}\n`);
+  writeAtomic(file, `${top} "ids": {\n${lines.join(',\n')}\n }\n}\n`);
 }
 
 function readMoves(file = MOVES_FILE) {
@@ -84,7 +93,7 @@ function writeMoves(newMoves, file = MOVES_FILE) {
   const moves = readMoves(file);
   let added = 0;
   for (const [from, to] of Object.entries(newMoves)) if (!moves[from]) { moves[from] = to; added += 1; }
-  if (added) fs.writeFileSync(file, `${JSON.stringify(moves, null, 1)}\n`);
+  if (added) writeAtomic(file, `${JSON.stringify(moves, null, 1)}\n`);
   return added;
 }
 
@@ -114,17 +123,19 @@ function carryIds(previous, next, { registry = { ids: {} }, prefix = 'snaija-', 
       pairs.push({ i, j, score: [mine.includes(pPrimary) ? 1 : 0, own(p).includes(nPrimary) ? 1 : 0, count] });
     }
   });
-  // An old entry whose uploads are now spread over several entries is kept only by the one holding its main upload;
-  // if none does, nobody keeps it (and it is not redirected: ambiguous, recorded for review).
+  // Strict: an old entry is kept only when all its surviving uploads are in ONE entry. When they are spread over
+  // several entries, no entry keeps its ID (holding the old main upload is not enough: the piece may lack the rest
+  // of the film), it is not redirected, and the ID is recorded for review and reserved so no piece takes it.
   const spread = new Map(); for (const { i } of pairs) spread.set(i, (spread.get(i) || 0) + 1);
-  for (let k = pairs.length - 1; k >= 0; k -= 1) if (spread.get(pairs[k].i) > 1 && !pairs[k].score[0]) pairs.splice(k, 1);
+  const splitOld = new Set([...spread].filter(([, k]) => k > 1).map(([i]) => i));
+  for (let k = pairs.length - 1; k >= 0; k -= 1) if (splitOld.has(pairs[k].i)) pairs.splice(k, 1);
   pairs.sort((a, b) => b.score[0] - a.score[0] || b.score[1] - a.score[1] || b.score[2] - a.score[2] || a.i - b.i || a.j - b.j);
   const keptBy = new Map(); const keeps = new Map(); // prev index -> next index, next index -> prev id
   for (const { i, j } of pairs) if (!keptBy.has(i) && !keeps.has(j)) { keptBy.set(i, j); keeps.set(j, prev[i].id); }
 
   // 2. Final IDs: kept ones first; then computed ones, made free of every kept ID and of IDs registered to other uploads.
   const fresh = next.map((n) => n.id);
-  const taken = new Set(keeps.values());
+  const taken = new Set([...keeps.values(), ...[...splitOld].map((i) => prev[i].id)]);
   const registeredElsewhere = (id, n) => {
     const r = reg[id]; if (!r) return false;
     const mine = new Set(own(n, id));

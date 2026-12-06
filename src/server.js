@@ -129,6 +129,8 @@ function createServer(options = {}) {
           links: data.allLinks.length,
           statusGeneratedAt: data.statusGeneratedAt,
           dataLoadedAt: loadedAt,
+          // Old IDs in data/id-moves.json not served because the target no longer holds the old film's uploads.
+          redirectsRejected: (data.rejectedMoves || []).length,
         });
       }
       if (parts[0] === 'providers') {
