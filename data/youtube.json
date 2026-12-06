@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-06T13:15:08.706Z",
+ "generatedAt": "2026-12-06T13:27:06.683Z",
  "channels": {
   "UCbvdwZvZgdl-pPyomEmaEfg": {
    "name": "Omoni Oboli TV",
    "subscribers": 2130000,
-   "videos": 1395,
+   "videos": 1396,
    "films": 107
   },
   "UC83tx3zGcvQ_rXzsZigTnEA": {
    "name": "APATATV+",
    "subscribers": 2650000,
-   "videos": 2206,
+   "videos": 2207,
    "films": 339
   },
   "UCjcFNZE51DmSrGYBqixs0Ug": {
@@ -94,7 +94,7 @@
   "UCm6NRZvIcYwpj79CIa1Lj9g": {
    "name": "IBAKATV",
    "subscribers": 1460000,
-   "videos": 204,
+   "videos": 205,
    "films": 12
   },
   "UCvpK1k1i23Xi5TM-ZDuSNDw": {
@@ -124,7 +124,7 @@
   "UCi8vPG6uMxIjoZMhLLX2BkQ": {
    "name": "Nollywoodpicturestv",
    "subscribers": 3010000,
-   "videos": 10650,
+   "videos": 10651,
    "films": 1652
   },
   "UCNq7_TKmIc8J6j-qUcyxNFA": {
@@ -142,8 +142,8 @@
   "UCVsqair_RFTI1K5cuaLaNtg": {
    "name": "Nigerian Movies Plus",
    "subscribers": 1860000,
-   "videos": 3038,
-   "films": 2661
+   "videos": 3039,
+   "films": 2662
   },
   "UCJ1I13e9PN7u4iszJ6M0AXQ": {
    "name": "ROCKCELLY NOLLYWOOD FILMS TV",
@@ -254,6 +254,11 @@
    "videos": 113,
    "films": 7
   },
+  "UCuoDa0ZOF0h9doIaJIkr8yA": {
+   "name": "NOLLYWOOD STARS TV",
+   "wanted": "NollywoodLove",
+   "skipped": "name mismatch"
+  },
   "UCLgjn9SPLG7BxyuFB_uNfXQ": {
    "name": "BIODUNSTEPHEN TV",
    "subscribers": 476000,
@@ -275,7 +280,7 @@
   "UC9HDrOalDVN0Wv-Q7zTkQCg": {
    "name": "Okiki Premium TV",
    "subscribers": 355000,
-   "videos": 455,
+   "videos": 457,
    "films": 48
   },
   "UCdYgV-WJEog1H_PxN45cNWg": {
@@ -295,6 +300,15 @@
    "subscribers": 223000,
    "videos": 313,
    "films": 115
+  },
+  "UCA_cLbPgQBD9mOCVPdToE1Q": {
+   "name": "Mora Films",
+   "wanted": "Movie More",
+   "skipped": "name mismatch"
+  },
+  "undefined": {
+   "error": "no channel found for \"Nollyvids\"",
+   "keptFromPreviousRun": 0
   },
   "UCgk6r-2ebeVkwaEXMtmXkiw": {
    "name": "EL'S NOLLY TV ",
@@ -404,7 +418,7 @@
   "UC6mFYfnkOgDi4V7Puh266eg": {
    "name": "Muy Authentic Tv",
    "handle": "@muyauthentictv",
-   "subscribers": 79800,
+   "subscribers": 79900,
    "videos": 107,
    "films": 20
   },
@@ -412,7 +426,7 @@
    "name": "KolawoleAjeyemi Channel",
    "handle": "@kolawoleajeyemichannel",
    "subscribers": 157000,
-   "videos": 26,
+   "videos": 27,
    "films": 7
   },
   "UCkhXBbY_VSxpIGBTlStjlZA": {
@@ -496,7 +510,7 @@
    "name": "Sylvester Uwadiae TV",
    "handle": "@sylvesteruwadiaetv",
    "subscribers": 69300,
-   "videos": 610,
+   "videos": 611,
    "films": 246
   },
   "UCj4J8rpI4UvSpU6hCnNgcbw": {
@@ -552,8 +566,8 @@
    "name": "AFOREVO MAX TV",
    "handle": "@aforevomaxtv",
    "subscribers": 37400,
-   "videos": 538,
-   "films": 429
+   "videos": 539,
+   "films": 430
   },
   "UC8XL1XMlkMct3v5vwwKoQbA": {
    "name": "Sani Danja Tv",
@@ -594,8 +608,8 @@
    "name": "Okiki Tv+",
    "handle": "@okikitvpluss",
    "subscribers": 149000,
-   "videos": 2304,
-   "films": 2088
+   "videos": 2305,
+   "films": 2089
   },
   "UCyDpJVZQmQG7S-othJYN1AA": {
    "name": "TECO BENSON TV",
@@ -754,7 +768,7 @@
   "UCpho61bUzmt4gFFb--Kggkw": {
    "name": "Sarian Martin Tv",
    "handle": "@sarianmartintv.",
-   "subscribers": 1010000,
+   "subscribers": 1020000,
    "videos": 231,
    "films": 39
   },
@@ -297564,6 +297578,43 @@
    "channelName": "Neptune3 Studios"
   },
   {
+   "id": "snaija-yt-ugoabata-the-strange-old-witch-in-my-village-gave-me-powers-to-stop-my-evil-kinsmen-2026",
+   "type": "movie",
+   "name": "Ugoabata: The Strange Old Witch in My Village Gave Me Powers to Stop My Evil Kinsmen",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Epic",
+    "Supernatural",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "185 min",
+   "description": "After a heartbreaking tragedy, Charity and her widowed mother are stripped of their inheritance by greedy relatives determined to leave them with nothing. Humiliated, rejected, and forced to suffer in their own family, they must fight against cruelty and injustice.",
+   "uploadedAt": "2026-12-06T11:00:37.000Z",
+   "poster": "https://i.ytimg.com/vi/u0Y-yJ8OfHo/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nigerian Movies Plus (UCVsqair_RFTI1K5cuaLaNtg)"
+   },
+   "channel": "UCVsqair_RFTI1K5cuaLaNtg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "u0Y-yJ8OfHo",
+     "minutes": 185,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nigerian Movies Plus"
+  },
+  {
    "id": "snaija-yt-chika-the-strange-spirit-of-the-dead-maiden-return-wt-powers-to-save-her-kingdom-2026",
    "type": "movie",
    "name": "Chika: The Strange Spirit of the Dead Maiden Return Wt Powers to Save Her Kingdom!",
@@ -556692,6 +556743,49 @@
    "channelName": "AMCChannels"
   },
   {
+   "id": "snaija-yt-twice-widowed-2026",
+   "type": "movie",
+   "name": "Twice Widowed",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Romance",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "156 min",
+   "description": "A suspicious wife constantly accuses her husband of infidelity, turning their marriage into public embarrassment. But when the stress claims his life, she is left to face his family’s burial traditions, where an even bigger trouble awaits.",
+   "uploadedAt": "2026-12-06T12:00:19.000Z",
+   "poster": "https://i.ytimg.com/vi/7ZzyFbQvQOs/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Okiki Premium TV (UC9HDrOalDVN0Wv-Q7zTkQCg)"
+   },
+   "channel": "UC9HDrOalDVN0Wv-Q7zTkQCg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "7ZzyFbQvQOs",
+     "minutes": 79,
+     "quality": "hd"
+    },
+    {
+     "part": 2,
+     "videoId": "19qOTeK-SSE",
+     "minutes": 77,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Okiki Premium TV",
+   "family": "okiki"
+  },
+  {
    "id": "snaija-yt-abowaba-2026",
    "type": "movie",
    "name": "Abowaba",
@@ -556728,43 +556822,6 @@
      "part": 2,
      "videoId": "EUp_rbv7Ejg",
      "minutes": 89,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Okiki Premium TV",
-   "family": "okiki"
-  },
-  {
-   "id": "snaija-yt-twice-widowed-2026",
-   "type": "movie",
-   "name": "Twice Widowed",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Romance",
-    "Family"
-   ],
-   "cast": [],
-   "runtime": "79 min",
-   "description": "A suspicious wife constantly accuses her husband of infidelity, turning their marriage into public embarrassment. But when the stress claims his life, she is left to face his family’s burial traditions, where an even bigger trouble awaits.",
-   "uploadedAt": "2026-11-29T12:00:31.000Z",
-   "poster": "https://i.ytimg.com/vi/7ZzyFbQvQOs/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Okiki Premium TV (UC9HDrOalDVN0Wv-Q7zTkQCg)"
-   },
-   "channel": "UC9HDrOalDVN0Wv-Q7zTkQCg",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "7ZzyFbQvQOs",
-     "minutes": 79,
      "quality": "hd"
     }
    ],
@@ -619863,6 +619920,60 @@
    "channelName": "FAUZIYYA D SULAIMAN"
   },
   {
+   "id": "snaija-yt-esagien-iye-2025",
+   "type": "movie",
+   "name": "Esagien Iye",
+   "aliases": [],
+   "year": 2025,
+   "yearIsUpload": true,
+   "languages": [
+    "bin"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "185 min",
+   "description": "A film Produced by \" CHILLING TIME TV\" Is a must-watch Nigerian Indigenous movie (Benin Movie) that will entertain and enlighten you.",
+   "uploadedAt": "2026-12-06T11:35:39.000Z",
+   "poster": "https://i.ytimg.com/vi/8YDJF7CHAAs/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Sylvester Uwadiae TV (UCGn2gfcLRKifEpbNTToKzfA)"
+   },
+   "channel": "UCGn2gfcLRKifEpbNTToKzfA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "8YDJF7CHAAs",
+     "minutes": 93,
+     "quality": "hd"
+    },
+    {
+     "part": 2,
+     "videoId": "DK-Kdnhdjz4",
+     "minutes": 92,
+     "quality": "hd"
+    }
+   ],
+   "alternates": [
+    {
+     "label": "complete film",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "kU4Ucee17iw",
+       "minutes": 184,
+       "quality": "hd"
+      }
+     ]
+    }
+   ],
+   "channelName": "Sylvester Uwadiae TV"
+  },
+  {
    "id": "snaija-yt-nomakueyo-2025",
    "type": "movie",
    "name": "Nomakueyo",
@@ -624509,47 +624620,6 @@
      "part": 1,
      "videoId": "m-WBDLqrFzo",
      "minutes": 150,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Sylvester Uwadiae TV"
-  },
-  {
-   "id": "snaija-yt-esagien-iye-2025",
-   "type": "movie",
-   "name": "Esagien Iye",
-   "aliases": [],
-   "year": 2025,
-   "yearIsUpload": true,
-   "languages": [
-    "bin"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "185 min",
-   "description": "A film Produced by \" CHILLING TIME TV\" Is a must-watch Nigerian Indigenous movie (Benin Movie) that will entertain and enlighten you.",
-   "uploadedAt": "2025-07-04T12:13:48.000Z",
-   "poster": "https://i.ytimg.com/vi/8YDJF7CHAAs/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Sylvester Uwadiae TV (UCGn2gfcLRKifEpbNTToKzfA)"
-   },
-   "channel": "UCGn2gfcLRKifEpbNTToKzfA",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "8YDJF7CHAAs",
-     "minutes": 93,
-     "quality": "hd"
-    },
-    {
-     "part": 2,
-     "videoId": "DK-Kdnhdjz4",
-     "minutes": 92,
      "quality": "hd"
     }
    ],
@@ -634807,6 +634877,42 @@
     }
    ],
    "channelName": "Royal Arts TV"
+  },
+  {
+   "id": "snaija-yt-things-we-never-said-2026",
+   "type": "movie",
+   "name": "Things We Never Said",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance"
+   ],
+   "cast": [],
+   "runtime": "141 min",
+   "description": "THINGS WE NEVER SAID - Latest 2026 Drama Nollywood Movie Sometimes a marriage doesn't break from one big betrayal... it crumbles under the weight of every painful truth left unspoken while outsiders whisper in the dark!",
+   "uploadedAt": "2026-12-06T11:30:06.000Z",
+   "poster": "https://i.ytimg.com/vi/4VSwwuro-t4/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel AFOREVO MAX TV (UC48-kDR7GRJgUw6o9KCiXFA)"
+   },
+   "channel": "UC48-kDR7GRJgUw6o9KCiXFA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "4VSwwuro-t4",
+     "minutes": 141,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "AFOREVO MAX TV",
+   "family": "aforevo"
   },
   {
    "id": "snaija-yt-loving-a-lie-2026-2",
@@ -674751,6 +674857,42 @@
     }
    ],
    "channelName": "LANCELOT IMASUEN TV (LITV)"
+  },
+  {
+   "id": "snaija-yt-igunnugun-2026",
+   "type": "movie",
+   "name": "Igunnugun",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "93 min",
+   "description": "Please watch this wonderful movie and share your opinions and thoughts in the comment section we will reply every comment. ❤️",
+   "uploadedAt": "2026-12-06T12:00:01.000Z",
+   "poster": "https://i.ytimg.com/vi/l5Niho0LD9g/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Okiki Tv+ (UCYd0cCP962voPp7xUY1P-xw)"
+   },
+   "channel": "UCYd0cCP962voPp7xUY1P-xw",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "l5Niho0LD9g",
+     "minutes": 93,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Okiki Tv+",
+   "family": "okiki"
   },
   {
    "id": "snaija-yt-iwori-oyeku-2026",
