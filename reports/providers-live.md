@@ -1,23 +1,23 @@
-# Live providers — 2026-12-06T13:43:52.159Z
+# Live providers — 2026-12-07T15:45:35.784Z
 
 ## Coverage
 
 - **archive**: 200 title(s)
-  - VCWA: New Media Delegation - Africa's Political Contributions To The World (2025) — CC BY-NC-SA 4.0
-  - Hospital Euthanasia Agenda Revealed (2023) — CC BY-NC-ND 4.0
-  - Journeys through food, faith and culture - Jimi Famurewa I RSA REPLAY (2022) — CC BY-NC-ND 4.0
-  - C4I Nov 15Dr Wm Mount and Patricia discuss issues (2016) — CC BY-NC-ND 3.0
-  - Sunday Magazine [Labaran Al'umma], [NTA Daura, December 1, 2015] (2015) — CC BY-ND 4.0
+  - programa 29_08_2011 (?) — CC0
   - EN-HB(MM) (?) — CC BY 3.0
-  - Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0
   - Katsina State Television Service Livestream [December 7, 2020] (2020) — CC BY-ND 4.0
-  - E-session AnaLÃ­ (?) — CC0
-  - Taraba Television Live Stream [April 12, 2018] (2018) — CC BY-ND 4.0
-  - DIALOGUE IN NIGERIA - 2012 documentary (65 min) (?) — CC0
-  - Nigerian soldiers clashes with ISIS/Daesh militants in the Alagarno forest in Borno state (?) — Public domain
-  - Judge Harr (2011) — CC BY-NC-SA 3.0
+  - Stories From The Sacrifice Of The Companions Of The Prophet ( Itan Ifi Ẹmi Ji Iku Lọdọ Awọn Sahaabah) (?) — Public domain
+  - Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0
+  - Chinua Achebe addresses the inaugural Palestine Festival of Literature (2009) — CC BY 3.0
+  - "From Witch Burning to God-men: Supporting Skepticism Around the World" - TAM 2012 (2013) — CC BY 3.0
+  - Nigerians (?) — CC BY-NC-ND 4.0
+  - George W Bush 20060329_ (?) — Public domain
+  - ASSESSMENT OF DNA DAMAGE ENZYME, OXIDATIVE STRESS, INFLAMMATION BIOMARKERS AMONG MALE SCD PATIENTS IN IRRUA, EDO STATE, NIGERIA (2026) — CC0
+  - Mission Africa US - Ndudi Chuku (2014) — CC BY-SA 4.0
   - Should Museums Return Their Stolen Objects Empires Of Dirt (2020) — CC0
-  - NEW YEAR' S EVE 2024 (2025) — CC0
+  - Ebola – soll eine weltweite Epidemie ausgerufen werden? (2014) — CC BY 3.0
+  - Safer Internet Day (SID) 2024 Event - Nigeria ISOC Chapter (2024) — CC BY-SA 4.0
+  - Terres Brulees - Un Film Sur Le Congo Belge (1934) (1934) — Public domain
 - **commons**: 0 title(s)
 - **faithstream**: 16 title(s) · types {"series_episode/null":10,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":25,"PrayerStreams/Prayer-room":27}
   - BREAKING POINT (61 min)
