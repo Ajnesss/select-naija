@@ -2,6 +2,7 @@
 
 const { LANGUAGES } = require('./data');
 const { normalize } = require('./text');
+const { nameKey, availabilityLine } = require('./title-guard');
 const { linkState, isShown } = require('./states');
 const { DEFAULT, wantsTitle } = require('./config');
 // Library default (tests, scripts): every source. The server always passes the viewer's settings.
@@ -133,7 +134,10 @@ function posterFor(title) {
   return `https://placehold.co/300x450/1b5e20/ffffff/png?font=roboto&text=${text}`;
 }
 
-function toPreview(title) {
+function toPreview(title, data) {
+  const note = data?.guard?.notes.get(title.id);
+  const rel = data?.guard?.releaseByImdb.get(title.id);
+  const relNote = rel ? releaseNote(rel, data) : '';
   return {
     id: title.id,
     type: title.type,
@@ -142,8 +146,23 @@ function toPreview(title) {
     posterShape: title.posterShape || 'poster',
     releaseInfo: title.year ? String(title.year) : undefined,
     genres: title.genres || [],
-    description: incompleteNote(title) + (title.description || '') || undefined,
+    description: [note, relNote].filter(Boolean).map((x) => `${x} `).join('') + incompleteNote(title) + (title.description || '') || undefined,
   };
+}
+
+/** A release's verified information (data/releases.json). Shown on its page; never a stream. */
+function releaseNote(rel, data) {
+  const playable = data?.byId.has(rel.imdb) && (data.linksByTitle.get(rel.imdb) || []).some((l) => l.kind === 'youtube' || l.kind === 'direct');
+  if (playable) return '';
+  const outside = data?.byId.has(rel.imdb) && (data.linksByTitle.get(rel.imdb) || []).length;
+  return `${outside ? 'Not playable in Nuvio: Select Naija only has an outside link for this film.' : 'Not playable in Select Naija yet.'} ${availabilityLine(rel)}`.trim();
+}
+
+/** Preview for a release Select Naija lists only as information (data/releases.json, IMDb ID). */
+function releasePreview(rel, data) {
+  const t = data.byId.get(rel.imdb);
+  if (t) return toPreview(t, data);
+  return { id: rel.imdb, type: 'movie', name: rel.title, poster: undefined, posterShape: 'poster', releaseInfo: rel.year ? String(rel.year) : undefined, genres: [], description: releaseNote(rel, data) };
 }
 
 /** Honest label for a film whose earlier parts were never uploaded ("Part 1 isn't available"). */
@@ -153,19 +172,25 @@ function incompleteNote(title) {
   return `Incomplete: part${m.length > 1 ? 's' : ''} ${m.join(', ')} ${m.length > 1 ? "aren't" : "isn't"} available. `;
 }
 
-function searchScore(title, query) {
+function searchScore(title, query, data) {
   const q = normalize(query);
   if (!q) return 0;
-  const names = [title.name, title.originalName, ...(title.aliases || [])].filter(Boolean).map(normalize);
+  // An alternative name that belongs to a different, famous film no longer answers searches (src/title-guard.js).
+  const hidden = data?.guard?.hiddenNames.get(title.id);
+  const names = [title.name, title.originalName, ...(title.aliases || [])].filter(Boolean).map(normalize).filter((n) => !hidden?.has(n));
   let best = 0;
   for (const n of names) {
     if (n === q) best = Math.max(best, 100);
-    else if (n.startsWith(q)) best = Math.max(best, 80);
+    else if (n.startsWith(`${q} `)) best = Math.max(best, 80);
+    // "ori" is a word of "Ori (Fate)" but only the start of "Original Sin": a whole word ranks above part of one.
+    else if (n.startsWith(q)) best = Math.max(best, 45);
     else if (` ${n} `.includes(` ${q} `)) best = Math.max(best, 60);
     else if (q.split(' ').every((w) => n.includes(w))) best = Math.max(best, 40);
   }
   const people = [...(title.cast || []), ...(title.director || [])].map(normalize);
   if (best === 0 && people.some((p) => p.includes(q))) best = 30;
+  // Listed after other results under the name of a famous film it is not (or is not confirmed to be).
+  if (best > 0 && data?.guard?.demote.get(title.id)?.has(nameKey(query))) best = Math.min(best, 10);
   return best;
 }
 
@@ -178,17 +203,22 @@ function queryCatalog(type, id, extra, data, now = Date.now(), cfg = ALL) {
 
   if (id === 'snaija-search') {
     if (!extra.search) return [];
-    return data.titles
-      .filter((t) => t.type === type && t.category !== 'test' && wantsTitle(t, cfg) && isAvailable(t, data, now, cfg))
-      .map((t) => ({ t, score: searchScore(t, extra.search) }))
+    // A notable release searched by its name comes first, with its verified information, even when Select Naija
+    // has no playable copy (data/releases.json). It is information, not a stream.
+    const qk = nameKey(extra.search);
+    const rels = type === 'movie' ? (data.guard?.releases || []).filter((r) => r.imdb && r.keys.has(qk)) : [];
+    const relIds = new Set(rels.map((r) => r.imdb));
+    const found = data.titles
+      .filter((t) => t.type === type && t.category !== 'test' && !relIds.has(t.id) && wantsTitle(t, cfg) && isAvailable(t, data, now, cfg))
+      .map((t) => ({ t, score: searchScore(t, extra.search, data) }))
       .filter((x) => x.score > 0)
       .sort((a, b) => b.score - a.score || (b.t.year || 0) - (a.t.year || 0))
-      .slice(skip, skip + PAGE_SIZE)
-      .map((x) => toPreview(x.t));
+      .map((x) => toPreview(x.t, data));
+    return [...rels.map((r) => releasePreview(r, data)), ...found].slice(skip, skip + PAGE_SIZE);
   }
 
   if (id === 'snaija-diagnostics') {
-    return data.titles.filter((t) => t.category === 'test' && t.type === type).map(toPreview);
+    return data.titles.filter((t) => t.category === 'test' && t.type === type).map((t) => toPreview(t, data));
   }
 
   const row = ROWS.find((r) => r.id === id && r.type === type);
@@ -206,16 +236,19 @@ function queryCatalog(type, id, extra, data, now = Date.now(), cfg = ALL) {
     else list.sort((a, b) => (when(b) > when(a) ? 1 : when(b) < when(a) ? -1 : a.name.localeCompare(b.name)));
     snap.sorted.set(key, list);
   }
-  return list.slice(skip, skip + PAGE_SIZE).map(toPreview);
+  return list.slice(skip, skip + PAGE_SIZE).map((t) => toPreview(t, data));
 }
 
 // An old ID (merged entry or data/id-moves.json redirect) opens the current film, but the reply keeps the ID that was
 // asked for: Nuvio keys a saved film, its "saved" state and its watch progress on meta.id.
 function metaFor(id, data) {
   const t = data.byId.get(data.alias?.get(id) || id);
-  if (!t) return null;
+  if (!t) {
+    const rel = data.guard?.releaseByImdb.get(id);
+    return rel ? { ...releasePreview(rel, data), runtime: rel.runtime ? `${rel.runtime} min` : undefined, cast: rel.cast, director: rel.directors?.length ? rel.directors : undefined, country: 'NG' } : null;
+  }
   const meta = {
-    ...toPreview(t),
+    ...toPreview(t, data),
     id,
     background: t.background || undefined,
     runtime: t.runtime || undefined,

@@ -2,6 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { loadGuard } = require('./title-guard');
 const { FRESH_DAYS, DAY } = require('./states');
 const { normalize, groupKey } = require('./text');
 
@@ -578,7 +579,7 @@ function loadData(
   const mergedProviders = { ...(status.providers || {}) };
   if (fresh(statusUk.generatedAt)) Object.assign(mergedProviders, statusUk.providers || {});
 
-  return {
+  const result = {
     titles,
     byId,
     providerById,
@@ -598,6 +599,9 @@ function loadData(
     statusGeneratedAt: status.generatedAt || null,
     statusUkGeneratedAt: statusUk.generatedAt || null,
   };
+  // 0.26.0: famous-title guard (src/title-guard.js) — notes, search order and verified release information only.
+  result.guard = loadGuard(result, dataDir);
+  return result;
 }
 
 module.exports = { loadData, LANGUAGES, readJson, sameWork, mergeReason, sameEpisodes, totalMinutes };

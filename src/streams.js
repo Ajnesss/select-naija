@@ -2,6 +2,7 @@
 
 const { linkState, isShown, DAY } = require('./states');
 const { ukOffers } = require('./resolvers/tmdb');
+const { availabilityLine } = require('./title-guard');
 const { ownerStreamUrl } = require('./resolvers/dailymotion');
 
 const HIDE_BELOW = 50; // provider score under which its links are hidden
@@ -177,12 +178,14 @@ async function buildStreams(type, requestedId, data, { tmdbApiKey, fetchImpl, no
   const listedProviders = new Set(shown.map((s) => s.link.provider));
   const listedNames = new Set(shown.map((s) => (s.link.providerName || '').toLowerCase()).filter(Boolean));
 
-  // Only titles in Select Naija's own catalogue get TMDB offers, so non-Nigerian titles stay untouched.
-  // Series episodes use the show's availability: TMDB has no per-episode provider data.
-  if (title && /^tt\d+$/.test(titleId) && !data.inAppOnly) {
+  // Only titles in Select Naija's own catalogue (or its notable-release list) get TMDB offers, so non-Nigerian
+  // titles stay untouched. Series episodes use the show's availability: TMDB has no per-episode provider data.
+  const release = /^tt\d+$/.test(titleId) ? data.guard?.releaseByImdb.get(titleId) : null;
+  const notFree = [];
+  if ((title || release) && /^tt\d+$/.test(titleId) && !data.inAppOnly) {
     const offers = await ukOffers(titleId, type, { apiKey: tmdbApiKey, fetchImpl, now });
     for (const o of offers) {
-      if (data.freeOnly && o.offer === 'subscription') continue;
+      if (data.freeOnly && o.offer === 'subscription') { notFree.push(o); continue; }
       if (o.providerId && listedProviders.has(o.providerId)) continue;
       if (listedNames.has(o.providerName.toLowerCase())) continue;
       streams.push({
@@ -192,7 +195,25 @@ async function buildStreams(type, requestedId, data, { tmdbApiKey, fetchImpl, no
       });
     }
   }
+  // 0.26.0: when nothing plays and nothing opens, say why instead of an empty list. Information only: the row is
+  // marked "ℹ", lists after any stream, and is never counted as a stream (data/releases.json is dated and sourced;
+  // subscription offers come live from JustWatch via TMDB).
+  if (!streams.length && /^tt\d+$/.test(titleId)) streams.push(...infoRows(release, notFree));
   return streams;
+}
+
+function infoRows(release, notFree) {
+  const rows = notFree.map((o) => ({
+    name: 'Select Naija\nℹ Info only',
+    title: `Not free: ${o.providerName} (UK) · ${ACCESS_LABEL[o.offer]}\nDoes not play in Nuvio · availability data: JustWatch via TMDB`,
+    externalUrl: o.link,
+  }));
+  if (!rows.length && release) {
+    const line = availabilityLine(release);
+    const src = (release.availabilityUK || [])[0]?.source || (release.sources || [])[0];
+    if (line && src) rows.push({ name: 'Select Naija\nℹ Info only', title: `${line}\nDoes not play in Nuvio · checked ${release.checked}`, externalUrl: src });
+  }
+  return rows;
 }
 
 module.exports = { buildStreams, parseStreamId, candidateLinks, HIDE_BELOW, DEFAULT_SCORE, MIN_CHECKS };

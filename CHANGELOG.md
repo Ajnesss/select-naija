@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.26.0
+- Famous-title guard (src/title-guard.js, research/r47-title-guard.md). Channel uploads that carry the name of a well-known Nigerian release they are not (e.g. Okiki Tv+ re-titling other films "Oversabi Aunty", "Warlord", "Orisa") no longer pass as that film:
+  - Each channel entry named like a notable release (data/releases.json, hand-verified and sourced, plus catalogue entries with an IMDb/TMDB ID) is compared with the release's credits by the existing identity verdict. A name match only selects what to compare. A match needs two or more shared credits; one shared star is not enough.
+  - Different film: a note at the top of its description ("Not the 2025 film …") and it is listed after other results for that name. Not confirmed: the same, worded "Not confirmed as …". Older film of the same name: unchanged. Release without credits on file: unchanged.
+  - A searchable alternative name that belongs to a different film (a re-titled copy merged into its real film, e.g. "Oversabi Aunty" on Sálọ́yá, "Bestie" on Ogun Ogo) stops answering searches for that name. The alias data and the old ID's redirect are unchanged.
+  - Verdicts are computed by scripts/title-guard.js into data/title-guard.json; the server applies one only while the entry keeps the name it was judged by.
+- Search: a notable release searched by its name is listed first with its verified information, even without a playable copy (information only). A whole-word prefix ranks above part of a word ("Ori" finds Ori (Fate) before "Original Sin").
+- Information rows: a film with an IMDb ID that has no playable stream and no outside link now answers with one row marked "ℹ Info only — does not play in Nuvio": the dated, sourced line from data/releases.json, or a subscription offer from JustWatch via TMDB (free-only mode). They are never counted as streams and never appear when anything plays.
+- Unchanged (release gate, research/r47-title-guard.md): titles 18,202, IDs, redirects (1,343), ID register, links (38,511), every stream list for 23,989 film/episode requests under both settings, browse rows. Adunni and The Thin Line untouched (identity unconfirmed).
+
 ## 0.25.0
 - Catalogue ID continuity (research/r46-id-continuity.md). Nuvio saves a film by its ID, so an ID now keeps opening the same film:
   - A rebuild keeps an entry's ID while it holds that entry's uploads (same channel and type), even when its name or year changes (Nomakueyo: a backup upload promoted after the channel deleted the parts used to turn snaija-yt-nomakueyo-2025 into -2026).
