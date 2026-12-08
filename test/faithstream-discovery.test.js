@@ -67,3 +67,9 @@ test('discovery: languages come only from FaithStream’s own language field; mi
   assert.deepEqual(discovery.languagesOf({ language: 'Swahili' }), []);
   assert.deepEqual(discovery.languagesOf({ language: 'Yorubaland stories' }), []); // no loose matches
 });
+
+test('discovery: an episode under half its series’ median length is a fragment', () => {
+  const abattoir = [45, 43, 59, 58, 64, 18, 42, 59, 31].map((minutes, i) => ({ season: 1, episode: i + 1, minutes }));
+  assert.deepEqual(discovery.fragmentEpisodes(abattoir).map((v) => v.minutes), [18]);
+  assert.deepEqual(discovery.fragmentEpisodes([{ minutes: 10 }, { minutes: 60 }]), []); // too few to judge
+});

@@ -61,6 +61,14 @@ function languagesOf(x) {
   return [...new Set(values.map((v) => LANG.find(([re]) => re.test(v))?.[1]).filter(Boolean))];
 }
 
+/** Episodes shorter than half the median episode length of their series (needs 3+ measured episodes). */
+function fragmentEpisodes(videos = []) {
+  const mins = videos.map((v) => v.minutes).filter(Boolean).sort((a, b) => a - b);
+  if (mins.length < 3) return [];
+  const median = mins.length % 2 ? mins[(mins.length - 1) / 2] : (mins[mins.length / 2 - 1] + mins[mins.length / 2]) / 2;
+  return videos.filter((v) => v.minutes && v.minutes < 0.5 * median);
+}
+
 /** The upload that is a renamed film ("SIMS" or "SIMS 1") → { name, part: null }; numbers above 1 → null. */
 function renamedPart(title) {
   const n = parseNumbered(tidy(title));
@@ -202,6 +210,13 @@ async function main() {
     for (const v of t.videos || []) if (!v.minutes) { v.minutes = (await faithstream.minutes(ctx, v.fsId)) || undefined; if (v.minutes) measured += 1; }
   }
   console.log(`  › running time read from the playlist for ${measured} film(s)/episode(s)`);
+  // An episode under half its series' typical (median) length is a fragment, not the episode (Abattoir S2E4: 18 min
+  // where the others run 42–64). Left out, like short "films".
+  for (const t of out.titles.filter((x) => x.videos)) {
+    const frags = fragmentEpisodes(t.videos);
+    if (frags.length) console.log(`  › ${t.name}: left out as fragments ${frags.map((v) => `S${v.season}E${v.episode} (${v.minutes} min)`).join(', ')}`);
+    t.videos = t.videos.filter((v) => !frags.includes(v));
+  }
   // A "film" under 40 minutes on FaithStream is a fragment, not the film: e.g. Haunted 10 min, Dying with the King
   // 23 min, Stalker 26 min, where the producer's full uploads run 50, 123 and 59 minutes. Offering it as the film
   // would mislead, so it is left out (series episodes are not affected).
@@ -226,4 +241,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((err) => { console.error(err); process.exit(1); });
-module.exports = { parseEpisode, parseNumbered, sameName, pretty, isNigerian, renamedPart, languagesOf, producerLengths, partialAgainstProducer, main };
+module.exports = { parseEpisode, parseNumbered, sameName, pretty, isNigerian, renamedPart, fragmentEpisodes, languagesOf, producerLengths, partialAgainstProducer, main };
