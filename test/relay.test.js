@@ -12,7 +12,7 @@ const { writeData } = require('./helpers');
 const SECRET = 'abcdefghijklmnop1234';
 const JOB = { p: 'expiring', t: 'movie', i: 'snaija-iyalode-2025', k: 'v1|1080' };
 
-test('relay links: signed, tamper-proof, lapse after 14 days, carry no credentials', () => {
+test('relay links: signed, tamper-proof, lapse after 7 days (Nuvio's longest reuse window), carry no credentials', () => {
   let t = 1_000_000;
   const relay = createRelay({ secret: SECRET, now: () => t });
   const link = relay.link('https://addon.example', JOB);

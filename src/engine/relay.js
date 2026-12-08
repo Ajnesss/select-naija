@@ -16,11 +16,14 @@
 //
 // The signature uses a key derived from SELECT_NAIJA_PRIVATE_KEY, so only this server can make relay links, and the
 // relay only exists where private installs exist. A link holds no credentials: provider, title, which upload and
-// quality, and when it lapses (14 days; a stream picked again in Nuvio gets a new link).
+// quality, and when it lapses (7 days; a stream picked again in Nuvio gets a new link).
 
 const crypto = require('crypto');
 
-const VALID_MS = 14 * 24 * 3600 * 1000;
+// Nuvio replays a saved stream address only with its "Reuse last link" setting, for at most 168 hours (NuvioTV
+// PlaybackAutoPlaySettings: 1-168 h, default 24 h; otherwise it asks the addon again). A relay link is never needed
+// longer than that, so it lapses after 7 days plus an hour's margin. Changing SELECT_NAIJA_PRIVATE_KEY revokes all.
+const VALID_MS = (7 * 24 + 1) * 3600 * 1000;
 const b64 = (s) => Buffer.from(s).toString('base64url');
 const unb64 = (s) => Buffer.from(s, 'base64url').toString('utf8');
 
