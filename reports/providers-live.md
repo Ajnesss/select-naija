@@ -1,27 +1,36 @@
-# Live providers — 2026-12-07T15:45:35.784Z
+# Live providers — 2026-12-08T15:43:57.510Z
 
 ## Coverage
 
 - **archive**: 200 title(s)
-  - programa 29_08_2011 (?) — CC0
-  - EN-HB(MM) (?) — CC BY 3.0
-  - Katsina State Television Service Livestream [December 7, 2020] (2020) — CC BY-ND 4.0
-  - Stories From The Sacrifice Of The Companions Of The Prophet ( Itan Ifi Ẹmi Ji Iku Lọdọ Awọn Sahaabah) (?) — Public domain
-  - Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0
+  - ISE ALAGBEDE (2023) — CC BY-SA 4.0
+  - Community Network Exchange 2020 - CNXAPAC2020 (2020) — CC BY-SA 4.0
+  - 2021 AUG 12 World Health Tedros Adhanom Ghebreyesus Announces Marburg Virus (2021) — Public domain
+  - Africa Day : The Siddis and Folk Dances and Music From Kenya, Uganda, Sudan and Nigeria (1992) — CC BY-NC 4.0
+  - Digital Tipping Point: Margaret Aranyosi, Executive Director of KITE, Inc. 001 (2004) — CC BY-SA 2.5
+  - New World Next Week: Episode203 - 9/11+13, CFR World Order, Good News GoTenna (2014) — CC BY-NC-SA 4.0
+  - Human Touch 68 Democracy And Destabilization (?) — CC BY-NC-ND 4.0
   - Chinua Achebe addresses the inaugural Palestine Festival of Literature (2009) — CC BY 3.0
-  - "From Witch Burning to God-men: Supporting Skepticism Around the World" - TAM 2012 (2013) — CC BY 3.0
-  - Nigerians (?) — CC BY-NC-ND 4.0
-  - George W Bush 20060329_ (?) — Public domain
-  - ASSESSMENT OF DNA DAMAGE ENZYME, OXIDATIVE STRESS, INFLAMMATION BIOMARKERS AMONG MALE SCD PATIENTS IN IRRUA, EDO STATE, NIGERIA (2026) — CC0
-  - Mission Africa US - Ndudi Chuku (2014) — CC BY-SA 4.0
-  - Should Museums Return Their Stolen Objects Empires Of Dirt (2020) — CC0
-  - Ebola – soll eine weltweite Epidemie ausgerufen werden? (2014) — CC BY 3.0
-  - Safer Internet Day (SID) 2024 Event - Nigeria ISOC Chapter (2024) — CC BY-SA 4.0
-  - Terres Brulees - Un Film Sur Le Congo Belge (1934) (1934) — Public domain
+  - Sex Show 26 Marzo 2012 (?) — CC BY-ND 3.0
+  - Shock (?) — CC BY-ND 3.0
+  - INTEGRATING SUSTAINABLE DEVELOPMENT GOALS (SDGS) INTO PUBLIC TOURISM POLICY AND LOCAL GOVERNMENT PLANNING: IMPLICATIONS FOR SUSTAINABLE TOURISM DEVELOPMENT AND COMMUNITY WELL- BEING IN OSUN STATE, NIGERIA (2026) — CC0
+  - Media Edge 637 (?) — CC BY-NC-ND 3.0
+  - AVS: Unique with Sandrelle - A Supportive Space For Families Raising Children with Additional Needs (2025) — CC BY-NC-SA 4.0
+  - Eduardo Fuentes (1997) (1997) — CC BY-ND 4.0
+  - How to Handle Complaints (CIAPS Lecture) (2024) — CC BY-NC-ND 4.0
 - **commons**: 0 title(s)
-- **faithstream**: 16 title(s) · types {"series_episode/null":10,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":25,"PrayerStreams/Prayer-room":27}
+- **faithstream**: 25 title(s) · types {"series_episode/null":19,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":25,"PrayerStreams/Prayer-room":27}
   - BREAKING POINT (61 min)
   - Love & Porridge (77 min)
+  - A Witch Doctor was Afraid to Curse Me w/ Pst. Andy Osakwe (78 min)
+  - “You’ll Never Doubt the Spirit World After This…” w/ Pst. Andy Osakwe (85 min)
+  - Witchcraft Prospers Because of the Failure of the Church (64 min)
+  - My Journey from Housewife to Dismantling Territorial Witchcraft w/ Rev Dinna Osayi (85 min)
+  - Are Prophets Still Relevant? What Most Christians Don't Understand | w. Dr. Foy (51 min)
+  - A Pastor was Using Witchcraft in the Pulpit?! w/ Apostle John Tetsola (85 min)
+  - Rising Mantles & Generational Shifts with Rev Mosy Madugba (71 min)
+  - How to Trigger Higher Dimensions in God (95 min)
+  - The Truth About the Spiritual Realm (76 min)
   - WOUNDED (53 min)
   - In The Gap (97 min)
   - God Calling (120 min)
