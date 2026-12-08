@@ -11,6 +11,8 @@ const { scoreMatch, cleanTitle, detectPart } = require('../engine/matcher');
 const { parsePlaylist } = require('../engine/validate');
 
 const API = 'https://gateway.thefaithstream.com';
+// Mount Zion Faith Ministries' own YouTube channels (data/channels.json, approved; owner recorded there).
+const PRODUCER_CHANNELS = new Set(['Damilola Mike-Bamiloye', 'MOUNTZIONFILMS', 'Kingdom Mount Zion Movies']);
 const SITE = 'https://www.thefaithstream.com';
 const CATALOGUE_TTL = 6 * 3600 * 1000;
 const SESSION_TTL = 50 * 60 * 1000;
@@ -174,6 +176,12 @@ module.exports = {
           headers: { Referer: `${SITE}/`, Origin: SITE },
           expiresAt: p.data.expiresAt || null,
           groupKey: `${parts.length > 1 ? 'parts' : x.id}|${ch.quality || 'auto'}`,
+          relayKey: `${x.id}|${ch.quality || 'auto'}`, // which stream a relay link stands for (src/engine/relay.js)
+          // 'id': the catalogue title was built from (or merged with) these FaithStream videos; 'name': title search.
+          identity: request.fsIds?.length || request.fsEpisodes?.length ? 'id' : 'name',
+          // FaithStream carries Mount Zion's films under licence: a catalogue title from Mount Zion's own channels is
+          // the same producer, which allows a wider running-time tolerance for a title-search match.
+          sameProducer: PRODUCER_CHANNELS.has(request.channelName || ''),
           note: [request.fsIds?.length > 1 && !request.fsParts ? `upload ${request.fsIds.indexOf(x.id) + 1} of ${request.fsIds.length}` : '', ch.note, 'free, no adverts (donation-funded)'].filter(Boolean).join(' · '),
         });
       }

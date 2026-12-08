@@ -1,0 +1,43 @@
+name: Provider sprint check (branch only)
+
+# Runs only for pushes to the provider-sprint branch (never main, no schedule). Uses the FaithStream account from the
+# repository secrets to check the sprint's new titles and relay links end to end, then saves the result (no tokens)
+# to this branch. Nothing is deployed: the server only follows main.
+on:
+  push:
+    branches: [provider-sprint]
+    paths: ['scripts/verify-faithstream-sprint.js', '.github/workflows/sprint-verify.yml']
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sprint-verify
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/provider-sprint'
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - name: New titles, relay links, and the same links after FaithStream's one-hour expiry
+        env:
+          FAITHSTREAM_EMAIL: ${{ secrets.FAITHSTREAM_EMAIL }}
+          FAITHSTREAM_PASSWORD: ${{ secrets.FAITHSTREAM_PASSWORD }}
+        run: node scripts/verify-faithstream-sprint.js --after-expiry
+      - name: Save the result to this branch only
+        if: always()
+        run: |
+          git config user.name "select-naija-research"
+          git config user.email "actions@users.noreply.github.com"
+          git add research/out/r49-faithstream-verify.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Sprint check: FaithStream titles and relay (branch only)"
+          git checkout -- . && git clean -fdq -- data reports
+          for i in 1 2 3; do git pull --rebase -q origin provider-sprint && git push origin HEAD:provider-sprint && break; sleep 5; done

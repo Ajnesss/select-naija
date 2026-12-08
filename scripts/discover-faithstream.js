@@ -24,7 +24,59 @@ const KNOWN_NIGERIAN = new Set([
   'abejoye', 'corpers lodge', 'god calling', 'my defender', 'journey in the circle', 'abattoir', 'gbemi', 'the peacemaker',
   'the kingmaker', 'dying with the king', 'ina abe aso', 'the accountant', 'recitation', 'love and porridge',
   'breaking point', // credited cast Okoligwe Macdonald, Peace Iboi, Elizabeth Okerinu (Nigerian names; FaithStream lists no country)
+  // Deep Thots Films (Lagos; Opeyemi Akintunde): FaithStream lists these as "A DT/Deep Thought Movie Production"
+  // with no country. SIMS premiered in Lagos (nollytrailers.com, "SIMS Movie Premiere", 2018).
+  'stepping into maggies shoes', 'winny the boss',
 ]);
+// FaithStream names some films by an abbreviation: "SIMS 1" is Stepping Into Maggie's Shoes (Deep Thots Films).
+// Checked with the server account on 8 Dec 2026: SIMS 1 plays 120 min (the film: IMDb tt11953834, 2020, 2 h 10 min);
+// SIMS 2 plays 77 min on its own, so it is not part 2 of the same cut but a separate upload (a sequel or another
+// film) whose identity is unconfirmed: it is not mapped, and stays out. year and minutes: the film's own record,
+// used to check the upload's running time (within 15% either way).
+const RENAMED = new Map([['sims', { name: "Stepping Into Maggie's Shoes", year: 2020, minutes: 130 }]]);
+// Mount Zion's own YouTube channels (data/channels.json: approved, owner Mount Zion Faith Ministries) carry the
+// producer's complete uploads. A FaithStream film well shorter than the producer's own upload of the same name is a
+// partial upload (e.g. Broken Pitcher 94 min vs 121 min on Damilola Mike-Bamiloye's channel), not the film.
+const PRODUCER_CHANNELS = new Set(['Damilola Mike-Bamiloye', 'MOUNTZIONFILMS', 'Kingdom Mount Zion Movies']);
+function producerLengths(titles) {
+  const out = new Map();
+  for (const t of titles || []) {
+    if (t.type !== 'movie' || !PRODUCER_CHANNELS.has(t.channelName)) continue;
+    const m = Number(String(t.runtime || '').match(/\d+/)?.[0]);
+    if (m) out.set(key(t.name), Math.max(out.get(key(t.name)) || 0, m));
+  }
+  return out;
+}
+/** "partial: …" when the producer's own upload of this name runs ≥ 1/0.85 times longer, else null. */
+function partialAgainstProducer(name, minutes, lengths) {
+  const full = lengths.get(key(name));
+  return full && minutes && minutes < 0.85 * full ? `partial: ${minutes} of ${full} min (producer's own upload)` : null;
+}
+
+// FaithStream's own language field. Mapped only when it names a language; when it is missing or unrecognised the
+// title gets no language (shown as "language not stated"), never English by default.
+const LANG = [[/^(english|eng|en)$/i, 'en'], [/^(yoruba|yor|yo)$/i, 'yo'], [/^(igbo|ibo|ig)$/i, 'ig'], [/^(hausa|hau|ha)$/i, 'ha'], [/^(nigerian )?pidgin$|^pcm$/i, 'pcm']];
+function languagesOf(x) {
+  const values = (Array.isArray(x?.language) ? x.language : String(x?.language ?? '').split(/[,/;&]|\band\b/)).map((v) => String(v).trim()).filter(Boolean);
+  return [...new Set(values.map((v) => LANG.find(([re]) => re.test(v))?.[1]).filter(Boolean))];
+}
+
+/** Episodes shorter than half the median episode length of their series (needs 3+ measured episodes). */
+function fragmentEpisodes(videos = []) {
+  const mins = videos.map((v) => v.minutes).filter(Boolean).sort((a, b) => a - b);
+  if (mins.length < 3) return [];
+  const median = mins.length % 2 ? mins[(mins.length - 1) / 2] : (mins[mins.length / 2 - 1] + mins[mins.length / 2]) / 2;
+  return videos.filter((v) => v.minutes && v.minutes < 0.5 * median);
+}
+
+/** The upload that is a renamed film ("SIMS" or "SIMS 1") → { name, part: null }; numbers above 1 → null. */
+function renamedPart(title) {
+  const n = parseNumbered(tidy(title));
+  const base = n ? key(n.base) : key(title);
+  const film = RENAMED.get(base);
+  if (!film || (n && n.n !== 1)) return null;
+  return { name: film.name, part: null };
+}
 const NIGERIAN_TEXT = /\b(nigeria|nigerian|lagos|abuja|ibadan|enugu|kano|port harcourt|yoruba|igbo|hausa|naija|mount zion|mzfm|adeboye|kolade|temilola|adesewa|abayomi|funke|olakunle|iremoje|kunle|tunde|yemi|tolu|seun|bisi|emeka|ngozi|nkechi|chinedu|obinna|sade|dapo|ifedayo|buka)\b/i;
 const NOT_FILMS = /^(day \d+|renewed mind|daily prayers|open mic|loosed to love|positioning yourself|healing, not burdens|forgive yourself|stop the hustle|become mercy|never messy|new fix testing|gc trailer|burnng bush|moses and the burning bush|parable of the talents)/i;
 
@@ -83,8 +135,8 @@ async function main() {
   const films = []; // { name, fsIds, parts, x }
   const addFilm = (name, x, part) => {
     let f = films.find((y) => sameName(y.name, name));
-    if (!f) { f = { name, x, uploads: [], parts: new Map() }; films.push(f); }
-    if (part) f.parts.set(part, x.id); else f.uploads.push(x.id);
+    if (!f) { f = { name, x, uploads: [], parts: new Map(), partMinutes: [] }; films.push(f); }
+    if (part) { f.parts.set(part, x.id); f.partMinutes.push(x.minutes || 0); } else f.uploads.push(x.id);
   };
   const series = []; // { name, episodes: Map("s:e" -> {season, episode, fsId, title}), x }
 
@@ -100,6 +152,8 @@ async function main() {
       if (!s.episodes.has(k)) s.episodes.set(k, { season: ep.season, episode: ep.episode, fsId: x.id, title: `Episode ${ep.episode}` });
       continue;
     }
+    const renamed = renamedPart(title);
+    if (renamed) { addFilm(renamed.name, x, renamed.part); continue; }
     const numbered = episodic(x) ? parseNumbered(title) : null;
     if (numbered) { if (isNigerian(x, numbered.base)) addFilm(numbered.base, x, numbered.n); continue; }
     if (!filmLike(x) && !episodic(x)) continue;
@@ -112,18 +166,20 @@ async function main() {
     const name = pretty(f.name);
     const partIds = [...f.parts.entries()].sort((a, b) => a[0] - b[0]).map(([, id]) => id);
     const isParts = partIds.length > 1 && !f.uploads.length;
+    // A film in parts runs for all its parts together; if any part's length is unknown it is read from the playlists.
+    const minutes = isParts ? (f.partMinutes.every((m) => m) ? f.partMinutes.reduce((a, b) => a + b, 0) : 0) : f.x.minutes;
     out.titles.push({
-      id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'movie', name, year: f.x.year || null,
-      runtime: f.x.minutes ? `${f.x.minutes} min` : undefined,
+      id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'movie', name, year: f.x.year || [...RENAMED.values()].find((r) => r.name === f.name)?.year || null,
+      runtime: minutes ? `${minutes} min` : undefined,
       description: f.x.description && !/uploaded without metadata|description here/i.test(f.x.description) ? f.x.description : undefined,
-      poster: f.x.poster || undefined, languages: ['en'], genres: ['Faith', 'Drama'], live: ['faithstream'],
+      poster: f.x.poster || undefined, languages: languagesOf(f.x), languageFrom: languagesOf(f.x).length ? 'faithstream' : 'not stated', genres: ['Faith', 'Drama'], live: ['faithstream'],
       fsIds: isParts ? partIds : [...f.uploads, ...partIds], ...(isParts ? { fsParts: true } : {}),
     });
   }
   for (const s of series) {
     const videos = [...s.episodes.values()].sort((a, b) => a.season - b.season || a.episode - b.episode);
     const name = pretty(s.name).replace(/^Coprers|^Corpers/i, "Corper's");
-    out.titles.push({ id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'series', name, poster: s.x.poster || undefined, languages: ['en'], genres: ['Faith', 'Drama'], live: ['faithstream'], videos });
+    out.titles.push({ id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'series', name, poster: s.x.poster || undefined, languages: languagesOf(s.x), languageFrom: languagesOf(s.x).length ? 'faithstream' : 'not stated', genres: ['Faith', 'Drama'], live: ['faithstream'], videos });
   }
   // Keep only videos FaithStream will actually play (some uploads are listed but not playable yet).
   let dropped = 0;
@@ -154,12 +210,28 @@ async function main() {
     for (const v of t.videos || []) if (!v.minutes) { v.minutes = (await faithstream.minutes(ctx, v.fsId)) || undefined; if (v.minutes) measured += 1; }
   }
   console.log(`  › running time read from the playlist for ${measured} film(s)/episode(s)`);
+  // An episode under half its series' typical (median) length is a fragment, not the episode (Abattoir S2E4: 18 min
+  // where the others run 42–64). Left out, like short "films".
+  for (const t of out.titles.filter((x) => x.videos)) {
+    const frags = fragmentEpisodes(t.videos);
+    if (frags.length) console.log(`  › ${t.name}: left out as fragments ${frags.map((v) => `S${v.season}E${v.episode} (${v.minutes} min)`).join(', ')}`);
+    t.videos = t.videos.filter((v) => !frags.includes(v));
+  }
   // A "film" under 40 minutes on FaithStream is a fragment, not the film: e.g. Haunted 10 min, Dying with the King
   // 23 min, Stalker 26 min, where the producer's full uploads run 50, 123 and 59 minutes. Offering it as the film
   // would mislead, so it is left out (series episodes are not affected).
   const short = out.titles.filter((t) => t.type === 'movie' && Number(String(t.runtime || '').match(/\d+/)?.[0]) < 40);
   if (short.length) console.log(`  › left out as incomplete (under 40 min): ${short.map((t) => `${t.name} ${t.runtime}`).join(', ')}`);
   out.titles = out.titles.filter((t) => !short.includes(t));
+  // A renamed film whose parts run well short of the film's recorded length is missing something: left out.
+  const cut = out.titles.filter((t) => { const r = [...RENAMED.values()].find((x) => x.name === t.name); const m = Number(String(t.runtime || '').match(/\d+/)?.[0]); return r?.minutes && (!m || m < 0.85 * r.minutes || m > 1.15 * r.minutes); });
+  if (cut.length) console.log(`  › left out (running time does not match the film's recorded length): ${cut.map((t) => `${t.name} ${t.runtime || '?'}`).join(', ')}`);
+  out.titles = out.titles.filter((t) => !cut.includes(t));
+  let lengths = new Map();
+  try { lengths = producerLengths(JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'youtube.json'), 'utf8')).titles); } catch { /* no reference: keep all */ }
+  const partial = out.titles.filter((t) => t.type === 'movie' && !t.fsParts && partialAgainstProducer(t.name, Number(String(t.runtime || '').match(/\d+/)?.[0]), lengths));
+  if (partial.length) console.log(`  › left out as partial uploads: ${partial.map((t) => `${t.name} (${partialAgainstProducer(t.name, Number(String(t.runtime).match(/\d+/)[0]), lengths)})`).join(', ')}`);
+  out.titles = out.titles.filter((t) => !partial.includes(t));
   console.log(`  › ${dropped} listed video(s) not playable on FaithStream right now; left out`);
   fs.writeFileSync(path.join(__dirname, '..', 'data', 'faithstream.json'), `${JSON.stringify(out, null, 1)}\n`);
   const nFilms = out.titles.filter((t) => t.type === 'movie').length;
@@ -169,4 +241,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((err) => { console.error(err); process.exit(1); });
-module.exports = { parseEpisode, parseNumbered, sameName, pretty, isNigerian };
+module.exports = { parseEpisode, parseNumbered, sameName, pretty, isNigerian, renamedPart, fragmentEpisodes, languagesOf, producerLengths, partialAgainstProducer, main };

@@ -1,0 +1,297 @@
+{
+ "ranAt": "2026-12-08T20:41:57.124Z",
+ "catalogue": [
+  {
+   "id": "d405153d-4596-40d8-8596-c8af319d7e14",
+   "title": "SIMS 2",
+   "type": "movie",
+   "listedMinutes": 77,
+   "ukAllowed": true,
+   "description": "A DT Movie Production",
+   "playbackIssued": true,
+   "measuredMinutes": 77
+  },
+  {
+   "id": "91ef7eac-7796-4ae4-950d-7820cf1ec47b",
+   "title": "WINNY THE BOSS",
+   "type": "movie",
+   "listedMinutes": 55,
+   "ukAllowed": true,
+   "description": "A DT Movie Production",
+   "playbackIssued": true,
+   "measuredMinutes": 55
+  },
+  {
+   "id": "3654f0ef-13d2-4c6c-92a4-425beed4b501",
+   "title": "SIMS 1",
+   "type": "movie",
+   "listedMinutes": null,
+   "ukAllowed": true,
+   "description": "A Deep Thought Movie Production",
+   "playbackIssued": true,
+   "measuredMinutes": 120
+  }
+ ],
+ "discovery": {
+  "films": 32,
+  "series": 3,
+  "newTitles": [
+   {
+    "id": "snaija-fs-stepping-into-maggie-s-shoes",
+    "name": "Stepping Into Maggie's Shoes",
+    "year": 2020,
+    "runtime": "197 min",
+    "uploads": 2,
+    "parts": true
+   },
+   {
+    "id": "snaija-fs-winny-the-boss",
+    "name": "Winny the Boss",
+    "year": null,
+    "runtime": "55 min",
+    "uploads": 1,
+    "parts": false
+   }
+  ]
+ },
+ "titles": [
+  {
+   "name": "Stepping Into Maggie's Shoes",
+   "id": "snaija-fs-stepping-into-maggie-s-shoes",
+   "inCatalogue": true,
+   "streams": [
+    {
+     "name": "Select Naija\nFaithStream 1080p",
+     "title": "▶ Stepping Into Maggie's Shoes · Part 1 of 2",
+     "relayStatus": 302,
+     "relayMs": 536,
+     "upstream": "https://gateway.thefaithstream.com/content/streaming/hls/3654f0ef-13d2-4c6c-92a4-425beed4b501/43f9e6d5-caee-4430-be63-f749535ba888_1080p.m3u8",
+     "ok": true,
+     "reason": null,
+     "minutes": 120,
+     "heights": [],
+     "drm": null
+    },
+    {
+     "name": "Select Naija\nFaithStream 1080p",
+     "title": "▶ Stepping Into Maggie's Shoes · Part 2 of 2",
+     "relayStatus": 302,
+     "relayMs": 558,
+     "upstream": "https://gateway.thefaithstream.com/content/streaming/hls/d405153d-4596-40d8-8596-c8af319d7e14/02b6377e-25c6-4266-8718-0284b2728f40_1080p.m3u8",
+     "ok": true,
+     "reason": null,
+     "minutes": 77,
+     "heights": [],
+     "drm": null
+    },
+    {
+     "name": "Select Naija\nFaithStream 480p",
+     "title": "▶ Stepping Into Maggie's Shoes · Part 1 of 2",
+     "relayStatus": 302,
+     "relayMs": 532,
+     "upstream": "https://gateway.thefaithstream.com/content/streaming/hls/3654f0ef-13d2-4c6c-92a4-425beed4b501/43f9e6d5-caee-4430-be63-f749535ba888_480p.m3u8",
+     "ok": true,
+     "reason": null,
+     "minutes": 120,
+     "heights": [],
+     "drm": null
+    },
+    {
+     "name": "Select Naija\nFaithStream 480p",
+     "title": "▶ Stepping Into Maggie's Shoes · Part 2 of 2",
+     "relayStatus": 302,
+     "relayMs": 487,
+     "upstream": "https://gateway.thefaithstream.com/content/streaming/hls/d405153d-4596-40d8-8596-c8af319d7e14/02b6377e-25c6-4266-8718-0284b2728f40_480p.m3u8",
+     "ok": true,
+     "reason": null,
+     "minutes": 77,
+     "heights": [],
+     "drm": null
+    }
+   ],
+   "listMs": 3191,
+   "publicInstallFaithStreamStreams": 0
+  },
+  {
+   "name": "Winny the Boss",
+   "id": "snaija-fs-winny-the-boss",
+   "inCatalogue": true,
+   "streams": [
+    {
+     "name": "Select Naija\nFaithStream 1080p",
+     "title": "▶ Winny the Boss",
+     "relayStatus": 302,
+     "relayMs": 413,
+     "upstream": "https://gateway.thefaithstream.com/content/streaming/hls/91ef7eac-7796-4ae4-950d-7820cf1ec47b/f9cf2068-e722-46b8-9521-1afc87b9b111_1080p.m3u8",
+     "ok": true,
+     "reason": null,
+     "minutes": 55,
+     "heights": [],
+     "drm": null
+    },
+    {
+     "name": "Select Naija\nFaithStream 480p",
+     "title": "▶ Winny the Boss",
+     "relayStatus": 302,
+     "relayMs": 548,
+     "upstream": "https://gateway.thefaithstream.com/content/streaming/hls/91ef7eac-7796-4ae4-950d-7820cf1ec47b/f9cf2068-e722-46b8-9521-1afc87b9b111_480p.m3u8",
+     "ok": true,
+     "reason": null,
+     "minutes": 55,
+     "heights": [],
+     "drm": null
+    }
+   ],
+   "listMs": 1514,
+   "publicInstallFaithStreamStreams": 0
+  },
+  {
+   "name": "God Calling",
+   "id": "snaija-fs-god-calling",
+   "inCatalogue": true,
+   "streams": [
+    {
+     "name": "Select Naija\nFaithStream 1080p",
+     "title": "▶ God Calling",
+     "relayStatus": 302,
+     "relayMs": 481,
+     "upstream": "https://gateway.thefaithstream.com/content/streaming/hls/cb3f18dd-c7b3-4b72-9f5d-2c88a04c5a21/28ecb1a2-f642-404a-b747-4e97d8fe28aa_1080p.m3u8",
+     "ok": true,
+     "reason": null,
+     "minutes": 120,
+     "heights": [],
+     "drm": null
+    },
+    {
+     "name": "Select Naija\nFaithStream 480p",
+     "title": "▶ God Calling",
+     "relayStatus": 302,
+     "relayMs": 517,
+     "upstream": "https://gateway.thefaithstream.com/content/streaming/hls/cb3f18dd-c7b3-4b72-9f5d-2c88a04c5a21/28ecb1a2-f642-404a-b747-4e97d8fe28aa_480p.m3u8",
+     "ok": true,
+     "reason": null,
+     "minutes": 120,
+     "heights": [],
+     "drm": null
+    }
+   ],
+   "listMs": 1575,
+   "publicInstallFaithStreamStreams": 0
+  },
+  {
+   "name": "Love & Porridge",
+   "id": "snaija-fs-love-porridge",
+   "inCatalogue": true,
+   "streams": [
+    {
+     "name": "Select Naija\nFaithStream 1080p",
+     "title": "▶ Love & Porridge",
+     "relayStatus": 302,
+     "relayMs": 487,
+     "upstream": "https://gateway.thefaithstream.com/content/streaming/hls/fcf541da-723a-4e12-8f0e-bb193f1df1a8/master_1080p.m3u8",
+     "ok": true,
+     "reason": null,
+     "minutes": 77,
+     "heights": [],
+     "drm": null
+    },
+    {
+     "name": "Select Naija\nFaithStream 480p",
+     "title": "▶ Love & Porridge",
+     "relayStatus": 302,
+     "relayMs": 521,
+     "upstream": "https://gateway.thefaithstream.com/content/streaming/hls/fcf541da-723a-4e12-8f0e-bb193f1df1a8/master_480p.m3u8",
+     "ok": true,
+     "reason": null,
+     "minutes": 77,
+     "heights": [],
+     "drm": null
+    }
+   ],
+   "listMs": 1327,
+   "publicInstallFaithStreamStreams": 0
+  }
+ ],
+ "afterExpiry": [
+  {
+   "name": "Stepping Into Maggie's Shoes",
+   "originalLinkStatus": 401,
+   "relayStatus": 302,
+   "freshLink": true,
+   "ok": true,
+   "reason": null
+  },
+  {
+   "name": "Stepping Into Maggie's Shoes",
+   "originalLinkStatus": 401,
+   "relayStatus": 302,
+   "freshLink": true,
+   "ok": true,
+   "reason": null
+  },
+  {
+   "name": "Stepping Into Maggie's Shoes",
+   "originalLinkStatus": 401,
+   "relayStatus": 302,
+   "freshLink": true,
+   "ok": true,
+   "reason": null
+  },
+  {
+   "name": "Stepping Into Maggie's Shoes",
+   "originalLinkStatus": 401,
+   "relayStatus": 302,
+   "freshLink": true,
+   "ok": true,
+   "reason": null
+  },
+  {
+   "name": "Winny the Boss",
+   "originalLinkStatus": 401,
+   "relayStatus": 302,
+   "freshLink": true,
+   "ok": true,
+   "reason": null
+  },
+  {
+   "name": "Winny the Boss",
+   "originalLinkStatus": 401,
+   "relayStatus": 302,
+   "freshLink": true,
+   "ok": true,
+   "reason": null
+  },
+  {
+   "name": "God Calling",
+   "originalLinkStatus": 401,
+   "relayStatus": 302,
+   "freshLink": true,
+   "ok": true,
+   "reason": null
+  },
+  {
+   "name": "God Calling",
+   "originalLinkStatus": 401,
+   "relayStatus": 302,
+   "freshLink": true,
+   "ok": true,
+   "reason": null
+  },
+  {
+   "name": "Love & Porridge",
+   "originalLinkStatus": 401,
+   "relayStatus": 302,
+   "freshLink": true,
+   "ok": true,
+   "reason": null
+  },
+  {
+   "name": "Love & Porridge",
+   "originalLinkStatus": 401,
+   "relayStatus": 302,
+   "freshLink": true,
+   "ok": true,
+   "reason": null
+  }
+ ]
+}

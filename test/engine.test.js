@@ -307,6 +307,14 @@ test('FaithStream discovery parses episodes, parts and typo variants', () => {
   assert.ok(m.sameName('Love & Porridge', 'love and porridge'));
   assert.equal(m.pretty("CORPER'S LODGE"), "Corper's Lodge");
   assert.equal(m.pretty('DYING WITH THE KING'), 'Dying with the King');
+  // Deep Thots Films: "SIMS 1" is Stepping Into Maggie's Shoes; "SIMS 2" (77 min alone) is a separate, unconfirmed upload
+  assert.deepEqual(m.renamedPart('SIMS 1'), { name: "Stepping Into Maggie's Shoes", part: null });
+  assert.equal(m.renamedPart('SIMS  2'), null);
+  assert.equal(m.renamedPart('Simsy 2'), null);
+  assert.equal(m.renamedPart('The Peace Maker 1'), null);
+  assert.ok(m.isNigerian({ description: '' }, 'WINNY THE BOSS'));
+  assert.ok(m.isNigerian({ description: '' }, "Stepping Into Maggie's Shoes"));
+  assert.ok(!m.isNigerian({ description: '' }, 'Wounded'));
 });
 
 test('faithstream: hands Nuvio fixed-quality variants (best ≤1080p and ~480p), not the adaptive master', async () => {

@@ -696,3 +696,17 @@ TK OPOMULERO (Tunde Kelani) is already approved; the 0.22.8.1 suggestion to add 
 - Anike Ami TV: 14 complete films (Onte 4 chapters; Okiri Oko, Emi Kan 2 parts), all Yoruba, 0 duplicates; Okiki Tv+ "Onte ( Stamp )" kept separate (uncertain). Ajumobi and Maso Maro carry no production credit or cast list.
 - GbaradaTv+ playlist "MR LATIN MOVIES" (PLdbBK2mkoUSSa5-CEQvIjz-HBDm3uZOLB) read in a browser: films with Mr Latin in the cast, mostly other producers' films; re-uploads of Okiki Tv+ catalogue films and retitled duplicates; no MRLATINTV upload; not usable.
 - Details: research/r45-frame-check.md; proposed rules research/r45-proposed-rules.json (approved: false). Nothing activated.
+
+## Round 48 (7 Dec 2026): in-app providers beyond YouTube (research only, no outreach)
+
+| Lead | Finding | Verdict |
+| --- | --- | --- |
+| Kava (Filmhouse/Inkblot) | Holds watchlist films (Owambe Thieves, Ori: Rebirth, Labake Olododo); subscription ₦1,500 / $2.99 a month; Vimeo OTT signed streams (round 8) | No: paid; terms bar third-party access |
+| NolliStream (relaunched Aug 2026, free with ads) | Mobile-first; company states it uses DRM and automated detection | No: DRM (Nuvio has no DRM path) |
+| TvNolly (tvnolly.com) | Domain redirects to a domain-sale page | Defunct |
+| Nolly Africa HD on Samsung TV Plus UK (Feb 2026) | Live FAST channel | No: live only |
+| Edimulo | No launch found (round 7: "late 2026") | Re-check later |
+| Okiki app (Soulsapp, UK; 2015) | Rent/buy/free Nollywood app; content protected by DRM | No: DRM |
+| Fawesome, Tubi UK, Dailymotion partner channels, FaithStream | Unchanged since rounds 12–33: plain streams, but in-app use needs the service's or owner's authorisation | Candidates only with authorisation |
+
+Structural finding: Stremio-protocol clients cannot pass DRM licences, so every DRM platform (Netflix, Prime, Plex, Circuits, Mansa, AVO TV, NolliStream) is technically impossible in Nuvio. Every remaining DRM-free free catalogue is ad-funded in its own player or owner-locked. With no outreach allowed, no new provider passes. Watchlist: 0 of 15 on any provider that could legitimately play in Nuvio.

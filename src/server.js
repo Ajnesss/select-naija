@@ -7,6 +7,7 @@ const { manifestCatalogs, queryCatalog, metaFor } = require('./catalog');
 const { buildStreams } = require('./streams');
 const { DEFAULT, decodeConfig, configurePage } = require('./config');
 const { createEngine } = require('./engine');
+const { createRelay } = require('./engine/relay');
 const pkg = require('../package.json');
 
 const RELOAD_MS = 10 * 60 * 1000;
@@ -56,6 +57,15 @@ function parseExtra(segment) {
   return extra;
 }
 
+// Install URLs of private installs carry the private key in their first segment (the settings): never logged.
+function redactUrl(u) {
+  const [p, q] = String(u || '').split('?');
+  const parts = p.split('/');
+  if (parts[1] && decodeConfig(parts[1])?.k) parts[1] = '<private-settings>';
+  if (parts[1] === 'r' && parts.length > 3) parts.splice(2, 2, '<relay>');
+  return parts.join('/') + (q ? '?…' : '');
+}
+
 function createServer(options = {}) {
   const dataDir = options.dataDir || path.join(__dirname, '..', 'data');
   const diagnostics = options.diagnostics ?? process.env.SELECT_NAIJA_DIAGNOSTICS === '1';
@@ -71,6 +81,8 @@ function createServer(options = {}) {
     setInterval(() => engine.warm().catch(() => {}), 5 * 3600 * 1000).unref();
   }
   const isPrivateInstall = (cfg) => Boolean(privateKey && privateKey.length >= 16 && cfg.k === privateKey);
+  // Expired-link relay for live providers whose links lapse (src/engine/relay.js); only where private installs exist.
+  const relay = engine ? createRelay({ secret: privateKey }) : null;
   let data = loadData(dataDir);
   let loadedAt = new Date().toISOString();
 
@@ -104,6 +116,17 @@ function createServer(options = {}) {
     try {
       if (req.method === 'OPTIONS') return send(res, 204, {});
       const url = new URL(req.url, 'http://localhost');
+      // Relay link of a live provider stream: look the stream up again and send the player to its current address.
+      if (url.pathname.startsWith('/r/')) {
+        const plain = (status, text) => { res.writeHead(status, { 'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*', 'cache-control': 'no-store' }); res.end(text); };
+        if (!relay) return plain(404, 'not found');
+        const { job, error } = relay.read(url.pathname);
+        if (error) return plain(error === 'expired' ? 410 : 403, error === 'expired' ? 'link expired: pick the stream again in Nuvio' : 'bad link');
+        const fresh = await engine.refresh(job, { data, tmdbApiKey }).catch(() => null);
+        if (!fresh) return plain(502, 'the provider did not issue a playback link right now');
+        res.writeHead(302, { location: fresh, 'access-control-allow-origin': '*', 'cache-control': 'no-store' });
+        return res.end();
+      }
       let rawParts = url.pathname.replace(/^\/+/, '').replace(/\.json$/, '').split('/');
       // Settings in the install URL: /<config>/manifest.json, /<config>/catalog/...
       const RESOURCES = new Set(['', 'manifest', 'catalog', 'meta', 'stream', 'health', 'configure', 'playtest', 'providers']);
@@ -147,7 +170,7 @@ function createServer(options = {}) {
       if (parts[0] === 'stream' && parts.length === 3) {
         const [catalogue, live] = await Promise.all([
           buildStreams(parts[1], parts[2], data, { tmdbApiKey, fetchImpl, youtube: cfg.yt, apps: cfg.apps === true, fallback: false }),
-          engine ? engine.streamsFor(parts[1], parts[2], { data, tmdbApiKey, private: cfg.private === true }) : [],
+          engine ? engine.streamsFor(parts[1], parts[2], { data, tmdbApiKey, private: cfg.private === true, relayLink: relay ? (job) => relay.link(origin, job) : null }) : [],
         ]);
         // Streams that play in Nuvio first (catalogue, then live providers), links that open elsewhere last.
         const plays = (s) => Boolean(s.url || s.ytId);
@@ -160,10 +183,10 @@ function createServer(options = {}) {
       }
       return send(res, 404, { error: 'not found' });
     } catch (err) {
-      console.error(`[error] ${req.url}: ${err.stack || err.message}`);
+      console.error(`[error] ${redactUrl(req.url)}: ${err.stack || err.message}`);
       return send(res, 500, { error: 'internal error' });
     } finally {
-      if (process.env.LOG_REQUESTS === '1') console.log(`${req.method} ${req.url} ${Date.now() - started}ms`);
+      if (process.env.LOG_REQUESTS === '1') console.log(`${req.method} ${redactUrl(req.url)} ${Date.now() - started}ms`);
     }
   });
 
@@ -180,4 +203,4 @@ if (require.main === module) {
   createServer().listen(port, host, () => console.log(`Select Naija ${pkg.version} on http://${host}:${port}`));
 }
 
-module.exports = { createServer, parseExtra, buildManifest };
+module.exports = { createServer, parseExtra, buildManifest, redactUrl };

@@ -1,0 +1,43 @@
+name: FaithStream full audit (branch only)
+
+# Runs only for pushes to the provider-sprint branch (never main, no schedule). Uses the FaithStream account from the
+# repository secrets to list every FaithStream video (metadata, language value, playback, measured length), then saves the result (no tokens)
+# to this branch. Nothing is deployed: the server only follows main.
+on:
+  push:
+    branches: [provider-sprint]
+    paths: ['scripts/faithstream-audit.js', '.github/workflows/sprint-audit.yml']
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sprint-audit
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/provider-sprint'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - name: 'Every FaithStream video - metadata, language value, playback, measured length'
+        env:
+          FAITHSTREAM_EMAIL: ${{ secrets.FAITHSTREAM_EMAIL }}
+          FAITHSTREAM_PASSWORD: ${{ secrets.FAITHSTREAM_PASSWORD }}
+        run: node scripts/faithstream-audit.js
+      - name: Save the result to this branch only
+        if: always()
+        run: |
+          git config user.name "select-naija-research"
+          git config user.email "actions@users.noreply.github.com"
+          git add research/out/r52-faithstream-audit.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Sprint audit: FaithStream catalogue (branch only)"
+          git checkout -- . && git clean -fdq -- data reports
+          for i in 1 2 3; do git pull --rebase -q origin provider-sprint && git push origin HEAD:provider-sprint && break; sleep 5; done
