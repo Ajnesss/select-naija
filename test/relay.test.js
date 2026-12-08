@@ -12,7 +12,7 @@ const { writeData } = require('./helpers');
 const SECRET = 'abcdefghijklmnop1234';
 const JOB = { p: 'expiring', t: 'movie', i: 'snaija-iyalode-2025', k: 'v1|1080' };
 
-test('relay links: signed, tamper-proof, lapse after 7 days (Nuvio's longest reuse window), carry no credentials', () => {
+test('relay links: signed, tamper-proof, lapse after 7 days (the longest Nuvio reuse window), carry no credentials', () => {
   let t = 1_000_000;
   const relay = createRelay({ secret: SECRET, now: () => t });
   const link = relay.link('https://addon.example', JOB);
@@ -28,6 +28,7 @@ test('relay links: signed, tamper-proof, lapse after 7 days (Nuvio's longest reu
   assert.equal(relay.read('/r/x/y').error, 'bad link');
   // Another server (another key) cannot make links this one accepts.
   assert.equal(createRelay({ secret: 'another-key-0123456789' }).read(path).error, 'bad link');
+  assert.equal(VALID_MS, 169 * 3600e3); // Nuvio replays a saved address for at most 168 h
   t += VALID_MS + 1;
   assert.equal(relay.read(path).error, 'expired');
   // No relay without a private key.
