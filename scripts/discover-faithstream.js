@@ -28,9 +28,11 @@ const KNOWN_NIGERIAN = new Set([
   // with no country. SIMS premiered in Lagos (nollytrailers.com, "SIMS Movie Premiere", 2018).
   'stepping into maggies shoes', 'winny the boss',
 ]);
-// FaithStream names some films by an abbreviation, uploaded in numbered parts as separate "movies":
-// "SIMS 1" / "SIMS 2" are parts 1 and 2 of Stepping Into Maggie's Shoes (Deep Thots Films).
-// year and minutes: the film's own record (IMDb tt11953834: 2020, 2 h 10 min), used to check the parts add up to it.
+// FaithStream names some films by an abbreviation: "SIMS 1" is Stepping Into Maggie's Shoes (Deep Thots Films).
+// Checked with the server account on 8 Dec 2026: SIMS 1 plays 120 min (the film: IMDb tt11953834, 2020, 2 h 10 min);
+// SIMS 2 plays 77 min on its own, so it is not part 2 of the same cut but a separate upload (a sequel or another
+// film) whose identity is unconfirmed: it is not mapped, and stays out. year and minutes: the film's own record,
+// used to check the upload's running time (within 15% either way).
 const RENAMED = new Map([['sims', { name: "Stepping Into Maggie's Shoes", year: 2020, minutes: 130 }]]);
 // Mount Zion's own YouTube channels (data/channels.json: approved, owner Mount Zion Faith Ministries) carry the
 // producer's complete uploads. A FaithStream film well shorter than the producer's own upload of the same name is a
@@ -58,12 +60,13 @@ function languagesOf(x) {
   return named.length ? named : ['en'];
 }
 
-/** A numbered upload of a renamed film → { name, part }, else null. */
+/** The upload that is a renamed film ("SIMS" or "SIMS 1") → { name, part: null }; numbers above 1 → null. */
 function renamedPart(title) {
   const n = parseNumbered(tidy(title));
   const base = n ? key(n.base) : key(title);
   const film = RENAMED.get(base);
-  return film ? { name: film.name, part: n ? n.n : null } : null;
+  if (!film || (n && n.n !== 1)) return null;
+  return { name: film.name, part: null };
 }
 const NIGERIAN_TEXT = /\b(nigeria|nigerian|lagos|abuja|ibadan|enugu|kano|port harcourt|yoruba|igbo|hausa|naija|mount zion|mzfm|adeboye|kolade|temilola|adesewa|abayomi|funke|olakunle|iremoje|kunle|tunde|yemi|tolu|seun|bisi|emeka|ngozi|nkechi|chinedu|obinna|sade|dapo|ifedayo|buka)\b/i;
 const NOT_FILMS = /^(day \d+|renewed mind|daily prayers|open mic|loosed to love|positioning yourself|healing, not burdens|forgive yourself|stop the hustle|become mercy|never messy|new fix testing|gc trailer|burnng bush|moses and the burning bush|parable of the talents)/i;
@@ -205,8 +208,8 @@ async function main() {
   if (short.length) console.log(`  › left out as incomplete (under 40 min): ${short.map((t) => `${t.name} ${t.runtime}`).join(', ')}`);
   out.titles = out.titles.filter((t) => !short.includes(t));
   // A renamed film whose parts run well short of the film's recorded length is missing something: left out.
-  const cut = out.titles.filter((t) => { const r = [...RENAMED.values()].find((x) => x.name === t.name); const m = Number(String(t.runtime || '').match(/\d+/)?.[0]); return r?.minutes && (!m || m < 0.85 * r.minutes); });
-  if (cut.length) console.log(`  › left out as incomplete (shorter than the film's recorded length): ${cut.map((t) => `${t.name} ${t.runtime || '?'}`).join(', ')}`);
+  const cut = out.titles.filter((t) => { const r = [...RENAMED.values()].find((x) => x.name === t.name); const m = Number(String(t.runtime || '').match(/\d+/)?.[0]); return r?.minutes && (!m || m < 0.85 * r.minutes || m > 1.15 * r.minutes); });
+  if (cut.length) console.log(`  › left out (running time does not match the film's recorded length): ${cut.map((t) => `${t.name} ${t.runtime || '?'}`).join(', ')}`);
   out.titles = out.titles.filter((t) => !cut.includes(t));
   let lengths = new Map();
   try { lengths = producerLengths(JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'youtube.json'), 'utf8')).titles); } catch { /* no reference: keep all */ }

@@ -59,3 +59,16 @@ TvNolly (defunct), Edimulo (not launched), Dailymotion channels (in-app play nee
 | GO Africa (YWAM, Vimeo, many languages) | Owner-published; US-made documentary set in Port Harcourt | Not a Nigerian production |
 | MTV Shuga Naija | YouTube (MTV Base) and licensed platforms | YouTube / paid only |
 | nigerianmoviesonline.com | Not reachable | Offline |
+
+## Round 49c (8 Dec 2026): check with the server's FaithStream account (branch workflow, run 2, 20:41–21:45 UTC)
+- SIMS 1: playback issued, plays 120 min (no length listed). SIMS 2: plays 77 min on its own. Together 197 min,
+  against 130 min for the film (IMDb) → they are not two halves of one cut. Fix: SIMS 1 alone is Stepping Into
+  Maggie's Shoes (120 of 130 min, 92%); SIMS 2 is unidentified and stays out. The length check now works both ways
+  (within 15%).
+- Winny the Boss: plays, 55 min (listed 55). Nigerian origin probable (same "DT Movie Production" label), not
+  confirmed.
+- Relay, end to end on this branch's addon (private install, throwaway key), 10 streams over 4 films: every relay
+  link answered 302 in 0.41–0.56 s and the stream checked (playlist → variant → video). After 62 minutes the
+  original FaithStream addresses answered 401; the same relay links answered 302 with fresh addresses that checked
+  10/10. Public install: no FaithStream streams. Stream lists took 1.3–3.2 s.
+- Not checked: playback in Nuvio on a device.

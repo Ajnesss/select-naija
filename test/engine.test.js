@@ -307,9 +307,9 @@ test('FaithStream discovery parses episodes, parts and typo variants', () => {
   assert.ok(m.sameName('Love & Porridge', 'love and porridge'));
   assert.equal(m.pretty("CORPER'S LODGE"), "Corper's Lodge");
   assert.equal(m.pretty('DYING WITH THE KING'), 'Dying with the King');
-  // Deep Thots Films: "SIMS 1"/"SIMS 2" are the two parts of Stepping Into Maggie's Shoes; Winny the Boss is theirs too
-  assert.deepEqual(m.renamedPart('SIMS 1'), { name: "Stepping Into Maggie's Shoes", part: 1 });
-  assert.deepEqual(m.renamedPart('SIMS  2'), { name: "Stepping Into Maggie's Shoes", part: 2 });
+  // Deep Thots Films: "SIMS 1" is Stepping Into Maggie's Shoes; "SIMS 2" (77 min alone) is a separate, unconfirmed upload
+  assert.deepEqual(m.renamedPart('SIMS 1'), { name: "Stepping Into Maggie's Shoes", part: null });
+  assert.equal(m.renamedPart('SIMS  2'), null);
   assert.equal(m.renamedPart('Simsy 2'), null);
   assert.equal(m.renamedPart('The Peace Maker 1'), null);
   assert.ok(m.isNigerian({ description: '' }, 'WINNY THE BOSS'));

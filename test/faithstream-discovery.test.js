@@ -29,18 +29,21 @@ async function run({ playable = () => true, minutes = {} } = {}) {
   return JSON.parse(out['faithstream.json']).titles;
 }
 
-test('discovery: SIMS 1 + 2 become one film in two parts; Winny the Boss added; unknown origin left out', async () => {
-  const titles = await run({ minutes: { a1: 53, a2: 77 } });
+test('discovery: SIMS 1 is Stepping Into Maggie’s Shoes; SIMS 2 stays out; Winny the Boss added; unknown origin left out', async () => {
+  // Running times as measured with the server account on 8 Dec 2026.
+  const titles = await run({ minutes: { a1: 120, a2: 77 } });
   const sims = titles.find((t) => t.name === "Stepping Into Maggie's Shoes");
   assert.deepEqual({ id: sims.id, year: sims.year, runtime: sims.runtime, fsIds: sims.fsIds, fsParts: sims.fsParts },
-    { id: 'snaija-fs-stepping-into-maggie-s-shoes', year: 2020, runtime: '130 min', fsIds: ['a1', 'a2'], fsParts: true });
+    { id: 'snaija-fs-stepping-into-maggie-s-shoes', year: 2020, runtime: '120 min', fsIds: ['a1'], fsParts: undefined });
+  assert.equal(titles.filter((t) => /sims|maggie/i.test(t.name)).length, 1);
   assert.deepEqual(titles.find((t) => t.name === 'Winny the Boss').fsIds, ['w1']);
   assert.equal(titles.find((t) => /wounded/i.test(t.name)), undefined);
 });
 
-test('discovery: SIMS left out when a part is unplayable or the parts fall short of the film', async () => {
-  assert.equal((await run({ minutes: { a1: 20, a2: 77 } })).some((t) => /Maggie/.test(t.name)), false);
-  assert.equal((await run({ playable: (id) => id !== 'a2', minutes: { a1: 53, a2: 77 } })).some((t) => /Maggie/.test(t.name)), false);
+test('discovery: SIMS left out when unplayable or when its running time is not the film’s (±15%)', async () => {
+  assert.equal((await run({ minutes: { a1: 60, a2: 77 } })).some((t) => /Maggie/.test(t.name)), false);
+  assert.equal((await run({ minutes: { a1: 197, a2: 77 } })).some((t) => /Maggie/.test(t.name)), false);
+  assert.equal((await run({ playable: (id) => id !== 'a1', minutes: { a1: 120, a2: 77 } })).some((t) => /Maggie/.test(t.name)), false);
 });
 
 test('discovery: a FaithStream film well shorter than the producer’s own upload of that name is a partial upload', () => {
