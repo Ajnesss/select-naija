@@ -72,3 +72,22 @@ TvNolly (defunct), Edimulo (not launched), Dailymotion channels (in-app play nee
   original FaithStream addresses answered 401; the same relay links answered 302 with fresh addresses that checked
   10/10. Public install: no FaithStream streams. Stream lists took 1.3–3.2 s.
 - Not checked: playback in Nuvio on a device.
+
+## Round 52 (8 Dec 2026): full FaithStream audit with the server account (branch workflow, 22:22–22:28 UTC)
+Output: research/out/r52-faithstream-audit.json (no tokens or stream addresses).
+- 161 videos (was 152 on 29 Nov). Types as FaithStream labels them: Movies/movie 52, movie (no subtype) 23,
+  Series/series-episode 25, series_episode 19 (mostly the "Beneath the Surface" talk show), PrayerStreams 27,
+  Animations 7, Podcasts 5, Devotionals 3. FaithStream issued playback for 151; running time measured for 149.
+- Language field: "en" on all 161 videos, including prayer streams and Mount Zion's Yoruba-titled films. It is a
+  stated value, so titles carry English with source "faithstream"; it looks like a platform default and is not
+  evidence of the audio language. Missing or unrecognised values would give no language (tests), never English.
+- Offered by this branch's discovery: 30 films + 3 series (Abattoir 8 episodes, Corper's Lodge 7, Gbemi 1), all
+  playable at audit time. Changes from production: + Stepping Into Maggie's Shoes (SIMS 1, 120 min), + Winny the
+  Boss (55 min, Nigerian origin probable); − Stranded and Broken Pitcher (partial uploads), − Abattoir S2E4 (18 min).
+- Not added (no confirmed Nigerian identity or not complete): SIMS 2 (77 min, unidentified), The Peacemaker 2
+  (54 min; part 1 not playable), In The Gap 97, Triumph 99, The Ark 88, Wounded 54, Ithaca 93 (origin unknown),
+  Loosed to Love and Marry Pt2 (32 min, part 2 only); talk-show and devotional episodes (not films).
+- Title-search matches through the branch addon with the real account: the 3 same-producer films get FaithStream
+  streams (2 each); all 13 wrong or partial matches get none, including both Breaking Point (2026) films.
+- Mount Zion's own app (Amazon Appstore, iOS; Google Play listing removed June 2024): free, Mount Zion-hosted, but
+  needs a member sign-up; mountzionfilm.com → mzfm.org is still an invitation-only preview. Not usable (account).
