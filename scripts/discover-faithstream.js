@@ -24,7 +24,20 @@ const KNOWN_NIGERIAN = new Set([
   'abejoye', 'corpers lodge', 'god calling', 'my defender', 'journey in the circle', 'abattoir', 'gbemi', 'the peacemaker',
   'the kingmaker', 'dying with the king', 'ina abe aso', 'the accountant', 'recitation', 'love and porridge',
   'breaking point', // credited cast Okoligwe Macdonald, Peace Iboi, Elizabeth Okerinu (Nigerian names; FaithStream lists no country)
+  // Deep Thots Films (Lagos; Opeyemi Akintunde): FaithStream lists these as "A DT/Deep Thought Movie Production"
+  // with no country. SIMS premiered in Lagos (nollytrailers.com, "SIMS Movie Premiere", 2018).
+  'stepping into maggies shoes', 'winny the boss',
 ]);
+// FaithStream names some films by an abbreviation, uploaded in numbered parts as separate "movies":
+// "SIMS 1" / "SIMS 2" are parts 1 and 2 of Stepping Into Maggie's Shoes (Deep Thots Films).
+const RENAMED = new Map([['sims', "Stepping Into Maggie's Shoes"]]);
+/** A numbered upload of a renamed film → { name, part }, else null. */
+function renamedPart(title) {
+  const n = parseNumbered(tidy(title));
+  const base = n ? key(n.base) : key(title);
+  const name = RENAMED.get(base);
+  return name ? { name, part: n ? n.n : null } : null;
+}
 const NIGERIAN_TEXT = /\b(nigeria|nigerian|lagos|abuja|ibadan|enugu|kano|port harcourt|yoruba|igbo|hausa|naija|mount zion|mzfm|adeboye|kolade|temilola|adesewa|abayomi|funke|olakunle|iremoje|kunle|tunde|yemi|tolu|seun|bisi|emeka|ngozi|nkechi|chinedu|obinna|sade|dapo|ifedayo|buka)\b/i;
 const NOT_FILMS = /^(day \d+|renewed mind|daily prayers|open mic|loosed to love|positioning yourself|healing, not burdens|forgive yourself|stop the hustle|become mercy|never messy|new fix testing|gc trailer|burnng bush|moses and the burning bush|parable of the talents)/i;
 
@@ -83,8 +96,8 @@ async function main() {
   const films = []; // { name, fsIds, parts, x }
   const addFilm = (name, x, part) => {
     let f = films.find((y) => sameName(y.name, name));
-    if (!f) { f = { name, x, uploads: [], parts: new Map() }; films.push(f); }
-    if (part) f.parts.set(part, x.id); else f.uploads.push(x.id);
+    if (!f) { f = { name, x, uploads: [], parts: new Map(), partMinutes: [] }; films.push(f); }
+    if (part) { f.parts.set(part, x.id); f.partMinutes.push(x.minutes || 0); } else f.uploads.push(x.id);
   };
   const series = []; // { name, episodes: Map("s:e" -> {season, episode, fsId, title}), x }
 
@@ -100,6 +113,8 @@ async function main() {
       if (!s.episodes.has(k)) s.episodes.set(k, { season: ep.season, episode: ep.episode, fsId: x.id, title: `Episode ${ep.episode}` });
       continue;
     }
+    const renamed = renamedPart(title);
+    if (renamed) { addFilm(renamed.name, x, renamed.part); continue; }
     const numbered = episodic(x) ? parseNumbered(title) : null;
     if (numbered) { if (isNigerian(x, numbered.base)) addFilm(numbered.base, x, numbered.n); continue; }
     if (!filmLike(x) && !episodic(x)) continue;
@@ -112,9 +127,11 @@ async function main() {
     const name = pretty(f.name);
     const partIds = [...f.parts.entries()].sort((a, b) => a[0] - b[0]).map(([, id]) => id);
     const isParts = partIds.length > 1 && !f.uploads.length;
+    // A film in parts runs for all its parts together; if any part's length is unknown it is read from the playlists.
+    const minutes = isParts ? (f.partMinutes.every((m) => m) ? f.partMinutes.reduce((a, b) => a + b, 0) : 0) : f.x.minutes;
     out.titles.push({
       id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'movie', name, year: f.x.year || null,
-      runtime: f.x.minutes ? `${f.x.minutes} min` : undefined,
+      runtime: minutes ? `${minutes} min` : undefined,
       description: f.x.description && !/uploaded without metadata|description here/i.test(f.x.description) ? f.x.description : undefined,
       poster: f.x.poster || undefined, languages: ['en'], genres: ['Faith', 'Drama'], live: ['faithstream'],
       fsIds: isParts ? partIds : [...f.uploads, ...partIds], ...(isParts ? { fsParts: true } : {}),
@@ -169,4 +186,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((err) => { console.error(err); process.exit(1); });
-module.exports = { parseEpisode, parseNumbered, sameName, pretty, isNigerian };
+module.exports = { parseEpisode, parseNumbered, sameName, pretty, isNigerian, renamedPart };

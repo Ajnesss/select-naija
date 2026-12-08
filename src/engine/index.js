@@ -138,19 +138,42 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
   async function run(request, opts = {}) {
     const settled = await Promise.allSettled(mods.map((m) => runOne(m, request, opts)));
     const reports = settled.map((x, i) => (x.status === 'fulfilled' ? x.value : { provider: mods[i].key, status: 'error', error: String(x.reason), results: [], matches: [], steps: [], ms: 0 }));
-    const streams = finalize(reports.flatMap((r) => r.results.map((res) => build(res))));
+    // Providers whose links expire (config `relay: true`) are handed to Nuvio as relay links (src/engine/relay.js)
+    // when the caller can make them; copies, so the cached report keeps the provider's own addresses.
+    const viaRelay = (res) => (opts.relayLink && settings[res.provider]?.relay && res.relayKey && request.requestId
+      ? { ...res, url: opts.relayLink({ p: res.provider, t: request.type, i: request.requestId, k: res.relayKey }) } : res);
+    const streams = finalize(reports.flatMap((r) => r.results.map((res) => build(viaRelay(res)))));
     return { streams, reports };
   }
 
+  /**
+   * For the relay: looks one stream up again (provider p, Nuvio request id i, stream k) and returns its current
+   * address, or null. Uses the engine's cache (links kept only while 20+ minutes remain), then one fresh lookup.
+   */
+  async function refresh(job, { data, tmdbApiKey } = {}) {
+    const m = mods.find((x) => x.key === job.p);
+    if (!m || !settings[m.key]?.relay) return null;
+    const request = await resolveRequest(job.t, job.i, { data, fetchImpl, tmdbApiKey });
+    if (!request || request.source !== 'catalogue') return null;
+    const req = { ...request, private: true };
+    for (const useCache of [true, false]) {
+      const report = await runOne(m, req, { useCache });
+      const hit = report.results.find((r) => r.relayKey === job.k);
+      if (hit) return hit.url;
+      if (report.status === 'error' || report.status === 'skipped' || report.status === 'paused') return null;
+    }
+    return null;
+  }
+
   /** For the addon: Nuvio's (type, id) → stream objects. Never throws; capped by totalTimeoutMs. */
-  async function streamsFor(type, id, { data, tmdbApiKey, private: isPrivate = false } = {}) {
+  async function streamsFor(type, id, { data, tmdbApiKey, private: isPrivate = false, relayLink = null } = {}) {
     if (!mods.length) return [];
     try {
       return await withTimeout((async () => {
         const request = await resolveRequest(type, id, { data, fetchImpl, tmdbApiKey });
         // Select Naija answers only for titles in its own (Nigerian) catalogue.
         if (!request || request.source !== 'catalogue') return [];
-        return (await run({ ...request, private: isPrivate })).streams;
+        return (await run({ ...request, private: isPrivate, requestId: id }, { relayLink: isPrivate ? relayLink : null })).streams;
       })(), engineCfg.totalTimeoutMs, 'live providers');
     } catch (err) {
       console.error(`[providers] ${type}/${id}: ${err.message}`);
@@ -158,7 +181,8 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
     }
   }
 
-  const status = () => mods.map((m) => ({ provider: m.key, name: settings[m.key]?.name || m.key, types: m.types, ...h(m.key), pausedUntil: h(m.key).pausedUntil ? new Date(h(m.key).pausedUntil).toISOString() : null }));
+  const configured = (m) => Object.values(settings[m.key]?.auth || {}).every((name) => Boolean(env[name]));
+  const status = () => mods.map((m) => ({ provider: m.key, name: settings[m.key]?.name || m.key, types: m.types, configured: configured(m), privateOnly: Boolean(m.private), relay: Boolean(settings[m.key]?.relay), ...h(m.key), pausedUntil: h(m.key).pausedUntil ? new Date(h(m.key).pausedUntil).toISOString() : null }));
 
   async function coverage() {
     const out = [];
@@ -181,7 +205,7 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
     }));
   }
 
-  return { run, runOne, streamsFor, status, coverage, warm, providers: mods.map((m) => m.key), settings };
+  return { run, runOne, refresh, streamsFor, status, coverage, warm, providers: mods.map((m) => m.key), settings };
 }
 
 module.exports = { createEngine, loadModules, settingsFor, withTimeout, PROVIDERS_DIR };

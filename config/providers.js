@@ -8,6 +8,7 @@
 //   headers     — sent with every request to the provider
 //   auth        — names of environment variables holding credentials for providers that need a (legitimate) login
 //   cacheHours  — how long a successful result for one title is reused
+//   relay       — the provider's links expire: private installs get relay links instead (src/engine/relay.js)
 module.exports = {
   engine: {
     providerTimeoutMs: 8000,
@@ -46,6 +47,7 @@ module.exports = {
       auth: { email: 'FAITHSTREAM_EMAIL', password: 'FAITHSTREAM_PASSWORD' },
       cacheHours: 0.75, // playback URLs expire after an hour (cache also stops 20 min before a link's expiry)
       validate: true, // check each stream (playlist → variant → segments) before handing it to Nuvio
+      relay: true, // links expire after an hour: Nuvio gets relay links that fetch a fresh one on every start/resume
     },
     template: {
       name: 'Template',
