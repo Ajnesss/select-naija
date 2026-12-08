@@ -42,3 +42,14 @@ test('discovery: SIMS left out when a part is unplayable or the parts fall short
   assert.equal((await run({ minutes: { a1: 20, a2: 77 } })).some((t) => /Maggie/.test(t.name)), false);
   assert.equal((await run({ playable: (id) => id !== 'a2', minutes: { a1: 53, a2: 77 } })).some((t) => /Maggie/.test(t.name)), false);
 });
+
+test('discovery: a FaithStream film well shorter than the producer’s own upload of that name is a partial upload', () => {
+  const lengths = discovery.producerLengths([
+    { type: 'movie', name: 'Broken Pitcher', runtime: '121 min', channelName: 'Damilola Mike-Bamiloye' },
+    { type: 'movie', name: 'Youthful Lust', runtime: '98 min', channelName: 'Damilola Mike-Bamiloye' },
+    { type: 'movie', name: 'Broken Pitcher', runtime: '30 min', channelName: 'Someone Else TV' }, // not the producer
+  ]);
+  assert.match(discovery.partialAgainstProducer('BROKEN PITCHER', 94, lengths), /94 of 121/);
+  assert.equal(discovery.partialAgainstProducer('Youthful Lust', 92, lengths), null); // 94%: same film, kept
+  assert.equal(discovery.partialAgainstProducer('Recitation', 88, lengths), null); // no producer upload to compare
+});

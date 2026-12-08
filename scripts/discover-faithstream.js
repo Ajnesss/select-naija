@@ -32,6 +32,25 @@ const KNOWN_NIGERIAN = new Set([
 // "SIMS 1" / "SIMS 2" are parts 1 and 2 of Stepping Into Maggie's Shoes (Deep Thots Films).
 // year and minutes: the film's own record (IMDb tt11953834: 2020, 2 h 10 min), used to check the parts add up to it.
 const RENAMED = new Map([['sims', { name: "Stepping Into Maggie's Shoes", year: 2020, minutes: 130 }]]);
+// Mount Zion's own YouTube channels (data/channels.json: approved, owner Mount Zion Faith Ministries) carry the
+// producer's complete uploads. A FaithStream film well shorter than the producer's own upload of the same name is a
+// partial upload (e.g. Broken Pitcher 94 min vs 121 min on Damilola Mike-Bamiloye's channel), not the film.
+const PRODUCER_CHANNELS = new Set(['Damilola Mike-Bamiloye', 'MOUNTZIONFILMS', 'Kingdom Mount Zion Movies']);
+function producerLengths(titles) {
+  const out = new Map();
+  for (const t of titles || []) {
+    if (t.type !== 'movie' || !PRODUCER_CHANNELS.has(t.channelName)) continue;
+    const m = Number(String(t.runtime || '').match(/\d+/)?.[0]);
+    if (m) out.set(key(t.name), Math.max(out.get(key(t.name)) || 0, m));
+  }
+  return out;
+}
+/** "partial: …" when the producer's own upload of this name runs ≥ 1/0.85 times longer, else null. */
+function partialAgainstProducer(name, minutes, lengths) {
+  const full = lengths.get(key(name));
+  return full && minutes && minutes < 0.85 * full ? `partial: ${minutes} of ${full} min (producer's own upload)` : null;
+}
+
 /** A numbered upload of a renamed film → { name, part }, else null. */
 function renamedPart(title) {
   const n = parseNumbered(tidy(title));
@@ -182,6 +201,11 @@ async function main() {
   const cut = out.titles.filter((t) => { const r = [...RENAMED.values()].find((x) => x.name === t.name); const m = Number(String(t.runtime || '').match(/\d+/)?.[0]); return r?.minutes && (!m || m < 0.85 * r.minutes); });
   if (cut.length) console.log(`  › left out as incomplete (shorter than the film's recorded length): ${cut.map((t) => `${t.name} ${t.runtime || '?'}`).join(', ')}`);
   out.titles = out.titles.filter((t) => !cut.includes(t));
+  let lengths = new Map();
+  try { lengths = producerLengths(JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'youtube.json'), 'utf8')).titles); } catch { /* no reference: keep all */ }
+  const partial = out.titles.filter((t) => t.type === 'movie' && !t.fsParts && partialAgainstProducer(t.name, Number(String(t.runtime || '').match(/\d+/)?.[0]), lengths));
+  if (partial.length) console.log(`  › left out as partial uploads: ${partial.map((t) => `${t.name} (${partialAgainstProducer(t.name, Number(String(t.runtime).match(/\d+/)[0]), lengths)})`).join(', ')}`);
+  out.titles = out.titles.filter((t) => !partial.includes(t));
   console.log(`  › ${dropped} listed video(s) not playable on FaithStream right now; left out`);
   fs.writeFileSync(path.join(__dirname, '..', 'data', 'faithstream.json'), `${JSON.stringify(out, null, 1)}\n`);
   const nFilms = out.titles.filter((t) => t.type === 'movie').length;
@@ -191,4 +215,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((err) => { console.error(err); process.exit(1); });
-module.exports = { parseEpisode, parseNumbered, sameName, pretty, isNigerian, renamedPart, main };
+module.exports = { parseEpisode, parseNumbered, sameName, pretty, isNigerian, renamedPart, producerLengths, partialAgainstProducer, main };
