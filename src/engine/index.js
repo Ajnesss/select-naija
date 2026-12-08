@@ -44,6 +44,15 @@ function loadModules(dir) {
   return mods;
 }
 
+/** Why a name-matched stream is not this title, judged by running time, or null when it may be. */
+function runtimeMismatch(r, request) {
+  const want = request.minutes;
+  const got = r.validation?.durationMinutes;
+  if (!want || !got || r.identity === 'id' || r.part || r.partCount) return null;
+  const diff = Math.abs(got - want);
+  return diff > Math.max(10, 0.15 * want) ? `runs ${Math.round(got)} min, the title ${want} min` : null;
+}
+
 function withTimeout(promise, ms, label) {
   let timer;
   return Promise.race([
@@ -112,6 +121,16 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
         }));
         const before = report.results.length;
         if (!verify) report.results = report.results.filter((r) => r.validation.ok || /timed out/.test(r.validation.reason || ''));
+        // Identity by running time (Select DE's identity.js): a stream found by title search whose measured length
+        // is far from the title's own (more than 15% and 10 minutes apart) is another film with the same name.
+        // Parts and streams tied to the title by provider id are exempt.
+        report.results = report.results.filter((r) => {
+          const off = runtimeMismatch(r, request);
+          if (!off) return true;
+          report.steps.push(`${verify ? 'would leave out' : 'left out'} ${r.title || ''} ${r.quality || ''}: ${off}`.trim());
+          if (verify) { r.verified = { ...r.verified, ok: false, status: `different film? ${off}` }; return true; }
+          return false;
+        });
         report.dropped = before - report.results.length;
       }
       st.ok += 1; st.consecutive = 0; st.lastOkAt = new Date(now()).toISOString();

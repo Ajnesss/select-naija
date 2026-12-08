@@ -174,7 +174,9 @@ module.exports = {
           headers: { Referer: `${SITE}/`, Origin: SITE },
           expiresAt: p.data.expiresAt || null,
           groupKey: `${parts.length > 1 ? 'parts' : x.id}|${ch.quality || 'auto'}`,
-          relayKey: `${x.id}|${ch.quality || 'auto'}`, // which stream a relay link stands for (src/engine/relay.js)
+          relayKey: `${x.id}|${ch.quality || 'auto'}`,
+          // 'id': the catalogue title was built from these FaithStream videos; 'name': found by title search.
+          identity: request.fsIds?.length || request.fsEpisodes?.length ? 'id' : 'name', // which stream a relay link stands for (src/engine/relay.js)
           note: [request.fsIds?.length > 1 && !request.fsParts ? `upload ${request.fsIds.indexOf(x.id) + 1} of ${request.fsIds.length}` : '', ch.note, 'free, no adverts (donation-funded)'].filter(Boolean).join(' · '),
         });
       }
