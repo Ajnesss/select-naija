@@ -186,21 +186,50 @@ test('engine.refresh: a quick relay lookup is not reused by the stream list (whi
   assert.equal(state.lookups, 2);
 });
 
-test('engine: a stream found by title search whose running time is far from the title is left out', async () => {
-  const { createEngine: make } = require('../src/engine');
-  const playlist = (mins) => `#EXTM3U\n#EXT-X-TARGETDURATION:600\n${Array.from({ length: mins / 10 }, (_, i) => `#EXTINF:600,\nseg${i}.ts`).join('\n')}\n#EXT-X-ENDLIST\n`;
+test('engine: title-search streams need running-time evidence; provider-id streams are exempt', async () => {
+  const { createEngine: make, runtimeMismatch: off } = require('../src/engine');
+  const R = (got, extra = {}) => ({ identity: 'name', validation: { durationMinutes: got }, ...extra });
+  const t = (minutes) => ({ minutes });
+  // Same film: within 5% / 4 min.
+  assert.equal(off(R(96), t(95)), null); // Journey in the Circle: 95 vs 96
+  assert.equal(off(R(124), t(120)), null); // 4 min on 120
+  assert.equal(off(R(30), t(28)), null); // short film: 4-minute floor
+  // Different cut or extended edition beyond 5%: only with same-producer evidence, up to 15% / 10 min.
+  assert.match(off(R(92), t(98)), /allowed ±5/); // 6 min on 98, no producer evidence → out
+  assert.equal(off(R(92, { sameProducer: true }), t(98)), null); // Youthful Lust (Mount Zion on both) → kept
+  assert.equal(off(R(138, { sameProducer: true }), t(120)), null); // extended edition +15%
+  assert.match(off(R(94, { sameProducer: true }), t(121)), /allowed ±18/); // Broken Pitcher: partial upload → out
+  // Wrong films with the same name.
+  assert.match(off(R(61), t(71)), /allowed ±4/); // Breaking Point (2022, 61 min) vs another Breaking Point (71)
+  assert.match(off(R(61), t(135)), /61 min/); // alias match to a different film
+  // Trailers, fragments.
+  assert.match(off(R(3), t(90)), /3 min/);
+  assert.match(off(R(10, { sameProducer: true }), t(50)), /10 min/); // Haunted fragment
+  // No evidence → not confirmed (no title-only matches).
+  assert.match(off(R(null), t(90)), /no running time/);
+  assert.match(off(R(90), t(null)), /no running time/);
+  assert.match(off(R(45, { part: 2, partCount: 2 }), t(90)), /part of a film/);
+  // Episodes: the episode's own running time.
+  assert.equal(off(R(44), t(45)), null);
+  assert.match(off(R(22), t(45)), /22 min/);
+  // Provider-id streams (catalogue title built from / merged with these videos): exempt, parts included.
+  assert.equal(off({ identity: 'id', validation: { durationMinutes: 45 }, part: 1, partCount: 2 }, t(130)), null);
+  assert.equal(off({ validation: { durationMinutes: 45 } }, t(130)), null); // providers that do not search by title
+
+  // Through the engine: wrong-length title-search streams never reach Nuvio.
+  const playlist = (mins) => `#EXTM3U\n#EXT-X-TARGETDURATION:600\n${Array.from({ length: mins / 2 }, (_, i) => `#EXTINF:120,\nseg${i}.ts`).join('\n')}\n#EXT-X-ENDLIST\n`;
   const fetchImpl = async (url) => {
     const m = String(url).match(/len(\d+)/);
     if (String(url).endsWith('.m3u8')) return new Response(playlist(Number(m[1])), { status: 200, headers: { 'content-type': 'application/vnd.apple.mpegurl' } });
     const b = Buffer.alloc(376); b[0] = 0x47; b[188] = 0x47; return new Response(b, { status: 206 });
   };
   const provider = (identity) => ({ key: 'p', types: ['movie'], async resolve() {
-    return [{ title: 'Iyalode', url: 'https://cdn.example/len120/a.m3u8', identity }, { title: 'Iyalode', url: 'https://cdn.example/len40/b.m3u8', identity }, { title: 'Iyalode', url: 'https://cdn.example/len40/c.m3u8', identity, part: 1, partCount: 3 }];
+    return [{ title: 'Iyalode', url: 'https://cdn.example/len118/a.m3u8', identity }, { title: 'Iyalode', url: 'https://cdn.example/len40/b.m3u8', identity }];
   } });
   const cfg = { engine: { providerTimeoutMs: 3000, totalTimeoutMs: 4000, failureThreshold: 3, pauseMinutes: 10, negativeCacheMinutes: 30 }, providers: { p: { name: 'P', enabled: true, validate: true } } };
-  const d = { byId: new Map([['snaija-iyalode-2025', { id: 'snaija-iyalode-2025', type: 'movie', name: 'Iyalode', year: 2025, runtime: '118 min' }]]), alias: new Map() };
+  const d = { byId: new Map([['snaija-iyalode-2025', { id: 'snaija-iyalode-2025', type: 'movie', name: 'Iyalode', year: 2025, runtime: '120 min' }]]), alias: new Map() };
   const byName = await make({ config: cfg, env: {}, providers: [provider('name')], fetchImpl }).streamsFor('movie', 'snaija-iyalode-2025', { data: d });
-  assert.deepEqual(byName.map((s) => s.url), ['https://cdn.example/len120/a.m3u8', 'https://cdn.example/len40/c.m3u8']); // 40-min "film" out; a part stays
+  assert.deepEqual(byName.map((s) => s.url), ['https://cdn.example/len118/a.m3u8']);
   const byId = await make({ config: cfg, env: {}, providers: [provider('id')], fetchImpl }).streamsFor('movie', 'snaija-iyalode-2025', { data: d });
-  assert.equal(byId.length, 3); // tied by provider id: kept
+  assert.equal(byId.length, 2);
 });

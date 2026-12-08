@@ -117,7 +117,7 @@ async function resolveRequest(type, requestId, { data, fetchImpl = fetch, tmdbAp
     // Expected running time (minutes), for the engine's running-time check on name-matched streams.
     const ep = type === 'series' ? (local.videos || []).find((v) => v.season === ref.season && v.episode === ref.episode) : null;
     const minutes = type === 'series' ? (ep?.minutes || null) : (Number(String(local.runtime || '').match(/\d+/)?.[0]) || null);
-    return { ...base, minutes, id: local.id, imdb: /^tt/.test(local.id) ? local.id : local.imdbId || null, name: local.name, aliases: local.aliases || [], year: local.year || null, languages: local.languages || [], fsIds: local.fsIds || null, fsParts: local.fsParts || false, fsEpisodes: (local.videos || []).filter((v) => v.fsId).map((v) => ({ season: v.season, episode: v.episode, fsId: v.fsId, title: v.title })), live: local.live || null, source: 'catalogue' };
+    return { ...base, minutes, channelName: local.channelName || null, id: local.id, imdb: /^tt/.test(local.id) ? local.id : local.imdbId || null, name: local.name, aliases: local.aliases || [], year: local.year || null, languages: local.languages || [], fsIds: local.fsIds || null, fsParts: local.fsParts || false, fsEpisodes: (local.videos || []).filter((v) => v.fsId).map((v) => ({ season: v.season, episode: v.episode, fsId: v.fsId, title: v.title })), live: local.live || null, source: 'catalogue' };
   }
   const key = `${type}:${ref.kind}:${ref.id}`;
   if (cache.has(key)) return { ...base, ...cache.get(key) };

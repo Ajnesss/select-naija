@@ -44,13 +44,24 @@ function loadModules(dir) {
   return mods;
 }
 
-/** Why a name-matched stream is not this title, judged by running time, or null when it may be. */
+/**
+ * Why a stream found by title search is not this title, or null when its running time confirms it.
+ * Streams tied to the title by provider id (identity 'id': the catalogue title was built from, or merged with, those
+ * provider videos after the same checks at catalogue time) are exempt. A title-search stream needs running-time
+ * evidence, like a catalogue merge (src/data.js sameWork):
+ *   - within 5% or 4 minutes (whichever is larger) of the title's running time, or
+ *   - within 15% or 10 minutes when the provider confirms the same producer (sameProducer);
+ *   - no running time on either side, or a part of a film, cannot be confirmed: left out (no title-only matches).
+ */
 function runtimeMismatch(r, request) {
+  if (r.identity !== 'name') return null;
   const want = request.minutes;
   const got = r.validation?.durationMinutes;
-  if (!want || !got || r.identity === 'id' || r.part || r.partCount) return null;
+  if (r.part || r.partCount) return 'a part of a film found by title search: cannot be confirmed by running time';
+  if (!want || !got) return `no running time to confirm a title-search match (title ${want || '?'} min, stream ${got || '?'} min)`;
   const diff = Math.abs(got - want);
-  return diff > Math.max(10, 0.15 * want) ? `runs ${Math.round(got)} min, the title ${want} min` : null;
+  const allowed = r.sameProducer ? Math.max(10, 0.15 * want) : Math.max(4, 0.05 * want);
+  return diff > allowed ? `runs ${Math.round(got)} min, the title ${want} min (allowed ±${Math.round(allowed)}${r.sameProducer ? ', same producer' : ''})` : null;
 }
 
 function withTimeout(promise, ms, label) {
@@ -243,4 +254,4 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
   return { run, runOne, refresh, streamsFor, status, coverage, warm, providers: mods.map((m) => m.key), settings };
 }
 
-module.exports = { createEngine, loadModules, settingsFor, withTimeout, PROVIDERS_DIR };
+module.exports = { createEngine, loadModules, settingsFor, withTimeout, runtimeMismatch, PROVIDERS_DIR };
