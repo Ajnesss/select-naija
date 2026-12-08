@@ -51,6 +51,13 @@ function partialAgainstProducer(name, minutes, lengths) {
   return full && minutes && minutes < 0.85 * full ? `partial: ${minutes} of ${full} min (producer's own upload)` : null;
 }
 
+// FaithStream's own language field, when it names a Nigerian language (it is often empty: English is the default).
+const LANG = [[/yoruba|^yo$/i, 'yo'], [/igbo|^ig$/i, 'ig'], [/hausa|^ha$/i, 'ha'], [/pidgin|^pcm$/i, 'pcm']];
+function languagesOf(x) {
+  const named = LANG.filter(([re]) => re.test(String(x?.language || '').trim())).map(([, code]) => code);
+  return named.length ? named : ['en'];
+}
+
 /** A numbered upload of a renamed film → { name, part }, else null. */
 function renamedPart(title) {
   const n = parseNumbered(tidy(title));
@@ -153,14 +160,14 @@ async function main() {
       id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'movie', name, year: f.x.year || [...RENAMED.values()].find((r) => r.name === f.name)?.year || null,
       runtime: minutes ? `${minutes} min` : undefined,
       description: f.x.description && !/uploaded without metadata|description here/i.test(f.x.description) ? f.x.description : undefined,
-      poster: f.x.poster || undefined, languages: ['en'], genres: ['Faith', 'Drama'], live: ['faithstream'],
+      poster: f.x.poster || undefined, languages: languagesOf(f.x), genres: ['Faith', 'Drama'], live: ['faithstream'],
       fsIds: isParts ? partIds : [...f.uploads, ...partIds], ...(isParts ? { fsParts: true } : {}),
     });
   }
   for (const s of series) {
     const videos = [...s.episodes.values()].sort((a, b) => a.season - b.season || a.episode - b.episode);
     const name = pretty(s.name).replace(/^Coprers|^Corpers/i, "Corper's");
-    out.titles.push({ id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'series', name, poster: s.x.poster || undefined, languages: ['en'], genres: ['Faith', 'Drama'], live: ['faithstream'], videos });
+    out.titles.push({ id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'series', name, poster: s.x.poster || undefined, languages: languagesOf(s.x), genres: ['Faith', 'Drama'], live: ['faithstream'], videos });
   }
   // Keep only videos FaithStream will actually play (some uploads are listed but not playable yet).
   let dropped = 0;
@@ -215,4 +222,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((err) => { console.error(err); process.exit(1); });
-module.exports = { parseEpisode, parseNumbered, sameName, pretty, isNigerian, renamedPart, producerLengths, partialAgainstProducer, main };
+module.exports = { parseEpisode, parseNumbered, sameName, pretty, isNigerian, renamedPart, languagesOf, producerLengths, partialAgainstProducer, main };
