@@ -53,11 +53,12 @@ function partialAgainstProducer(name, minutes, lengths) {
   return full && minutes && minutes < 0.85 * full ? `partial: ${minutes} of ${full} min (producer's own upload)` : null;
 }
 
-// FaithStream's own language field, when it names a Nigerian language (it is often empty: English is the default).
-const LANG = [[/yoruba|^yo$/i, 'yo'], [/igbo|^ig$/i, 'ig'], [/hausa|^ha$/i, 'ha'], [/pidgin|^pcm$/i, 'pcm']];
+// FaithStream's own language field. Mapped only when it names a language; when it is missing or unrecognised the
+// title gets no language (shown as "language not stated"), never English by default.
+const LANG = [[/^(english|eng|en)$/i, 'en'], [/^(yoruba|yor|yo)$/i, 'yo'], [/^(igbo|ibo|ig)$/i, 'ig'], [/^(hausa|hau|ha)$/i, 'ha'], [/^(nigerian )?pidgin$|^pcm$/i, 'pcm']];
 function languagesOf(x) {
-  const named = LANG.filter(([re]) => re.test(String(x?.language || '').trim())).map(([, code]) => code);
-  return named.length ? named : ['en'];
+  const values = (Array.isArray(x?.language) ? x.language : String(x?.language ?? '').split(/[,/;&]|\band\b/)).map((v) => String(v).trim()).filter(Boolean);
+  return [...new Set(values.map((v) => LANG.find(([re]) => re.test(v))?.[1]).filter(Boolean))];
 }
 
 /** The upload that is a renamed film ("SIMS" or "SIMS 1") → { name, part: null }; numbers above 1 → null. */
@@ -163,14 +164,14 @@ async function main() {
       id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'movie', name, year: f.x.year || [...RENAMED.values()].find((r) => r.name === f.name)?.year || null,
       runtime: minutes ? `${minutes} min` : undefined,
       description: f.x.description && !/uploaded without metadata|description here/i.test(f.x.description) ? f.x.description : undefined,
-      poster: f.x.poster || undefined, languages: languagesOf(f.x), genres: ['Faith', 'Drama'], live: ['faithstream'],
+      poster: f.x.poster || undefined, languages: languagesOf(f.x), languageFrom: languagesOf(f.x).length ? 'faithstream' : 'not stated', genres: ['Faith', 'Drama'], live: ['faithstream'],
       fsIds: isParts ? partIds : [...f.uploads, ...partIds], ...(isParts ? { fsParts: true } : {}),
     });
   }
   for (const s of series) {
     const videos = [...s.episodes.values()].sort((a, b) => a.season - b.season || a.episode - b.episode);
     const name = pretty(s.name).replace(/^Coprers|^Corpers/i, "Corper's");
-    out.titles.push({ id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'series', name, poster: s.x.poster || undefined, languages: languagesOf(s.x), genres: ['Faith', 'Drama'], live: ['faithstream'], videos });
+    out.titles.push({ id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'series', name, poster: s.x.poster || undefined, languages: languagesOf(s.x), languageFrom: languagesOf(s.x).length ? 'faithstream' : 'not stated', genres: ['Faith', 'Drama'], live: ['faithstream'], videos });
   }
   // Keep only videos FaithStream will actually play (some uploads are listed but not playable yet).
   let dropped = 0;

@@ -57,9 +57,13 @@ test('discovery: a FaithStream film well shorter than the producer’s own uploa
   assert.equal(discovery.partialAgainstProducer('Recitation', 88, lengths), null); // no producer upload to compare
 });
 
-test('discovery: languages come from FaithStream’s own language field, English when it names none', () => {
+test('discovery: languages come only from FaithStream’s own language field; missing or unknown is not English', () => {
   assert.deepEqual(discovery.languagesOf({ language: 'Yoruba' }), ['yo']);
   assert.deepEqual(discovery.languagesOf({ language: 'yo' }), ['yo']);
   assert.deepEqual(discovery.languagesOf({ language: 'English' }), ['en']);
-  assert.deepEqual(discovery.languagesOf({ language: null }), ['en']);
+  assert.deepEqual(discovery.languagesOf({ language: 'English, Yoruba' }), ['en', 'yo']);
+  assert.deepEqual(discovery.languagesOf({ language: ['Hausa'] }), ['ha']);
+  assert.deepEqual(discovery.languagesOf({ language: null }), []);
+  assert.deepEqual(discovery.languagesOf({ language: 'Swahili' }), []);
+  assert.deepEqual(discovery.languagesOf({ language: 'Yorubaland stories' }), []); // no loose matches
 });
