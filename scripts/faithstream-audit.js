@@ -29,9 +29,32 @@ async function main() {
     });
   }
   await discovery.main();
+
+  // Title-search matches through this branch's addon (private install, throwaway key): which catalogue films get a
+  // FaithStream stream. Expected: only the three Mount Zion films; never either Breaking Point (2026) film.
+  const crypto = require('crypto');
+  const key = crypto.randomBytes(24).toString('base64url');
+  const { createServer } = require('../src/server');
+  const server = createServer({ privateKey: key });
+  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  const base = `http://127.0.0.1:${server.address().port}`;
+  const cfg = Buffer.from(JSON.stringify({ langs: ['en', 'yo'], rows: [], yt: 'nuvio', apps: false, k: key })).toString('base64url');
+  const MATCHES = {
+    keep: ['snaija-yt-youthful-lust-2022', 'snaija-yt-journey-in-a-circle-2022', 'snaija-yt-ina-abe-aso-2016'],
+    exclude: ['tt23849124', 'snaija-yt-the-manager-2022', 'snaija-yt-the-wounded-2023', 'snaija-yt-wounded-2020', 'snaija-yt-stranded-2023', 'snaija-yt-enoch-2023', 'snaija-yt-haunted-2022', 'snaija-yt-stalker-2022', 'snaija-yt-broken-pitcher-2018', 'snaija-yt-dying-with-the-king-2018', 'snaija-yt-breaking-point-2026', 'snaija-yt-obara-2026', 'snaija-yt-breaking-point-2026-3'],
+  };
+  const titleSearch = [];
+  for (const [expect, ids] of Object.entries(MATCHES)) {
+    for (const id of ids) {
+      const streams = (await (await fetch(`${base}/${cfg}/stream/movie/${encodeURIComponent(id)}.json`, { headers: { 'x-forwarded-proto': 'http' } })).json()).streams || [];
+      const fsStreams = streams.filter((x) => /faithstream/i.test(`${x.name} ${x.title} ${x.description}`));
+      titleSearch.push({ id, expect, faithStreamStreams: fsStreams.length, ok: expect === 'keep' ? fsStreams.length > 0 : fsStreams.length === 0, otherStreams: streams.length - fsStreams.length });
+    }
+  }
+  server.close();
   const list = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'faithstream.json'), 'utf8')).titles;
   const out = {
-    ranAt: new Date().toISOString(), videos: videos.length, languages,
+    ranAt: new Date().toISOString(), videos: videos.length, languages, titleSearch,
     offered: list.map((t) => ({ id: t.id, type: t.type, name: t.name, runtime: t.runtime, languages: t.languages, uploads: t.fsIds?.length, episodes: t.videos?.map((v) => `S${v.season}E${v.episode}:${v.minutes || '?'}`) })),
     all: videos,
   };
