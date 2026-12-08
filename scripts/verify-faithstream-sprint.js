@@ -44,6 +44,8 @@ async function main() {
   const server = createServer({ privateKey: key });
   await new Promise((r) => server.listen(0, '127.0.0.1', r));
   const base = `http://127.0.0.1:${server.address().port}`;
+  // The addon builds its own links from X-Forwarded-Proto (https behind the real server); here it is plain http.
+  const local = { headers: { 'x-forwarded-proto': 'http' } };
   const cfg = Buffer.from(JSON.stringify({ langs: ['en'], rows: [], yt: 'nuvio', apps: false, k: key })).toString('base64url');
   const relayLinks = [];
   for (const name of [...NEW, ...CONTROLS]) {
@@ -52,7 +54,7 @@ async function main() {
     out.titles.push(row);
     if (!t) continue;
     const started = Date.now();
-    const streams = (await (await fetch(`${base}/${cfg}/stream/movie/${encodeURIComponent(t.id)}.json`)).json()).streams || [];
+    const streams = (await (await fetch(`${base}/${cfg}/stream/movie/${encodeURIComponent(t.id)}.json`, local)).json()).streams || [];
     row.listMs = Date.now() - started;
     for (const s of streams.filter((x) => x.url && x.url.includes('/r/'))) {
       const r0 = Date.now();
@@ -63,7 +65,7 @@ async function main() {
       if (location) relayLinks.push({ name, relay: s.url, upstream: location, headers: s.behaviorHints?.proxyHeaders?.request || HEADERS });
     }
     // Public install: FaithStream must not appear.
-    const pub = (await (await fetch(`${base}/stream/movie/${encodeURIComponent(t.id)}.json`)).json()).streams || [];
+    const pub = (await (await fetch(`${base}/stream/movie/${encodeURIComponent(t.id)}.json`, local)).json()).streams || [];
     row.publicInstallFaithStreamStreams = pub.filter((x) => /faithstream/i.test(`${x.name} ${x.title} ${x.description}`)).length;
   }
 
