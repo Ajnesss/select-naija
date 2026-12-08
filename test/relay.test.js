@@ -80,6 +80,8 @@ test('engine.refresh: reuses a link with time left, fetches a fresh one once it 
   let t = Date.parse('2026-12-08T12:00:00Z');
   const state = { lookups: 0, now: () => t };
   const engine = createEngine({ config: config(true), env: {}, providers: [expiringProvider(state)], now: () => t });
+  // Nuvio lists the streams first (checked and cached), then the player opens the relay link.
+  await engine.streamsFor('movie', 'snaija-iyalode-2025', { data, private: true, relayLink: (j) => `r/${j.k}` });
   const first = await engine.refresh(JOB, { data });
   assert.equal(first, 'https://cdn.example/v1_1080p.m3u8?token=t1');
   t += 30 * 60000; // 30 minutes later: 30 left, more than the 20-minute margin → same link, no new lookup
@@ -87,6 +89,10 @@ test('engine.refresh: reuses a link with time left, fetches a fresh one once it 
   assert.equal(state.lookups, 1);
   t += 15 * 60000; // 45 minutes after issue: inside the margin → a fresh link
   assert.equal(await engine.refresh(JOB, { data }), 'https://cdn.example/v1_1080p.m3u8?token=t2');
+  // The player asking again (a retry, or the 480p stream) uses that fresh lookup, without another one.
+  assert.equal(await engine.refresh(JOB, { data }), 'https://cdn.example/v1_1080p.m3u8?token=t2');
+  assert.equal(await engine.refresh({ ...JOB, k: 'v1|480' }, { data }), 'https://cdn.example/v1_480p.m3u8?token=t2');
+  assert.equal(state.lookups, 2);
   t += 24 * 3600e3; // the next day (Continue Watching): fresh again
   assert.equal(await engine.refresh({ ...JOB, k: 'v1|480' }, { data }), 'https://cdn.example/v1_480p.m3u8?token=t3');
   // Unknown stream, unknown title, provider without relay, provider down → null (the server answers 502).
@@ -163,4 +169,18 @@ test('provider status says whether a provider is set up, without revealing crede
   const on = createEngine({ config: cfg, env: { X_EMAIL: 'a@b.c', X_PASSWORD: 'secret-pass' }, providers: [expiringProvider({ lookups: 0, now: () => Date.now() })] }).status()[0];
   assert.equal(on.configured, true);
   assert.ok(!JSON.stringify(on).includes('secret-pass'));
+});
+
+test('engine.refresh: a quick relay lookup is not reused by the stream list (which checks its streams)', async () => {
+  const state = { lookups: 0, now: () => Date.now() };
+  const engine = createEngine({ config: config(true), env: {}, providers: [expiringProvider(state)] });
+  // Relay asked first (e.g. Continue Watching with "reuse last link" on): one quick lookup.
+  assert.equal(await engine.refresh(JOB, { data }), 'https://cdn.example/v1_1080p.m3u8?token=t1');
+  assert.equal(state.lookups, 1);
+  // The stream list does its own (checked) lookup rather than reusing the unchecked one.
+  await engine.streamsFor('movie', 'snaija-iyalode-2025', { data, private: true, relayLink: (j) => `r/${j.k}` });
+  assert.equal(state.lookups, 2);
+  // And the relay now prefers that checked, cached list.
+  assert.equal(await engine.refresh(JOB, { data }), 'https://cdn.example/v1_1080p.m3u8?token=t2');
+  assert.equal(state.lookups, 2);
 });

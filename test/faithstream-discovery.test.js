@@ -1,0 +1,44 @@
+'use strict';
+// Nightly FaithStream discovery, run against a stubbed catalogue (no network, nothing written to disk).
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('fs');
+const path = require('path');
+const fsProvider = require('../src/providers/faithstream');
+const discovery = require('../scripts/discover-faithstream');
+
+const ITEMS = [
+  { id: 'a1', title: 'SIMS 1', type: 'movie', typeName: 'movie', minutes: null, description: 'A Deep Thought Movie Production', keywords: [] },
+  { id: 'a2', title: 'SIMS 2', type: 'movie', typeName: 'movie', minutes: 77, description: 'A DT Movie Production', keywords: [] },
+  { id: 'w1', title: 'WINNY THE BOSS', type: 'movie', typeName: 'movie', minutes: 55, description: 'A DT Movie Production', keywords: [] },
+  { id: 'x1', title: 'WOUNDED', type: 'movie', typeName: 'movie', minutes: 53, description: 'WOUNDED', keywords: [] },
+];
+
+async function run({ playable = () => true, minutes = {} } = {}) {
+  const saved = { load: fsProvider.loadCatalogue, playable: fsProvider.playable, minutes: fsProvider.minutes, write: fs.writeFileSync, log: console.log };
+  const out = {};
+  fsProvider.loadCatalogue = async () => ITEMS;
+  fsProvider.playable = async (ctx, id) => playable(id);
+  fsProvider.minutes = async (ctx, id) => minutes[id] ?? null;
+  fs.writeFileSync = (p, s) => { out[path.basename(p)] = s; };
+  console.log = () => {};
+  try { await discovery.main(); } finally {
+    Object.assign(fsProvider, { loadCatalogue: saved.load, playable: saved.playable, minutes: saved.minutes });
+    fs.writeFileSync = saved.write; console.log = saved.log;
+  }
+  return JSON.parse(out['faithstream.json']).titles;
+}
+
+test('discovery: SIMS 1 + 2 become one film in two parts; Winny the Boss added; unknown origin left out', async () => {
+  const titles = await run({ minutes: { a1: 53, a2: 77 } });
+  const sims = titles.find((t) => t.name === "Stepping Into Maggie's Shoes");
+  assert.deepEqual({ id: sims.id, year: sims.year, runtime: sims.runtime, fsIds: sims.fsIds, fsParts: sims.fsParts },
+    { id: 'snaija-fs-stepping-into-maggie-s-shoes', year: 2020, runtime: '130 min', fsIds: ['a1', 'a2'], fsParts: true });
+  assert.deepEqual(titles.find((t) => t.name === 'Winny the Boss').fsIds, ['w1']);
+  assert.equal(titles.find((t) => /wounded/i.test(t.name)), undefined);
+});
+
+test('discovery: SIMS left out when a part is unplayable or the parts fall short of the film', async () => {
+  assert.equal((await run({ minutes: { a1: 20, a2: 77 } })).some((t) => /Maggie/.test(t.name)), false);
+  assert.equal((await run({ playable: (id) => id !== 'a2', minutes: { a1: 53, a2: 77 } })).some((t) => /Maggie/.test(t.name)), false);
+});

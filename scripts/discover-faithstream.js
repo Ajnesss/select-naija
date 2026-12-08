@@ -30,13 +30,14 @@ const KNOWN_NIGERIAN = new Set([
 ]);
 // FaithStream names some films by an abbreviation, uploaded in numbered parts as separate "movies":
 // "SIMS 1" / "SIMS 2" are parts 1 and 2 of Stepping Into Maggie's Shoes (Deep Thots Films).
-const RENAMED = new Map([['sims', "Stepping Into Maggie's Shoes"]]);
+// year and minutes: the film's own record (IMDb tt11953834: 2020, 2 h 10 min), used to check the parts add up to it.
+const RENAMED = new Map([['sims', { name: "Stepping Into Maggie's Shoes", year: 2020, minutes: 130 }]]);
 /** A numbered upload of a renamed film → { name, part }, else null. */
 function renamedPart(title) {
   const n = parseNumbered(tidy(title));
   const base = n ? key(n.base) : key(title);
-  const name = RENAMED.get(base);
-  return name ? { name, part: n ? n.n : null } : null;
+  const film = RENAMED.get(base);
+  return film ? { name: film.name, part: n ? n.n : null } : null;
 }
 const NIGERIAN_TEXT = /\b(nigeria|nigerian|lagos|abuja|ibadan|enugu|kano|port harcourt|yoruba|igbo|hausa|naija|mount zion|mzfm|adeboye|kolade|temilola|adesewa|abayomi|funke|olakunle|iremoje|kunle|tunde|yemi|tolu|seun|bisi|emeka|ngozi|nkechi|chinedu|obinna|sade|dapo|ifedayo|buka)\b/i;
 const NOT_FILMS = /^(day \d+|renewed mind|daily prayers|open mic|loosed to love|positioning yourself|healing, not burdens|forgive yourself|stop the hustle|become mercy|never messy|new fix testing|gc trailer|burnng bush|moses and the burning bush|parable of the talents)/i;
@@ -130,7 +131,7 @@ async function main() {
     // A film in parts runs for all its parts together; if any part's length is unknown it is read from the playlists.
     const minutes = isParts ? (f.partMinutes.every((m) => m) ? f.partMinutes.reduce((a, b) => a + b, 0) : 0) : f.x.minutes;
     out.titles.push({
-      id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'movie', name, year: f.x.year || null,
+      id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'movie', name, year: f.x.year || [...RENAMED.values()].find((r) => r.name === f.name)?.year || null,
       runtime: minutes ? `${minutes} min` : undefined,
       description: f.x.description && !/uploaded without metadata|description here/i.test(f.x.description) ? f.x.description : undefined,
       poster: f.x.poster || undefined, languages: ['en'], genres: ['Faith', 'Drama'], live: ['faithstream'],
@@ -177,6 +178,10 @@ async function main() {
   const short = out.titles.filter((t) => t.type === 'movie' && Number(String(t.runtime || '').match(/\d+/)?.[0]) < 40);
   if (short.length) console.log(`  › left out as incomplete (under 40 min): ${short.map((t) => `${t.name} ${t.runtime}`).join(', ')}`);
   out.titles = out.titles.filter((t) => !short.includes(t));
+  // A renamed film whose parts run well short of the film's recorded length is missing something: left out.
+  const cut = out.titles.filter((t) => { const r = [...RENAMED.values()].find((x) => x.name === t.name); const m = Number(String(t.runtime || '').match(/\d+/)?.[0]); return r?.minutes && (!m || m < 0.85 * r.minutes); });
+  if (cut.length) console.log(`  › left out as incomplete (shorter than the film's recorded length): ${cut.map((t) => `${t.name} ${t.runtime || '?'}`).join(', ')}`);
+  out.titles = out.titles.filter((t) => !cut.includes(t));
   console.log(`  › ${dropped} listed video(s) not playable on FaithStream right now; left out`);
   fs.writeFileSync(path.join(__dirname, '..', 'data', 'faithstream.json'), `${JSON.stringify(out, null, 1)}\n`);
   const nFilms = out.titles.filter((t) => t.type === 'movie').length;
@@ -186,4 +191,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((err) => { console.error(err); process.exit(1); });
-module.exports = { parseEpisode, parseNumbered, sameName, pretty, isNigerian, renamedPart };
+module.exports = { parseEpisode, parseNumbered, sameName, pretty, isNigerian, renamedPart, main };

@@ -77,7 +77,7 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
   };
   const h = (key) => { if (!health.has(key)) health.set(key, { ok: 0, failures: 0, consecutive: 0, pausedUntil: 0, lastError: null, lastOkAt: null, lastMs: null }); return health.get(key); };
 
-  async function runOne(m, request, { verify = false, useCache = true } = {}) {
+  async function runOne(m, request, { verify = false, useCache = true, quick = false, cacheOnly = false } = {}) {
     const s = settings[m.key] || {};
     const report = { provider: m.key, name: s.name || m.key, status: 'ok', ms: 0, matches: [], steps: [], results: [], error: null };
     const st = h(m.key);
@@ -89,6 +89,7 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
     const cacheKey = `${m.key}|${request.type}|${request.imdb || request.id || request.name}|${request.year || ''}|${request.season ?? ''}|${request.episode ?? ''}`;
     const hit = useCache && cache.get(cacheKey);
     if (hit && hit.until > now()) return { ...hit.report, cached: true };
+    if (cacheOnly) { report.status = 'miss'; return report; }
     const started = now();
     const ctx = {
       client: clientFor(m),
@@ -104,7 +105,7 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
       // Deep check (manifest → variant → segments, or container bytes) for the CLI and for providers whose links
       // can break individually (config `validate: true`). Links that fail are dropped, so the next upload or
       // source moves up instead of Nuvio being handed a dead stream.
-      if (verify || s.validate) {
+      if (verify || (s.validate && !quick)) {
         await Promise.all(report.results.map(async (r) => {
           r.validation = await withTimeout(validateStream(r.url, { headers: r.headers, fetchImpl, now: now() }), verify ? 20000 : 5000, 'validation').catch((err) => ({ ok: false, reason: err.message, checks: [] }));
           r.verified = { ok: r.validation.ok, status: r.validation.ok ? 'stream checked' : r.validation.reason, type: r.validation.kind, length: null };
@@ -123,7 +124,8 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
     }
     report.ms = now() - started;
     st.lastMs = report.ms;
-    if (report.status !== 'error') {
+    // A quick lookup (relay) skips the stream check, so it is not cached for the stream list to reuse.
+    if (report.status !== 'error' && !quick) {
       let ttl = report.status === 'ok' ? (s.cacheHours || 6) * 3600000 : engineCfg.negativeCacheMinutes * 60000;
       // Never reuse a link close to its expiry: keep a margin so a film started from the cache can begin playing.
       const expiries = report.results.map((r) => Date.parse(r.expiresAt || '')).filter(Number.isFinite);
@@ -150,19 +152,33 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
    * For the relay: looks one stream up again (provider p, Nuvio request id i, stream k) and returns its current
    * address, or null. Uses the engine's cache (links kept only while 20+ minutes remain), then one fresh lookup.
    */
+  const relayCache = new Map(); // relay-only: unchecked fresh links, kept like the main cache (20-minute margin)
   async function refresh(job, { data, tmdbApiKey } = {}) {
     const m = mods.find((x) => x.key === job.p);
     if (!m || !settings[m.key]?.relay) return null;
-    const request = await resolveRequest(job.t, job.i, { data, fetchImpl, tmdbApiKey });
-    if (!request || request.source !== 'catalogue') return null;
-    const req = { ...request, private: true };
-    for (const useCache of [true, false]) {
-      const report = await runOne(m, req, { useCache });
-      const hit = report.results.find((r) => r.relayKey === job.k);
+    // Nuvio's player gives up after 15 s without an answer (NuvioTV PlayerPlaybackNetworking: OkHttp read timeout),
+    // so the relay answers within 10 s, with a link or with "not now".
+    return withTimeout((async () => {
+      const request = await resolveRequest(job.t, job.i, { data, fetchImpl, tmdbApiKey });
+      if (!request || request.source !== 'catalogue') return null;
+      const req = { ...request, private: true };
+      // 1) the cached list (checked streams whose link still has 20+ minutes left); 2) a quick fresh lookup without
+      // the stream check: the stream was checked when Nuvio listed it, and the player is waiting.
+      const cached = await runOne(m, req, { cacheOnly: true });
+      const hit = cached.results.find((r) => r.relayKey === job.k);
       if (hit) return hit.url;
-      if (report.status === 'error' || report.status === 'skipped' || report.status === 'paused') return null;
-    }
-    return null;
+      if (cached.status === 'skipped' || cached.status === 'paused') return null;
+      const k = `${job.p}|${job.i}|${job.k}`;
+      const kept = relayCache.get(k);
+      if (kept && kept.until > now()) return kept.url;
+      const fresh = await runOne(m, req, { useCache: false, quick: true });
+      for (const r of fresh.results) {
+        const left = Date.parse(r.expiresAt || '') - now() - 20 * 60000;
+        if (r.relayKey && left > 0) relayCache.set(`${job.p}|${job.i}|${r.relayKey}`, { url: r.url, until: now() + left });
+      }
+      if (relayCache.size > 2000) relayCache.delete(relayCache.keys().next().value);
+      return fresh.results.find((r) => r.relayKey === job.k)?.url || null;
+    })(), 10000, 'relay lookup').catch(() => null);
   }
 
   /** For the addon: Nuvio's (type, id) → stream objects. Never throws; capped by totalTimeoutMs. */

@@ -19,3 +19,43 @@
 ## New providers
 None passed. Blockers are recorded in SOURCES.md round 48: Kava (paid), NolliStream / Okiki app / Circuits (DRM),
 TvNolly (defunct), Edimulo (not launched), Dailymotion channels (in-app play needs the channel owner's API keys).
+
+## Round 49b (8 Dec 2026): relay lifecycle check, FaithStream titles, wider discovery
+
+### Relay: what the code and Nuvio actually do
+- Nuvio TV (NuvioMedia/NuvioTV, read 8 Dec): Continue Watching opens the stream screen, which asks every addon
+  again (fresh resolution). Only with the optional "Reuse last link" setting (off by default, 24 h window) does it
+  replay the saved URL without asking: that is the case the relay fixes.
+- media3 1.8.0 (Nuvio TV's player): playlists are parsed against the address after redirects
+  (ParsingLoadable uses dataSource.getUri(); OkHttp/DefaultHttpDataSource return the final URL), so a 302 to the
+  provider's playlist resolves its segments correctly. Player HTTP read timeout 15 s.
+- Changes: the relay answers within 10 s; it uses the checked stream list (cache) when a link still has 20+ min,
+  otherwise a quick lookup without the stream check, kept in a relay-only cache (never reused by the stream list).
+- Cost: one 302 per start; a fresh lookup is ~2-3 FaithStream API calls; no video through the server.
+- Bearer link: anyone holding a relay link can start that one stream for 14 days; links cannot be made or altered
+  without the server key (HMAC, checked in constant time; tampered → 403, expired → 410).
+
+### FaithStream titles
+- Stepping Into Maggie's Shoes: IMDb tt11953834 (2020, 2 h 10 min), Deep Thots Films / Opeyemi Akintunde
+  Productions, Lagos premiere (Weekend Trust 7 Nov 2020; Nairaland "SIMS" Oct 2020). FaithStream: SIMS 1 (no
+  duration listed) + SIMS 2 (77 min). Kept only if both parts play and the parts add up to ≥85% of 130 min.
+- Winny the Boss: FaithStream label "A DT Movie Production" (same label as SIMS 2; Deep Thots is now Deep Thoughts TV).
+  No independent record of the film found; 55 min. Identity: probable, not confirmed.
+- Neither is a duplicate of an existing title (checked youtube, tmdb matches, id registry).
+- Not validated: needs the server's FaithStream credentials (next nightly run on this branch's code).
+- Unverified FaithStream uploads re-checked, no Nigerian evidence: In The Gap, Triumph, Wounded, The Ark, Ithaca,
+  Loosed to Love and Marry Pt2 (Freetown, Just Let Go, Magic of Belle Isle, Legend of Bagger Vance: not Nigerian).
+
+### New sources checked (not in the register before)
+| Source | Finding | Verdict |
+|---|---|---|
+| Speed Films (web.speedfilmstv.com, Ololade Ebong; Yoruba films Ogeere, Etutu, Itansan Oorun) | Next.js site; "Starts at ₦100. Cancel anytime", sign-up wall | No (paid) |
+| Olaniitv (app) | Subscription ₦1,500 / $9.99 | No (paid) |
+| Oloflix (app) | Subscription ("cancel anytime") | No (paid) |
+| Omoni Oboli TV (omonioboli.tv) | Site for her YouTube films | YouTube only |
+| Kunle Remi TV | YouTube channel | YouTube only |
+| NGMovies, Nigerian Nolly Movies, Yoruba Movies 2026 (apps) | YouTube aggregators ("YouTube embedded player") | YouTube only |
+| Vimeo public Nollywood uploads (afrodb Nation, PTV1, Keenen Smith…) | Third-party re-uploads of producers' films | No (not rights holders) |
+| GO Africa (YWAM, Vimeo, many languages) | Owner-published; US-made documentary set in Port Harcourt | Not a Nigerian production |
+| MTV Shuga Naija | YouTube (MTV Base) and licensed platforms | YouTube / paid only |
+| nigerianmoviesonline.com | Not reachable | Offline |
