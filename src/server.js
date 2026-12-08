@@ -57,6 +57,15 @@ function parseExtra(segment) {
   return extra;
 }
 
+// Install URLs of private installs carry the private key in their first segment (the settings): never logged.
+function redactUrl(u) {
+  const [p, q] = String(u || '').split('?');
+  const parts = p.split('/');
+  if (parts[1] && decodeConfig(parts[1])?.k) parts[1] = '<private-settings>';
+  if (parts[1] === 'r' && parts.length > 3) parts.splice(2, 2, '<relay>');
+  return parts.join('/') + (q ? '?…' : '');
+}
+
 function createServer(options = {}) {
   const dataDir = options.dataDir || path.join(__dirname, '..', 'data');
   const diagnostics = options.diagnostics ?? process.env.SELECT_NAIJA_DIAGNOSTICS === '1';
@@ -174,10 +183,10 @@ function createServer(options = {}) {
       }
       return send(res, 404, { error: 'not found' });
     } catch (err) {
-      console.error(`[error] ${req.url}: ${err.stack || err.message}`);
+      console.error(`[error] ${redactUrl(req.url)}: ${err.stack || err.message}`);
       return send(res, 500, { error: 'internal error' });
     } finally {
-      if (process.env.LOG_REQUESTS === '1') console.log(`${req.method} ${req.url} ${Date.now() - started}ms`);
+      if (process.env.LOG_REQUESTS === '1') console.log(`${req.method} ${redactUrl(req.url)} ${Date.now() - started}ms`);
     }
   });
 
@@ -194,4 +203,4 @@ if (require.main === module) {
   createServer().listen(port, host, () => console.log(`Select Naija ${pkg.version} on http://${host}:${port}`));
 }
 
-module.exports = { createServer, parseExtra, buildManifest };
+module.exports = { createServer, parseExtra, buildManifest, redactUrl };
