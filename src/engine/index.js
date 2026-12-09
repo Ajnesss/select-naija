@@ -190,7 +190,7 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
     // so the relay answers within 10 s, with a link or with "not now".
     return withTimeout((async () => {
       const request = await resolveRequest(job.t, job.i, { data, fetchImpl, tmdbApiKey });
-      if (!request || request.source !== 'catalogue') return null;
+      if (!request) return null; // any request Nuvio made: our own IDs, or IMDb/TMDB IDs from another catalogue
       const req = { ...request, private: true };
       // 1) the cached list (checked streams whose link still has 20+ minutes left); 2) a quick fresh lookup without
       // the stream check: the stream was checked when Nuvio listed it, and the player is waiting.

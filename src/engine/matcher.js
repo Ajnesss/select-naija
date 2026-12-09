@@ -113,12 +113,30 @@ async function resolveRequest(type, requestId, { data, fetchImpl = fetch, tmdbAp
   const ref = parseId(requestId);
   const base = { type, season: ref.season, episode: ref.episode, requestId };
   const local = data?.byId?.get(data.alias?.get(ref.id) || ref.id);
-  if (local) {
+  if (local) return fromLocal(local, type, ref, base);
+  return fromOutside(type, ref, base, { data, fetchImpl, tmdbApiKey, timeoutMs });
+}
+
+/** A request for one of Select Naija's own titles (also reached by its IMDb ID): everything the catalogue knows. */
+function fromLocal(local, type, ref, base) {
+  {
     // Expected running time (minutes), for the engine's running-time check on name-matched streams.
     const ep = type === 'series' ? (local.videos || []).find((v) => v.season === ref.season && v.episode === ref.episode) : null;
     const minutes = type === 'series' ? (ep?.minutes || null) : (Number(String(local.runtime || '').match(/\d+/)?.[0]) || null);
     return { ...base, minutes, channelName: local.channelName || null, id: local.id, imdb: /^tt/.test(local.id) ? local.id : local.imdbId || null, name: local.name, aliases: local.aliases || [], year: local.year || null, languages: local.languages || [], fsIds: local.fsIds || null, fsParts: local.fsParts || false, fsEpisodes: (local.videos || []).filter((v) => v.fsId).map((v) => ({ season: v.season, episode: v.episode, fsId: v.fsId, title: v.title })), live: local.live || null, source: 'catalogue' };
   }
+}
+
+/** Minutes from Cinemeta's runtime text ("110 min", "1h 50min") or TMDB's number. */
+function minutesOf(v) {
+  if (typeof v === 'number') return v > 0 ? v : null;
+  const t = String(v || '');
+  const h = Number(t.match(/(\d+)\s*h/i)?.[1] || 0);
+  const m = Number(t.match(/(\d+)\s*m/i)?.[1] || 0);
+  return h * 60 + m || null;
+}
+
+async function fromOutside(type, ref, base, { data, fetchImpl, tmdbApiKey, timeoutMs }) {
   const key = `${type}:${ref.kind}:${ref.id}`;
   if (cache.has(key)) return { ...base, ...cache.get(key) };
   const get = async (url) => {
@@ -130,7 +148,7 @@ async function resolveRequest(type, requestId, { data, fetchImpl = fetch, tmdbAp
   if (ref.kind === 'imdb') {
     try {
       const j = await get(`https://v3-cinemeta.strem.io/meta/${type === 'series' ? 'series' : 'movie'}/${ref.id}.json`);
-      if (j?.meta?.name) found = { id: ref.id, imdb: ref.id, name: j.meta.name, aliases: [], year: Number(String(j.meta.releaseInfo || j.meta.year || '').slice(0, 4)) || null, source: 'cinemeta' };
+      if (j?.meta?.name) found = { id: ref.id, imdb: ref.id, name: j.meta.name, aliases: [], year: Number(String(j.meta.releaseInfo || j.meta.year || '').slice(0, 4)) || null, minutes: type === 'movie' ? minutesOf(j.meta.runtime) : null, source: 'cinemeta' };
     } catch { /* try TMDB */ }
     if (!found && tmdbApiKey) {
       const j = await get(`https://api.themoviedb.org/3/find/${ref.id}?external_source=imdb_id&api_key=${tmdbApiKey}`);
@@ -139,9 +157,12 @@ async function resolveRequest(type, requestId, { data, fetchImpl = fetch, tmdbAp
     }
   } else if (ref.kind === 'tmdb' && tmdbApiKey) {
     const j = await get(`https://api.themoviedb.org/3/${type === 'series' ? 'tv' : 'movie'}/${ref.id}?api_key=${tmdbApiKey}&append_to_response=external_ids`);
-    found = { id: `tmdb:${ref.id}`, imdb: j.imdb_id || j.external_ids?.imdb_id || null, name: j.title || j.name, aliases: [j.original_title || j.original_name].filter((x) => x && x !== (j.title || j.name)), year: Number(String(j.release_date || j.first_air_date || '').slice(0, 4)) || null, source: 'tmdb' };
+    found = { id: `tmdb:${ref.id}`, imdb: j.imdb_id || j.external_ids?.imdb_id || null, name: j.title || j.name, aliases: [j.original_title || j.original_name].filter((x) => x && x !== (j.title || j.name)), year: Number(String(j.release_date || j.first_air_date || '').slice(0, 4)) || null, minutes: type === 'movie' ? minutesOf(j.runtime) : null, source: 'tmdb' };
   }
   if (!found) return null;
+  // A TMDB ID whose IMDb ID is one of our own titles: answer as that title (its provider IDs, its running time).
+  const own = found.imdb && data?.byId?.get(data.alias?.get(found.imdb) || found.imdb);
+  if (own) return fromLocal(own, type, ref, base);
   if (cache.size > 2000) cache.delete(cache.keys().next().value);
   cache.set(key, found);
   return { ...base, ...found };
@@ -153,4 +174,4 @@ function fromText(text, type = 'movie') {
   return { type, requestId: null, id: null, imdb: null, name: (m ? m[1] : text).trim(), aliases: [], year: m ? Number(m[2]) : null, season: null, episode: null, source: 'text' };
 }
 
-module.exports = { cleanTitle, detectPart, similarity, scoreMatch, isMatch, parseId, resolveRequest, fromText, sequelNumbers };
+module.exports = { minutesOf, cleanTitle, detectPart, similarity, scoreMatch, isMatch, parseId, resolveRequest, fromText, sequelNumbers };
