@@ -33,7 +33,7 @@ const KNOWN_NIGERIAN = new Set([
 // SIMS 2 plays 77 min on its own, so it is not part 2 of the same cut but a separate upload (a sequel or another
 // film) whose identity is unconfirmed: it is not mapped, and stays out. year and minutes: the film's own record,
 // used to check the upload's running time (within 15% either way).
-const RENAMED = new Map([['sims', { name: "Stepping Into Maggie's Shoes", year: 2020, minutes: 130 }]]);
+const RENAMED = new Map([['sims', { name: "Stepping Into Maggie's Shoes", year: 2020, minutes: 130, imdbId: 'tt11953834' }]]);
 // Mount Zion's own YouTube channels (data/channels.json: approved, owner Mount Zion Faith Ministries) carry the
 // producer's complete uploads. A FaithStream film well shorter than the producer's own upload of the same name is a
 // partial upload (e.g. Broken Pitcher 94 min vs 121 min on Damilola Mike-Bamiloye's channel), not the film.
@@ -169,7 +169,7 @@ async function main() {
     // A film in parts runs for all its parts together; if any part's length is unknown it is read from the playlists.
     const minutes = isParts ? (f.partMinutes.every((m) => m) ? f.partMinutes.reduce((a, b) => a + b, 0) : 0) : f.x.minutes;
     out.titles.push({
-      id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'movie', name, year: f.x.year || [...RENAMED.values()].find((r) => r.name === f.name)?.year || null,
+      id: `snaija-fs-${normalize(name).replace(/ /g, '-')}`, type: 'movie', name, year: f.x.year || [...RENAMED.values()].find((r) => r.name === f.name)?.year || null, imdbId: [...RENAMED.values()].find((r) => r.name === f.name)?.imdbId || undefined,
       runtime: minutes ? `${minutes} min` : undefined,
       description: f.x.description && !/uploaded without metadata|description here/i.test(f.x.description) ? f.x.description : undefined,
       poster: f.x.poster || undefined, languages: languagesOf(f.x), languageFrom: languagesOf(f.x).length ? 'faithstream' : 'not stated', genres: ['Faith', 'Drama'], live: ['faithstream'],

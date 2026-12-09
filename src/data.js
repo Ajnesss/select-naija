@@ -518,6 +518,11 @@ function loadData(
       }
     }
     // An entry absorbed above may point at one that was itself merged by name: follow to the final entry.
+    // A live-provider title whose IMDb ID was confirmed at discovery (e.g. FaithStream's "SIMS 1" = tt11953834) answers
+    // Nuvio requests made with that IMDb ID from other catalogues, unless a title of ours already has that ID.
+    for (const t of titles) {
+      if (t.id.startsWith('snaija-fs-') && /^tt\d+$/.test(t.imdbId || '') && !byId.has(t.imdbId) && !alias.has(t.imdbId)) alias.set(t.imdbId, t.id);
+    }
     for (const [k] of alias) { let v = alias.get(k); const seen = new Set([k]); while (alias.has(v) && !seen.has(v)) { seen.add(v); v = alias.get(v); } alias.set(k, v); }
     if (alias.size) {
       for (let i = titles.length - 1; i >= 0; i--) if (alias.has(titles[i].id)) titles.splice(i, 1);
