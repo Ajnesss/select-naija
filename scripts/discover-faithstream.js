@@ -40,17 +40,29 @@ const RENAMED = new Map([['sims', { name: "Stepping Into Maggie's Shoes", year: 
 const PRODUCER_CHANNELS = new Set(['Damilola Mike-Bamiloye', 'MOUNTZIONFILMS', 'Kingdom Mount Zion Movies']);
 function producerLengths(titles) {
   const out = new Map();
+  out.parts = new Map(); // name → minutes of each part, for the producer's films uploaded in parts
   for (const t of titles || []) {
     if (t.type !== 'movie' || !PRODUCER_CHANNELS.has(t.channelName)) continue;
     const m = Number(String(t.runtime || '').match(/\d+/)?.[0]);
     if (m) out.set(key(t.name), Math.max(out.get(key(t.name)) || 0, m));
+    const parts = (t.parts || []).map((p) => p.minutes).filter(Boolean);
+    if (parts.length > 1) out.parts.set(key(t.name), parts);
   }
   return out;
 }
-/** "partial: …" when the producer's own upload of this name runs ≥ 1/0.85 times longer, else null. */
+/**
+ * "partial: …" when this FaithStream film is only a piece of the producer's own film: it runs ≥ 1/0.85 times longer
+ * under the same name (Stranded: 49 of 451 min), or the producer's film is in parts and "<name> N" matches part N's
+ * length (Stranded 2: 82 min = part 2 of Mount Zion's 5-part Stranded, 83 min). Else null.
+ */
 function partialAgainstProducer(name, minutes, lengths) {
   const full = lengths.get(key(name));
-  return full && minutes && minutes < 0.85 * full ? `partial: ${minutes} of ${full} min (producer's own upload)` : null;
+  if (full && minutes && minutes < 0.85 * full) return `partial: ${minutes} of ${full} min (producer's own upload)`;
+  const n = parseNumbered(tidy(name));
+  const parts = n && lengths.parts?.get(key(n.base));
+  const part = parts?.[n.n - 1];
+  if (part && minutes && Math.abs(minutes - part) <= Math.max(4, 0.1 * part)) return `partial: part ${n.n} of ${parts.length} of the producer's ${n.base} (${minutes} ≈ ${part} min)`;
+  return null;
 }
 
 // FaithStream's own language field. Mapped only when it names a language; when it is missing or unrecognised the

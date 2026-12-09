@@ -73,3 +73,14 @@ test('discovery: an episode under half its series’ median length is a fragment
   assert.deepEqual(discovery.fragmentEpisodes(abattoir).map((v) => v.minutes), [18]);
   assert.deepEqual(discovery.fragmentEpisodes([{ minutes: 10 }, { minutes: 60 }]), []); // too few to judge
 });
+
+test('discovery: "<film> N" matching part N of the producer’s film in parts is a partial upload (Stranded 2)', () => {
+  const lengths = discovery.producerLengths([
+    { type: 'movie', name: 'Stranded', runtime: '451 min', channelName: 'Damilola Mike-Bamiloye', parts: [89, 83, 86, 89, 104].map((minutes, i) => ({ part: i + 1, minutes })) },
+    { type: 'movie', name: 'Ipenija', runtime: '116 min', channelName: 'Damilola Mike-Bamiloye' },
+  ]);
+  assert.match(discovery.partialAgainstProducer('STRANDED 2', 82, lengths), /part 2 of 5/);
+  assert.match(discovery.partialAgainstProducer('STRANDED', 49, lengths), /49 of 451/);
+  assert.equal(discovery.partialAgainstProducer('Ipenija 2', 108, lengths), null); // a sequel, not a part
+  assert.equal(discovery.partialAgainstProducer('Stranded 2', 140, lengths), null); // not part 2's length
+});
