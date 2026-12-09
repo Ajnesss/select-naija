@@ -1,195 +1,77 @@
-# Select Naija coverage report
+# Playable coverage — 2026-12-09 18:03 UTC
 
-Generated 2026-12-08T21:42:04.067Z. Links last verified 2026-12-08T21:42:04.006Z.
-A title counts as covered only if a verified Select Naija link is shown for it.
+Definitions:
+- **Playable**: YouTube, the official API reports the video available (every 4 h; YouTube streams themselves are not fetched). Live providers (FaithStream), the full stream check passed in the latest nightly run (playlist, variant and video segments recognised).
+- **Several streams, same provider**: two or more different playable videos from one provider. Quality variants of one video do not count.
+- **Several YouTube channels**: playable uploads from 2+ different channels. Still one provider: if YouTube fails, all fail.
+- **Independent providers**: playable streams from 2+ different providers (e.g. YouTube and FaithStream).
+- **Nuvio device-tested**: the user confirmed playback on a real device (data/device-playback.json). Automated checks are not device tests.
 
-## Test catalogue by group
+Every film figure uses the same population: all 17783 films in the catalogue.
 
-| Group | Covered | Total | Coverage |
+| Films | Count | Share of catalogue |
+| --- | --- | --- |
+| In the catalogue | 17783 | 100% |
+| At least one playable stream | 15603 | 87.7% |
+| Several playable streams, same provider | 1791 | 10.1% |
+| …of which on several YouTube channels | 195 | 1.1% |
+| Playable from 2+ independent providers | 15 | 0.1% |
+| Stream listed, none playable at last check | 21 | 0.1% |
+| Incomplete: some parts never uploaded (not counted as playable) | 317 | 1.8% |
+| No in-app stream at all | 1842 | 10.4% |
+| …of which only an outside-app link (Tubi, Prime, Netflix…) | 1682 | |
+| Stable (playable in ≥ 90% of checks over 14 days) | 15557 | 87.5% |
+| Nuvio device-tested (title + provider pairs) | 1 | |
+
+| Episodes | Count |
+| --- | --- |
+| With a stream source | 5624 |
+| Playable | 5617 (99.9%) |
+| Playable from 2+ independent providers | 0 |
+| Series with playable episodes | 406 |
+
+## Playable coverage by source
+
+YouTube channels count as one provider. Independent providers are streaming services other than YouTube (now: FaithStream).
+
+| | Films | Episodes |
+| --- | --- | --- |
+| Playable via YouTube | 15588 | 5601 |
+| …YouTube only | 15573 | 5601 |
+| Playable via an independent provider | 30 | 16 |
+| …independent provider only (not on YouTube) | 15 | 16 |
+| …FaithStream | 30 | 16 |
+| Both YouTube and an independent provider | 15 | 0 |
+
+## This phase (since b81b24b)
+
+| | Films | Episodes | Series with playable episodes |
 | --- | --- | --- | --- |
-| classics | 1 | 1 | 100% |
-| recent | 0 | 1 | 0% |
+| At the start | 12535 | 3715 | 229 |
+| Now | 15603 | 5617 | 406 |
+| Newly playable | 4717 | 3403 | |
+| …via YouTube | 4715 | 3403 | |
+| …via an independent provider | 3 | 0 | |
+| Playable at the start, not now | 1649 | | |
 
-## Catalogue by language
+## Playable films by language
 
-| Language | Catalogued | Covered | Coverage | Without TMDB/IMDb ID |
-| --- | --- | --- | --- | --- |
-| English | 14718 | 13032 | 88.5% | 14519 |
-| Yoruba | 2865 | 2754 | 96.1% | 2817 |
-| Igbo | 30 | 11 | 36.7% | 17 |
-| Hausa | 711 | 706 | 99.3% | 705 |
-| fr | 1 | 1 | 100% | 1 |
-| de | 1 | 1 | 100% | 0 |
-| Edo | 269 | 269 | 100% | 269 |
-| Pidgin | 68 | 68 | 100% | 68 |
+Primary language: one per film, so the rows add up to the playable total. Evidence, strongest first: the upload title names the language; the film's own description states it, or the uploader declared Yoruba/Hausa/Igbo audio (a declared English is ignored: channels leave it as a default); the channel publishes in one language only. Films from channels that publish in several languages with none of this evidence are "unconfirmed", not guessed. Available in: catalogue labels, including channel defaults, so a film can count in several rows; these are browsing labels, not confirmed spoken language.
 
-## Stream health (YouTube)
+| Language | Playable (primary language) | Playable (available in, overlapping) | Listed (available in) |
+| --- | --- | --- | --- |
+| en | 12080 | 12399 | 12420 |
+| yo | 2301 | 2585 | 2588 |
+| ha | 574 | 574 | 574 |
+| bin | 239 | 261 | 261 |
+| unknown | 0 | 103 | 103 |
+| ig | 6 | 6 | 6 |
+| pcm | 0 | 3 | 3 |
+| several Nigerian languages | 3 | | |
+| unconfirmed (multi-language channel, no evidence) | 400 | | |
+| **Total** | **15603** | | |
 
-Videos checked through the official API: 35366 (2026-12-08T21:30:18.831Z).
-| API status | Videos |
-| --- | --- |
-| ok | 35276 |
-| gone | 53 |
-| age | 37 |
+## Provider failure rate (share of failed checks: YouTube over its recent checks, live providers over 7 days)
 
-HD (720p or better, as YouTube reports it): 30444; SD: 4922.
-Playback in YouTube's official embedded player: played 0, failed 0, inconclusive 0, not yet tested 35276.
-Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTube asks the test server to sign in ("confirm you are not a bot"), so playback cannot be confirmed from GitHub.
-
-## Source breakdown (plays inside Nuvio)
-
-16442 playable titles; 16259 (98.9%) rely on YouTube alone.
-
-**Unique non-YouTube playable titles: 183** (titles with a working source other than YouTube: a file that plays in Nuvio, or the film's own page in a free UK service's app; searches, live channels, trailers and YouTube duplicates are not counted).
-
-| Independent provider | Playable titles |
-| --- | --- |
-| Tubi | 166 |
-| Prime Video | 20 |
-| Plex | 14 |
-
-| Provider | Playable titles |
-| --- | --- |
-| YouTube | 16268 |
-| Tubi | 166 |
-| Prime Video | 20 |
-| Plex | 14 |
-
-| Provider: channel | Playable titles |
-| --- | --- |
-| YouTube: Nigerian Movies Plus | 2656 |
-| YouTube: AFOREVO STAGE | 1828 |
-| YouTube: Nollywoodpicturestv | 1652 |
-| YouTube: Okiki Tv+ | 1520 |
-| YouTube: BTAtv | 1400 |
-| YouTube: ROCKCELLY NOLLYWOOD FILMS TV | 794 |
-| YouTube: Nollywood RealnollyTV | 661 |
-| YouTube: Uche Nancy tv | 637 |
-| YouTube: Amart Entertainment ltd | 442 |
-| YouTube: AFOREVO MAX TV | 427 |
-| YouTube: NollyReel | 358 |
-| YouTube: APATATV+ | 339 |
-| YouTube: Sylvester Uwadiae TV | 246 |
-| YouTube: Damilola Mike-Bamiloye | 231 |
-| YouTube: RuthKadiri247 | 178 |
-| YouTube: LibraTv | 170 |
-| Tubi: - | 166 |
-| YouTube: Global Update Movies Nollywood | 142 |
-| YouTube: Uchenna Mbunabo Tv | 129 |
-| YouTube: OrjiTv | 120 |
-| YouTube: nollynetwork | 115 |
-| YouTube: AdaKirikiriTv | 115 |
-| YouTube: MRLATINTV | 108 |
-| YouTube: Omoni Oboli TV | 107 |
-| YouTube: Maurice Sam TV | 102 |
-| YouTube: Royal Arts TV | 88 |
-| YouTube: AMCChannels | 75 |
-| YouTube: Uduak Isong TV | 74 |
-| YouTube: ChinneyLoveEze Tv | 66 |
-| YouTube: OLUCHI AFUNDU TV | 65 |
-| YouTube: Sonia Uche Tv | 61 |
-| YouTube: Mercyjohnsonokojie TV | 59 |
-| YouTube: TK ÒPÓMÚLÉRÓ | 58 |
-| YouTube: Ali Nuhu | 54 |
-| YouTube: Uche Jombo Tv | 52 |
-| YouTube: BIODUNSTEPHEN TV | 48 |
-| YouTube: Okiki Premium TV | 48 |
-| YouTube: wapTVchannel | 48 |
-| YouTube: BOLAJI OGUNMOLA TV | 48 |
-| YouTube: FAAN TV | 47 |
-| YouTube: LizzyGold Tv | 47 |
-| YouTube: SANDRA OKUNZUWA TV | 44 |
-| YouTube: EL'S NOLLY TV  | 41 |
-| YouTube: Sarian Martin Tv | 39 |
-| YouTube: ABNUR ENTERTAINMENT | 36 |
-| YouTube: GEORGINA IBEH TV | 33 |
-| YouTube: One And Two Films Tv | 33 |
-| YouTube: YAKUBU MOHAMMED 2EFFECT TV | 31 |
-| YouTube: Wumitoriolatv | 31 |
-| YouTube: EDDIE WATSON TV | 30 |
-| YouTube: Frederick Leonard TV. | 29 |
-| YouTube: Adakirikiri Studios  | 27 |
-| YouTube: Dorayi Films TV | 25 |
-| YouTube: EKENE UMENWA OGBODO TV | 25 |
-| YouTube: Uche Montana TV | 24 |
-| YouTube: TECO BENSON TV | 23 |
-| YouTube: DestinyEtiko Tv | 22 |
-| YouTube: BabarexTV | 22 |
-| YouTube: Neptune3 Studios | 21 |
-| Prime Video: - | 20 |
-| YouTube: Muy Authentic Tv | 20 |
-| YouTube: THE DAMILOLA ONI TV | 18 |
-| YouTube: Bimbo Ademoye TV | 17 |
-| YouTube: Toyin Abraham TV | 17 |
-| YouTube: APANKUFOR TV | 17 |
-| YouTube: FESPRIS TV | 17 |
-| YouTube: Maishadda Global Resources | 16 |
-| YouTube: OAFP TV | 16 |
-| YouTube: Mike Ezuruonye Tv | 15 |
-| YouTube: FAUZIYYA D SULAIMAN | 15 |
-| YouTube: TANA ADELANA TV | 15 |
-| Plex: - | 14 |
-| YouTube: Bconceptnetwork | 13 |
-| YouTube: NdaniTV | 13 |
-| YouTube: Ebele Okaro Tv | 13 |
-| YouTube: BAKORI TV | 12 |
-| YouTube: Uju Okoli Tv | 12 |
-| YouTube: ANIKE AMI TV | 12 |
-| YouTube: Ini Edo Tv | 11 |
-| YouTube: Femi Adebayo TV | 11 |
-| YouTube: REDTV | 11 |
-| YouTube: THE PHILM REPUBLIC | 11 |
-| YouTube: LANCELOT IMASUEN TV (LITV) | 11 |
-| YouTube: AREWA24 | 10 |
-| YouTube: Itelediconstudio | 10 |
-| YouTube: IBAKATV | 9 |
-| YouTube: The Chioma Chukwuka TV | 9 |
-| YouTube: SeilatTV | 9 |
-| YouTube: Saira Movies | 8 |
-| YouTube: KOK TV | 8 |
-| YouTube: EL-MUSTAPHA TV | 8 |
-| YouTube: KAP STREAM | 7 |
-| YouTube: Yinka Quadri Tv | 7 |
-| YouTube: KolawoleAjeyemi Channel | 7 |
-| YouTube: Matashiya Films | 7 |
-| YouTube: Accelerate TV | 7 |
-| YouTube: UK ENTERTAINMENT | 6 |
-| YouTube: Eniola Ajao Films Tv | 6 |
-| YouTube: BIMBO OSHIN STUDIOS | 6 |
-| YouTube: Dan Hajiya Films Production | 6 |
-| YouTube: Sadiq Sani Sadiq | 5 |
-| YouTube: Patience Ozokwo TV | 5 |
-| YouTube: BAKAN GIZO TV | 5 |
-| YouTube: Regina Daniels Tv | 4 |
-| YouTube: Mide Martins TV | 4 |
-| YouTube: MercyAigbeTV | 4 |
-| YouTube: Sani Danja Tv | 4 |
-| YouTube: Zinariya Hausa TV | 4 |
-| YouTube: YORUBAPLAY | 3 |
-| YouTube: Yul Edochie TV | 3 |
-| YouTube: ToyinAjeyemiTV | 3 |
-| YouTube: Angela Eguavoen Tv | 3 |
-| YouTube: KING TONTO DIKEH | 3 |
-| YouTube: MOUNTZIONFILMS | 3 |
-| YouTube: Mansurah Isah TV | 3 |
-| YouTube: M SOJA CONCEPT  | 3 |
-| YouTube: PNATV | 3 |
-| YouTube: Obi Emelonye PhD | 3 |
-| YouTube: EbonyLife Films | 1 |
-| YouTube: Lilin Baba | 1 |
-| YouTube: Lateef Adedimeji Tv | 1 |
-| YouTube: HADIZA GABON OFFICIAL | 1 |
-| YouTube: MURYAR HAUSA TV | 1 |
-
-## Providers
-
-| Provider | Score | Reliability 30d | Accuracy | Freshness | Checks 30d |
-| --- | --- | --- | --- | --- | --- |
-| Tubi | 97 | 94% | 100% | 100% | 4691 |
-| Plex | 97 | 94% | 100% | 100% | 53 |
-| Select Naija test file | 100 | 100% | 100% | 100% | 55 |
-| YouTube | 97 | 95% | 100% | 100% | 40 |
-
-## Gaps: test titles with no verified source
-
-- Buddy Goes to Nollywood (tt8355352, recent)
+- YouTube: 0.16%
+- faithstream: 0.00%

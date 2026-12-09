@@ -1,23 +1,23 @@
-# Live providers — 2026-12-08T15:43:57.510Z
+# Live providers — 2026-12-09T18:04:05.872Z
 
 ## Coverage
 
 - **archive**: 200 title(s)
   - ISE ALAGBEDE (2023) — CC BY-SA 4.0
-  - Community Network Exchange 2020 - CNXAPAC2020 (2020) — CC BY-SA 4.0
-  - 2021 AUG 12 World Health Tedros Adhanom Ghebreyesus Announces Marburg Virus (2021) — Public domain
-  - Africa Day : The Siddis and Folk Dances and Music From Kenya, Uganda, Sudan and Nigeria (1992) — CC BY-NC 4.0
-  - Digital Tipping Point: Margaret Aranyosi, Executive Director of KITE, Inc. 001 (2004) — CC BY-SA 2.5
   - New World Next Week: Episode203 - 9/11+13, CFR World Order, Good News GoTenna (2014) — CC BY-NC-SA 4.0
-  - Human Touch 68 Democracy And Destabilization (?) — CC BY-NC-ND 4.0
   - Chinua Achebe addresses the inaugural Palestine Festival of Literature (2009) — CC BY 3.0
-  - Sex Show 26 Marzo 2012 (?) — CC BY-ND 3.0
-  - Shock (?) — CC BY-ND 3.0
-  - INTEGRATING SUSTAINABLE DEVELOPMENT GOALS (SDGS) INTO PUBLIC TOURISM POLICY AND LOCAL GOVERNMENT PLANNING: IMPLICATIONS FOR SUSTAINABLE TOURISM DEVELOPMENT AND COMMUNITY WELL- BEING IN OSUN STATE, NIGERIA (2026) — CC0
+  - Sex Show 19 Dic. 2011 (?) — CC BY-ND 3.0
+  - Religions, Power and Violence (2004) — CC BY-NC-ND 2.5
   - Media Edge 637 (?) — CC BY-NC-ND 3.0
-  - AVS: Unique with Sandrelle - A Supportive Space For Families Raising Children with Additional Needs (2025) — CC BY-NC-SA 4.0
-  - Eduardo Fuentes (1997) (1997) — CC BY-ND 4.0
+  - This Week In Terror (Mali, Pakistan, Nigeria, Philippines, United States) (David Wood) (2019) — Public domain
+  - Other Minds Festival: OM 8: Djerassi Resident Artists Program Panel Discussions (2002) — CC BY-NC-ND 3.0
   - How to Handle Complaints (CIAPS Lecture) (2024) — CC BY-NC-ND 4.0
+  - Vermont Council on World Affairs: New Media Delegation - Programme En Français (Program in French) (2025) — CC BY-NC-SA 4.0
+  - Cooking in Harmony: Mountains to Mountains - Black Life, Food, and Community Across Appalachia & VT (2026) — CC BY-NC-SA 4.0
+  - Democracy Now! Thursday, October 17th, 2024 (2024) — CC BY-NC-ND 4.0
+  - Clinical, hematobiochemical and histopathological alterations in acute inhalational cypermethrin toxicity in Issa brown commercial layers and treatment protocol: a case report (2026) — CC0
+  - sex show 17 Oct 2011 (?) — CC BY-ND 3.0
+  - 58 Suratul Mujadala in Arabic and Hausa – Recitation by Almishary Rashid and Translation by Alamin Tahir (2025) — CC BY-NC 4.0
 - **commons**: 0 title(s)
 - **faithstream**: 25 title(s) · types {"series_episode/null":19,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":25,"PrayerStreams/Prayer-room":27}
   - BREAKING POINT (61 min)
@@ -70,9 +70,9 @@
 | Eyimofe (2020) | no-match | no-match | no-match |
 | Juju Stories (2021) | no-match | no-match | no-match |
 | Mami Wata (2023) | no-match | no-match | no-match |
-| God Calling (2018) | no-match | no-match | 2 link(s), 2 answered |
-| Stranded | no-match | no-match | 2 link(s), 2 answered |
-| Land of Fury | no-match | no-match | 4 link(s), 4 answered |
-| The Train | no-match | no-match | 2 link(s), 2 answered |
-| Ipenija | no-match | no-match | 2 link(s), 2 answered |
-| Eternal Verdict | no-match | no-match | 2 link(s), 2 answered |
+| God Calling (2018) | no-match | no-match | 2 link(s), 0 answered |
+| Stranded | no-match | no-match | 2 link(s), 0 answered |
+| Land of Fury | no-match | no-match | 4 link(s), 0 answered |
+| The Train | no-match | no-match | 2 link(s), 0 answered |
+| Ipenija | no-match | no-match | 2 link(s), 0 answered |
+| Eternal Verdict | no-match | no-match | 2 link(s), 0 answered |
