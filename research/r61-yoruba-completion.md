@@ -74,3 +74,17 @@ Side effect, a correction: 9 existing same-name entries no longer take their upl
   - Titles go from 18,275 to 18,286. Redirects go from 1,345 to 1,355, with 0 rejected.
   - Manifests are identical.
 - Title guard re-run: one new comparison, "unverifiable", and no new notes.
+
+## Saved-item compatibility for renumbered episodes (added before deployment)
+There are three old IDs whose saved episode key would otherwise have opened a different video through the plain ID redirect.
+
+They are now handled by `data/episode-moves.json`, applied ahead of `id-moves.json` for those IDs only. A saved key opens exactly the episode it was saved for; any other key under the old ID gets no stream, never a different episode.
+- `snaija-yt-sisi-3-premiere-2021:1:1` → Sisi S3E1 (qxMfbN_YnG0, the same upload as before). Its page lists that one episode.
+- `snaija-yt-sisi-4-premiere-2023:1:1` → Sisi S4E1 (M866Jk24L8o, the same upload).
+- `snaija-yt-saamu-alajo-2021`: E195 and E196 open the same uploads as before.
+  - Its old E1 was "The Making of Saamu Alajo" (OdSoV1HboS4). That is behind-the-scenes footage, now skipped, so the old key returns no stream rather than the real episode 1.
+
+Check of every redirected episode key from production (162):
+- 160 open the same video as before.
+- 2 (the making-of key, under both settings) return no stream.
+- 0 open a different video.

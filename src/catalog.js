@@ -254,7 +254,8 @@ function queryCatalog(type, id, extra, data, now = Date.now(), cfg = ALL) {
 // An old ID (merged entry or data/id-moves.json redirect) opens the current film, but the reply keeps the ID that was
 // asked for: Nuvio keys a saved film, its "saved" state and its watch progress on meta.id.
 function metaFor(id, data) {
-  const t = data.byId.get(data.alias?.get(id) || id);
+  const moved = data.episodeMoves?.get(id);
+  const t = data.byId.get(moved ? moved.to : data.alias?.get(id) || id);
   if (!t) {
     const rel = data.guard?.releaseByImdb.get(id);
     return rel ? { ...releasePreview(rel, data), runtime: rel.runtime ? `${rel.runtime} min` : undefined, cast: rel.cast, director: rel.directors?.length ? rel.directors : undefined, country: 'NG' } : null;
@@ -269,7 +270,15 @@ function metaFor(id, data) {
     director: t.director || undefined,
     country: t.country || undefined,
   };
-  if (t.type === 'series') {
+  if (t.type === 'series' && moved) {
+    // Only the episodes that were saved under this old ID, with their old numbers (see data/episode-moves.json).
+    meta.videos = Object.entries(moved.episodes).map(([oldKey, newKey]) => {
+      const [season, episode] = oldKey.split(':').map(Number);
+      const [s, e] = newKey.split(':').map(Number);
+      const v = (t.videos || []).find((x) => x.season === s && x.episode === e) || {};
+      return { id: `${id}:${oldKey}`, title: v.title || `Season ${s} Episode ${e}`, season, episode, released: v.released || undefined };
+    });
+  } else if (t.type === 'series') {
     meta.videos = (t.videos || []).map((v) => ({
       id: `${id}:${v.season}:${v.episode}`,
       title: v.title || `Episode ${v.episode}`,

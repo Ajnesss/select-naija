@@ -584,9 +584,25 @@ function loadData(
   const mergedProviders = { ...(status.providers || {}) };
   if (fresh(statusUk.generatedAt)) Object.assign(mergedProviders, statusUk.providers || {});
 
+  // Episode-level redirects (data/episode-moves.json): an old series ID whose episodes were renumbered inside another
+  // entry. Only mappings whose target episode still holds the recorded upload are used.
+  const episodeMoves = new Map();
+  for (const [from, m] of Object.entries(readJson(path.join(dataDir, 'episode-moves.json'), { moves: {} }).moves || {})) {
+    const target = byId.get(m.to);
+    if (!target || target.type !== 'series' || byId.has(from)) continue;
+    const episodes = {};
+    for (const [oldKey, newKey] of Object.entries(m.episodes || {})) {
+      const [s, e] = newKey.split(':').map(Number);
+      const ep = (target.episodes || []).find((x) => x.season === s && x.episode === e);
+      if (ep && (!m.videoIds?.[oldKey] || ep.videoId === m.videoIds[oldKey])) episodes[oldKey] = newKey;
+    }
+    if (Object.keys(episodes).length) episodeMoves.set(from, { to: m.to, episodes });
+  }
+
   const result = {
     titles,
     byId,
+    episodeMoves,
     providerById,
     linksByStreamId,
     linksByTitle,

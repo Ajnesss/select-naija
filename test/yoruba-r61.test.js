@@ -76,6 +76,30 @@ test('Sisi: four complete seasons (18/23/28/11), earlier episode keys unchanged,
   assert.equal(moves['snaija-yt-sisi-4-premiere-2023'], 'snaija-yt-sisi-2021');
 });
 
+test('old renumbered IDs (Sisi premieres, Saamu Alajo 2021): the saved S1E1 opens exactly the premiere it was saved for; nothing else under them plays', async () => {
+  const server = createServer({ dataDir: DATA, tmdbApiKey: '' });
+  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  const base = `http://127.0.0.1:${server.address().port}`;
+  try {
+    for (const [id, vid, label] of [['snaija-yt-sisi-3-premiere-2021', 'qxMfbN_YnG0', 'Season 3 Episode 1'], ['snaija-yt-sisi-4-premiere-2023', 'M866Jk24L8o', 'Season 4 Episode 1']]) {
+      const meta = (await (await fetch(`${base}/meta/series/${id}.json`)).json()).meta;
+      assert.equal(meta.id, id);
+      assert.deepEqual(meta.videos.map((v) => [v.id, v.title]), [[`${id}:1:1`, label]]);
+      const at = async (k) => (await (await fetch(`${base}/stream/series/${id}:${k}.json`)).json()).streams.map((s) => s.ytId);
+      assert.deepEqual(await at('1:1'), [vid]);
+      assert.deepEqual(await at('1:2'), []);
+      assert.ok(!(await at('3:1')).length, 'never a different episode');
+    }
+    // Old 2021 Saamu Alajo entry: its "episode 1" was a making-of video (now skipped), so it plays nothing rather than
+    // the real episode 1; its episodes 195-196 still open the same uploads.
+    const old = 'snaija-yt-saamu-alajo-2021';
+    const at = async (k) => (await (await fetch(`${base}/stream/series/${old}:${k}.json`)).json()).streams.map((s) => s.ytId);
+    assert.deepEqual(await at('1:1'), []);
+    assert.deepEqual(await at('1:195'), ['xYsyM1yzPGc']);
+    assert.deepEqual(await at('1:196'), ['59wePDdRDkQ']);
+  } finally { await new Promise((r) => server.close(r)); }
+});
+
 test("Jenifa's Diary season 19 is complete (13 episodes)", () => {
   const s = byId.get('snaija-yt-jenifa-s-diary-2016');
   assert.deepEqual(s.episodes.filter((e) => e.season === 19).map((e) => e.episode).sort((a, b) => a - b), [...Array(13)].map((_, i) => i + 1));

@@ -104,7 +104,12 @@ function formatLink(link, record, state, data, title, now) {
 async function buildStreams(type, requestedId, data, { tmdbApiKey, fetchImpl, now = Date.now(), env = process.env, youtube = 'nuvio', apps = true, fallback = false } = {}) {
   // A title merged into another keeps working under its old ID (saved in someone's library or history).
   const [rid, ...rest] = String(requestedId).split(':');
-  const streamId = data.alias?.has(rid) ? [data.alias.get(rid), ...rest].join(':') : requestedId;
+  // A renumbered old series ID (data/episode-moves.json) opens exactly the episode that was saved; other episode
+  // keys under that ID get nothing rather than a different episode.
+  const moved = data.episodeMoves?.get(rid);
+  if (moved && !moved.episodes[rest.join(':')]) return [];
+  const streamId = moved ? `${moved.to}:${moved.episodes[rest.join(':')]}`
+    : data.alias?.has(rid) ? [data.alias.get(rid), ...rest].join(':') : requestedId;
   const { titleId } = parseStreamId(streamId);
   const title = data.byId.get(titleId);
   const shown = [];
