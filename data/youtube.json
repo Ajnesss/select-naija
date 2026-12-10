@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T00:14:01.429Z",
+ "generatedAt": "2026-12-10T09:44:31.796Z",
  "channels": {
   "UCbvdwZvZgdl-pPyomEmaEfg": {
    "name": "Omoni Oboli TV",
@@ -254,11 +254,6 @@
    "videos": 114,
    "films": 7
   },
-  "UCuoDa0ZOF0h9doIaJIkr8yA": {
-   "name": "NOLLYWOOD STARS TV",
-   "wanted": "NollywoodLove",
-   "skipped": "name mismatch"
-  },
   "UCLgjn9SPLG7BxyuFB_uNfXQ": {
    "name": "BIODUNSTEPHEN TV",
    "subscribers": 477000,
@@ -300,15 +295,6 @@
    "subscribers": 223000,
    "videos": 316,
    "films": 115
-  },
-  "UCA_cLbPgQBD9mOCVPdToE1Q": {
-   "name": "Mora Films",
-   "wanted": "Movie More",
-   "skipped": "name mismatch"
-  },
-  "undefined": {
-   "error": "no channel found for \"Nollyvids\"",
-   "keptFromPreviousRun": 0
   },
   "UCgk6r-2ebeVkwaEXMtmXkiw": {
    "name": "EL'S NOLLY TV ",
@@ -441,7 +427,7 @@
    "handle": "@eniolaajaofilmstv",
    "subscribers": 117000,
    "videos": 22,
-   "films": 6
+   "films": 5
   },
   "UCDX76XkSvMw01bEK47lyf7A": {
    "name": "Mike Ezuruonye Tv",
@@ -598697,7 +598683,7 @@
    "channelName": "Eniola Ajao Films Tv"
   },
   {
-   "id": "snaija-yt-alaafin-aje-2026",
+   "id": "snaija-yt-alaafin-aje-2026-2026",
    "type": "movie",
    "name": "Alaafin Aje",
    "aliases": [],
@@ -598717,52 +598703,9 @@
     "Odunlade Adekola",
     "Tina Mba"
    ],
-   "runtime": "86 min",
-   "partsMissing": [
-    1
-   ],
-   "description": "Thanks for watching ALAAFIN AJE PART 1. ALAAFIN AJE (PART 2) will be premiering on Friday 27th February 2026. ALAAFIN AJE (2026) is a gripping Nollywood drama about a family where love is conditional and loyalty is tested by ambition.",
-   "uploadedAt": "2026-02-27T15:00:06.000Z",
-   "poster": "https://i.ytimg.com/vi/ArVjDFSaT3w/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Eniola Ajao Films TV (UCJvspAiM9Md-DD5burA0zMA)"
-   },
-   "channel": "UCJvspAiM9Md-DD5burA0zMA",
-   "parts": [
-    {
-     "part": 2,
-     "videoId": "ArVjDFSaT3w",
-     "minutes": 86,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Eniola Ajao Films Tv"
-  },
-  {
-   "id": "snaija-yt-alaafin-aje-2026-2026",
-   "type": "movie",
-   "name": "Alaafin Aje (2026)",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Romance",
-    "Family"
-   ],
-   "cast": [
-    "Eniola Ajao",
-    "Odunlade Adekola",
-    "Tina Mba"
-   ],
-   "runtime": "99 min",
+   "runtime": "185 min",
    "description": "Thanks for Watching ALAAFIN AJE (2026) | Eniola Ajao, Odunlade Adekola, Tina Mba, Dele Odule | Official Movie ALAAFIN AJE (2026) is a gripping Nollywood drama about a family where love is conditional and loyalty is tested by ambition. When personal choice sparks rejection and betrayal, financial an",
-   "uploadedAt": "2026-02-13T15:01:41.000Z",
+   "uploadedAt": "2026-02-27T15:00:06.000Z",
    "poster": "https://i.ytimg.com/vi/w0tyjAigwp8/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -598774,6 +598717,12 @@
      "part": 1,
      "videoId": "w0tyjAigwp8",
      "minutes": 99,
+     "quality": "hd"
+    },
+    {
+     "part": 2,
+     "videoId": "ArVjDFSaT3w",
+     "minutes": 86,
      "quality": "hd"
     }
    ],
