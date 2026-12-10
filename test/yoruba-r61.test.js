@@ -15,6 +15,8 @@ const path = require('node:path');
 const fs = require('node:fs');
 const { buildTitles } = require('../scripts/discover-dailymotion');
 const { createServer } = require('../src/server');
+const { resolveRequest } = require('../src/engine/matcher');
+const { loadData } = require('../src/data');
 
 const DATA = path.join(__dirname, '..', 'data');
 const read = (f) => JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf8'));
@@ -77,7 +79,7 @@ test('Sisi: four complete seasons (18/23/28/11), earlier episode keys unchanged,
 });
 
 test('old renumbered IDs (Sisi premieres, Saamu Alajo 2021): the saved S1E1 opens exactly the premiere it was saved for; nothing else under them plays', async () => {
-  const server = createServer({ dataDir: DATA, tmdbApiKey: '' });
+  const server = createServer({ dataDir: DATA, tmdbApiKey: '', engine: null });
   await new Promise((r) => server.listen(0, '127.0.0.1', r));
   const base = `http://127.0.0.1:${server.address().port}`;
   try {
@@ -114,7 +116,7 @@ test('minEpisodeMinutes keeps short numbered episodes only for channels that set
 });
 
 test('in-app playback: new films and old/new episode IDs resolve to their YouTube videos', async () => {
-  const server = createServer({ dataDir: DATA, tmdbApiKey: '' });
+  const server = createServer({ dataDir: DATA, tmdbApiKey: '', engine: null });
   await new Promise((r) => server.listen(0, '127.0.0.1', r));
   const base = `http://127.0.0.1:${server.address().port}`;
   const get = async (p) => (await (await fetch(base + p)).json()).streams;
@@ -126,4 +128,17 @@ test('in-app playback: new films and old/new episode IDs resolve to their YouTub
     const s = byId.get(SAAMU).episodes.at(-1);
     assert.ok((await get(`/stream/series/${SAAMU}:${s.season}:${s.episode}.json`)).some((x) => x.ytId === s.videoId));
   } finally { await new Promise((r) => server.close(r)); }
+});
+
+test('live-provider lookups follow the same episode mapping (never a different episode)', async () => {
+  const data = loadData(DATA);
+  const r3 = await resolveRequest('series', 'snaija-yt-sisi-3-premiere-2021:1:1', { data });
+  assert.equal(r3.id, 'snaija-yt-sisi-2021');
+  assert.deepEqual([r3.season, r3.episode], [3, 1]);
+  const r4 = await resolveRequest('series', 'snaija-yt-sisi-4-premiere-2023:1:1', { data });
+  assert.deepEqual([r4.id, r4.season, r4.episode], ['snaija-yt-sisi-2021', 4, 1]);
+  assert.equal(await resolveRequest('series', 'snaija-yt-sisi-3-premiere-2021:1:2', { data }), null);
+  assert.equal(await resolveRequest('series', 'snaija-yt-saamu-alajo-2021:1:1', { data }), null);
+  const r195 = await resolveRequest('series', 'snaija-yt-saamu-alajo-2021:1:195', { data });
+  assert.deepEqual([r195.id, r195.season, r195.episode], ['snaija-yt-saamu-alajo-latest-2023-yoruba-comedy-series-2023', 1, 195]);
 });

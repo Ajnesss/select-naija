@@ -40,7 +40,7 @@ test('entries: 25 Blessing Obasi TV + 20 Chika Ike TV films, complete, unique ID
 });
 
 test('every new entry resolves to its in-app YouTube stream(s)', async () => {
-  const server = createServer({ dataDir: DATA, tmdbApiKey: '' });
+  const server = createServer({ dataDir: DATA, tmdbApiKey: '', engine: null });
   await new Promise((r) => server.listen(0, '127.0.0.1', r));
   const base = `http://127.0.0.1:${server.address().port}`;
   try {

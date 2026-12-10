@@ -15,7 +15,7 @@ const DATA = path.join(__dirname, '..', 'data');
 const ADUNNI = 'snaija-yt-adunni-2026';
 
 async function withServer(fn) {
-  const server = createServer({ dataDir: DATA, tmdbApiKey: '' });
+  const server = createServer({ dataDir: DATA, tmdbApiKey: '', engine: null });
   await new Promise((r) => server.listen(0, '127.0.0.1', r));
   try {
     await fn(`http://127.0.0.1:${server.address().port}`);

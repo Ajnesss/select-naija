@@ -111,6 +111,14 @@ const cache = new Map();
  */
 async function resolveRequest(type, requestId, { data, fetchImpl = fetch, tmdbApiKey, timeoutMs = 4000 } = {}) {
   const ref = parseId(requestId);
+  // A renumbered old series ID (data/episode-moves.json): the saved episode under its new number, anything else nothing.
+  const moved = ref.kind === 'local' && data?.episodeMoves?.get(ref.id);
+  if (moved) {
+    const to = moved.episodes[`${ref.season}:${ref.episode}`];
+    if (!to) return null;
+    const [season, episode] = to.split(':').map(Number);
+    Object.assign(ref, { id: moved.to, season, episode });
+  }
   const base = { type, season: ref.season, episode: ref.episode, requestId };
   const local = data?.byId?.get(data.alias?.get(ref.id) || ref.id);
   if (local) return fromLocal(local, type, ref, base);
