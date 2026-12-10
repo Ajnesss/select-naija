@@ -49,7 +49,7 @@ Side effect, a correction: 9 existing same-name entries no longer take their upl
 - Oko Mi shows its own credits only.
 - IDs are unchanged.
 
-## Series: 165 more episodes
+## Series: 164 more episodes
 - **Saamu Alajo (OAFP TV, Odunlade Adekola)**: 106 → **221 episodes**, now one series.
   - The year in each title ("Latest 2024 Yoruba Comedy Series EP 166") split it into 9 year-named series and lost about 115 episodes.
   - It is now numbered by the uploader's EP number. All 105 earlier saved episode keys open the same video, and the 8 earlier IDs redirect.
@@ -69,7 +69,7 @@ Side effect, a correction: 9 existing same-name entries no longer take their upl
 - Language: no Yoruba-titled entry lacks `yo`.
 - Release gate against a435c9d:
   - All 43,951 stream requests in both builds return identical streams.
-  - 528 new requests: 21 films and 165 episodes, under both settings.
+  - 528 new requests (21 films, 164 new episodes and the earlier episodes now under the kept Saamu Alajo ID), under both settings.
   - 162 requests belong to the 10 redirected IDs and resolve through their redirects (tests).
   - Titles go from 18,275 to 18,286. Redirects go from 1,345 to 1,355, with 0 rejected.
   - Manifests are identical.
