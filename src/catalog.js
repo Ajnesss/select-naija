@@ -189,6 +189,18 @@ function searchScore(title, query, data) {
   }
   const people = [...(title.cast || []), ...(title.director || [])].map(normalize);
   if (best === 0 && people.some((p) => p.includes(q))) best = 30;
+  // "Adunni Eniola Ajao" or "Adunni 2026": a title word plus a credited person's full name (two or more of
+  // their name words) or the year, as people type them into Nuvio's search. Every word must be accounted for,
+  // at least one by the film's own name. A lone first name ("love", "grace") never counts as a person.
+  if (best === 0) {
+    const words = q.split(' ');
+    const nameWords = new Set(names.join(' ').split(' '));
+    const year = title.year ? String(title.year) : '';
+    const rest = words.filter((w) => !nameWords.has(w) && w !== year);
+    const usedYear = words.includes(year);
+    const person = rest.length >= 2 && people.some((p) => { const pw = p.split(' '); return rest.every((w) => pw.includes(w)); });
+    if (words.length > 1 && words.some((w) => nameWords.has(w)) && (rest.length === 0 ? usedYear : person)) best = 35;
+  }
   // Listed after other results under the name of a famous film it is not (or is not confirmed to be).
   if (best > 0 && data?.guard?.demote.get(title.id)?.has(nameKey(query))) best = Math.min(best, 10);
   return best;
