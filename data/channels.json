@@ -2256,6 +2256,38 @@
    ],
    "partsNote": "Round 45: Onte = one film in 4 chapters (May-Oct 2026; chapter 1 untitled-numbered 'Onte ( Stamp )', 'Final Chapter' = 4), 376 min, following the addon's existing convention that chapters are parts. Okiri Oko and Emi Kan = 2 parts. Okiki Tv+ 'Onte ( Stamp )' (174 min, catalogue) is a separate entry: frames and runtime do not match any chapter; kept apart, uncertain. Held out (0.24.0): Ajumobi and Maso Maro carry no production credit or cast list in their own descriptions; skipped until stronger ownership evidence.",
    "why": "round 44 owner evidence; round 45 frame check: no copy of any of the films in the catalogue. Okiki Tv+ 'Onte ( Stamp )' is a separate entry (no frame or runtime match; not merged)."
+  },
+  {
+   "platform": "youtube",
+   "name": "Blessing Obasi TV",
+   "languages": [
+    "en"
+   ],
+   "owner": "Blessing Jessica Obasi-Nze, actress-producer (D'Esparanza Media)",
+   "approved": true,
+   "handle": "@blessingobasitv",
+   "channelId": "UCIT1gRMia48fegizq1baniw",
+   "why": "Round 59: Vanguard (30 Dec 2025) says she releases up to two films a month 'primarily through her YouTube channel' via her company D'Esparanza Media; BellaNaija lists 'Keep Loving on Blessing Obasi TV' (poster credited to her Instagram), and this channel premiered KEEP LOVING (VONTRirz2IM, 14 Nov 2026) with 'showing ONLY on BLESSING OBASI TV' promos.",
+   "replace": [
+    [
+     "\\s*\\[FULL MOVIE\\]\\s*NEW (\\d{4}) MOVIE\\s*\\|?\\s*",
+     " | $1 | "
+    ]
+   ],
+   "skip": "^(BLOOD AND HUSTLE|FALL ON ME)\\b",
+   "note": "skip: Blood and Hustle (4aKTeICUPQs) and Fall on Me (2a-8vXPFN4A) refuse playback outside YouTube (oEmbed 403, round 59), so Nuvio cannot play them."
+  },
+  {
+   "platform": "youtube",
+   "name": "Chika Ike TV",
+   "languages": [
+    "en"
+   ],
+   "owner": "Chika Ike (Chika Nancy Ike), actress-producer (Chika Ike Production)",
+   "approved": true,
+   "handle": "@chikaikenancy",
+   "channelId": "UCW6esd6iIQBxBKxIC6Gw8ag",
+   "why": "Round 59: The Guardian (Nigeria) names Chika Ike among producers with their own YouTube channels and reports her film 'Who Comes First?' premiering on 10 July; this channel premiered WHO COMES FIRST? (X_4dK4azaSY) on 10 July 2026 after a 'Friday 10th July, 6PM' notice. The handle carries her full name, Chika Nancy Ike (Wikipedia)."
   }
  ]
 }
