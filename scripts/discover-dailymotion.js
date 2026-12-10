@@ -514,7 +514,9 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
     for (const [pat, rep] of channel.replace || []) fixed = fixed.replace(new RegExp(pat, 'gi'), rep);
     // A numbered piece of an episode ("Episode 17 Part 3") may be shorter: the last piece of a 30-minute episode.
     const episodePiece = /\b(?:episode|epsd?|eps|ep)\.?\s*\d+\s*(?:[-–|,:]\s*)?(?:pt|prt|part)\.?\s*\d/i.test(respelled);
-    if (((v.duration || 0) < (looksEpisode ? (episodePiece ? 8 * 60 : MIN_EPISODE_SECONDS) : MIN_SECONDS) && !shortPart) || SKIP.test(fixed)) continue;
+    // Channel rule minEpisodeMinutes: a web series with short episodes (Sisi, 6-12 minutes) keeps its numbered episodes.
+    const episodeFloor = channel.minEpisodeMinutes ? channel.minEpisodeMinutes * 60 : MIN_EPISODE_SECONDS;
+    if (((v.duration || 0) < (looksEpisode ? (episodePiece ? Math.min(8 * 60, episodeFloor) : episodeFloor) : MIN_SECONDS) && !shortPart) || SKIP.test(fixed)) continue;
     // Per-channel rules for channels that mix films with event livestreams (channels.json: skip, maxMinutes).
     if (channel.skip && new RegExp(channel.skip, 'i').test(v.title || '')) continue;
     if (channel.maxMinutes && (v.duration || 0) > channel.maxMinutes * 60) continue;

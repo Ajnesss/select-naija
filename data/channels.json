@@ -115,8 +115,13 @@
     [
      "jenifa'?s dairy",
      "Jenifa's Diary"
+    ],
+    [
+     "(Jenifa's Diary Season S19 EP \\d+ - THE) ELECTION CAMPAIGN",
+     "$1 ELECTION TRAIL"
     ]
-   ]
+   ],
+   "partsNote": "round 61: S19 EP6-7 'THE ELECTION CAMPAIGN (2)' were dropped because 'campaign' is on the promo skip list; read as 'Election Trail' so they are episodes."
   },
   {
    "platform": "youtube",
@@ -726,7 +731,14 @@
    "owner": "Okiki, licensed AVOD distributor",
    "approved": true,
    "search": "Okiki Premium TV",
-   "family": "okiki"
+   "family": "okiki",
+   "replace": [
+    [
+     "^EKURO \\(SHOWING NOW\\)",
+     "EKURO"
+    ]
+   ],
+   "note": "round 61: 'EKURO (SHOWING NOW)' (A73-7UmMT38, 117 min) is the full film, not a promo; the words matched the skip list. No frame match with any catalogue upload."
   },
   {
    "platform": "youtube",
@@ -997,8 +1009,15 @@
    "owner": "Odunlade Adekola Films Production; 'Official YouTube Channel Of Odunlade Adekola Films Production'",
    "approved": true,
    "handle": "@oafptv",
-   "skip": "\\b(graduation|ceremony|award presentation|behind the scenes?|re-upload)\\b",
-   "minEpisodes": 2
+   "skip": "\\b(graduation|ceremony|award presentation|behind the scenes?|re-upload|making of|hits \\d+ episodes|celebrates)\\b",
+   "minEpisodes": 2,
+   "replace": [
+    [
+     "^SAAMU ALAJO\\b.*?\\bEP\\.?\\s*(\\d{1,3})\\b.*$",
+     "Saamu Alajo Episode $1"
+    ]
+   ],
+   "partsNote": "round 61: Saamu Alajo is one series numbered by the uploader's EP number (EP 1-271). Titles carry the year ('Latest 2024 Yoruba Comedy Series EP 166'), which split it into year-named series and lost ~165 episodes; read as 'Saamu Alajo Episode N' so all episodes form one series with the same S1:E numbers. EP 267 was used for two uploads ('Alagbado' and 'Alagbado 2'): the longer one plays."
   },
   {
    "platform": "youtube",
@@ -1008,7 +1027,15 @@
    ],
    "owner": "Femi Adebayo, actor-producer; 'Official YouTube channel for Femi Adebayo'",
    "approved": true,
-   "handle": "@femiadebayosalami"
+   "handle": "@femiadebayosalami",
+   "minEpisodeMinutes": 5,
+   "partsNote": "round 61: Sisi episodes run 6-12 minutes; the 12-minute episode floor dropped 64 of 125 numbered episodes (all of season 1). Numbered 'Sisi Season N Episode M' uploads of 5+ minutes are episodes; highlights and 'next on' teasers (under 1.1 minutes) stay out.",
+   "replace": [
+    [
+     "\\b(Sisi Season \\d+)\\s+(?:premiere|finale)\\s+(Episode \\d+)",
+     "$1 $2"
+    ]
+   ]
   },
   {
    "platform": "youtube",
