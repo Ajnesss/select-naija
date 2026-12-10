@@ -3,26 +3,23 @@
 Nothing here is a Nuvio source. Cinema-only and paid-service titles are recorded for information only.
 `data/releases.json` is unchanged; proposed edits are listed at the end.
 
-## December 2026 releases (confirmed from dated press)
+## December 2026 releases (confirmed from dated press, corrected 10 Dec)
 
-| Title | Confirmed release | Where to watch now (UK) | Free in Nuvio? |
+Three columns are kept apart: cinema, paid streaming, and free Select Naija playback. None of these titles has a free Select Naija source.
+
+| Title | Cinema | Paid streaming | Free in Select Naija |
 | --- | --- | --- | --- |
-| The Secret Lives of Baba Segi's Wives (EbonyLife, dir. Daniel Oriahi) | Nigerian cinemas 4 Dec 2026; UK/US/Canada/Ireland cinemas from 11 Dec (Nairametrics, 3 Dec) | Cinemas only. Biggest Nollywood opening of 2026, ₦162.6m (Technext). No streaming partner confirmed | No |
-| Jagun Jagun 2: War of Warriors (Femi Adebayo) | Netflix from 4 Dec 2026, 2h41m (AceShowbiz; Brand Spur 6 Dec) | Netflix (subscription). UK availability not yet checked on a UK listing | No (paid) |
-| The Four: No One Fights Alone (Funke Akindele, FilmOne) | UK cinemas from 4 Dec 2026 (30+ Odeon sites, plus Ireland); Nigeria 11 Dec (Nairametrics 5 Dec; Techloy) | Cinemas only | No |
-| Bestie (Toyin Abraham) | Nigerian cinemas 16 Dec 2026 (BellaNaija) | Not yet released; no UK date found | No |
+| The Secret Lives of Baba Segi's Wives (EbonyLife, dir. Daniel Oriahi) | Nigeria from 4 Dec 2026; UK, US, Canada and Ireland from 11 Dec (Nairametrics, 3 Dec). Biggest Nollywood opening of 2026, ₦162.6m (Technext) | None announced | No |
+| Jagun Jagun 2: War of Warriors (Femi Adebayo) | None found | Netflix from 4 Dec 2026, 2h41m (AceShowbiz; Brand Spur, 6 Dec). Global date from press. **UK availability not confirmed** on a UK listing (JustWatch UK etc. not yet checked) | No |
+| The Four: No One Fights Alone (Funke Akindele, FilmOne) | **UK from 4 Dec 2026** (30+ Odeon sites, plus Ireland, after a 29 Nov London premiere); Nigeria from 11 Dec (Nairametrics, 5 Dec; Techloy) | None announced | No |
+| Bestie (Toyin Abraham) | Nigeria from 16 Dec 2026 (BellaNaija); no UK date found | None announced | No |
 
-"Everything Is New Again" (Mercy Aigbe), which one December round-up lists, is a 30 Jan 2026 cinema release. It is not a December title and is not added.
+"Everything Is New Again" (Mercy Aigbe) appears in one December round-up, but it was released in cinemas on 30 Jan 2026. It is not a December title and is not added.
 
-## Status changes for existing watchlist entries
-- Jagun Jagun 2: the date and Netflix destination are now confirmed (it was "Netflix exclusive from 4 Dec, UK not verified"). The runtime of 161 min (2h41m) differs from the 162 on file by one minute; keep 162 until TMDB confirms.
-- The Four: correct `release` to "UK cinemas from 4 Dec 2026; Nigeria from 11 Dec" (it was "Global cinema release 11 Dec").
-- Baba Segi: `release` is still correct (Nigeria 4 Dec, international 11 Dec); add "UK cinemas from 11 Dec".
-- Warlord: Olori Ogun: JustWatch UK shows no streaming offer (checked 10 Dec). Unchanged.
+## Other watchlist entries checked
+- Warlord: Olori Ogun: JustWatch UK shows no streaming offer (10 Dec). Unchanged.
 - Orisa: Prime Video (subscription). Unchanged.
 - Oversabi Aunty: FlixPatrol shows it in Netflix's Nigeria/Kenya top 10. There is no UK listing and no date, so it is unverified and not recorded.
-
-None of these titles has a free, authorised, UK, DRM-free source. No source is added.
 
 ## Adunni (Eniola Ajao Films TV, iP_v1RFghEQ): already in the catalogue
 - Entry: `snaija-yt-adunni-2026`, unchanged and with the same ID.
@@ -43,10 +40,13 @@ None of these titles has a free, authorised, UK, DRM-free source. No source is a
   - Also unrelated: "Adunni: Ogidan Binrin" (Funmi Ogidan Bello, cinemas 2025), Uche Agbo's "Adunni" (Ruth Kadiri) and a short of that name.
 - Year 2026 is the upload year (yearIsUpload).
 
-## Proposed edits to data/releases.json (not applied; 0.26.0 is unreleased)
-- Jagun Jagun 2: `release` = "Netflix from 4 Dec 2026"; `checked` 2026-12-10.
-- The Four: `release` = "UK cinemas from 4 Dec 2026; Nigerian cinemas from 11 Dec (FilmOne)".
-- Baba Segi: append "; UK cinemas from 11 Dec".
-- Do not add Adunni to releases.json. It is a YouTube premiere, not a cinema release, and its identity has no IMDb ID.
+## Applied to data/releases.json (0.26.0 branch data; not released)
+- Jagun Jagun 2: `release` "On Netflix from 4 Dec 2026 (global release date per press reports). UK availability not confirmed on a UK listing". `availabilityUK` stays empty, because it only holds offers seen on a dated UK source.
+- The Four: `date` 2026-12-11 → 2026-12-04 (first public cinema date, UK). `release` "UK cinemas from 4 Dec 2026 (30+ Odeon sites, plus Ireland); Nigerian cinemas from 11 Dec (FilmOne)".
+- Baba Segi: `release` "Nigerian cinemas from 4 Dec 2026; UK, US, Canada and Ireland cinemas from 11 Dec".
+- Bestie: `release` "Nigerian cinemas from 16 Dec 2026; no UK date found".
+- Sources were added and `checked` set to 2026-12-10 on all four.
+- `scripts/title-guard.js` re-run: identical verdicts. Only `generatedAt` changed, and that change was not kept.
+- Adunni is not added to releases.json. It is a YouTube premiere with no IMDb ID, not a cinema release.
 
 Sources: nairametrics.com 2026/12/03 and 2026/12/05; technext24.com/d8vk; brandspurng.com 2026/12/06; aceshowbiz.com 00263773; techloy.com (The Four UK release); bellanaija.com ?p=1792766; thenollywoodreporter.com ?p=16527; justwatch.com/uk/movie/warlord-olori-ogun; flixpatrol.com/title/oversabi-aunty; nollywire.com ?p=44841; watch.plex.tv/movie/adunni.
