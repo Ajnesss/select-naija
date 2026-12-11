@@ -1,23 +1,23 @@
-# Live providers — 2026-12-10T19:55:54.604Z
+# Live providers — 2026-12-11T21:05:18.185Z
 
 ## Coverage
 
 - **archive**: 200 title(s)
-  - Other Minds Festival: OM 8: Djerassi Resident Artists Program Panel Discussions (2002) — CC BY-NC-ND 3.0
+  - Dj Vador Hot African Hits (2019) — CC BY-NC-ND 4.0
+  - Hospital Euthanasia Agenda Revealed (2023) — CC BY-NC-ND 4.0
   - Indo-Africa Cultural Event (Vol.II) (1993) — CC BY-NC 4.0
-  - Vermont Council on World Affairs: New Media Delegation - Programme En Français (Program in French) (2025) — CC BY-NC-SA 4.0
-  - Cooking in Harmony: Mountains to Mountains - Black Life, Food, and Community Across Appalachia & VT (2026) — CC BY-NC-SA 4.0
   - DC TIMES Solar Induction Cookers (2026) — Public domain
   - Judge Harr (2011) — CC BY-NC-SA 3.0
   - DTNS 20240304 (2024) — CC BY-ND 4.0
   - EN-HB(MM) (?) — CC BY 3.0
   - Katsina State Television Service Livestream [December 7, 2020] (2020) — CC BY-ND 4.0
-  - Stories From The Sacrifice Of The Companions Of The Prophet ( Itan Ifi Ẹmi Ji Iku Lọdọ Awọn Sahaabah) (?) — Public domain
-  - Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0
   - Taraba Television Live Stream [April 12, 2018] (2018) — CC BY-ND 4.0
-  - "From Witch Burning to God-men: Supporting Skepticism Around the World" - TAM 2012 (2013) — CC BY 3.0
-  - George W Bush 20060329_ (?) — Public domain
-  - Nigerian soldiers clashes with ISIS/Daesh militants in the Alagarno forest in Borno state (?) — Public domain
+  - Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0
+  - E-session AnaLÃ­ (?) — CC0
+  - DIALOGUE IN NIGERIA - 2012 documentary (65 min) (?) — CC0
+  - Military intel /// Police intel /// 2022/10/14 /// No redemption, no GCR, no bank code, without Kimberley Ann Goguen /// See the important video in the description, a «remote viewing» session (?) — CC BY-NC 4.0
+  - Politics and Religion in a Kanuri Festival (1979) — CC BY-NC-SA 3.0
+  - sex show 17 Oct 2011 (?) — CC BY-ND 3.0
 - **commons**: 0 title(s)
 - **faithstream**: 25 title(s) · types {"series_episode/null":19,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":25,"PrayerStreams/Prayer-room":27}
   - BREAKING POINT (61 min)
