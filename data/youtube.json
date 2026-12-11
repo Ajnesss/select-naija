@@ -1,23 +1,23 @@
 {
- "generatedAt": "2026-12-10T15:48:49.431Z",
+ "generatedAt": "2026-12-11T02:44:36.221Z",
  "channels": {
   "UCbvdwZvZgdl-pPyomEmaEfg": {
    "name": "Omoni Oboli TV",
    "subscribers": 2130000,
-   "videos": 1408,
+   "videos": 1411,
    "films": 107
   },
   "UC83tx3zGcvQ_rXzsZigTnEA": {
    "name": "APATATV+",
    "subscribers": 2650000,
-   "videos": 2217,
+   "videos": 2219,
    "films": 339
   },
   "UCjcFNZE51DmSrGYBqixs0Ug": {
    "name": "RuthKadiri247",
    "subscribers": 4240000,
-   "videos": 353,
-   "films": 178
+   "videos": 355,
+   "films": 179
   },
   "UCypAoMCRQuNL2RBwy-x4oQg": {
    "name": "Uchenna Mbunabo Tv",
@@ -63,7 +63,7 @@
   },
   "UCVVs7iCZgDTBi7nPs4m4ksg": {
    "name": "Uduak Isong TV",
-   "subscribers": 829000,
+   "subscribers": 830000,
    "videos": 154,
    "films": 74
   },
@@ -75,7 +75,7 @@
   },
   "UCnZ28GESUBXyZSIvzcs1RXA": {
    "name": "ChinneyLoveEze Tv",
-   "subscribers": 839000,
+   "subscribers": 840000,
    "videos": 163,
    "films": 66
   },
@@ -94,7 +94,7 @@
   "UCm6NRZvIcYwpj79CIa1Lj9g": {
    "name": "IBAKATV",
    "subscribers": 1470000,
-   "videos": 208,
+   "videos": 209,
    "films": 12
   },
   "UCvpK1k1i23Xi5TM-ZDuSNDw": {
@@ -124,7 +124,7 @@
   "UCi8vPG6uMxIjoZMhLLX2BkQ": {
    "name": "Nollywoodpicturestv",
    "subscribers": 3020000,
-   "videos": 10660,
+   "videos": 10663,
    "films": 1653
   },
   "UCNq7_TKmIc8J6j-qUcyxNFA": {
@@ -142,14 +142,14 @@
   "UCVsqair_RFTI1K5cuaLaNtg": {
    "name": "Nigerian Movies Plus",
    "subscribers": 1860000,
-   "videos": 3054,
-   "films": 2676
+   "videos": 3059,
+   "films": 2681
   },
   "UCJ1I13e9PN7u4iszJ6M0AXQ": {
    "name": "ROCKCELLY NOLLYWOOD FILMS TV",
-   "subscribers": 468000,
-   "videos": 1218,
-   "films": 796
+   "subscribers": 469000,
+   "videos": 1219,
+   "films": 797
   },
   "UCmbe3umZDBlQV_f08IPz5HA": {
    "name": "BTAtv",
@@ -184,12 +184,12 @@
   "UCzKrLr1ZD1uds-7c7vaSjVA": {
    "name": "Uche Nancy tv",
    "subscribers": 2390000,
-   "videos": 1720,
+   "videos": 1723,
    "films": 637
   },
   "UCB4TZvSKXjSx2pyJG-zIxsQ": {
    "name": "TK ÒPÓMÚLÉRÓ",
-   "subscribers": 116000,
+   "subscribers": 117000,
    "videos": 598,
    "films": 58
   },
@@ -197,13 +197,13 @@
    "name": "Damilola Mike-Bamiloye",
    "handle": "@damilolamike-bamiloye",
    "subscribers": 1580000,
-   "videos": 1629,
+   "videos": 1630,
    "films": 231
   },
   "UCK-FDSIDGzjK6PYWcFaOzkA": {
    "name": "Saira Movies",
    "subscribers": 2250000,
-   "videos": 423,
+   "videos": 424,
    "films": 8
   },
   "UCN3dhIcfderAlznX52VEyTQ": {
@@ -220,13 +220,13 @@
   },
   "UC6CxpgmZUkTH0NnksC0o_fg": {
    "name": "ABNUR ENTERTAINMENT",
-   "subscribers": 892000,
-   "videos": 422,
+   "subscribers": 893000,
+   "videos": 423,
    "films": 36
   },
   "UC3PkFyrpeoRxfwWpTUp2uUg": {
    "name": "YAKUBU MOHAMMED 2EFFECT TV",
-   "subscribers": 391000,
+   "subscribers": 392000,
    "videos": 378,
    "films": 31
   },
@@ -239,7 +239,7 @@
   "UCJyFkDxxIgPVz-x_0UZPqfg": {
    "name": "AREWA24",
    "subscribers": 924000,
-   "videos": 5951,
+   "videos": 5954,
    "films": 10
   },
   "UClU5QkUqFL4a7AdxScHa2Vg": {
@@ -253,6 +253,11 @@
    "subscribers": 40300,
    "videos": 114,
    "films": 7
+  },
+  "UCuoDa0ZOF0h9doIaJIkr8yA": {
+   "name": "NOLLYWOOD STARS TV",
+   "wanted": "NollywoodLove",
+   "skipped": "name mismatch"
   },
   "UCLgjn9SPLG7BxyuFB_uNfXQ": {
    "name": "BIODUNSTEPHEN TV",
@@ -296,6 +301,15 @@
    "videos": 317,
    "films": 115
   },
+  "UCA_cLbPgQBD9mOCVPdToE1Q": {
+   "name": "Mora Films",
+   "wanted": "Movie More",
+   "skipped": "name mismatch"
+  },
+  "undefined": {
+   "error": "no channel found for \"Nollyvids\"",
+   "keptFromPreviousRun": 0
+  },
   "UCgk6r-2ebeVkwaEXMtmXkiw": {
    "name": "EL'S NOLLY TV ",
    "handle": "@elsnollytv77",
@@ -313,16 +327,16 @@
   "UCJ1sz8vDjvbBh0trUOUX0lw": {
    "name": "Dorayi Films TV",
    "handle": "@dorayifilms",
-   "subscribers": 687000,
+   "subscribers": 688000,
    "videos": 575,
    "films": 25
   },
   "UCeaw5Pjz9B8IHKjeilf807A": {
    "name": "Mercyjohnsonokojie TV",
    "handle": "@mercyjohnsonokojietv",
-   "subscribers": 801000,
-   "videos": 125,
-   "films": 59
+   "subscribers": 802000,
+   "videos": 126,
+   "films": 60
   },
   "UCj5sfwkIpMOlRWd4xJlmwXg": {
    "name": "DestinyEtiko Tv",
@@ -404,7 +418,7 @@
   "UC6mFYfnkOgDi4V7Puh266eg": {
    "name": "Muy Authentic Tv",
    "handle": "@muyauthentictv",
-   "subscribers": 80400,
+   "subscribers": 80600,
    "videos": 107,
    "films": 20
   },
@@ -461,14 +475,14 @@
    "name": "LizzyGold Tv",
    "handle": "@lizzygoldtv",
    "subscribers": 1190000,
-   "videos": 130,
-   "films": 47
+   "videos": 131,
+   "films": 48
   },
   "UCtl7BVgRMGDUcLOD1MIqiYw": {
    "name": "wapTVchannel",
    "handle": "@waptvchannel",
    "subscribers": 909000,
-   "videos": 6503,
+   "videos": 6508,
    "films": 48
   },
   "UCmaJwjJJkzMttK8L79g_8zA": {
@@ -496,8 +510,8 @@
    "name": "Sylvester Uwadiae TV",
    "handle": "@sylvesteruwadiaetv",
    "subscribers": 69300,
-   "videos": 608,
-   "films": 246
+   "videos": 609,
+   "films": 247
   },
   "UCj4J8rpI4UvSpU6hCnNgcbw": {
    "name": "Sadiq Sani Sadiq",
@@ -510,7 +524,7 @@
    "name": "HADIZA GABON OFFICIAL",
    "handle": "@hadizagabonofficial",
    "subscribers": 433000,
-   "videos": 665,
+   "videos": 666,
    "films": 1
   },
   "UCBUg69jMRPmZWIjEyiZoWSg": {
@@ -530,7 +544,7 @@
   "UCEW5x9et4GrrLQ1RHRFtQlw": {
    "name": "KOK TV",
    "handle": "@kokmovieschannel",
-   "subscribers": 42900,
+   "subscribers": 43000,
    "videos": 19,
    "films": 8
   },
@@ -545,15 +559,15 @@
    "name": "Royal Arts TV",
    "handle": "@royalartstv",
    "subscribers": 713000,
-   "videos": 806,
-   "films": 89
+   "videos": 807,
+   "films": 90
   },
   "UC48-kDR7GRJgUw6o9KCiXFA": {
    "name": "AFOREVO MAX TV",
    "handle": "@aforevomaxtv",
-   "subscribers": 38000,
-   "videos": 537,
-   "films": 430
+   "subscribers": 38200,
+   "videos": 539,
+   "films": 432
   },
   "UC8XL1XMlkMct3v5vwwKoQbA": {
    "name": "Sani Danja Tv",
@@ -565,7 +579,7 @@
   "UCUMMmq07j8TZXbvmox2HlnA": {
    "name": "MOUNTZIONFILMS",
    "handle": "@mountzionfilms",
-   "subscribers": 2940,
+   "subscribers": 2950,
    "videos": 210,
    "films": 3
   },
@@ -594,8 +608,8 @@
    "name": "Okiki Tv+",
    "handle": "@okikitvpluss",
    "subscribers": 150000,
-   "videos": 2298,
-   "films": 2101
+   "videos": 2301,
+   "films": 2103
   },
   "UCyDpJVZQmQG7S-othJYN1AA": {
    "name": "TECO BENSON TV",
@@ -607,7 +621,7 @@
   "UCoSnFVOBlcdgjSUETGd65kA": {
    "name": "Toyin Abraham TV",
    "handle": "@toyinabrahamtv1",
-   "subscribers": 382000,
+   "subscribers": 383000,
    "videos": 41,
    "films": 17
   },
@@ -622,8 +636,8 @@
    "name": "AdaKirikiriTv",
    "handle": "@adakirikiri",
    "subscribers": 1630000,
-   "videos": 555,
-   "films": 115
+   "videos": 556,
+   "films": 116
   },
   "UCcmslDqTD3U72JwVFGJit9g": {
    "name": "Adakirikiri Studios ",
@@ -649,7 +663,7 @@
   "UCl1g4UZDh44Pbfzsfn79lZA": {
    "name": "Dan Hajiya Films Production",
    "handle": "@nazir_danhajiya",
-   "subscribers": 161000,
+   "subscribers": 162000,
    "videos": 372,
    "films": 6
   },
@@ -691,7 +705,7 @@
   "UCgRQBoOYjrLLZMqxr7Og6Kw": {
    "name": "EL-MUSTAPHA TV",
    "handle": "@el-mustaphatv4065",
-   "subscribers": 6960,
+   "subscribers": 6970,
    "videos": 147,
    "films": 8
   },
@@ -740,7 +754,7 @@
   "UCqxprLDy_2hMQ7aQp_4NNuA": {
    "name": "BOLAJI OGUNMOLA TV",
    "handle": "@bolajiogunmolatv",
-   "subscribers": 845000,
+   "subscribers": 846000,
    "videos": 509,
    "films": 48
   },
@@ -796,14 +810,14 @@
   "UCIT1gRMia48fegizq1baniw": {
    "name": "Blessing Obasi TV",
    "handle": "@blessingobasitv",
-   "subscribers": 372000,
-   "videos": 400,
+   "subscribers": 374000,
+   "videos": 407,
    "films": 25
   },
   "UCW6esd6iIQBxBKxIC6Gw8ag": {
    "name": "Chika Ike TV",
    "handle": "@chikaikenancy",
-   "subscribers": 233000,
+   "subscribers": 234000,
    "videos": 127,
    "films": 20
   }
@@ -17680,6 +17694,40 @@
     }
    ],
    "channelName": "APATATV+"
+  },
+  {
+   "id": "snaija-yt-two-masters-2026",
+   "type": "movie",
+   "name": "Two Masters",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "96 min",
+   "uploadedAt": "2026-12-10T16:05:10.000Z",
+   "poster": "https://i.ytimg.com/vi/-PecsLVbs-I/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Ruth Kadiri 247 (UCjcFNZE51DmSrGYBqixs0Ug)"
+   },
+   "channel": "UCjcFNZE51DmSrGYBqixs0Ug",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "-PecsLVbs-I",
+     "minutes": 96,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "RuthKadiri247"
   },
   {
    "id": "snaija-yt-the-king-2026",
@@ -200381,6 +200429,71 @@
    "family": "aforevo"
   },
   {
+   "id": "snaija-yt-my-beloved-tears-2026",
+   "type": "movie",
+   "name": "My Beloved Tears",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "174 min",
+   "description": "My Beloved Tears - New Nollywood Movie is a 2026 Nigerian film.",
+   "uploadedAt": "2026-12-10T11:36:25.000Z",
+   "poster": "https://i.ytimg.com/vi/Hg9QHYuTco4/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
+   },
+   "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "Hg9QHYuTco4",
+     "minutes": 28,
+     "quality": "hd"
+    },
+    {
+     "part": 2,
+     "videoId": "nw0yNz-TV2g",
+     "minutes": 31,
+     "quality": "hd"
+    },
+    {
+     "part": 3,
+     "videoId": "kBHt-GFhjWk",
+     "minutes": 28,
+     "quality": "hd"
+    },
+    {
+     "part": 4,
+     "videoId": "yiG2SHsJQUI",
+     "minutes": 29,
+     "quality": "hd"
+    },
+    {
+     "part": 5,
+     "videoId": "1NvddV6QeUY",
+     "minutes": 28,
+     "quality": "hd"
+    },
+    {
+     "part": 6,
+     "videoId": "uQ_OU0LKd-8",
+     "minutes": 30,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nollywoodpicturestv"
+  },
+  {
    "id": "snaija-yt-her-royal-majesty-2026",
    "type": "movie",
    "name": "Her Royal Majesty",
@@ -200481,59 +200594,6 @@
      "part": 6,
      "videoId": "ZFeOHFh3TeA",
      "minutes": 30,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Nollywoodpicturestv"
-  },
-  {
-   "id": "snaija-yt-my-beloved-tears-2026",
-   "type": "movie",
-   "name": "My Beloved Tears",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "116 min",
-   "description": "My Beloved Tears - New Nollywood Movie is a 2026 Nigerian film.",
-   "uploadedAt": "2026-12-07T11:37:47.000Z",
-   "poster": "https://i.ytimg.com/vi/Hg9QHYuTco4/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
-   },
-   "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "Hg9QHYuTco4",
-     "minutes": 28,
-     "quality": "hd"
-    },
-    {
-     "part": 2,
-     "videoId": "nw0yNz-TV2g",
-     "minutes": 31,
-     "quality": "hd"
-    },
-    {
-     "part": 3,
-     "videoId": "kBHt-GFhjWk",
-     "minutes": 28,
-     "quality": "hd"
-    },
-    {
-     "part": 4,
-     "videoId": "yiG2SHsJQUI",
-     "minutes": 29,
      "quality": "hd"
     }
    ],
@@ -298015,6 +298075,184 @@
     }
    ],
    "channelName": "Neptune3 Studios"
+  },
+  {
+   "id": "snaija-yt-bitter-pain-my-angry-ghost-of-my-mother-came-to-save-me-from-my-evil-inlaws-2026",
+   "type": "movie",
+   "name": "Bitter Pain: My Angry Ghost of My Mother Came to Save Me from My Evil Inlaws!",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Supernatural",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "197 min",
+   "uploadedAt": "2026-12-10T23:00:36.000Z",
+   "poster": "https://i.ytimg.com/vi/cvugDgMtbBA/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nigerian Movies Plus (UCVsqair_RFTI1K5cuaLaNtg)"
+   },
+   "channel": "UCVsqair_RFTI1K5cuaLaNtg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "cvugDgMtbBA",
+     "minutes": 197,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nigerian Movies Plus"
+  },
+  {
+   "id": "snaija-yt-path-of-jealousy-2026",
+   "type": "movie",
+   "name": "Path of Jealousy",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "123 min",
+   "uploadedAt": "2026-12-10T23:00:23.000Z",
+   "poster": "https://i.ytimg.com/vi/oGwDxnc8c9c/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nigerian Movies Plus (UCVsqair_RFTI1K5cuaLaNtg)"
+   },
+   "channel": "UCVsqair_RFTI1K5cuaLaNtg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "oGwDxnc8c9c",
+     "minutes": 123,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nigerian Movies Plus"
+  },
+  {
+   "id": "snaija-yt-chioma-my-jealousy-made-me-bury-my-sister-to-marry-her-husband-but-her-ghost-is-back-2026",
+   "type": "movie",
+   "name": "Chioma: My Jealousy Made Me Bury My Sister to Marry Her Husband but Her Ghost Is Back",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance",
+    "Supernatural",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "140 min",
+   "description": "Consumed by jealousy and desperate for wealth, Chioma destroys her family by taking her sister's life to steal her wealthy boyfriend. Believing she has secured her dream life, she soon discovers that every evil deed comes with a terrible price. What awaits her is a shock",
+   "uploadedAt": "2026-12-10T19:00:33.000Z",
+   "poster": "https://i.ytimg.com/vi/4czxO3_RCx0/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nigerian Movies Plus (UCVsqair_RFTI1K5cuaLaNtg)"
+   },
+   "channel": "UCVsqair_RFTI1K5cuaLaNtg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "4czxO3_RCx0",
+     "minutes": 140,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nigerian Movies Plus"
+  },
+  {
+   "id": "snaija-yt-tyrant-the-banished-maiden-came-with-special-dark-powers-to-stop-the-evil-king-2026",
+   "type": "movie",
+   "name": "Tyrant: The Banished Maiden Came with Special Dark Powers to Stop the Evil King!",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Epic",
+    "Supernatural"
+   ],
+   "cast": [],
+   "runtime": "187 min",
+   "description": "Convinced that no one could stand against his power, a ruthless king terrorizes his people without mercy. But everything changes when Uremma rises to confront his tyranny. What follows is a shocking battle of courage, power, and royal pride that threatens to turn his king",
+   "uploadedAt": "2026-12-10T17:00:19.000Z",
+   "poster": "https://i.ytimg.com/vi/pncIERbzE9U/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nigerian Movies Plus (UCVsqair_RFTI1K5cuaLaNtg)"
+   },
+   "channel": "UCVsqair_RFTI1K5cuaLaNtg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "pncIERbzE9U",
+     "minutes": 187,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nigerian Movies Plus"
+  },
+  {
+   "id": "snaija-yt-azuka-the-angry-ghost-of-my-sister-will-not-let-me-rest-since-i-buried-her-alive-2026",
+   "type": "movie",
+   "name": "Azuka: The Angry Ghost of My Sister Will Not Let Me Rest Since I Buried Her Alive!",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Supernatural",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "171 min",
+   "description": "Consumed by jealousy, Azuka and her mother secretly poison her innocent stepsister, hoping to claim the wealthy man for themselves. But just when they think their evil plan has succeeded, her angry spirit returns from the grave to torment them. Will these wicked women esc",
+   "uploadedAt": "2026-12-10T11:00:30.000Z",
+   "poster": "https://i.ytimg.com/vi/IoRvLrW0wJA/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nigerian Movies Plus (UCVsqair_RFTI1K5cuaLaNtg)"
+   },
+   "channel": "UCVsqair_RFTI1K5cuaLaNtg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "IoRvLrW0wJA",
+     "minutes": 171,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nigerian Movies Plus"
   },
   {
    "id": "snaija-yt-chizzy-the-powerful-ghost-of-my-late-mother-came-to-save-me-from-my-wicked-village-2026",
@@ -395553,6 +395791,41 @@
     }
    ],
    "channelName": "Nigerian Movies Plus"
+  },
+  {
+   "id": "snaija-yt-more-than-love-2026",
+   "type": "movie",
+   "name": "More Than Love",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance"
+   ],
+   "cast": [],
+   "runtime": "81 min",
+   "description": "2019 Latest Nigerian Movies African Nollywood Movies",
+   "uploadedAt": "2026-12-10T15:00:16.000Z",
+   "poster": "https://i.ytimg.com/vi/NwEVc_fjbpQ/hqdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel ROCKCELLY TV-NOLLYWOOD (UCJ1I13e9PN7u4iszJ6M0AXQ)"
+   },
+   "channel": "UCJ1I13e9PN7u4iszJ6M0AXQ",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "NwEVc_fjbpQ",
+     "minutes": 81,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "ROCKCELLY NOLLYWOOD FILMS TV"
   },
   {
    "id": "snaija-yt-domestic-servant-2023",
@@ -536656,6 +536929,117 @@
    "channelName": "UK ENTERTAINMENT"
   },
   {
+   "id": "snaija-yt-saddiqa-2026",
+   "type": "series",
+   "name": "Saddiqa",
+   "aliases": [],
+   "year": 2026,
+   "languages": [
+    "ha"
+   ],
+   "languageFrom": "channel",
+   "category": "series",
+   "genres": [
+    "Drama"
+   ],
+   "uploadedAt": "2026-12-10T19:00:09.000Z",
+   "poster": "https://i.ytimg.com/vi/CXRgsWBj0pA/hqdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Abnur Entertainment (UC6CxpgmZUkTH0NnksC0o_fg)"
+   },
+   "channel": "UC6CxpgmZUkTH0NnksC0o_fg",
+   "videos": [
+    {
+     "season": 1,
+     "episode": 1,
+     "released": "2026-10-29T19:00:07.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "released": "2026-11-05T19:00:08.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "released": "2026-11-12T19:00:07.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "released": "2026-11-19T19:00:08.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 5,
+     "released": "2026-11-26T19:00:08.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 7,
+     "released": "2026-12-10T19:00:09.000Z"
+    }
+   ],
+   "episodes": [
+    {
+     "season": 1,
+     "episode": 1,
+     "videoId": "CXRgsWBj0pA",
+     "minutes": 62,
+     "quality": "hd",
+     "released": "2026-10-29T19:00:07.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "videoId": "za79gl2fZjQ",
+     "minutes": 65,
+     "quality": "hd",
+     "released": "2026-11-05T19:00:08.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "videoId": "ugiaQaTPId0",
+     "minutes": 69,
+     "quality": "hd",
+     "released": "2026-11-12T19:00:07.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "videoId": "F_sRC7gu2Ic",
+     "minutes": 67,
+     "quality": "hd",
+     "released": "2026-11-19T19:00:08.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 5,
+     "videoId": "Chxp-Vh--ik",
+     "minutes": 81,
+     "quality": "hd",
+     "released": "2026-11-26T19:00:08.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 7,
+     "videoId": "owZJJbHKH8k",
+     "minutes": 41,
+     "quality": "hd",
+     "released": "2026-12-10T19:00:09.000Z",
+     "alternates": []
+    }
+   ],
+   "channelName": "ABNUR ENTERTAINMENT"
+  },
+  {
    "id": "snaija-yt-baraka-2026",
    "type": "series",
    "name": "Baraka",
@@ -536908,103 +537292,6 @@
      "videoId": "JUSKzfNziOc",
      "minutes": 76,
      "quality": "hd"
-    }
-   ],
-   "channelName": "ABNUR ENTERTAINMENT"
-  },
-  {
-   "id": "snaija-yt-saddiqa-2026",
-   "type": "series",
-   "name": "Saddiqa",
-   "aliases": [],
-   "year": 2026,
-   "languages": [
-    "ha"
-   ],
-   "languageFrom": "channel",
-   "category": "series",
-   "genres": [
-    "Drama"
-   ],
-   "uploadedAt": "2026-11-26T19:00:08.000Z",
-   "poster": "https://i.ytimg.com/vi/CXRgsWBj0pA/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Abnur Entertainment (UC6CxpgmZUkTH0NnksC0o_fg)"
-   },
-   "channel": "UC6CxpgmZUkTH0NnksC0o_fg",
-   "videos": [
-    {
-     "season": 1,
-     "episode": 1,
-     "released": "2026-10-29T19:00:07.000Z"
-    },
-    {
-     "season": 1,
-     "episode": 2,
-     "released": "2026-11-05T19:00:08.000Z"
-    },
-    {
-     "season": 1,
-     "episode": 3,
-     "released": "2026-11-12T19:00:07.000Z"
-    },
-    {
-     "season": 1,
-     "episode": 4,
-     "released": "2026-11-19T19:00:08.000Z"
-    },
-    {
-     "season": 1,
-     "episode": 5,
-     "released": "2026-11-26T19:00:08.000Z"
-    }
-   ],
-   "episodes": [
-    {
-     "season": 1,
-     "episode": 1,
-     "videoId": "CXRgsWBj0pA",
-     "minutes": 62,
-     "quality": "hd",
-     "released": "2026-10-29T19:00:07.000Z",
-     "alternates": []
-    },
-    {
-     "season": 1,
-     "episode": 2,
-     "videoId": "za79gl2fZjQ",
-     "minutes": 65,
-     "quality": "hd",
-     "released": "2026-11-05T19:00:08.000Z",
-     "alternates": []
-    },
-    {
-     "season": 1,
-     "episode": 3,
-     "videoId": "ugiaQaTPId0",
-     "minutes": 69,
-     "quality": "hd",
-     "released": "2026-11-12T19:00:07.000Z",
-     "alternates": []
-    },
-    {
-     "season": 1,
-     "episode": 4,
-     "videoId": "F_sRC7gu2Ic",
-     "minutes": 67,
-     "quality": "hd",
-     "released": "2026-11-19T19:00:08.000Z",
-     "alternates": []
-    },
-    {
-     "season": 1,
-     "episode": 5,
-     "videoId": "Chxp-Vh--ik",
-     "minutes": 81,
-     "quality": "hd",
-     "released": "2026-11-26T19:00:08.000Z",
-     "alternates": []
     }
    ],
    "channelName": "ABNUR ENTERTAINMENT"
@@ -583722,6 +584009,40 @@
    "channelName": "Dorayi Films TV"
   },
   {
+   "id": "snaija-yt-okanga-the-drummer-2026",
+   "type": "movie",
+   "name": "Okanga the Drummer",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance"
+   ],
+   "cast": [],
+   "runtime": "139 min",
+   "uploadedAt": "2026-12-10T16:00:22.000Z",
+   "poster": "https://i.ytimg.com/vi/nA54KyBqM8c/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Mercy Johnson Okojie TV (UCeaw5Pjz9B8IHKjeilf807A)"
+   },
+   "channel": "UCeaw5Pjz9B8IHKjeilf807A",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "nA54KyBqM8c",
+     "minutes": 139,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Mercyjohnsonokojie TV"
+  },
+  {
    "id": "snaija-yt-the-daughter-s-war-2026",
    "type": "movie",
    "name": "The Daughter's War",
@@ -603480,6 +603801,41 @@
    "channelName": "EKENE UMENWA OGBODO TV"
   },
   {
+   "id": "snaija-yt-war-have-mercy-2026",
+   "type": "movie",
+   "name": "War Have Mercy",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "139 min",
+   "description": "WAR HAVE MERCY - LIZZY GOLD ONUWAJE, UJU OKOLI - 2026 Latest Nigerian Movie There's only one place to watch Quality movies with your Ghen Ghen Girl, The moving Train Lizzy Gold Onuwaje. That is LizzyGold Tv. Always Tune in for your favorite Nollywood movies. I bring you all your best Nigerian acto",
+   "uploadedAt": "2026-12-10T17:00:30.000Z",
+   "poster": "https://i.ytimg.com/vi/Jk4pdan2pX8/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel LizzyGold TV (UCDHPAuCA5JKzq_ujcy4meXg)"
+   },
+   "channel": "UCDHPAuCA5JKzq_ujcy4meXg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "Jk4pdan2pX8",
+     "minutes": 139,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "LizzyGold Tv"
+  },
+  {
    "id": "snaija-yt-spirit-hunter-2026",
    "type": "movie",
    "name": "Spirit Hunter",
@@ -622951,6 +623307,41 @@
    "channelName": "FAUZIYYA D SULAIMAN"
   },
   {
+   "id": "snaija-yt-imariaghomwan-2026",
+   "type": "movie",
+   "name": "Imariaghomwan",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "bin"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "117 min",
+   "description": "IMARIAGHOMWAN [full movie] - LATEST BENIN MOVIES 2026. A film Produced by \" CHILLING TIME TV\" Is a must-watch Nigerian Indigenous movie (Benin Movie) that will entertain and enlighten you.",
+   "uploadedAt": "2026-12-10T14:23:45.000Z",
+   "poster": "https://i.ytimg.com/vi/TnxIXq51wfs/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Sylvester Uwadiae TV (UCGn2gfcLRKifEpbNTToKzfA)"
+   },
+   "channel": "UCGn2gfcLRKifEpbNTToKzfA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "TnxIXq51wfs",
+     "minutes": 117,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Sylvester Uwadiae TV"
+  },
+  {
    "id": "snaija-yt-okhuo-mwenvba-2026",
    "type": "movie",
    "name": "Okhuo Mwenvba",
@@ -634705,6 +635096,41 @@
    "channelName": "KING TONTO DIKEH"
   },
   {
+   "id": "snaija-yt-strangers-in-our-lives-2026",
+   "type": "movie",
+   "name": "Strangers in Our Lives",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance"
+   ],
+   "cast": [],
+   "runtime": "86 min",
+   "description": "In STRANGERS IN OUR LIVES, one of the latest Nigerian movies 2026, husband begins to feel his marriage slipping away, he suggests they see a marriage therapist in a desperate attempt to reconnect. But what begins as a journey toward healing takes a dangerous turn when the therapist becomes entangled",
+   "uploadedAt": "2026-12-10T17:00:08.000Z",
+   "poster": "https://i.ytimg.com/vi/jga-sYz41P4/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Royal Arts TV (UCHtfUf-9779RPujVXixJ7Tw)"
+   },
+   "channel": "UCHtfUf-9779RPujVXixJ7Tw",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "jga-sYz41P4",
+     "minutes": 86,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Royal Arts TV"
+  },
+  {
    "id": "snaija-yt-the-price-we-pay-2026",
    "type": "movie",
    "name": "The Price We Pay",
@@ -637883,6 +638309,79 @@
     }
    ],
    "channelName": "Royal Arts TV"
+  },
+  {
+   "id": "snaija-yt-trust-was-my-mistake-2026",
+   "type": "movie",
+   "name": "Trust Was My Mistake",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance"
+   ],
+   "cast": [],
+   "runtime": "98 min",
+   "description": "TRUST WAS MY MISTAKE - Latest 2026 Drama Nollywood Movie She opened her heart, her home, and her deepest secrets to her best friend—never imagining that blind loyalty would cost her everything!",
+   "uploadedAt": "2026-12-10T17:00:07.000Z",
+   "poster": "https://i.ytimg.com/vi/f2evKU5O9nA/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel AFOREVO MAX TV (UC48-kDR7GRJgUw6o9KCiXFA)"
+   },
+   "channel": "UC48-kDR7GRJgUw6o9KCiXFA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "f2evKU5O9nA",
+     "minutes": 98,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "AFOREVO MAX TV",
+   "family": "aforevo"
+  },
+  {
+   "id": "snaija-yt-judas-is-here-2026",
+   "type": "movie",
+   "name": "Judas Is Here!",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Comedy",
+    "Epic"
+   ],
+   "cast": [],
+   "runtime": "139 min",
+   "description": "JUDAS IS HERE! - Latest 2026 Nollywood Movie He sold one small plot of land years ago to send Ogonna abroad... now Judas has arrived with a calculator, a suitcase, and a lifelong payment plan!",
+   "uploadedAt": "2026-12-10T11:30:19.000Z",
+   "poster": "https://i.ytimg.com/vi/Rx4xgcHa1wU/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel AFOREVO MAX TV (UC48-kDR7GRJgUw6o9KCiXFA)"
+   },
+   "channel": "UC48-kDR7GRJgUw6o9KCiXFA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "Rx4xgcHa1wU",
+     "minutes": 139,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "AFOREVO MAX TV",
+   "family": "aforevo"
   },
   {
    "id": "snaija-yt-wickedness-in-small-places-2026",
@@ -677863,6 +678362,114 @@
    "channelName": "LANCELOT IMASUEN TV (LITV)"
   },
   {
+   "id": "snaija-yt-wife-2026",
+   "type": "movie",
+   "name": "Wife",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Romance"
+   ],
+   "cast": [],
+   "runtime": "78 min",
+   "description": "Please watch this wonderful movie and share your opinions and thoughts in the comment section we will reply every comment. ❤️ She used her womb to",
+   "uploadedAt": "2026-12-10T19:00:05.000Z",
+   "poster": "https://i.ytimg.com/vi/It-f0OZzkIE/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Okiki Tv+ (UCYd0cCP962voPp7xUY1P-xw)"
+   },
+   "channel": "UCYd0cCP962voPp7xUY1P-xw",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "It-f0OZzkIE",
+     "minutes": 78,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Okiki Tv+",
+   "family": "okiki"
+  },
+  {
+   "id": "snaija-yt-ogundiji-2026",
+   "type": "movie",
+   "name": "Ogundiji",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "72 min",
+   "description": "Please watch this wonderful movie and share your opinions and thoughts in the comment section we will reply every comment. ❤️",
+   "uploadedAt": "2026-12-10T16:00:17.000Z",
+   "poster": "https://i.ytimg.com/vi/ZIFpoaYLqXs/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Okiki Tv+ (UCYd0cCP962voPp7xUY1P-xw)"
+   },
+   "channel": "UCYd0cCP962voPp7xUY1P-xw",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "ZIFpoaYLqXs",
+     "minutes": 72,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Okiki Tv+",
+   "family": "okiki"
+  },
+  {
+   "id": "snaija-yt-itowo-taste-2026",
+   "type": "movie",
+   "name": "Itowo (Taste)",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "71 min",
+   "description": "Please watch this wonderful movie and share your opinions and thoughts in the comment section we will reply every comment. ❤️ Two brothers are mar",
+   "uploadedAt": "2026-12-10T12:00:25.000Z",
+   "poster": "https://i.ytimg.com/vi/w30NQlQtkZA/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Okiki Tv+ (UCYd0cCP962voPp7xUY1P-xw)"
+   },
+   "channel": "UCYd0cCP962voPp7xUY1P-xw",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "w30NQlQtkZA",
+     "minutes": 71,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Okiki Tv+",
+   "family": "okiki"
+  },
+  {
    "id": "snaija-yt-university-babes-2026",
    "type": "movie",
    "name": "University Babes",
@@ -681989,42 +682596,6 @@
      "part": 1,
      "videoId": "ntip_iwRreY",
      "minutes": 163,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Okiki Tv+",
-   "family": "okiki"
-  },
-  {
-   "id": "snaija-yt-wife-2026",
-   "type": "movie",
-   "name": "Wife",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Romance"
-   ],
-   "cast": [],
-   "runtime": "78 min",
-   "description": "Please watch this wonderful movie and share your opinions and thoughts in the comment section we will reply every comment. ❤️ She used her womb to",
-   "uploadedAt": "2026-11-02T21:00:05.000Z",
-   "poster": "https://i.ytimg.com/vi/It-f0OZzkIE/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Okiki Tv+ (UCYd0cCP962voPp7xUY1P-xw)"
-   },
-   "channel": "UCYd0cCP962voPp7xUY1P-xw",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "It-f0OZzkIE",
-     "minutes": 78,
      "quality": "hd"
     }
    ],
@@ -756411,6 +756982,41 @@
     }
    ],
    "channelName": "Itelediconstudio"
+  },
+  {
+   "id": "snaija-yt-the-gamble-2026",
+   "type": "movie",
+   "name": "The Gamble",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "116 min",
+   "uploadedAt": "2026-12-10T17:00:32.000Z",
+   "poster": "https://i.ytimg.com/vi/oN81LuNNDC0/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel AdaKirikiriTv (UCyQ8QzfkioDRUgf39YXnLKQ)"
+   },
+   "channel": "UCyQ8QzfkioDRUgf39YXnLKQ",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "oN81LuNNDC0",
+     "minutes": 116,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "AdaKirikiriTv",
+   "family": "adakirikiri"
   },
   {
    "id": "snaija-yt-no-sidechick-2026",
