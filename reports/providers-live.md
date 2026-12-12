@@ -1,23 +1,23 @@
-# Live providers — 2026-12-11T21:05:18.185Z
+# Live providers — 2026-12-12T19:52:01.272Z
 
 ## Coverage
 
 - **archive**: 200 title(s)
-  - Dj Vador Hot African Hits (2019) — CC BY-NC-ND 4.0
-  - Hospital Euthanasia Agenda Revealed (2023) — CC BY-NC-ND 4.0
-  - Indo-Africa Cultural Event (Vol.II) (1993) — CC BY-NC 4.0
-  - DC TIMES Solar Induction Cookers (2026) — Public domain
-  - Judge Harr (2011) — CC BY-NC-SA 3.0
-  - DTNS 20240304 (2024) — CC BY-ND 4.0
-  - EN-HB(MM) (?) — CC BY 3.0
-  - Katsina State Television Service Livestream [December 7, 2020] (2020) — CC BY-ND 4.0
-  - Taraba Television Live Stream [April 12, 2018] (2018) — CC BY-ND 4.0
-  - Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0
-  - E-session AnaLÃ­ (?) — CC0
-  - DIALOGUE IN NIGERIA - 2012 documentary (65 min) (?) — CC0
-  - Military intel /// Police intel /// 2022/10/14 /// No redemption, no GCR, no bank code, without Kimberley Ann Goguen /// See the important video in the description, a «remote viewing» session (?) — CC BY-NC 4.0
-  - Politics and Religion in a Kanuri Festival (1979) — CC BY-NC-SA 3.0
-  - sex show 17 Oct 2011 (?) — CC BY-ND 3.0
+  - New World Next Week: Episode203 - 9/11+13, CFR World Order, Good News GoTenna (2014) — CC BY-NC-SA 4.0
+  - Human Touch 68 Democracy And Destabilization (?) — CC BY-NC-ND 4.0
+  - INTEGRATING SUSTAINABLE DEVELOPMENT GOALS (SDGS) INTO PUBLIC TOURISM POLICY AND LOCAL GOVERNMENT PLANNING: IMPLICATIONS FOR SUSTAINABLE TOURISM DEVELOPMENT AND COMMUNITY WELL- BEING IN OSUN STATE, NIGERIA (2026) — CC0
+  - Sex Show 19 Dic. 2011 (?) — CC BY-ND 3.0
+  - .hack//Sign English Dub (Episodes 1-28) (2003) — Public domain
+  - Spatio-Temporal Analysis of Climate Variability in Plateau State, Nigeria (1995–2025): A Descriptive and ARIMA-Based Approach (2026) — CC0
+  - Religions, Power and Violence (2004) — CC BY-NC-ND 2.5
+  - NTA News [January 27, 2002] (2002) — CC BY-ND 4.0
+  - Cooking in Harmony: Spooky & Soulful - Chili Stuffed Peppers (2025) — CC BY-NC-SA 4.0
+  - #bringourgirlsback (?) — CC0
+  - 2-6 News [Adamawa Television, 2020s] (?) — CC BY-ND 4.0
+  - How To Write a Case Study (CIAPS Class) (2024) — CC BY-NC-ND 4.0
+  - Human Touch 76 Aftermath Of Elections (2023) — CC BY-NC-ND 4.0
+  - In Shot 20221113 184801356 (2022) — CC0
+  - 2022-05-01 - BTWRLM471 - Board Governing Disinformation (2022) — CC BY-NC-SA 4.0
 - **commons**: 0 title(s)
 - **faithstream**: 25 title(s) · types {"series_episode/null":19,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":25,"PrayerStreams/Prayer-room":27}
   - BREAKING POINT (61 min)
