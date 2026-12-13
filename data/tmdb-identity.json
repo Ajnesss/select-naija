@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T02:45:01.885Z",
+ "generatedAt": "2026-12-13T01:31:02.933Z",
  "titles": {
   "snaija-yt-japa-2023": {
    "tmdbId": 1267757,
@@ -10,6 +10,16 @@
    "conflicts": [
     "credited casts share no one (upload: Sisi Quadri, Olaide Oyedeji; TMDB: Adesua Etomi-Wellington, Bolaji Ogunmola, Seun Ajayi)",
     "TMDB release 2024-03-07 is after the upload (2023-12-02)"
+   ]
+  },
+  "snaija-yt-bestie-2020": {
+   "tmdbId": 1865517,
+   "key": "movie|bestie|2020",
+   "verdict": "uncertain",
+   "confidence": "none",
+   "evidence": [],
+   "conflicts": [
+    "running time 2 min on TMDB, 62 min uploaded"
    ]
   },
   "snaija-yt-flower-girl-2024": {
@@ -101,6 +111,16 @@
     "the uploader credits director Michael Olowojaiye; TMDB lists Seun \"Sheffy\" Sonoiki"
    ]
   },
+  "snaija-yt-monica-2026": {
+   "tmdbId": 1690171,
+   "key": "movie|monica|2026",
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "credited on both: Uche Montana"
+   ],
+   "conflicts": []
+  },
   "snaija-yt-hire-a-woman-2026": {
    "tmdbId": 1007845,
    "key": "movie|hire a woman|2026",
@@ -146,6 +166,17 @@
    ],
    "conflicts": [
     "running time 82 min on TMDB, 167 min uploaded"
+   ]
+  },
+  "snaija-yt-mask-2019": {
+   "tmdbId": 882920,
+   "key": "movie|mask|2019",
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: Lateef Adedimeji, Motilola Adekunle, Adebimpe Oyebade K; TMDB: Segun Arinze, Bimbo Ademoye, Williams Uzor Arukwe)",
+    "TMDB release 2020-01-01 is after the upload (2019-11-28)"
    ]
   },
   "snaija-yt-my-blood-2021": {
@@ -247,6 +278,16 @@
     "credited on both: Jeiel Damina, David Ezekiel, Symphony Biosah",
     "synopses share 20 words",
     "TMDB production company Neptune3 Studios is the channel"
+   ],
+   "conflicts": []
+  },
+  "snaija-yt-monica-2026-2": {
+   "tmdbId": 1690171,
+   "key": "movie|monica|2026",
+   "verdict": "same",
+   "confidence": "medium",
+   "evidence": [
+    "credited on both: Uche Montana"
    ],
    "conflicts": []
   },
