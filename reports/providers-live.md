@@ -1,4 +1,4 @@
-# Live providers — 2026-12-13T19:18:26.161Z
+# Live providers — 2026-12-14T21:12:59.159Z
 
 ## Coverage
 
@@ -13,11 +13,11 @@
   - Katsina State Television Service Livestream [December 7, 2020] (2020) — CC BY-ND 4.0
   - Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0
   - Taraba Television Live Stream [April 12, 2018] (2018) — CC BY-ND 4.0
+  - Digital Tipping Point: Margaret Aranyosi, Executive Director of KITE, Inc. 002 (2004) — CC BY-SA 2.5
   - Military intel /// Police intel /// 2022/10/14 /// No redemption, no GCR, no bank code, without Kimberley Ann Goguen /// See the important video in the description, a «remote viewing» session (?) — CC BY-NC 4.0
-  - Cooking in Harmony: Martinis and Cocktails (2026) — CC BY-NC-SA 4.0
-  - Cooking in Harmony: Nigeria’s Most Iconic Street Food - Suya (2026) — CC BY-NC-SA 4.0
-  - Cooking in Harmony: Plantains! (2026) — CC BY-NC-SA 4.0
-  - ANN 2025-04-11 (?) — CC BY-ND 4.0
+  - sex show 17 Oct 2011 (?) — CC BY-ND 3.0
+  - RAGED Out On Igbo Matters Maidstone In Kent Rage Room (2025) — Public domain
+  - Nigeria: Terror made in USA (2014) — CC BY 3.0
 - **commons**: 0 title(s)
 - **faithstream**: 25 title(s) · types {"series_episode/null":19,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":25,"PrayerStreams/Prayer-room":27}
   - BREAKING POINT (61 min)
