@@ -11,7 +11,7 @@ Branch sprint-r64 is built on production 61b3c85. It contains R62 and R63, rebui
 | Believers (2025) | Kiitan Bukola TV | Yoruba | 70 min | dBO2rEdIKG8 |
 | Frenemy (2025) | Kiitan Bukola TV | Yoruba | 68 min | sIaqFOswp5s |
 | Inequality (2025) | Kiitan Bukola TV | Yoruba | 92 min | cVyi23VT90A |
-| Omotara Johnson (2008) | Bukky Wright TV | Yoruba | 325 min, 4 parts | KvTnn75LSTg, YECBOn-bgvk, tORVERIo05U, SgsjQpeaRCw |
+| Omotara Johnson (2008), **incomplete** | Bukky Wright TV | Yoruba | 210 min, parts 1-2 of 4 uploads | KvTnn75LSTg, YECBOn-bgvk |
 | Toriola (2026) | Kira Ogogo TV | Yoruba | 72 min | ruz9iyNYA5w |
 | Alasepe (2022) | Kunle Afod TV | Yoruba | 99 min | (R63) |
 
@@ -87,3 +87,21 @@ No new channel qualified this round.
   - 264 keys added.
   - All 1,355 production redirects still play; redirects grow to 1,369; redirectsRejected is 0.
   - The manifest is identical.
+
+## Corrections (15 Dec 2026, later)
+
+- Omotara Johnson: sources disagree on how the release is divided. Shockng says "Parts 1 and 2" are on BukkyWrightTV, WithinNigeria says "Omotara Johnson 1–4, released between 2008 and 2011", and Bukky Wright has described parts 2 and 3 as sequels written later. Part 3 runs only 40 minutes. The entry now lists parts 1–2 only (210 min). Its description starts "Incomplete: only parts 1 and 2 of the four uploads are listed…" (new channels.json "incomplete" label). Parts 3 (tORVERIo05U) and 4 (SgsjQpeaRCw) are held. The ID stays snaija-yt-omotara-johnson-2008, which is not yet in production.
+- Alasepe: one entry only (snaija-yt-alasepe-2022, Kunle Afod TV, 34v9cg_Ya1Y, 99 min), added in R63. R64 added no Alasepe. The name appears nowhere else in the catalogue, and its frames match no other upload.
+- Counts: 7 new complete films and 1 new incomplete film (Omotara Johnson); 2 existing films made complete (The Forgotten Ones, Dirty Game); 1 existing film still incomplete with 2 parts added (The Haunting Shadows, labelled "part 1 isn't available"); Jay & Josh Series gains its season 2 compilation.
+
+## Final safety check against production 61b3c85
+
+- **Removed keys:** all 38 removed IDs and keys open their primary upload.
+- **In-app streams:** every in-app production stream key (22,208) still returns a stream.
+- **Redirects:** all 1,355 production redirects still play. There are now 1,369 redirects.
+- **IDs:** all 19,021 live production IDs resolve.
+- **New episodes:** 185 episode pieces were checked (Abattoir, Abejoye, Once Upon a Village, The Neighbours, Industreet). Each one's upload title matches its season and episode, and each serves that upload. Industreet halves play in order: part 1 first, then part 2.
+- **Manifest:** identical.
+- **Search:** each new or completed title is found under its own name.
+- **Changed channels:** only the channels named in R62, R63 and R64.
+- **Tests:** 320/320 pass.
