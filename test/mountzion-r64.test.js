@@ -72,3 +72,21 @@ test('every saved Abattoir/Abejoye key opens the upload it was saved for (or the
     assert.equal(old.videos.length, 14);
   } finally { await new Promise((r) => server.close(r)); }
 });
+
+test('Industreet: each two-half episode plays both halves; every earlier upload stays in its episode', async () => {
+  const t = byId.get('snaija-yt-industreet-2017');
+  const two = t.episodes.filter((e) => e.parts?.length === 2);
+  assert.equal(t.episodes.length, 39);
+  assert.equal(two.length, 37);
+  assert.deepEqual(t.episodes.filter((e) => !e.parts).map((e) => `${e.season}:${e.episode}`), ['1:1', '3:1']);
+  const e = (k) => t.episodes.find((x) => `${x.season}:${x.episode}` === k).parts.map((p) => p.videoId);
+  assert.deepEqual(e('1:3'), ['SRcZmEecHm4', 'eNyEx_Y9zbk']);
+  assert.deepEqual(e('3:13'), ['TWH0wPUTZUQ', 'XUHjQZHnmdc']);
+  const server = createServer({ dataDir: DATA, tmdbApiKey: '', engine: null });
+  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  const base = `http://127.0.0.1:${server.address().port}`;
+  try {
+    const s = (await (await fetch(`${base}/stream/series/snaija-yt-industreet-2017:1:3.json`)).json()).streams.filter((x) => x.ytId);
+    assert.deepEqual(s.map((x) => x.ytId), ['SRcZmEecHm4', 'eNyEx_Y9zbk']);
+  } finally { await new Promise((r) => server.close(r)); }
+});

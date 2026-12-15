@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T13:32:22.834Z",
+ "generatedAt": "2026-12-15T13:37:14.042Z",
  "channels": {
   "UCbvdwZvZgdl-pPyomEmaEfg": {
    "name": "Omoni Oboli TV",
@@ -40500,7 +40500,7 @@
     {
      "season": 1,
      "episode": 3,
-     "released": "2019-10-02T11:00:06.000Z"
+     "released": "2019-09-25T11:00:04.000Z"
     },
     {
      "season": 1,
@@ -40530,7 +40530,7 @@
     {
      "season": 1,
      "episode": 9,
-     "released": "2019-12-25T11:00:02.000Z"
+     "released": "2019-12-18T11:00:05.000Z"
     },
     {
      "season": 1,
@@ -40540,7 +40540,7 @@
     {
      "season": 1,
      "episode": 11,
-     "released": "2020-01-22T11:00:07.000Z"
+     "released": "2020-01-15T11:00:00.000Z"
     },
     {
      "season": 1,
@@ -40550,7 +40550,7 @@
     {
      "season": 1,
      "episode": 13,
-     "released": "2020-02-19T11:00:07.000Z"
+     "released": "2020-02-12T11:00:03.000Z"
     },
     {
      "season": 2,
@@ -40600,7 +40600,7 @@
     {
      "season": 2,
      "episode": 10,
-     "released": "2020-07-09T12:00:10.000Z"
+     "released": "2020-07-01T11:00:10.000Z"
     },
     {
      "season": 2,
@@ -40610,7 +40610,7 @@
     {
      "season": 2,
      "episode": 12,
-     "released": "2020-08-05T11:00:11.000Z"
+     "released": "2020-07-29T11:00:11.000Z"
     },
     {
      "season": 2,
@@ -40655,7 +40655,7 @@
     {
      "season": 3,
      "episode": 8,
-     "released": "2021-03-10T11:00:13.000Z"
+     "released": "2021-02-19T11:00:13.000Z"
     },
     {
      "season": 3,
@@ -40680,7 +40680,7 @@
     {
      "season": 3,
      "episode": 13,
-     "released": "2021-05-07T11:00:14.000Z"
+     "released": "2021-05-07T19:31:19.000Z"
     }
    ],
    "episodes": [
@@ -40697,338 +40697,576 @@
      "season": 1,
      "episode": 2,
      "videoId": "jDZCtTDFE-k",
-     "minutes": 33,
+     "minutes": 63,
      "quality": "hd",
      "released": "2019-09-11T13:12:01.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "jDZCtTDFE-k",
+       "minutes": 33,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "eGQI2SudXTQ",
        "minutes": 30,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 1,
      "episode": 3,
-     "videoId": "eNyEx_Y9zbk",
-     "minutes": 33,
+     "videoId": "SRcZmEecHm4",
+     "minutes": 64,
      "quality": "hd",
-     "released": "2019-10-02T11:00:06.000Z",
-     "alternates": [
+     "released": "2019-09-25T11:00:04.000Z",
+     "parts": [
       {
+       "part": 1,
        "videoId": "SRcZmEecHm4",
        "minutes": 31,
        "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "eNyEx_Y9zbk",
+       "minutes": 33,
+       "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 1,
      "episode": 4,
      "videoId": "UGFw76U44cY",
-     "minutes": 36,
+     "minutes": 67,
      "quality": "hd",
      "released": "2019-10-09T11:00:12.000Z",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "UGFw76U44cY",
+       "minutes": 36,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "nJ6LsdDDxzY",
+       "minutes": 31,
+       "quality": "hd"
+      }
+     ],
      "alternates": []
     },
     {
      "season": 1,
      "episode": 5,
      "videoId": "BP4ZlUbk5yE",
-     "minutes": 36,
+     "minutes": 65,
      "quality": "hd",
      "released": "2019-10-23T11:00:04.000Z",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "BP4ZlUbk5yE",
+       "minutes": 36,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "VciOva__yJk",
+       "minutes": 29,
+       "quality": "hd"
+      }
+     ],
      "alternates": []
     },
     {
      "season": 1,
      "episode": 6,
      "videoId": "o-j8prYJimA",
-     "minutes": 40,
+     "minutes": 69,
      "quality": "hd",
      "released": "2019-11-06T11:00:12.000Z",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "o-j8prYJimA",
+       "minutes": 40,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "_jJ8p0Z7x8Y",
+       "minutes": 30,
+       "quality": "hd"
+      }
+     ],
      "alternates": []
     },
     {
      "season": 1,
      "episode": 7,
      "videoId": "xSbFPXxUp8s",
-     "minutes": 35,
+     "minutes": 67,
      "quality": "hd",
      "released": "2019-11-20T11:00:12.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "xSbFPXxUp8s",
+       "minutes": 35,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "iYxAi0_ml2s",
        "minutes": 31,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 1,
      "episode": 8,
      "videoId": "slAvHxMdZpU",
-     "minutes": 35,
+     "minutes": 68,
      "quality": "hd",
      "released": "2019-12-04T11:00:09.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "slAvHxMdZpU",
+       "minutes": 35,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "MHXvpV5i0LU",
        "minutes": 32,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 1,
      "episode": 9,
-     "videoId": "L5HSXm9OP8U",
-     "minutes": 33,
+     "videoId": "fgSn6MvNyIA",
+     "minutes": 65,
      "quality": "hd",
-     "released": "2019-12-25T11:00:02.000Z",
-     "alternates": [
+     "released": "2019-12-18T11:00:05.000Z",
+     "parts": [
       {
+       "part": 1,
        "videoId": "fgSn6MvNyIA",
        "minutes": 32,
        "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "L5HSXm9OP8U",
+       "minutes": 33,
+       "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 1,
      "episode": 10,
      "videoId": "3w-q3CTuIEk",
-     "minutes": 35,
+     "minutes": 68,
      "quality": "hd",
      "released": "2020-01-01T11:00:01.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "3w-q3CTuIEk",
+       "minutes": 35,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "6dGQl7YkGoY",
        "minutes": 33,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 1,
      "episode": 11,
-     "videoId": "WOqAc3rajCg",
-     "minutes": 36,
+     "videoId": "4tykMR4y2bk",
+     "minutes": 70,
      "quality": "hd",
-     "released": "2020-01-22T11:00:07.000Z",
-     "alternates": [
+     "released": "2020-01-15T11:00:00.000Z",
+     "parts": [
       {
+       "part": 1,
        "videoId": "4tykMR4y2bk",
        "minutes": 34,
        "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "WOqAc3rajCg",
+       "minutes": 36,
+       "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 1,
      "episode": 12,
      "videoId": "KXYxwb-DsfI",
-     "minutes": 38,
+     "minutes": 69,
      "quality": "hd",
      "released": "2020-01-29T11:00:04.000Z",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "KXYxwb-DsfI",
+       "minutes": 38,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "rYLcB8Gcj7M",
+       "minutes": 31,
+       "quality": "hd"
+      }
+     ],
      "alternates": []
     },
     {
      "season": 1,
      "episode": 13,
-     "videoId": "9KC0SURhXxI",
-     "minutes": 36,
+     "videoId": "L2VIQ62-2wA",
+     "minutes": 70,
      "quality": "hd",
-     "released": "2020-02-19T11:00:07.000Z",
-     "alternates": [
+     "released": "2020-02-12T11:00:03.000Z",
+     "parts": [
       {
+       "part": 1,
        "videoId": "L2VIQ62-2wA",
        "minutes": 34,
        "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "9KC0SURhXxI",
+       "minutes": 36,
+       "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 2,
      "episode": 1,
      "videoId": "ZoB4lBp8PUE",
-     "minutes": 32,
+     "minutes": 63,
      "quality": "hd",
      "released": "2020-02-26T11:00:09.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "ZoB4lBp8PUE",
+       "minutes": 32,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "1xC4pvgmMH8",
        "minutes": 31,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 2,
      "episode": 2,
      "videoId": "GIhoFZs_Ix8",
-     "minutes": 33,
+     "minutes": 60,
      "quality": "hd",
      "released": "2020-03-11T11:00:03.000Z",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "GIhoFZs_Ix8",
+       "minutes": 33,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "C6sEsY06fxs",
+       "minutes": 27,
+       "quality": "hd"
+      }
+     ],
      "alternates": []
     },
     {
      "season": 2,
      "episode": 3,
      "videoId": "ym9PQLjcxZU",
-     "minutes": 31,
+     "minutes": 61,
      "quality": "hd",
      "released": "2020-03-25T11:00:19.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "ym9PQLjcxZU",
+       "minutes": 31,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "KV_D7JTZxB4",
        "minutes": 30,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 2,
      "episode": 4,
      "videoId": "D4S0HZxWTtI",
-     "minutes": 32,
+     "minutes": 60,
      "quality": "hd",
      "released": "2020-04-08T11:00:10.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "D4S0HZxWTtI",
+       "minutes": 32,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "C5d0-IvN64Q",
        "minutes": 28,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 2,
      "episode": 5,
      "videoId": "iUoJfGIgkYQ",
-     "minutes": 36,
+     "minutes": 66,
      "quality": "hd",
      "released": "2020-04-22T11:00:10.000Z",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "iUoJfGIgkYQ",
+       "minutes": 36,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "fQ3HuCDEJFA",
+       "minutes": 30,
+       "quality": "hd"
+      }
+     ],
      "alternates": []
     },
     {
      "season": 2,
      "episode": 6,
      "videoId": "7UnUC4uG2jA",
-     "minutes": 34,
+     "minutes": 65,
      "quality": "hd",
      "released": "2020-05-06T11:30:20.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "7UnUC4uG2jA",
+       "minutes": 34,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "3NZKtbE9irI",
        "minutes": 32,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 2,
      "episode": 7,
      "videoId": "xtIkRdDyVVQ",
-     "minutes": 37,
+     "minutes": 65,
      "quality": "hd",
      "released": "2020-05-20T11:00:12.000Z",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "xtIkRdDyVVQ",
+       "minutes": 37,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "KnNe28d38o8",
+       "minutes": 28,
+       "quality": "hd"
+      }
+     ],
      "alternates": []
     },
     {
      "season": 2,
      "episode": 8,
      "videoId": "x9zhuwWB4Hw",
-     "minutes": 36,
+     "minutes": 69,
      "quality": "hd",
      "released": "2020-06-03T11:00:11.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "x9zhuwWB4Hw",
+       "minutes": 36,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "TSKv_PkfBXc",
        "minutes": 33,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 2,
      "episode": 9,
      "videoId": "WJxYzphX4tY",
-     "minutes": 36,
+     "minutes": 64,
      "quality": "hd",
      "released": "2020-06-17T11:00:10.000Z",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "WJxYzphX4tY",
+       "minutes": 36,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "N_fOZebKAOw",
+       "minutes": 29,
+       "quality": "hd"
+      }
+     ],
      "alternates": []
     },
     {
      "season": 2,
      "episode": 10,
-     "videoId": "UVCXBFqAMGQ",
-     "minutes": 32,
+     "videoId": "Fdq9lVQpcNo",
+     "minutes": 63,
      "quality": "hd",
-     "released": "2020-07-09T12:00:10.000Z",
-     "alternates": [
+     "released": "2020-07-01T11:00:10.000Z",
+     "parts": [
       {
-       "videoId": "RfYAQMvNz9M",
-       "minutes": 32,
-       "quality": "hd"
-      },
-      {
+       "part": 1,
        "videoId": "Fdq9lVQpcNo",
        "minutes": 31,
        "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "UVCXBFqAMGQ",
+       "minutes": 32,
+       "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 2,
      "episode": 11,
      "videoId": "NzotTY4wmjI",
-     "minutes": 31,
+     "minutes": 59,
      "quality": "hd",
      "released": "2020-07-15T11:00:10.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "NzotTY4wmjI",
+       "minutes": 31,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "F3vPVBmVAeY",
        "minutes": 29,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 2,
      "episode": 12,
-     "videoId": "_LjAeQF8_B0",
-     "minutes": 30,
+     "videoId": "-2L0l5XNGh8",
+     "minutes": 60,
      "quality": "hd",
-     "released": "2020-08-05T11:00:11.000Z",
-     "alternates": [
+     "released": "2020-07-29T11:00:11.000Z",
+     "parts": [
       {
-       "videoId": "53s_hS8IQr0",
-       "minutes": 30,
-       "quality": "hd"
-      },
-      {
+       "part": 1,
        "videoId": "-2L0l5XNGh8",
        "minutes": 29,
        "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "_LjAeQF8_B0",
+       "minutes": 30,
+       "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 2,
      "episode": 13,
      "videoId": "DocP5tcVDAs",
-     "minutes": 38,
+     "minutes": 74,
      "quality": "hd",
      "released": "2020-08-12T11:00:10.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "DocP5tcVDAs",
+       "minutes": 38,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "cAtDV-Vi5CM",
        "minutes": 36,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 3,
@@ -41043,168 +41281,277 @@
      "season": 3,
      "episode": 2,
      "videoId": "iVI9tJ3vhfY",
-     "minutes": 32,
+     "minutes": 55,
      "quality": "hd",
      "released": "2020-11-27T11:00:10.000Z",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "iVI9tJ3vhfY",
+       "minutes": 32,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "h2KYOCPrqu8",
+       "minutes": 22,
+       "quality": "hd"
+      }
+     ],
      "alternates": []
     },
     {
      "season": 3,
      "episode": 3,
      "videoId": "PNG6uQzcEOM",
-     "minutes": 37,
+     "minutes": 71,
      "quality": "hd",
      "released": "2020-12-11T11:00:11.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "PNG6uQzcEOM",
+       "minutes": 37,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "fITeZ5p_jk0",
        "minutes": 34,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 3,
      "episode": 4,
      "videoId": "meGeyaUdzEo",
-     "minutes": 31,
+     "minutes": 61,
      "quality": "hd",
      "released": "2020-12-25T11:00:09.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "meGeyaUdzEo",
+       "minutes": 31,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "5At8KBmdYuk",
        "minutes": 30,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 3,
      "episode": 5,
      "videoId": "WO7SggjMK64",
-     "minutes": 31,
+     "minutes": 57,
      "quality": "hd",
      "released": "2021-01-08T11:00:11.000Z",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "WO7SggjMK64",
+       "minutes": 31,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "dbW8Dw9f510",
+       "minutes": 27,
+       "quality": "hd"
+      }
+     ],
      "alternates": []
     },
     {
      "season": 3,
      "episode": 6,
      "videoId": "vFCYtvSL0S8",
-     "minutes": 29,
+     "minutes": 56,
      "quality": "hd",
      "released": "2021-01-22T11:00:11.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "vFCYtvSL0S8",
+       "minutes": 29,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "YRk2j7TejL0",
        "minutes": 27,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 3,
      "episode": 7,
      "videoId": "GhYgR-jkgOc",
-     "minutes": 35,
+     "minutes": 67,
      "quality": "hd",
      "released": "2021-02-05T14:42:00.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "GhYgR-jkgOc",
+       "minutes": 35,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "0n-ndy7eoVY",
        "minutes": 32,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 3,
      "episode": 8,
-     "videoId": "-QzaiOYb8fU",
-     "minutes": 30,
+     "videoId": "M_ueMyFjM7w",
+     "minutes": 56,
      "quality": "hd",
-     "released": "2021-03-10T11:00:13.000Z",
-     "alternates": [
+     "released": "2021-02-19T11:00:13.000Z",
+     "parts": [
       {
+       "part": 1,
        "videoId": "M_ueMyFjM7w",
        "minutes": 26,
        "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "-QzaiOYb8fU",
+       "minutes": 30,
+       "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 3,
      "episode": 9,
      "videoId": "bukfFOhBx94",
-     "minutes": 35,
+     "minutes": 68,
      "quality": "hd",
      "released": "2021-03-05T11:00:13.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "bukfFOhBx94",
+       "minutes": 35,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "iQfY67t38nw",
        "minutes": 33,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 3,
      "episode": 10,
      "videoId": "Yte5kwYK84o",
-     "minutes": 34,
+     "minutes": 62,
      "quality": "hd",
      "released": "2021-03-19T11:00:13.000Z",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "Yte5kwYK84o",
+       "minutes": 34,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "36OMNC4nIxs",
+       "minutes": 28,
+       "quality": "hd"
+      }
+     ],
      "alternates": []
     },
     {
      "season": 3,
      "episode": 11,
      "videoId": "NZmRh9O8-Ys",
-     "minutes": 34,
+     "minutes": 65,
      "quality": "hd",
      "released": "2021-04-02T11:00:14.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "NZmRh9O8-Ys",
+       "minutes": 34,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "B1SwOpZMDrU",
        "minutes": 31,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 3,
      "episode": 12,
      "videoId": "w5BOM4s_c64",
-     "minutes": 30,
+     "minutes": 58,
      "quality": "hd",
      "released": "2021-04-16T11:00:14.000Z",
-     "alternates": [
+     "parts": [
       {
+       "part": 1,
+       "videoId": "w5BOM4s_c64",
+       "minutes": 30,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
        "videoId": "GyOhH57-LyE",
        "minutes": 29,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     },
     {
      "season": 3,
      "episode": 13,
-     "videoId": "XUHjQZHnmdc",
-     "minutes": 37,
+     "videoId": "TWH0wPUTZUQ",
+     "minutes": 73,
      "quality": "hd",
-     "released": "2021-05-07T11:00:14.000Z",
-     "alternates": [
+     "released": "2021-05-07T19:31:19.000Z",
+     "parts": [
       {
+       "part": 1,
        "videoId": "TWH0wPUTZUQ",
        "minutes": 36,
        "quality": "hd"
       },
       {
-       "videoId": "YqvSR8Eg8lc",
-       "minutes": 35,
+       "part": 2,
+       "videoId": "XUHjQZHnmdc",
+       "minutes": 37,
        "quality": "hd"
       }
-     ]
+     ],
+     "alternates": []
     }
    ],
    "channelName": "FAAN TV"
