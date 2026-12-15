@@ -270,7 +270,12 @@ function metaFor(id, data) {
     director: t.director || undefined,
     country: t.country || undefined,
   };
-  if (t.type === 'series' && moved && !moved.keep) {
+  if (t.type === 'series' && moved && !moved.keep && moved.episodes.movie) {
+    // A saved film that is now one episode of a series (round 64): it stays a film, playing that episode.
+    const [s, e] = moved.episodes.movie.split(':').map(Number);
+    const v = (t.videos || []).find((x) => x.season === s && x.episode === e) || {};
+    Object.assign(meta, { type: 'movie', name: `${t.name}: ${v.title || (s > 1 ? `Season ${s} Episode ${e}` : `Episode ${e}`)}` });
+  } else if (t.type === 'series' && moved && !moved.keep) {
     // Only the episodes that were saved under this old ID, with their old numbers (see data/episode-moves.json).
     meta.videos = Object.entries(moved.episodes).map(([oldKey, newKey]) => {
       const [season, episode] = oldKey.split(':').map(Number);

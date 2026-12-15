@@ -90,3 +90,30 @@ test('Industreet: each two-half episode plays both halves; every earlier upload 
     assert.deepEqual(s.map((x) => x.ytId), ['SRcZmEecHm4', 'eNyEx_Y9zbk']);
   } finally { await new Promise((r) => server.close(r)); }
 });
+
+test('films and series completed from their own channels (round 64)', async () => {
+  const parts = (id) => byId.get(id).parts.map((p) => p.videoId);
+  assert.deepEqual(parts('snaija-yt-the-forgotten-ones-2020'), ['0vkykdmHm4c', 'Xy0NTd8dtas', 'hhVJ-mAUkbE', 'onfmy-SbxvI']);
+  assert.deepEqual(parts('snaija-yt-the-haunting-shadows-2020'), ['z4dbJxMmbrY', 'gk90kwY56S0', 'od0vWxGkdGM']);
+  assert.deepEqual(parts('snaija-yt-dirty-game-2025'), ['N74zIgI3FwA', 'G29FOf5nHLc', 'U7fbYt7wVHs']);
+  assert.deepEqual(parts('snaija-yt-jay-josh-series-2019'), ['kXBhLk5vgis', 'AcQ3n3-yXQs']);
+  const ouv = byId.get('snaija-yt-once-upon-a-village-2026').episodes;
+  assert.deepEqual(ouv.map((e) => e.episode), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
+  assert.equal(ouv[4].videoId, 't9G51JJIetE');
+  assert.deepEqual(byId.get('snaija-yt-the-neighbours-2016').episodes.map((e) => e.episode), [4, 5, 6, 7, 8, 9, 10, 11, 12, 13]);
+  // Episode 5 used to be a separate film: the saved film keeps playing it and stays a film.
+  const old = 'snaija-yt-once-upon-a-village-5-profit-loss-diversification-fessa-betty-ajoku-deza-the-great-henrietta-ibekwe-2026';
+  assert.ok(!byId.has(old));
+  const server = createServer({ dataDir: DATA, tmdbApiKey: '', engine: null });
+  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  const base = `http://127.0.0.1:${server.address().port}`;
+  const get = async (p) => (await (await fetch(base + p)).json());
+  try {
+    assert.deepEqual((await get(`/stream/movie/${old}.json`)).streams.map((s) => s.ytId).filter(Boolean), ['t9G51JJIetE']);
+    const meta = (await get(`/meta/movie/${old}.json`)).meta;
+    assert.equal(meta.type, 'movie');
+    assert.equal(meta.id, old);
+    assert.equal(meta.videos, undefined);
+    assert.deepEqual((await get('/stream/series/snaija-yt-once-upon-a-village-2026:1:10.json')).streams.map((s) => s.ytId).filter(Boolean), ['Di6QSgFoRoI']);
+  } finally { await new Promise((r) => server.close(r)); }
+});

@@ -595,6 +595,8 @@ function loadData(
     if (!target || (old && !(m.keep && old.type === 'series'))) continue;
     const episodes = {};
     for (const [oldKey, newKey] of Object.entries(m.episodes || {})) {
+      // oldKey "movie": the old ID was a film that is now one episode of a series (round 64).
+      if (oldKey === 'movie' && (old || target.type !== 'series')) continue;
       const [os, oe] = oldKey.split(':').map(Number);
       if (old && (old.episodes || []).some((x) => x.season === os && x.episode === oe)) continue;
       if (newKey === 'movie') {

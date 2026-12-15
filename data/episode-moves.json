@@ -1,5 +1,5 @@
 {
- "about": "Old series IDs whose episodes now sit under different season/episode numbers in another entry. A saved episode key keeps opening exactly the episode it was saved for; any other episode key under the old ID returns no stream (never a different episode). Applied before id-moves.json for these IDs (src/data.js, src/streams.js, src/catalog.js). An entry with \"keep\": true belongs to an old ID that still exists: only its listed keys (no longer in it) move, and a key can move to a film (\"movie\").",
+ "about": "Old series IDs whose episodes now sit under different season/episode numbers in another entry. A saved episode key keeps opening exactly the episode it was saved for; any other episode key under the old ID returns no stream (never a different episode). Applied before id-moves.json for these IDs (src/data.js, src/streams.js, src/catalog.js). An entry with \"keep\": true belongs to an old ID that still exists: only its listed keys (no longer in it) move, and a key can move to a film (\"movie\"). The key \"movie\" (round 64) belongs to an old film ID that is now one episode of a series: the saved film keeps playing that episode.",
  "moves": {
   "snaija-yt-sisi-3-premiere-2021": {
    "to": "snaija-yt-sisi-2021",
@@ -117,6 +117,16 @@
     "1:1": "KENyyYhVTZk"
    },
    "note": "round 64: this was a one-episode entry (S1E1 = Abejoye S4 EP1, KENyyYhVTZk); it is now the full Abejoye series and that upload is S4E1."
+  },
+  "snaija-yt-once-upon-a-village-5-profit-loss-diversification-fessa-betty-ajoku-deza-the-great-henrietta-ibekwe-2026": {
+   "to": "snaija-yt-once-upon-a-village-2026",
+   "episodes": {
+    "movie": "1:5"
+   },
+   "videoIds": {
+    "movie": "t9G51JJIetE"
+   },
+   "note": "round 64: episode 5 of Once Upon a Village (t9G51JJIetE) was listed as a separate film; it is now S1E5 of the series. The saved film keeps opening that upload."
   }
  }
 }

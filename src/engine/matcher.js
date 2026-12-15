@@ -114,7 +114,7 @@ async function resolveRequest(type, requestId, { data, fetchImpl = fetch, tmdbAp
   // A renumbered old series ID (data/episode-moves.json): the saved episode under its new number, anything else nothing.
   const moved = ref.kind === 'local' && data?.episodeMoves?.get(ref.id);
   if (moved) {
-    const to = moved.episodes[`${ref.season}:${ref.episode}`];
+    const to = moved.episodes[ref.season == null ? 'movie' : `${ref.season}:${ref.episode}`];
     if (!to && !moved.keep) return null;
     if (to === 'movie') {
       // A saved episode that was a piece of a film: the film.

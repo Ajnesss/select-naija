@@ -107,7 +107,7 @@ async function buildStreams(type, requestedId, data, { tmdbApiKey, fetchImpl, no
   // A renumbered old series ID (data/episode-moves.json) opens exactly the episode that was saved; other episode
   // keys under that ID get nothing rather than a different episode.
   // A kept old entry ("keep") answers its other episodes itself; a key moved to a film opens that film.
-  const movedTo = data.episodeMoves?.get(rid)?.episodes[rest.join(':')];
+  const movedTo = data.episodeMoves?.get(rid)?.episodes[rest.length ? rest.join(':') : 'movie'];
   const moved = data.episodeMoves?.get(rid);
   if (moved && !movedTo && !moved.keep) return [];
   const streamId = movedTo ? (movedTo === 'movie' ? moved.to : `${moved.to}:${movedTo}`)
