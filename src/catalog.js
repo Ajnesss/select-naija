@@ -286,8 +286,10 @@ function metaFor(id, data) {
       episode: v.episode,
       released: v.released || undefined,
     }));
-    // A kept old entry still lists the episodes that moved out of it, under their old numbers.
-    if (moved?.keep) {
+    // A kept old entry still lists the episodes that moved out of it, under their old numbers. An entry renumbered
+    // in place (moved.to is itself, round 64) does not: those uploads are already listed under their true numbers,
+    // and the saved keys still play (src/streams.js).
+    if (moved?.keep && moved.to !== id) {
       for (const [oldKey, newKey] of Object.entries(moved.episodes)) {
         const [season, episode] = oldKey.split(':').map(Number);
         const to = data.byId.get(moved.to);

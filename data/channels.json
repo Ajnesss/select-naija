@@ -630,9 +630,92 @@
    "approved": true,
    "handle": "@damilolamike-bamiloye",
    "channelId": "UCGyPHwlkRV_Ai7aLRXpXJow",
-   "skip": "\\b(retreat|summit|seminar|thanksgiving|concert|festival|anniversary|celebrat\\w*|inauguration|empowerment|encounter|prayers?|worship|praise|missions|vision carriers|mziaif|icff|iaedm|day \\d+|\\d+ days to|powernight|singles|relationship|webinar|teaching|message|devotion\\w*|true talk|church wedding|wedding|interact show|tweets response|entertainment show)\\b|talk show|roundtable|round table",
+   "skip": "\\b(retreat|summit|seminar|thanksgiving|concert|festival|anniversary|celebrat\\w*|inauguration|empowerment|encounter|prayers?|worship|praise|missions|vision carriers|mziaif|icff|iaedm|day \\d+|\\d+ days to|powernight|singles|relationship|webinar|teaching|message|devotion\\w*|true talk|church wedding|wedding|interact show|tweets response|entertainment show)\\b|talk show|roundtable|round table|complete season|\\brecap\\b|^(?:abattoir|abejoye)\\b.*\\bthe making\\b|24/7 stream|movie review|live interact",
    "maxMinutes": 180,
-   "family": "mountzion"
+   "family": "mountzion",
+   "replace": [
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)ONE\\b",
+     "$11"
+    ],
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)TWO\\b",
+     "$12"
+    ],
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)THREE\\b",
+     "$13"
+    ],
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)FOUR\\b",
+     "$14"
+    ],
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)FIVE\\b",
+     "$15"
+    ],
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)SIX\\b",
+     "$16"
+    ],
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)SEVEN\\b",
+     "$17"
+    ],
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)EIGHT\\b",
+     "$18"
+    ],
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)NINE\\b",
+     "$19"
+    ],
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)TEN\\b",
+     "$110"
+    ],
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)ELEVEN\\b",
+     "$111"
+    ],
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)TWELVE\\b",
+     "$112"
+    ],
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)THIRTEEN\\b",
+     "$113"
+    ],
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)FOURTEEN\\b",
+     "$114"
+    ],
+    [
+     "^((?:ABATTOIR|ABEJOYE)\\b.*\\bEPISODE\\s+)FIFTEEN\\b",
+     "$115"
+    ],
+    [
+     "^ABATTOIR\\s*\\|\\|\\s*EPISODE\\s*(\\d+)\\b.*$",
+     "Abattoir Season 1 Episode $1"
+    ],
+    [
+     "^ABATTOIR\\s*(?:\\|\\|\\s*)?SEASON\\s*(\\d+)\\s*\\|\\|\\s*(?:EPISODE|EP)\\s*(\\d+)\\b.*$",
+     "Abattoir Season $1 Episode $2"
+    ],
+    [
+     "^ABEJOYE\\s+SEASON\\s*(\\d+)\\s*(?:\\|\\|\\s*)?EPISODE\\s*(\\d+)\\b.*$",
+     "Abejoye Season $1 Episode $2"
+    ],
+    [
+     "^ABEJOYE\\s+S(\\d+)\\s*(?:\\|\\|\\s*)?EP\\s*(\\d+)\\b.*$",
+     "Abejoye Season $1 Episode $2"
+    ],
+    [
+     "^ABEJOYE 5 EPISODE 4\\b.*$",
+     "Abejoye Season 5 Episode 4"
+    ]
+   ],
+   "partsNote": "Round 64 (15 Dec 2026): Abattoir and Abejoye titles put the season and episode either side of \"||\" and write the episode as a word (\"SEASON 4 || EPISODE THREE\"). The importer lost the season, so every Abattoir upload was filed as season 1: its 15 season-1 slots held episodes of seasons 4-6, and 44 episodes were missing. Explicit rules now read season and episode as written: Abattoir S1-S6 (6, 6, 8, 10, 14, 15 episodes); Abejoye S4-S9 (S1 and S3 stay two-part films, as before). Abejoye S2 is private on the channel. Recaps, \"the making\", 24/7 streams and the complete-season compilation stay out."
   },
   {
    "platform": "youtube",
