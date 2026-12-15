@@ -47,7 +47,7 @@ for (const name of wanted) {
   const seen = new Map();
   for (const t of films) {
     if (NOT_FILM.test(t.name)) { r.notFilm += 1; r.examplesNotFilm.push(`${t.name} (${t.runtime})`); continue; }
-    if (t.partsMissing?.length) { r.incomplete += 1; r.examplesIncomplete.push(`${t.name} [${(t.parts || []).map((p) => p.part).join(',')}]`); continue; }
+    if (t.partsMissing?.length || t.incomplete) { r.incomplete += 1; r.examplesIncomplete.push(`${t.name} [${(t.parts || []).map((p) => p.part).join(',')}]`); continue; }
     if (mins(t) < 40) { r.shortFilms += 1; r.examplesShort.push(`${t.name} (${t.runtime})`); } else r.completeFilms += 1;
     if (data.alias.has(t.id)) {
       const home = data.byId.get(final(t.id));

@@ -167,6 +167,7 @@ function releasePreview(rel, data) {
 
 /** Honest label for a film whose earlier parts were never uploaded ("Part 1 isn't available"). */
 function incompleteNote(title) {
+  if (title.incomplete) return `Incomplete: ${title.incomplete} `;
   const m = title.partsMissing;
   if (!m?.length) return '';
   return `Incomplete: part${m.length > 1 ? 's' : ''} ${m.join(', ')} ${m.length > 1 ? "aren't" : "isn't"} available. `;

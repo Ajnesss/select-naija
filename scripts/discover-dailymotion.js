@@ -770,6 +770,8 @@ function buildTitles(channel, videos, { idPrefix = 'snaija-dm', different = DIFF
       runtime: `${parts.reduce((n, p) => n + p.minutes, 0)} min`,
       // Parts that were never uploaded (e.g. only "Season 2" of a two-part film): the film is incomplete.
       ...(() => { const have = new Set(parts.map((p) => p.part)); const max = Math.max(...have); const missing = []; for (let i = 1; i < max; i += 1) if (!have.has(i)) missing.push(i); return missing.length ? { partsMissing: missing } : {}; })(),
+      // A film whose uploaded parts may not be the whole film (channels.json "incomplete": {"Name": "reason"}, round 64).
+      ...((channel.incomplete || {})[parsed.name] ? { incomplete: channel.incomplete[parsed.name] } : {}),
       description: cleanDescription(first.description),
       uploadedAt,
       poster: first.thumbnail_720_url || null,

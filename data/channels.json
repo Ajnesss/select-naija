@@ -2640,14 +2640,18 @@
    "approved": true,
    "handle": "@BukkyWrightTV",
    "channelId": "UCIh6_kxIIretSR-pSItZtng",
-   "skip": "^(?!omotara johnson part)",
+   "skip": "^(?!omotara johnson part [12]\\b)",
    "replace": [
     [
-     "^Omotara Johnson Part (\\d)\\b.*$",
+     "^Omotara Johnson Part ([12])\\b.*$",
      "Omotara Johnson part $1 | 2008"
     ]
    ],
-   "why": "Round 63 (13 Dec 2026): Shockng — \"Omotara Johnson Parts 1 and 2 are currently streaming on BukkyWrightTV, her YouTube channel\"; Nollycritic — \"Bukky wright reintroduced Omotara Johnson on her official YouTube channel\"; the 2008 classic is described as \"Omotara Johnson 1–4\" (WithinNigeria). Listed: the four parts in order. Part 3 runs 40 minutes (parts 1, 2 and 4: 118, 92 and 75); not watched end to end. Upload list read from the channel's public uploads playlist on 13 Dec 2026 (10 uploads); no frame match with the catalogue."
+   "why": "Round 63 (13 Dec 2026): Shockng — \"Omotara Johnson Parts 1 and 2 are currently streaming on BukkyWrightTV, her YouTube channel\"; Nollycritic — \"Bukky wright reintroduced Omotara Johnson on her official YouTube channel\"; the 2008 classic is described as \"Omotara Johnson 1–4\" (WithinNigeria). Listed: the four parts in order. Part 3 runs 40 minutes (parts 1, 2 and 4: 118, 92 and 75); not watched end to end. Upload list read from the channel's public uploads playlist on 13 Dec 2026 (10 uploads); no frame match with the catalogue.",
+   "partsNote": "Round 64 correction (15 Dec 2026): the channel uploads \"Omotara Johnson Part 1-4\" (118, 92, 40 and 75 min). Sources disagree on how the 2008 release is divided: Shockng names \"Parts 1 and 2\" on BukkyWrightTV, WithinNigeria calls it \"Omotara Johnson 1-4\", and Bukky Wright has described parts 2 and 3 as later sequels. Part 3 at 40 minutes may not be a whole instalment. Listed: parts 1 and 2 only (KvTnn75LSTg, YECBOn-bgvk), shown with an incomplete label. Held: part 3 (tORVERIo05U) and part 4 (SgsjQpeaRCw).",
+   "incomplete": {
+    "Omotara Johnson": "only parts 1 and 2 of the four uploads are listed. Part 3 runs 40 minutes and has not been confirmed complete, and part 4 follows it."
+   }
   },
   {
    "platform": "youtube",

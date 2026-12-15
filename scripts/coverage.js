@@ -66,8 +66,8 @@ const devicePath = path.join(root, 'data', 'device-playback.json');
 const device = fs.existsSync(devicePath) ? JSON.parse(fs.readFileSync(devicePath, 'utf8')).tests : [];
 const deviceTested = new Set(device.filter((x) => /play/i.test(x.result)).map((x) => `${x.titleId}|${x.provider}`)).size;
 // Films with parts never uploaded (only part 2 of 2, …) are not counted as playable films; reported separately.
-const incompleteFilms = [...targets.entries()].filter(([k, t]) => t.title.type === 'movie' && !k.includes(':') && t.title.partsMissing?.length);
-const films = [...targets.entries()].filter(([k, t]) => t.title.type === 'movie' && !k.includes(':') && !t.title.partsMissing?.length);
+const incompleteFilms = [...targets.entries()].filter(([k, t]) => t.title.type === 'movie' && !k.includes(':') && (t.title.partsMissing?.length || t.title.incomplete));
+const films = [...targets.entries()].filter(([k, t]) => t.title.type === 'movie' && !k.includes(':') && !(t.title.partsMissing?.length || t.title.incomplete));
 const eps = [...targets.entries()].filter(([k, t]) => t.title.type === 'series' && k.includes(':'));
 const working = (t) => [...t.sources.values()].filter((s) => s.working);
 const providersOf = (t) => new Set(working(t).map((s) => s.provider));
