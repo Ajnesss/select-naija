@@ -255,7 +255,7 @@ function queryCatalog(type, id, extra, data, now = Date.now(), cfg = ALL) {
 // asked for: Nuvio keys a saved film, its "saved" state and its watch progress on meta.id.
 function metaFor(id, data) {
   const moved = data.episodeMoves?.get(id);
-  const t = data.byId.get(moved ? moved.to : data.alias?.get(id) || id);
+  const t = data.byId.get(moved && !moved.keep ? moved.to : data.alias?.get(id) || id);
   if (!t) {
     const rel = data.guard?.releaseByImdb.get(id);
     return rel ? { ...releasePreview(rel, data), runtime: rel.runtime ? `${rel.runtime} min` : undefined, cast: rel.cast, director: rel.directors?.length ? rel.directors : undefined, country: 'NG' } : null;
@@ -270,7 +270,7 @@ function metaFor(id, data) {
     director: t.director || undefined,
     country: t.country || undefined,
   };
-  if (t.type === 'series' && moved) {
+  if (t.type === 'series' && moved && !moved.keep) {
     // Only the episodes that were saved under this old ID, with their old numbers (see data/episode-moves.json).
     meta.videos = Object.entries(moved.episodes).map(([oldKey, newKey]) => {
       const [season, episode] = oldKey.split(':').map(Number);
@@ -286,6 +286,15 @@ function metaFor(id, data) {
       episode: v.episode,
       released: v.released || undefined,
     }));
+    // A kept old entry still lists the episodes that moved out of it, under their old numbers.
+    if (moved?.keep) {
+      for (const [oldKey, newKey] of Object.entries(moved.episodes)) {
+        const [season, episode] = oldKey.split(':').map(Number);
+        const to = data.byId.get(moved.to);
+        meta.videos.push({ id: `${id}:${oldKey}`, title: newKey === 'movie' ? to?.name || `Episode ${episode}` : `Season ${season} Episode ${episode}`, season, episode });
+      }
+      meta.videos.sort((a, b) => a.season - b.season || a.episode - b.episode);
+    }
   }
   return meta;
 }

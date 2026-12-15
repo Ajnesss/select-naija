@@ -115,9 +115,16 @@ async function resolveRequest(type, requestId, { data, fetchImpl = fetch, tmdbAp
   const moved = ref.kind === 'local' && data?.episodeMoves?.get(ref.id);
   if (moved) {
     const to = moved.episodes[`${ref.season}:${ref.episode}`];
-    if (!to) return null;
-    const [season, episode] = to.split(':').map(Number);
-    Object.assign(ref, { id: moved.to, season, episode });
+    if (!to && !moved.keep) return null;
+    if (to === 'movie') {
+      // A saved episode that was a piece of a film: the film.
+      const film = data.byId.get(moved.to);
+      return film ? fromLocal(film, 'movie', { ...ref, id: moved.to, season: undefined, episode: undefined }, { type: 'movie', season: undefined, episode: undefined, requestId }) : null;
+    }
+    if (to) {
+      const [season, episode] = to.split(':').map(Number);
+      Object.assign(ref, { id: moved.to, season, episode });
+    }
   }
   const base = { type, season: ref.season, episode: ref.episode, requestId };
   const local = data?.byId?.get(data.alias?.get(ref.id) || ref.id);

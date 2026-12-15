@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T10:54:30.642Z",
+ "generatedAt": "2026-12-15T13:29:45.899Z",
  "channels": {
   "UCbvdwZvZgdl-pPyomEmaEfg": {
    "name": "Omoni Oboli TV",
@@ -35,7 +35,7 @@
    "name": "FAAN TV",
    "subscribers": 1440000,
    "videos": 2805,
-   "films": 47
+   "films": 44
   },
   "UCneM4DHHUWMVwmYktz8X46g": {
    "name": "Bimbo Ademoye TV",
@@ -254,11 +254,6 @@
    "videos": 115,
    "films": 7
   },
-  "UCuoDa0ZOF0h9doIaJIkr8yA": {
-   "name": "NOLLYWOOD STARS TV",
-   "wanted": "NollywoodLove",
-   "skipped": "name mismatch"
-  },
   "UCLgjn9SPLG7BxyuFB_uNfXQ": {
    "name": "BIODUNSTEPHEN TV",
    "subscribers": 479000,
@@ -300,15 +295,6 @@
    "subscribers": 223000,
    "videos": 323,
    "films": 116
-  },
-  "UCA_cLbPgQBD9mOCVPdToE1Q": {
-   "name": "Mora Films",
-   "wanted": "Movie More",
-   "skipped": "name mismatch"
-  },
-  "undefined": {
-   "error": "no channel found for \"Nollyvids\"",
-   "keptFromPreviousRun": 0
   },
   "UCgk6r-2ebeVkwaEXMtmXkiw": {
    "name": "EL'S NOLLY TV ",
@@ -420,7 +406,7 @@
    "handle": "@muyauthentictv",
    "subscribers": 81300,
    "videos": 107,
-   "films": 20
+   "films": 11
   },
   "UCT7_EAKyFd6WsL8MirybSCw": {
    "name": "KolawoleAjeyemi Channel",
@@ -434,7 +420,7 @@
    "handle": "@toyinajeyemitv",
    "subscribers": 25800,
    "videos": 40,
-   "films": 3
+   "films": 4
   },
   "UCJvspAiM9Md-DD5burA0zMA": {
    "name": "Eniola Ajao Films Tv",
@@ -534,6 +520,13 @@
    "videos": 37,
    "films": 4
   },
+  "UC2Mcq6YxFFRZqdD-ZAOoCuQ": {
+   "name": "kunleafod Tv",
+   "handle": "@kunleafodtv",
+   "subscribers": 125000,
+   "videos": 1125,
+   "films": 1
+  },
   "UCZgRbZW8fWuj3LXuUDvanHQ": {
    "name": "Patience Ozokwo TV",
    "handle": "@patienceozokwotv",
@@ -609,7 +602,7 @@
    "handle": "@okikitvpluss",
    "subscribers": 150000,
    "videos": 2315,
-   "films": 2111
+   "films": 2114
   },
   "UCyDpJVZQmQG7S-othJYN1AA": {
    "name": "TECO BENSON TV",
@@ -820,6 +813,27 @@
    "subscribers": 234000,
    "videos": 127,
    "films": 20
+  },
+  "UCmz1UUMYmBNYEis0eeoBSBA": {
+   "name": "Kiitan BukolaTV",
+   "handle": "@kiitanbukolatv",
+   "subscribers": 65300,
+   "videos": 8,
+   "films": 5
+  },
+  "UCIh6_kxIIretSR-pSItZtng": {
+   "name": "Bukky Wright TV",
+   "handle": "@BukkyWrightTV",
+   "subscribers": 4220,
+   "videos": 6,
+   "films": 1
+  },
+  "UCptmwq0EA666xRKwfWM1i4w": {
+   "name": "kira ogogo tv",
+   "handle": "@kiraogogotv",
+   "subscribers": 14900,
+   "videos": 2,
+   "films": 1
   }
  },
  "titles": [
@@ -41408,10 +41422,12 @@
    "channelName": "FAAN TV"
   },
   {
-   "id": "snaija-yt-flashback-2020",
+   "id": "snaija-yt-flashback-movie-wazo-2020",
    "type": "movie",
-   "name": "Flashback",
-   "aliases": [],
+   "name": "Flashback Movie: Wazo",
+   "aliases": [
+    "Wazo"
+   ],
    "year": 2020,
    "yearIsUpload": true,
    "languages": [
@@ -41425,9 +41441,9 @@
    "cast": [
     "Odunlade Adekola"
    ],
-   "runtime": "64 min",
+   "runtime": "243 min",
    "uploadedAt": "2020-05-29T11:02:43.000Z",
-   "poster": "https://i.ytimg.com/vi/skFNxPmrBXw/maxresdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/oqyiP1mFgO4/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel FAAN TV (UCLLA3OKhzK-tzXFvXhnGKZQ)"
@@ -41436,8 +41452,38 @@
    "parts": [
     {
      "part": 1,
+     "videoId": "oqyiP1mFgO4",
+     "minutes": 34,
+     "quality": "hd"
+    },
+    {
+     "part": 2,
+     "videoId": "Mema8AILsw0",
+     "minutes": 27,
+     "quality": "hd"
+    },
+    {
+     "part": 3,
+     "videoId": "LviZTfoWeeg",
+     "minutes": 32,
+     "quality": "hd"
+    },
+    {
+     "part": 4,
+     "videoId": "4Ugew2wyHWw",
+     "minutes": 29,
+     "quality": "hd"
+    },
+    {
+     "part": 5,
      "videoId": "skFNxPmrBXw",
      "minutes": 64,
+     "quality": "hd"
+    },
+    {
+     "part": 6,
+     "videoId": "XdpZ4HgFy2A",
+     "minutes": 57,
      "quality": "hd"
     }
    ],
@@ -41492,44 +41538,12 @@
    "channelName": "FAAN TV"
   },
   {
-   "id": "snaija-yt-flashback-movie-wazo-2020",
-   "type": "movie",
-   "name": "Flashback Movie: Wazo",
-   "aliases": [],
-   "year": 2020,
-   "yearIsUpload": true,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "34 min",
-   "uploadedAt": "2020-05-01T11:00:12.000Z",
-   "poster": "https://i.ytimg.com/vi/oqyiP1mFgO4/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel FAAN TV (UCLLA3OKhzK-tzXFvXhnGKZQ)"
-   },
-   "channel": "UCLLA3OKhzK-tzXFvXhnGKZQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "oqyiP1mFgO4",
-     "minutes": 34,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "FAAN TV"
-  },
-  {
    "id": "snaija-yt-flashback-movie-aje-meta-2020",
    "type": "movie",
    "name": "Flashback Movie: Aje Meta",
-   "aliases": [],
+   "aliases": [
+    "Aje Meta"
+   ],
    "year": 2020,
    "yearIsUpload": true,
    "languages": [
@@ -41541,7 +41555,7 @@
     "Drama"
    ],
    "cast": [],
-   "runtime": "122 min",
+   "runtime": "197 min",
    "uploadedAt": "2020-04-17T11:00:25.000Z",
    "poster": "https://i.ytimg.com/vi/0ae2dq9OHTk/hqdefault.jpg",
    "posterShape": "landscape",
@@ -41558,8 +41572,20 @@
     },
     {
      "part": 2,
+     "videoId": "yHdTKsarTRM",
+     "minutes": 41,
+     "quality": "hd"
+    },
+    {
+     "part": 3,
      "videoId": "5ecqLJ-ml0U",
      "minutes": 61,
+     "quality": "hd"
+    },
+    {
+     "part": 4,
+     "videoId": "oYqrrDsE5zk",
+     "minutes": 34,
      "quality": "hd"
     }
    ],
@@ -41616,8 +41642,10 @@
   {
    "id": "snaija-yt-flashback-movie-taiwo-taiwo-2020",
    "type": "movie",
-   "name": "Flashback Movie: Taiwo Taiwo",
-   "aliases": [],
+   "name": "Flashback Movie: Taiwo Taiwo (First Part)",
+   "aliases": [
+    "Taiwo Taiwo"
+   ],
    "year": 2020,
    "yearIsUpload": true,
    "languages": [
@@ -41629,10 +41657,10 @@
     "Drama"
    ],
    "cast": [],
-   "runtime": "60 min",
+   "runtime": "210 min",
    "description": "The reign of twin couple with the name \"Taiwo Taiwo\" aka Tboy (Femi Adebayo) and T-girl (Funke Akindele Bello) who rob for a living. They own an organization where dirty jobs are planned with the right information before the deal is being executed. Their identity is concealed by an extraordinary dis",
    "uploadedAt": "2020-03-20T11:00:11.000Z",
-   "poster": "https://i.ytimg.com/vi/k_1qqbmfDZI/maxresdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/YJXqsLVI4tc/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel FAAN TV (UCLLA3OKhzK-tzXFvXhnGKZQ)"
@@ -41641,6 +41669,24 @@
    "parts": [
     {
      "part": 1,
+     "videoId": "YJXqsLVI4tc",
+     "minutes": 50,
+     "quality": "hd"
+    },
+    {
+     "part": 2,
+     "videoId": "WEVQs7grhps",
+     "minutes": 51,
+     "quality": "hd"
+    },
+    {
+     "part": 3,
+     "videoId": "F6ytYwALZ-8",
+     "minutes": 49,
+     "quality": "hd"
+    },
+    {
+     "part": 4,
      "videoId": "k_1qqbmfDZI",
      "minutes": 60,
      "quality": "hd"
@@ -41652,8 +41698,10 @@
    "id": "snaija-yt-flashback-movie-omo-ghetto-2020",
    "type": "movie",
    "name": "Flashback Movie: Omo Ghetto",
-   "aliases": [],
-   "year": 2020,
+   "aliases": [
+    "Omo Ghetto"
+   ],
+   "year": 2019,
    "yearIsUpload": true,
    "languages": [
     "yo"
@@ -41664,10 +41712,10 @@
     "Family"
    ],
    "cast": [],
-   "runtime": "77 min",
+   "runtime": "353 min",
    "description": "Omo Ghetto, narrates the story of two identical twins living separate lives. An unfortunate incident sheds more light to their birth, paternity and troubling behaviour.",
    "uploadedAt": "2020-02-21T11:00:05.000Z",
-   "poster": "https://i.ytimg.com/vi/bvH-NdWmTMs/hqdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/e50UxNwUUso/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel FAAN TV (UCLLA3OKhzK-tzXFvXhnGKZQ)"
@@ -41676,134 +41724,56 @@
    "parts": [
     {
      "part": 1,
+     "videoId": "e50UxNwUUso",
+     "minutes": 36,
+     "quality": "hd"
+    },
+    {
+     "part": 2,
+     "videoId": "ojW0Ybe1vYE",
+     "minutes": 38,
+     "quality": "hd"
+    },
+    {
+     "part": 3,
      "videoId": "bvH-NdWmTMs",
      "minutes": 38,
      "quality": "hd"
     },
     {
-     "part": 2,
-     "videoId": "Zy7Z0NyKl3Y",
-     "minutes": 39,
+     "part": 4,
+     "videoId": "y9QwHwCIueQ",
+     "minutes": 36,
      "quality": "hd"
-    }
-   ],
-   "alternates": [
-    {
-     "label": "another upload",
-     "parts": [
-      {
-       "part": 2,
-       "videoId": "gLBsZj7gW3g",
-       "minutes": 38,
-       "quality": "hd"
-      }
-     ]
     },
     {
-     "label": "another upload",
-     "parts": [
-      {
-       "part": 1,
-       "videoId": "y9QwHwCIueQ",
-       "minutes": 36,
-       "quality": "hd"
-      }
-     ]
+     "part": 5,
+     "videoId": "99Pt5bYMmes",
+     "minutes": 46,
+     "quality": "hd"
     },
     {
-     "label": "another upload",
-     "parts": [
-      {
-       "part": 1,
-       "videoId": "ojW0Ybe1vYE",
-       "minutes": 38,
-       "quality": "hd"
-      }
-     ]
-    },
-    {
-     "label": "another upload",
-     "parts": [
-      {
-       "part": 1,
-       "videoId": "e50UxNwUUso",
-       "minutes": 36,
-       "quality": "hd"
-      }
-     ]
-    }
-   ],
-   "channelName": "FAAN TV"
-  },
-  {
-   "id": "snaija-yt-omo-ghetto-2020",
-   "type": "movie",
-   "name": "Omo Ghetto",
-   "aliases": [],
-   "year": 2020,
-   "yearIsUpload": true,
-   "languages": [
-    "en",
-    "yo"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Family"
-   ],
-   "cast": [],
-   "runtime": "47 min",
-   "partsMissing": [
-    1
-   ],
-   "description": "Omo Ghetto, narrates the story of two identical twins living separate lives. An unfortunate incident sheds more light to their birth, paternity and troubling behaviour.",
-   "uploadedAt": "2020-01-31T11:00:02.000Z",
-   "poster": "https://i.ytimg.com/vi/974PxHiVgr8/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel FAAN TV (UCLLA3OKhzK-tzXFvXhnGKZQ)"
-   },
-   "channel": "UCLLA3OKhzK-tzXFvXhnGKZQ",
-   "parts": [
-    {
-     "part": 2,
+     "part": 6,
      "videoId": "974PxHiVgr8",
      "minutes": 47,
      "quality": "hd"
-    }
-   ],
-   "channelName": "FAAN TV"
-  },
-  {
-   "id": "snaija-yt-flashback-movie-omo-ghetto-2-2020",
-   "type": "movie",
-   "name": "Flashback Movie: Omo Ghetto 2",
-   "aliases": [],
-   "year": 2020,
-   "yearIsUpload": true,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Family"
-   ],
-   "cast": [],
-   "runtime": "46 min",
-   "description": "Omo Ghetto, narrates the story of two identical twins living separate lives. An unfortunate incident sheds more light to their birth, paternity and troubling behaviour.",
-   "uploadedAt": "2020-01-24T11:04:49.000Z",
-   "poster": "https://i.ytimg.com/vi/99Pt5bYMmes/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel FAAN TV (UCLLA3OKhzK-tzXFvXhnGKZQ)"
-   },
-   "channel": "UCLLA3OKhzK-tzXFvXhnGKZQ",
-   "parts": [
+    },
     {
-     "part": 1,
-     "videoId": "99Pt5bYMmes",
-     "minutes": 46,
+     "part": 7,
+     "videoId": "Zy7Z0NyKl3Y",
+     "minutes": 39,
+     "quality": "hd"
+    },
+    {
+     "part": 8,
+     "videoId": "gLBsZj7gW3g",
+     "minutes": 38,
+     "quality": "hd"
+    },
+    {
+     "part": 9,
+     "videoId": "Eis9Gie3Iy4",
+     "minutes": 35,
      "quality": "hd"
     }
    ],
@@ -42017,7 +41987,9 @@
    "id": "snaija-yt-flashback-movie-jenifa-2019",
    "type": "movie",
    "name": "Flashback Movie: Jenifa",
-   "aliases": [],
+   "aliases": [
+    "Jenifa"
+   ],
    "year": 2019,
    "yearIsUpload": true,
    "languages": [
@@ -42026,16 +41998,13 @@
    "languageFrom": "title",
    "category": "film",
    "genres": [
-    "Drama"
+    "Epic"
    ],
    "cast": [],
-   "runtime": "73 min",
-   "partsMissing": [
-    1
-   ],
-   "description": "After witnessing Izoduwa death, Peju turns a new leaf. Jenifer and Becky continues in there bad act leading to Jenifer's rustication from school. Featuring: Funke Akindele, Adeshayo, Jide Kosoko, Tola Oludokun, Yinka Qaudri, Iyabo Ojo.",
+   "runtime": "262 min",
+   "description": "Suliat (Funke Akindele Bello ) is an uncultured village girl who has remained in her village her whole life. She experiences a different type of life when she goes to university in Lagos as a Yoruba language student. Suliat quickly learns that the respect accorded her in her village is completely no",
    "uploadedAt": "2019-11-22T11:00:21.000Z",
-   "poster": "https://i.ytimg.com/vi/uqQ56Y-67Zw/maxresdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/BUidqMbpN5Y/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel FAAN TV (UCLLA3OKhzK-tzXFvXhnGKZQ)"
@@ -42043,7 +42012,25 @@
    "channel": "UCLLA3OKhzK-tzXFvXhnGKZQ",
    "parts": [
     {
+     "part": 1,
+     "videoId": "BUidqMbpN5Y",
+     "minutes": 67,
+     "quality": "sd"
+    },
+    {
      "part": 2,
+     "videoId": "IfS1XMbaaNM",
+     "minutes": 57,
+     "quality": "sd"
+    },
+    {
+     "part": 3,
+     "videoId": "3Ll5i9VkXJk",
+     "minutes": 65,
+     "quality": "hd"
+    },
+    {
+     "part": 4,
      "videoId": "uqQ56Y-67Zw",
      "minutes": 73,
      "quality": "hd"
@@ -42560,11 +42547,11 @@
    "languageFrom": "channel",
    "category": "series",
    "genres": [
-    "Epic"
+    "Drama"
    ],
-   "description": "Suliat (Funke Akindele Bello ) is an uncultured village girl who has remained in her village her whole life. She experiences a different type of life when she goes to university in Lagos as a Yoruba language student. Suliat quickly learns that the respect accorded her in her village is completely no",
-   "uploadedAt": "2019-11-01T11:00:08.000Z",
-   "poster": "https://i.ytimg.com/vi/BUidqMbpN5Y/maxresdefault.jpg",
+   "description": "NEW BEGINNING: Jenifa finally gets a job in Lekki in Kiki’s friends shop as a hair stylist, but is already finding that not everybody there wants to see her succeed.",
+   "uploadedAt": "2017-12-30T06:49:43.000Z",
+   "poster": "https://i.ytimg.com/vi/bdbvJQ7WHN4/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel FAAN TV (UCLLA3OKhzK-tzXFvXhnGKZQ)"
@@ -42572,26 +42559,12 @@
    "channel": "UCLLA3OKhzK-tzXFvXhnGKZQ",
    "videos": [
     {
-     "season": 1,
-     "episode": 1,
-     "released": "2019-10-25T11:00:02.000Z"
-    },
-    {
      "season": 2,
      "episode": 11,
      "released": "2017-12-30T06:49:43.000Z"
     }
    ],
    "episodes": [
-    {
-     "season": 1,
-     "episode": 1,
-     "videoId": "BUidqMbpN5Y",
-     "minutes": 67,
-     "quality": "sd",
-     "released": "2019-10-25T11:00:02.000Z",
-     "alternates": []
-    },
     {
      "season": 2,
      "episode": 11,
@@ -596003,6 +595976,11 @@
     },
     {
      "season": 1,
+     "episode": 245,
+     "released": "2026-01-23T10:00:20.000Z"
+    },
+    {
+     "season": 1,
      "episode": 251,
      "released": "2026-02-28T13:01:28.000Z"
     },
@@ -597970,6 +597948,15 @@
      "minutes": 62,
      "quality": "hd",
      "released": "2025-10-24T15:00:02.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 245,
+     "videoId": "DxiuKwnYrG4",
+     "minutes": 75,
+     "quality": "hd",
+     "released": "2026-01-23T10:00:20.000Z",
      "alternates": []
     },
     {
@@ -600264,93 +600251,9 @@
    "channelName": "Muy Authentic Tv"
   },
   {
-   "id": "snaija-yt-baba-badan-2023-latest-yoruba-comedy-series-s1-final-2023",
-   "type": "series",
-   "name": "Baba’badan  2023 Latest Yoruba Comedy Series...s1 Final",
-   "aliases": [],
-   "year": 2023,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "series",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "A film by Muyiwa Ademola Authentic. Muyiwa Ademola | Odunlade Adekola | Femi Adebayo Salami | Faithia Williams | Bimbo Thomas | Adedimeji Lateef",
-   "uploadedAt": "2023-09-29T15:07:14.000Z",
-   "poster": "https://i.ytimg.com/vi/KSM-UEWjeEE/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Muy Authentic TV (UC6mFYfnkOgDi4V7Puh266eg)"
-   },
-   "channel": "UC6mFYfnkOgDi4V7Puh266eg",
-   "videos": [
-    {
-     "season": 1,
-     "episode": 23,
-     "released": "2023-09-29T15:07:14.000Z"
-    }
-   ],
-   "episodes": [
-    {
-     "season": 1,
-     "episode": 23,
-     "videoId": "KSM-UEWjeEE",
-     "minutes": 38,
-     "quality": "hd",
-     "released": "2023-09-29T15:07:14.000Z",
-     "alternates": []
-    }
-   ],
-   "channelName": "Muy Authentic Tv"
-  },
-  {
-   "id": "snaija-yt-baba-badan-banuso-2023-latest-yoruba-comedy-series-2023",
-   "type": "series",
-   "name": "Baba’badan (Banuso) 2023 Latest Yoruba Comedy Series",
-   "aliases": [],
-   "year": 2023,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "series",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "BABA’BADAN meets new Friends A film by Muyiwa Ademola Authentic. Muyiwa Ademola | Odunlade Adekola | Femi Adebayo Salami | Faithia Williams | Bimbo Thomas | Adedimeji Lateef | Mobimp",
-   "uploadedAt": "2023-09-22T14:11:25.000Z",
-   "poster": "https://i.ytimg.com/vi/ao4egXVaGHQ/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Muy Authentic TV (UC6mFYfnkOgDi4V7Puh266eg)"
-   },
-   "channel": "UC6mFYfnkOgDi4V7Puh266eg",
-   "videos": [
-    {
-     "season": 1,
-     "episode": 22,
-     "released": "2023-09-22T14:11:25.000Z"
-    }
-   ],
-   "episodes": [
-    {
-     "season": 1,
-     "episode": 22,
-     "videoId": "ao4egXVaGHQ",
-     "minutes": 31,
-     "quality": "hd",
-     "released": "2023-09-22T14:11:25.000Z",
-     "alternates": []
-    }
-   ],
-   "channelName": "Muy Authentic Tv"
-  },
-  {
    "id": "snaija-yt-baba-badan-2023-latest-yoruba-comedy-series-2023",
    "type": "series",
-   "name": "Baba'badan  2023 Latest Yoruba Comedy Series",
+   "name": "Baba'badan",
    "aliases": [],
    "year": 2023,
    "languages": [
@@ -600362,7 +600265,7 @@
     "Comedy"
    ],
    "description": "A comedy series by Muyiwa Ademola Muyiwa Ademola/Odun Adekola/Femi Adebayo/Fathia Balogun/Lateef Adedimeji/Remi Surutu/Wale Akorede Okunnu/Bimpe O. Adedimeji/Bimbo Thomas/Rukayat Lawal/BukolaAwoyemi/Bose Akinola Baba Ibadan took his staff through a journey of money saving situation in the most ri",
-   "uploadedAt": "2023-09-15T14:03:12.000Z",
+   "uploadedAt": "2023-09-29T15:07:14.000Z",
    "poster": "https://i.ytimg.com/vi/gJs_bweqUTU/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -600379,6 +600282,11 @@
      "season": 1,
      "episode": 2,
      "released": "2023-04-28T12:01:59.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "released": "2023-05-05T14:18:11.000Z"
     },
     {
      "season": 1,
@@ -600407,8 +600315,33 @@
     },
     {
      "season": 1,
+     "episode": 9,
+     "released": "2023-06-09T14:33:37.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 10,
+     "released": "2023-06-23T14:03:34.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 11,
+     "released": "2023-06-30T15:06:33.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 12,
+     "released": "2023-07-07T14:04:08.000Z"
+    },
+    {
+     "season": 1,
      "episode": 13,
      "released": "2023-07-14T14:52:38.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 14,
+     "released": "2023-07-21T14:33:10.000Z"
     },
     {
      "season": 1,
@@ -600422,6 +600355,11 @@
     },
     {
      "season": 1,
+     "episode": 17,
+     "released": "2023-08-18T16:22:12.000Z"
+    },
+    {
+     "season": 1,
      "episode": 18,
      "released": "2023-08-25T14:46:53.000Z"
     },
@@ -600432,8 +600370,23 @@
     },
     {
      "season": 1,
+     "episode": 20,
+     "released": "2023-09-08T15:00:52.000Z"
+    },
+    {
+     "season": 1,
      "episode": 21,
      "released": "2023-09-15T14:03:12.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 22,
+     "released": "2023-09-22T14:11:25.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 23,
+     "released": "2023-09-29T15:07:14.000Z"
     }
    ],
    "episodes": [
@@ -600453,6 +600406,15 @@
      "minutes": 41,
      "quality": "hd",
      "released": "2023-04-28T12:01:59.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "videoId": "jFrZzXgkqOw",
+     "minutes": 34,
+     "quality": "hd",
+     "released": "2023-05-05T14:18:11.000Z",
      "alternates": []
     },
     {
@@ -600502,11 +600464,56 @@
     },
     {
      "season": 1,
+     "episode": 9,
+     "videoId": "dfkDpRFzO4o",
+     "minutes": 32,
+     "quality": "hd",
+     "released": "2023-06-09T14:33:37.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 10,
+     "videoId": "uvNrrSr-F6Y",
+     "minutes": 40,
+     "quality": "hd",
+     "released": "2023-06-23T14:03:34.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 11,
+     "videoId": "FwYXKR4XUxM",
+     "minutes": 34,
+     "quality": "hd",
+     "released": "2023-06-30T15:06:33.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 12,
+     "videoId": "fRpUhahI19A",
+     "minutes": 38,
+     "quality": "hd",
+     "released": "2023-07-07T14:04:08.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
      "episode": 13,
      "videoId": "POazGlQ5W9g",
      "minutes": 38,
      "quality": "hd",
      "released": "2023-07-14T14:52:38.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 14,
+     "videoId": "tjKRsz6vBus",
+     "minutes": 33,
+     "quality": "hd",
+     "released": "2023-07-21T14:33:10.000Z",
      "alternates": []
     },
     {
@@ -600529,6 +600536,15 @@
     },
     {
      "season": 1,
+     "episode": 17,
+     "videoId": "IJLosnwr9JQ",
+     "minutes": 30,
+     "quality": "hd",
+     "released": "2023-08-18T16:22:12.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
      "episode": 18,
      "videoId": "w3jb4cAQWxk",
      "minutes": 24,
@@ -600547,308 +600563,38 @@
     },
     {
      "season": 1,
-     "episode": 21,
-     "videoId": "kmkkJF0WOlg",
-     "minutes": 25,
-     "quality": "hd",
-     "released": "2023-09-15T14:03:12.000Z",
-     "alternates": []
-    }
-   ],
-   "channelName": "Muy Authentic Tv"
-  },
-  {
-   "id": "snaija-yt-baba-badan-afowofa-2023-latest-yoruba-comedy-series-2023",
-   "type": "series",
-   "name": "Baba’badan (Afowofa) 2023 Latest Yoruba Comedy Series",
-   "aliases": [],
-   "year": 2023,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "series",
-   "genres": [
-    "Comedy",
-    "Thriller"
-   ],
-   "description": "Baba'badan got kidnapped by Kidnappers. A film by Muyiwa Ademola Authentic. Muyiwa Ademola | Odunlade Adekola | Femi Adebayo Salami | Faithia Williams | Bimbo Thomas | Adedimeji Late",
-   "uploadedAt": "2023-09-08T15:00:52.000Z",
-   "poster": "https://i.ytimg.com/vi/5Z2SaOeA6vg/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Muy Authentic TV (UC6mFYfnkOgDi4V7Puh266eg)"
-   },
-   "channel": "UC6mFYfnkOgDi4V7Puh266eg",
-   "videos": [
-    {
-     "season": 1,
-     "episode": 20,
-     "released": "2023-09-08T15:00:52.000Z"
-    }
-   ],
-   "episodes": [
-    {
-     "season": 1,
      "episode": 20,
      "videoId": "5Z2SaOeA6vg",
      "minutes": 33,
      "quality": "hd",
      "released": "2023-09-08T15:00:52.000Z",
      "alternates": []
-    }
-   ],
-   "channelName": "Muy Authentic Tv"
-  },
-  {
-   "id": "snaija-yt-baba-badan-ajunilo-2023-latest-yoruba-comedy-series-2023",
-   "type": "series",
-   "name": "Baba’badan (Ajunilo) 2023 Latest Yoruba Comedy Series",
-   "aliases": [],
-   "year": 2023,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "series",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "A film by Muyiwa Ademola Authentic. Muyiwa Ademola | Odunlade Adekola | Femi Adebayo Salami | Faithia Williams | Bimbo Thomas | Adedimeji Lateef | Mobimpe Adedimeji Oyebade | Remi Osh",
-   "uploadedAt": "2023-08-18T16:22:12.000Z",
-   "poster": "https://i.ytimg.com/vi/IJLosnwr9JQ/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Muy Authentic TV (UC6mFYfnkOgDi4V7Puh266eg)"
-   },
-   "channel": "UC6mFYfnkOgDi4V7Puh266eg",
-   "videos": [
+    },
     {
      "season": 1,
-     "episode": 17,
-     "released": "2023-08-18T16:22:12.000Z"
-    }
-   ],
-   "episodes": [
-    {
-     "season": 1,
-     "episode": 17,
-     "videoId": "IJLosnwr9JQ",
-     "minutes": 30,
+     "episode": 21,
+     "videoId": "kmkkJF0WOlg",
+     "minutes": 25,
      "quality": "hd",
-     "released": "2023-08-18T16:22:12.000Z",
+     "released": "2023-09-15T14:03:12.000Z",
      "alternates": []
-    }
-   ],
-   "channelName": "Muy Authentic Tv"
-  },
-  {
-   "id": "snaija-yt-baba-badan-panpe-2023-latest-yoruba-comedy-series-2023",
-   "type": "series",
-   "name": "Baba’badan (Panpe) 2023 Latest Yoruba Comedy Series",
-   "aliases": [],
-   "year": 2023,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "series",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Whatever you sow, you shall reap. Dr Murewa and Ewaoluwa have started reaping their’s A film by Muyiwa Ademola Authentic. Muyiwa Ademola | Odunlade Adekola | Femi Adebayo Salami | F",
-   "uploadedAt": "2023-07-21T14:33:10.000Z",
-   "poster": "https://i.ytimg.com/vi/tjKRsz6vBus/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Muy Authentic TV (UC6mFYfnkOgDi4V7Puh266eg)"
-   },
-   "channel": "UC6mFYfnkOgDi4V7Puh266eg",
-   "videos": [
+    },
     {
      "season": 1,
-     "episode": 14,
-     "released": "2023-07-21T14:33:10.000Z"
-    }
-   ],
-   "episodes": [
-    {
-     "season": 1,
-     "episode": 14,
-     "videoId": "tjKRsz6vBus",
-     "minutes": 33,
+     "episode": 22,
+     "videoId": "ao4egXVaGHQ",
+     "minutes": 31,
      "quality": "hd",
-     "released": "2023-07-21T14:33:10.000Z",
+     "released": "2023-09-22T14:11:25.000Z",
      "alternates": []
-    }
-   ],
-   "channelName": "Muy Authentic Tv"
-  },
-  {
-   "id": "snaija-yt-baba-badan-honeymoon-2023-latest-yoruba-comedy-series-2023",
-   "type": "series",
-   "name": "Baba'badan (Honeymoon) 2023 Latest Yoruba Comedy Series",
-   "aliases": [],
-   "year": 2023,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "series",
-   "genres": [
-    "Romance",
-    "Comedy"
-   ],
-   "description": "It is the beginning of a real “Ikoja aaye “ for BABA’BADAN. Is he really as smart as his newest wife ? A film by Muyiwa Ademola Authentic. Muyiwa Ademola | Odunlade Adekola | Femi Ad",
-   "uploadedAt": "2023-07-07T14:04:08.000Z",
-   "poster": "https://i.ytimg.com/vi/fRpUhahI19A/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Muy Authentic TV (UC6mFYfnkOgDi4V7Puh266eg)"
-   },
-   "channel": "UC6mFYfnkOgDi4V7Puh266eg",
-   "videos": [
+    },
     {
      "season": 1,
-     "episode": 12,
-     "released": "2023-07-07T14:04:08.000Z"
-    }
-   ],
-   "episodes": [
-    {
-     "season": 1,
-     "episode": 12,
-     "videoId": "fRpUhahI19A",
+     "episode": 23,
+     "videoId": "KSM-UEWjeEE",
      "minutes": 38,
      "quality": "hd",
-     "released": "2023-07-07T14:04:08.000Z",
-     "alternates": []
-    }
-   ],
-   "channelName": "Muy Authentic Tv"
-  },
-  {
-   "id": "snaija-yt-baba-badan-samonda-2023-latest-yoruba-comedy-series-2023",
-   "type": "series",
-   "name": "Baba’badan (Samonda ) 2023 Latest Yoruba Comedy Series",
-   "aliases": [],
-   "year": 2023,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "series",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "BABA’BADAN in Samonda’s cob web! A film by Muyiwa Ademola Authentic. Muyiwa Ademola | Odunlade Adekola | Femi Adebayo Salami | Faithia Williams | Bimbo Thomas |",
-   "uploadedAt": "2023-06-30T15:06:33.000Z",
-   "poster": "https://i.ytimg.com/vi/FwYXKR4XUxM/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Muy Authentic TV (UC6mFYfnkOgDi4V7Puh266eg)"
-   },
-   "channel": "UC6mFYfnkOgDi4V7Puh266eg",
-   "videos": [
-    {
-     "season": 1,
-     "episode": 11,
-     "released": "2023-06-30T15:06:33.000Z"
-    }
-   ],
-   "episodes": [
-    {
-     "season": 1,
-     "episode": 11,
-     "videoId": "FwYXKR4XUxM",
-     "minutes": 34,
-     "quality": "hd",
-     "released": "2023-06-30T15:06:33.000Z",
-     "alternates": []
-    }
-   ],
-   "channelName": "Muy Authentic Tv"
-  },
-  {
-   "id": "snaija-yt-baba-badan-marriage-2023-latest-yoruba-comedy-series-2023",
-   "type": "series",
-   "name": "Baba’badan (Marriage) 2023 Latest Yoruba Comedy Series",
-   "aliases": [],
-   "year": 2023,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "series",
-   "genres": [
-    "Romance",
-    "Comedy"
-   ],
-   "description": "Why is it always difficult for Bababadan to learn his lessons? He is in for another big trouble.🤣🤣 A film by Muyiwa Ademola Authentic. Muyiwa Ademola | Odunlade Adekola | Femi Adeb",
-   "uploadedAt": "2023-06-23T14:03:34.000Z",
-   "poster": "https://i.ytimg.com/vi/uvNrrSr-F6Y/hqdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Muy Authentic TV (UC6mFYfnkOgDi4V7Puh266eg)"
-   },
-   "channel": "UC6mFYfnkOgDi4V7Puh266eg",
-   "videos": [
-    {
-     "season": 1,
-     "episode": 10,
-     "released": "2023-06-23T14:03:34.000Z"
-    }
-   ],
-   "episodes": [
-    {
-     "season": 1,
-     "episode": 10,
-     "videoId": "uvNrrSr-F6Y",
-     "minutes": 40,
-     "quality": "hd",
-     "released": "2023-06-23T14:03:34.000Z",
-     "alternates": []
-    }
-   ],
-   "channelName": "Muy Authentic Tv"
-  },
-  {
-   "id": "snaija-yt-baba-badan-tiktok-2023-latest-yoruba-comedy-series-2023",
-   "type": "series",
-   "name": "Baba’badan (Tiktok) 2023 Latest Yoruba Comedy Series",
-   "aliases": [],
-   "year": 2023,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "series",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "A film by Muyiwa Ademola Authentic. Muyiwa Ademola | Odunlade Adekola | Femi Adebayo Salami | Faithia Williams | Bimbo Thomas | Adedimeji Lateef | Mobimpe Adedimeji Oyebade | Remi Osh",
-   "uploadedAt": "2023-05-05T14:18:11.000Z",
-   "poster": "https://i.ytimg.com/vi/jFrZzXgkqOw/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Muy Authentic TV (UC6mFYfnkOgDi4V7Puh266eg)"
-   },
-   "channel": "UC6mFYfnkOgDi4V7Puh266eg",
-   "videos": [
-    {
-     "season": 1,
-     "episode": 3,
-     "released": "2023-05-05T14:18:11.000Z"
-    }
-   ],
-   "episodes": [
-    {
-     "season": 1,
-     "episode": 3,
-     "videoId": "jFrZzXgkqOw",
-     "minutes": 34,
-     "quality": "hd",
-     "released": "2023-05-05T14:18:11.000Z",
+     "released": "2023-09-29T15:07:14.000Z",
      "alternates": []
     }
    ],
@@ -601342,13 +601088,28 @@
     "Comedy"
    ],
    "uploadedAt": "2023-08-26T02:30:04.000Z",
-   "poster": "https://i.ytimg.com/vi/S7uwa80AesA/maxresdefault.jpg",
+   "poster": "https://i.ytimg.com/vi/5UpcRo35LiE/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
     "all": "YouTube channel Toyin Ajeyemi TV (UCkhXBbY_VSxpIGBTlStjlZA)"
    },
    "channel": "UCkhXBbY_VSxpIGBTlStjlZA",
    "videos": [
+    {
+     "season": 1,
+     "episode": 1,
+     "released": "2023-07-07T16:59:45.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "released": "2023-07-14T17:18:03.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "released": "2023-07-21T17:08:29.000Z"
+    },
     {
      "season": 1,
      "episode": 4,
@@ -601371,6 +601132,33 @@
     }
    ],
    "episodes": [
+    {
+     "season": 1,
+     "episode": 1,
+     "videoId": "5UpcRo35LiE",
+     "minutes": 7,
+     "quality": "hd",
+     "released": "2023-07-07T16:59:45.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "videoId": "ysZ8S2lGbYs",
+     "minutes": 12,
+     "quality": "hd",
+     "released": "2023-07-14T17:18:03.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "videoId": "c3Ug8ZH2lgQ",
+     "minutes": 11,
+     "quality": "hd",
+     "released": "2023-07-21T17:08:29.000Z",
+     "alternates": []
+    },
     {
      "season": 1,
      "episode": 4,
@@ -601442,6 +601230,147 @@
      "videoId": "oY76R9jkrfA",
      "minutes": 97,
      "quality": "hd"
+    }
+   ],
+   "channelName": "ToyinAjeyemiTV",
+   "family": "ajeyemi"
+  },
+  {
+   "id": "snaija-yt-who-stole-baba-s-money-2022",
+   "type": "series",
+   "name": "Who Stole Baba's Money",
+   "aliases": [],
+   "year": 2022,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "channel",
+   "category": "series",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Baba’s money was stolen and with the help of inspector bisi we hope to find who stole baba’s money",
+   "uploadedAt": "2022-08-19T16:45:01.000Z",
+   "poster": "https://i.ytimg.com/vi/uDGkmCAFUeQ/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Toyin Ajeyemi TV (UCkhXBbY_VSxpIGBTlStjlZA)"
+   },
+   "channel": "UCkhXBbY_VSxpIGBTlStjlZA",
+   "videos": [
+    {
+     "season": 1,
+     "episode": 1,
+     "released": "2022-07-01T16:56:52.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "released": "2022-07-08T12:17:19.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "released": "2022-07-15T16:59:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "released": "2022-07-22T16:50:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 5,
+     "released": "2022-07-29T16:45:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 6,
+     "released": "2022-08-05T16:45:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 7,
+     "released": "2022-08-12T16:45:01.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 8,
+     "released": "2022-08-19T16:45:01.000Z"
+    }
+   ],
+   "episodes": [
+    {
+     "season": 1,
+     "episode": 1,
+     "videoId": "uDGkmCAFUeQ",
+     "minutes": 19,
+     "quality": "hd",
+     "released": "2022-07-01T16:56:52.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "videoId": "hRo00QFtppE",
+     "minutes": 17,
+     "quality": "hd",
+     "released": "2022-07-08T12:17:19.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "videoId": "Allbr1XPp58",
+     "minutes": 17,
+     "quality": "hd",
+     "released": "2022-07-15T16:59:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "videoId": "gEg7EoG2fyM",
+     "minutes": 19,
+     "quality": "hd",
+     "released": "2022-07-22T16:50:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 5,
+     "videoId": "1pQa8gAdTRA",
+     "minutes": 19,
+     "quality": "hd",
+     "released": "2022-07-29T16:45:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 6,
+     "videoId": "QyFsxM-mduY",
+     "minutes": 16,
+     "quality": "hd",
+     "released": "2022-08-05T16:45:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 7,
+     "videoId": "TyLQtMiy3Vw",
+     "minutes": 14,
+     "quality": "hd",
+     "released": "2022-08-12T16:45:01.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 8,
+     "videoId": "VrTVyF1dp6Q",
+     "minutes": 19,
+     "quality": "hd",
+     "released": "2022-08-19T16:45:01.000Z",
+     "alternates": []
     }
    ],
    "channelName": "ToyinAjeyemiTV",
@@ -634790,6 +634719,91 @@
    "channelName": "HADIZA GABON OFFICIAL"
   },
   {
+   "id": "snaija-yt-mummy-g-o-2023",
+   "type": "series",
+   "name": "Mummy G.o",
+   "aliases": [],
+   "year": 2023,
+   "languages": [
+    "yo",
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "series",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Enjoy the first episode of Mummy G.O comedy series. Produced by Mercy Aigbe.",
+   "uploadedAt": "2024-02-18T11:04:34.000Z",
+   "poster": "https://i.ytimg.com/vi/7yN7EQA0uJY/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel MercyAigbeTV (UCBUg69jMRPmZWIjEyiZoWSg)"
+   },
+   "channel": "UCBUg69jMRPmZWIjEyiZoWSg",
+   "videos": [
+    {
+     "season": 1,
+     "episode": 1,
+     "released": "2023-01-01T13:00:06.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "released": "2023-01-14T11:00:34.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "released": "2023-01-28T17:00:26.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "released": "2024-02-18T11:04:34.000Z"
+    }
+   ],
+   "episodes": [
+    {
+     "season": 1,
+     "episode": 1,
+     "videoId": "7yN7EQA0uJY",
+     "minutes": 20,
+     "quality": "hd",
+     "released": "2023-01-01T13:00:06.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "videoId": "k6Vi98YDwNs",
+     "minutes": 13,
+     "quality": "hd",
+     "released": "2023-01-14T11:00:34.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "videoId": "TgZVfFsdiiU",
+     "minutes": 27,
+     "quality": "hd",
+     "released": "2023-01-28T17:00:26.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "videoId": "S9Z_CsU-4Ec",
+     "minutes": 12,
+     "quality": "hd",
+     "released": "2024-02-18T11:04:34.000Z",
+     "alternates": []
+    }
+   ],
+   "channelName": "MercyAigbeTV"
+  },
+  {
    "id": "snaija-yt-adeotis-ramadan-lecture-2023-2023",
    "type": "movie",
    "name": "Adeotis Ramadan Lecture 2023",
@@ -634821,77 +634835,6 @@
      "videoId": "oYgnGdThjhw",
      "minutes": 78,
      "quality": "hd"
-    }
-   ],
-   "channelName": "MercyAigbeTV"
-  },
-  {
-   "id": "snaija-yt-mummy-g-o-2023",
-   "type": "series",
-   "name": "Mummy G.o",
-   "aliases": [],
-   "year": 2023,
-   "languages": [
-    "yo",
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "series",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Enjoy the first episode of Mummy G.O comedy series. Produced by Mercy Aigbe.",
-   "uploadedAt": "2023-01-28T17:00:26.000Z",
-   "poster": "https://i.ytimg.com/vi/7yN7EQA0uJY/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel MercyAigbeTV (UCBUg69jMRPmZWIjEyiZoWSg)"
-   },
-   "channel": "UCBUg69jMRPmZWIjEyiZoWSg",
-   "videos": [
-    {
-     "season": 1,
-     "episode": 1,
-     "released": "2023-01-01T13:00:06.000Z"
-    },
-    {
-     "season": 1,
-     "episode": 2,
-     "released": "2023-01-14T11:00:34.000Z"
-    },
-    {
-     "season": 1,
-     "episode": 3,
-     "released": "2023-01-28T17:00:26.000Z"
-    }
-   ],
-   "episodes": [
-    {
-     "season": 1,
-     "episode": 1,
-     "videoId": "7yN7EQA0uJY",
-     "minutes": 20,
-     "quality": "hd",
-     "released": "2023-01-01T13:00:06.000Z",
-     "alternates": []
-    },
-    {
-     "season": 1,
-     "episode": 2,
-     "videoId": "k6Vi98YDwNs",
-     "minutes": 13,
-     "quality": "hd",
-     "released": "2023-01-14T11:00:34.000Z",
-     "alternates": []
-    },
-    {
-     "season": 1,
-     "episode": 3,
-     "videoId": "TgZVfFsdiiU",
-     "minutes": 27,
-     "quality": "hd",
-     "released": "2023-01-28T17:00:26.000Z",
-     "alternates": []
     }
    ],
    "channelName": "MercyAigbeTV"
@@ -635001,6 +634944,42 @@
     }
    ],
    "channelName": "MercyAigbeTV"
+  },
+  {
+   "id": "snaija-yt-alasepe-2022",
+   "type": "movie",
+   "name": "Alasepe",
+   "aliases": [],
+   "year": 2022,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [
+    "Kunle Afod"
+   ],
+   "runtime": "99 min",
+   "uploadedAt": "2023-02-05T19:36:42.000Z",
+   "poster": "https://i.ytimg.com/vi/34v9cg_Ya1Y/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Kunle Afod TV (UC2Mcq6YxFFRZqdD-ZAOoCuQ)"
+   },
+   "channel": "UC2Mcq6YxFFRZqdD-ZAOoCuQ",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "34v9cg_Ya1Y",
+     "minutes": 99,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "kunleafod Tv"
   },
   {
    "id": "snaija-yt-family-at-war-2026",
@@ -679676,7 +679655,7 @@
    "cast": [],
    "runtime": "160 min",
    "description": "Please watch this wonderful movie and share your opinions and thoughts in the comment section we will reply every comment. ❤️ A man who was caught",
-   "uploadedAt": "2026-12-11T16:00:12.000Z",
+   "uploadedAt": "2026-08-28T12:00:26.000Z",
    "poster": "https://i.ytimg.com/vi/05R9pxb6NDY/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -679712,7 +679691,7 @@
    "cast": [],
    "runtime": "141 min",
    "description": "Please watch this wonderful movie and share your opinions and thoughts in the comment section we will reply every comment. ❤️ After losing her par",
-   "uploadedAt": "2026-12-11T09:00:09.000Z",
+   "uploadedAt": "2026-12-03T16:00:35.000Z",
    "poster": "https://i.ytimg.com/vi/eV1EoLv6QEY/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -743170,6 +743149,58 @@
    "family": "okiki"
   },
   {
+   "id": "snaija-yt-oludegun-2025",
+   "type": "movie",
+   "name": "Oludegun",
+   "aliases": [
+    "Iyawo Oba"
+   ],
+   "year": 2025,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance",
+    "Epic"
+   ],
+   "cast": [],
+   "runtime": "127 min",
+   "description": "A Yoruba movie about a man ready to marry his love, but an event in the village changes everything.",
+   "uploadedAt": "2025-07-26T21:00:01.000Z",
+   "poster": "https://i.ytimg.com/vi/1C1qgqFvOKY/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Okiki Tv+ (UCYd0cCP962voPp7xUY1P-xw)"
+   },
+   "channel": "UCYd0cCP962voPp7xUY1P-xw",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "1C1qgqFvOKY",
+     "minutes": 127,
+     "quality": "hd"
+    }
+   ],
+   "alternates": [
+    {
+     "label": "another upload",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "sHqzsANa1WI",
+       "minutes": 127,
+       "quality": "hd"
+      }
+     ]
+    }
+   ],
+   "channelName": "Okiki Tv+",
+   "family": "okiki"
+  },
+  {
    "id": "snaija-yt-not-my-spec-2025",
    "type": "movie",
    "name": "Not My Spec",
@@ -753613,6 +753644,78 @@
      "part": 1,
      "videoId": "osByc2yyQww",
      "minutes": 79,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Okiki Tv+",
+   "family": "okiki"
+  },
+  {
+   "id": "snaija-yt-balogun-2026-ckq4qr",
+   "type": "movie",
+   "name": "Balogun",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "113 min",
+   "description": "Please watch this wonderful movie and share your opinions and thoughts in the comment section we will reply every comment. ❤️",
+   "uploadedAt": "2026-12-11T16:00:12.000Z",
+   "poster": "https://i.ytimg.com/vi/CkQ4QR8ESyw/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Okiki Tv+ (UCYd0cCP962voPp7xUY1P-xw)"
+   },
+   "channel": "UCYd0cCP962voPp7xUY1P-xw",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "CkQ4QR8ESyw",
+     "minutes": 113,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Okiki Tv+",
+   "family": "okiki"
+  },
+  {
+   "id": "snaija-yt-ase-2026-5htyfe",
+   "type": "movie",
+   "name": "Ase",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "125 min",
+   "description": "Please watch this wonderful movie and share your opinions and thoughts in the comment section we will reply every comment. ❤️ Driven by poverty, s",
+   "uploadedAt": "2026-12-11T09:00:09.000Z",
+   "poster": "https://i.ytimg.com/vi/5HtyFEdzobY/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Okiki Tv+ (UCYd0cCP962voPp7xUY1P-xw)"
+   },
+   "channel": "UCYd0cCP962voPp7xUY1P-xw",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "5HtyFEdzobY",
+     "minutes": 125,
      "quality": "hd"
     }
    ],
@@ -791744,6 +791847,262 @@
     }
    ],
    "channelName": "Chika Ike TV"
+  },
+  {
+   "id": "snaija-yt-oba-adekiitan-2026",
+   "type": "movie",
+   "name": "Oba Adekiitan",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Epic"
+   ],
+   "cast": [],
+   "runtime": "94 min",
+   "uploadedAt": "2026-02-12T15:30:00.000Z",
+   "poster": "https://i.ytimg.com/vi/4CpMcayZyjM/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Kiitan Bukola TV (UCmz1UUMYmBNYEis0eeoBSBA)"
+   },
+   "channel": "UCmz1UUMYmBNYEis0eeoBSBA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "4CpMcayZyjM",
+     "minutes": 94,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Kiitan BukolaTV"
+  },
+  {
+   "id": "snaija-yt-tomorrow-ola-2025",
+   "type": "movie",
+   "name": "Tomorrow (Ola)",
+   "aliases": [],
+   "year": 2025,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "100 min",
+   "uploadedAt": "2025-11-13T10:42:00.000Z",
+   "poster": "https://i.ytimg.com/vi/N08B7mNJrHU/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Kiitan Bukola TV (UCmz1UUMYmBNYEis0eeoBSBA)"
+   },
+   "channel": "UCmz1UUMYmBNYEis0eeoBSBA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "N08B7mNJrHU",
+     "minutes": 100,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Kiitan BukolaTV"
+  },
+  {
+   "id": "snaija-yt-believers-2025",
+   "type": "movie",
+   "name": "Believers",
+   "aliases": [],
+   "year": 2025,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "70 min",
+   "uploadedAt": "2025-10-14T01:06:00.000Z",
+   "poster": "https://i.ytimg.com/vi/dBO2rEdIKG8/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Kiitan Bukola TV (UCmz1UUMYmBNYEis0eeoBSBA)"
+   },
+   "channel": "UCmz1UUMYmBNYEis0eeoBSBA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "dBO2rEdIKG8",
+     "minutes": 70,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Kiitan BukolaTV"
+  },
+  {
+   "id": "snaija-yt-frenemy-2025",
+   "type": "movie",
+   "name": "Frenemy",
+   "aliases": [],
+   "year": 2025,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "68 min",
+   "uploadedAt": "2025-09-13T15:30:00.000Z",
+   "poster": "https://i.ytimg.com/vi/sIaqFOswp5s/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Kiitan Bukola TV (UCmz1UUMYmBNYEis0eeoBSBA)"
+   },
+   "channel": "UCmz1UUMYmBNYEis0eeoBSBA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "sIaqFOswp5s",
+     "minutes": 68,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Kiitan BukolaTV"
+  },
+  {
+   "id": "snaija-yt-inequality-2025",
+   "type": "movie",
+   "name": "Inequality",
+   "aliases": [],
+   "year": 2025,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "92 min",
+   "uploadedAt": "2025-08-14T05:54:00.000Z",
+   "poster": "https://i.ytimg.com/vi/cVyi23VT90A/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Kiitan Bukola TV (UCmz1UUMYmBNYEis0eeoBSBA)"
+   },
+   "channel": "UCmz1UUMYmBNYEis0eeoBSBA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "cVyi23VT90A",
+     "minutes": 92,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Kiitan BukolaTV"
+  },
+  {
+   "id": "snaija-yt-omotara-johnson-2008",
+   "type": "movie",
+   "name": "Omotara Johnson",
+   "aliases": [],
+   "year": 2008,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "325 min",
+   "uploadedAt": "2026-05-14T20:18:00.000Z",
+   "poster": "https://i.ytimg.com/vi/KvTnn75LSTg/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Bukky Wright TV (UCIh6_kxIIretSR-pSItZtng)"
+   },
+   "channel": "UCIh6_kxIIretSR-pSItZtng",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "KvTnn75LSTg",
+     "minutes": 118,
+     "quality": "hd"
+    },
+    {
+     "part": 2,
+     "videoId": "YECBOn-bgvk",
+     "minutes": 92,
+     "quality": "hd"
+    },
+    {
+     "part": 3,
+     "videoId": "tORVERIo05U",
+     "minutes": 40,
+     "quality": "hd"
+    },
+    {
+     "part": 4,
+     "videoId": "SgsjQpeaRCw",
+     "minutes": 75,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Bukky Wright TV"
+  },
+  {
+   "id": "snaija-yt-toriola-2026",
+   "type": "movie",
+   "name": "Toriola",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "72 min",
+   "uploadedAt": "2026-11-20T20:18:00.000Z",
+   "poster": "https://i.ytimg.com/vi/ruz9iyNYA5w/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Kira Ogogo TV (UCptmwq0EA666xRKwfWM1i4w)"
+   },
+   "channel": "UCptmwq0EA666xRKwfWM1i4w",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "ruz9iyNYA5w",
+     "minutes": 72,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "kira ogogo tv"
   }
  ]
 }

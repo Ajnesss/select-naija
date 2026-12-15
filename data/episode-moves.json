@@ -1,5 +1,5 @@
 {
- "about": "Old series IDs whose episodes now sit under different season/episode numbers in another entry. A saved episode key keeps opening exactly the episode it was saved for; any other episode key under the old ID returns no stream (never a different episode). Applied before id-moves.json for these IDs (src/data.js, src/streams.js, src/catalog.js).",
+ "about": "Old series IDs whose episodes now sit under different season/episode numbers in another entry. A saved episode key keeps opening exactly the episode it was saved for; any other episode key under the old ID returns no stream (never a different episode). Applied before id-moves.json for these IDs (src/data.js, src/streams.js, src/catalog.js). An entry with \"keep\": true belongs to an old ID that still exists: only its listed keys (no longer in it) move, and a key can move to a film (\"movie\").",
  "moves": {
   "snaija-yt-sisi-3-premiere-2021": {
    "to": "snaija-yt-sisi-2021",
@@ -32,6 +32,17 @@
     "1:196": "59wePDdRDkQ"
    },
    "note": "round 61: this entry's S1E1 was 'The Making of Saamu Alajo' (OdSoV1HboS4, behind the scenes, not an episode; now skipped), so a saved S1E1 gets no stream instead of the real episode 1; its S1E195-196 keep opening the same uploads"
+  },
+  "snaija-yt-jenifa-s-2017": {
+   "to": "snaija-yt-flashback-movie-jenifa-2019",
+   "keep": true,
+   "episodes": {
+    "1:1": "movie"
+   },
+   "videoIds": {
+    "1:1": "BUidqMbpN5Y"
+   },
+   "note": "round 62: \"Jenifa's\" S1E1 was \"JENIFA PART 1 (Flashback Friday)\" (BUidqMbpN5Y), the first piece of the 2008 film Jenifa. It is now part 1 of Flashback Movie: Jenifa (all four pieces); the saved key opens that film, starting with the same upload. The entry keeps its other episode (S2E11)."
   }
  }
 }

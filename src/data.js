@@ -589,14 +589,24 @@ function loadData(
   const episodeMoves = new Map();
   for (const [from, m] of Object.entries(readJson(path.join(dataDir, 'episode-moves.json'), { moves: {} }).moves || {})) {
     const target = byId.get(m.to);
-    if (!target || target.type !== 'series' || byId.has(from)) continue;
+    // "keep": the old entry still exists (with other episodes); only the listed keys, which it no longer holds, move.
+    // A listed key may move to a film ("movie"): the saved episode was a piece of that film (round 62).
+    const old = byId.get(from);
+    if (!target || (old && !(m.keep && old.type === 'series'))) continue;
     const episodes = {};
     for (const [oldKey, newKey] of Object.entries(m.episodes || {})) {
+      const [os, oe] = oldKey.split(':').map(Number);
+      if (old && (old.episodes || []).some((x) => x.season === os && x.episode === oe)) continue;
+      if (newKey === 'movie') {
+        if (target.type === 'movie' && (!m.videoIds?.[oldKey] || (target.parts || []).some((p) => p.videoId === m.videoIds[oldKey]))) episodes[oldKey] = newKey;
+        continue;
+      }
+      if (target.type !== 'series') continue;
       const [s, e] = newKey.split(':').map(Number);
       const ep = (target.episodes || []).find((x) => x.season === s && x.episode === e);
       if (ep && (!m.videoIds?.[oldKey] || ep.videoId === m.videoIds[oldKey])) episodes[oldKey] = newKey;
     }
-    if (Object.keys(episodes).length) episodeMoves.set(from, { to: m.to, episodes });
+    if (Object.keys(episodes).length) episodeMoves.set(from, { to: m.to, episodes, keep: Boolean(old) });
   }
 
   const result = {

@@ -55,7 +55,7 @@ test('21 new Yoruba films: one complete upload each, Yoruba, registered to their
 test('Saamu Alajo is one series in episode order; every earlier ID redirects; saved episode keys open the same video', () => {
   const s = byId.get(SAAMU);
   assert.equal(s.name, 'Saamu Alajo');
-  assert.equal(s.episodes.length, 221);
+  assert.equal(s.episodes.length, 222); // 221 in round 61; EP 245 (its re-upload) added in round 62
   assert.ok(s.episodes.every((e) => e.season === 1));
   const nums = s.episodes.map((e) => e.episode);
   assert.deepEqual(nums, [...nums].sort((a, b) => a - b));

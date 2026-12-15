@@ -119,9 +119,114 @@
     [
      "(Jenifa's Diary Season S19 EP \\d+ - THE) ELECTION CAMPAIGN",
      "$1 ELECTION TRAIL"
+    ],
+    [
+     "^JENIFA PART 1 \\(Flashback Friday\\)",
+     "Flashback Movie: Jenifa part 1 |"
+    ],
+    [
+     "^JENIFA PART 1 - Contd \\(Flashback Friday\\)",
+     "Flashback Movie: Jenifa part 2 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*JENIFA PART 2 \\(\\s*Part 1\\)\\s*\\|?",
+     "Flashback Movie: Jenifa part 3 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*JENIFA PART 2 \\(\\s*Part 2\\)\\s*\\|?",
+     "Flashback Movie: Jenifa part 4 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*Omo Ghetto \\(Part 1\\)\\s*\\|?",
+     "Flashback Movie: Omo Ghetto part 1 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*Omo Ghetto Part 1\\s*\\(2\\)\\s*\\|?",
+     "Flashback Movie: Omo Ghetto part 2 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*Omo Ghetto Part 1\\s*\\(3\\)\\s*\\|?",
+     "Flashback Movie: Omo Ghetto part 3 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*Omo Ghetto Part 1\\s*\\(4\\)\\s*\\|?",
+     "Flashback Movie: Omo Ghetto part 4 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*Omo Ghetto 2 \\(Part\\s*1\\)\\s*\\|?",
+     "Flashback Movie: Omo Ghetto part 5 |"
+    ],
+    [
+     "^(?:Flashback\\s+Movie:\\s*)?Omo Ghetto Part 2\\s*\\(2\\)\\s*\\|?",
+     "Flashback Movie: Omo Ghetto part 6 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*Omo Ghetto Part 2\\s*\\(3\\)\\s*\\|?",
+     "Flashback Movie: Omo Ghetto part 7 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*Omo Ghetto Part 2\\s*\\(4\\)\\s*\\|?",
+     "Flashback Movie: Omo Ghetto part 8 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*Omo Ghetto Part 2\\s*\\(5\\)\\s*\\|?",
+     "Flashback Movie: Omo Ghetto part 9 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*TAIWO TAIWO part 1 \\((\\d)\\)\\s*\\|?",
+     "Flashback Movie: Taiwo Taiwo (First Part) part $1 |"
+    ],
+    [
+     "^Flashback\\s+Movie\\s*:\\s*AJE META\\s*\\|",
+     "Flashback Movie: Aje Meta part 1 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*AJE META Part 1 \\(2\\)\\s*-?",
+     "Flashback Movie: Aje Meta part 2 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*AJE META Part 2\\s*$",
+     "Flashback Movie: Aje Meta part 3 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*AJE META Part 2 \\(Cont\\.\\)\\s*\\|?",
+     "Flashback Movie: Aje Meta part 4 |"
+    ],
+    [
+     "^Flashback\\s+Movie:\\s*WAZO Part 1\\s*\\|",
+     "Flashback Movie: Wazo part 1 |"
+    ],
+    [
+     "^Flashback\\s+Movie\\s*[:\\-]\\s*WAZO Part 1 \\(([234])\\)\\s*\\|?",
+     "Flashback Movie: Wazo part $1 |"
+    ],
+    [
+     "^Flashback\\s+Movie\\s*-\\s*WAZO Part 2 \\(1\\)\\s*\\|?",
+     "Flashback Movie: Wazo part 5 |"
+    ],
+    [
+     "^Flashback\\s+Movie\\s*-\\s*WAZO Part 2 \\(2\\)\\s*\\|?",
+     "Flashback Movie: Wazo part 6 |"
     ]
    ],
-   "partsNote": "round 61: S19 EP6-7 'THE ELECTION CAMPAIGN (2)' were dropped because 'campaign' is on the promo skip list; read as 'Election Trail' so they are episodes."
+   "partsNote": "round 61: S19 EP6-7 'THE ELECTION CAMPAIGN (2)' were dropped because 'campaign' is on the promo skip list; read as 'Election Trail' so they are episodes. round 62: the 2019-2020 'Flashback Movie' uploads of Jenifa, Omo Ghetto, Taiwo Taiwo, Aje Meta and Wazo come in numbered pieces ('Part 1 (2)', 'Part 1 - Contd', 'Part 2 (Cont.)'). The pieces were read as other uploads of part 1 or 2, so each film showed one or two pieces and the rest were dropped or offered as 'another upload'. Explicit rules number the pieces in the uploader's order (frames confirm they are different footage, not copies). Final review: every piece was uploaded on consecutive Fridays in the numbered order, with no gap before the next film began. Taiwo Taiwo is listed as \"(First Part)\": all four of its pieces say \"part 1\", no part 2 was uploaded in the series, and Taiwo Taiwo 2 is a separate film.",
+   "aliases": {
+    "Flashback Movie: Jenifa": [
+     "Jenifa"
+    ],
+    "Flashback Movie: Omo Ghetto": [
+     "Omo Ghetto"
+    ],
+    "Flashback Movie: Wazo": [
+     "Wazo"
+    ],
+    "Flashback Movie: Aje Meta": [
+     "Aje Meta"
+    ],
+    "Flashback Movie: Taiwo Taiwo (First Part)": [
+     "Taiwo Taiwo"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -1009,7 +1114,7 @@
    "owner": "Odunlade Adekola Films Production; 'Official YouTube Channel Of Odunlade Adekola Films Production'",
    "approved": true,
    "handle": "@oafptv",
-   "skip": "\\b(graduation|ceremony|award presentation|behind the scenes?|re-upload|making of|hits \\d+ episodes|celebrates)\\b",
+   "skip": "\\b(graduation|ceremony|award presentation|behind the scenes?|making of|hits \\d+ episodes|celebrates)\\b",
    "minEpisodes": 2,
    "replace": [
     [
@@ -1017,7 +1122,7 @@
      "Saamu Alajo Episode $1"
     ]
    ],
-   "partsNote": "round 61: Saamu Alajo is one series numbered by the uploader's EP number (EP 1-271). Titles carry the year ('Latest 2024 Yoruba Comedy Series EP 166'), which split it into year-named series and lost ~165 episodes; read as 'Saamu Alajo Episode N' so all episodes form one series with the same S1:E numbers. EP 267 was used for two uploads ('Alagbado' and 'Alagbado 2'): the longer one plays."
+   "partsNote": "round 61: Saamu Alajo is one series numbered by the uploader's EP number (EP 1-271). Titles carry the year ('Latest 2024 Yoruba Comedy Series EP 166'), which split it into year-named series and lost ~165 episodes; read as 'Saamu Alajo Episode N' so all episodes form one series with the same S1:E numbers. EP 267 was used for two uploads ('Alagbado' and 'Alagbado 2'): the longer one plays. round 62: 're-upload' removed from the skip list. Its only match is 'SAAMU ALAJO ( OMO MI) Re-Upload … EP 245' (DxiuKwnYrG4), and EP 245 has no other upload on the channel; a re-upload of a listed episode would be another upload of the same episode, never a new entry."
   },
   {
    "platform": "youtube",
@@ -1045,7 +1150,14 @@
    ],
    "owner": "Muyiwa Ademola, actor-producer; 'Official YouTube channel of Muyiwa Ademola Authentic'",
    "approved": true,
-   "handle": "@muyauthentictv"
+   "handle": "@muyauthentictv",
+   "replace": [
+    [
+     "^BABA['’]BADAN\\s*\\(.*?\\)+\\s*\\d{4}\\s*latest yoruba comedy series\\W*(?:S1 FINAL EPISODE|EP)\\.?\\s*(\\d{1,3})\\b.*$",
+     "Baba'badan Episode $1"
+    ]
+   ],
+   "partsNote": "round 62: the story name in brackets split Baba'badan into 9 entries, and EP 9 'NIGHT VIGIL' was dropped by the promo word 'vigil'. Numbered episodes are now one series by the uploader's EP number."
   },
   {
    "platform": "youtube",
@@ -1067,7 +1179,19 @@
    "owner": "Toyin Kolawole Ajeyemi, actress-producer; 'Official YouTube Channel of Toyin Kolawole Ajeyemi'",
    "approved": true,
    "handle": "@toyinajeyemitv",
-   "family": "ajeyemi"
+   "family": "ajeyemi",
+   "replace": [
+    [
+     "^EP\\s*(\\d{1,2})\\s*:\\s*who stole baba['’]?s? money\\b",
+     "Who Stole Baba's Money Episode $1 |"
+    ],
+    [
+     "^IGBALODE MONI LENDER\\b",
+     "Igbalode moni lenda"
+    ]
+   ],
+   "minEpisodeMinutes": 6,
+   "partsNote": "round 62: 'EP1: who stole baba's money/…' put the episode number first, so the 8 episodes (14-19 min) were each read as a short film and dropped; a spelling rule reads them as episodes. 'Igbalode Moni Lenda' episodes 1-3 run 7-12 minutes, under the 12-minute episode floor: numbered episodes of 6+ minutes are kept (minEpisodeMinutes)."
   },
   {
    "platform": "youtube",
@@ -1326,7 +1450,15 @@
    "owner": "Mercy Aigbe, actress-filmmaker; 'Online TV channel for Award winning Nigerian Actress/Filmmaker'",
    "approved": true,
    "handle": "@mercyaigbetv1242",
-   "skip": "\\b(video call|fans|vlog|raises his hand)\\b"
+   "skip": "\\b(video call|fans|vlog|raises his hand)\\b",
+   "minEpisodeMinutes": 10,
+   "partsNote": "round 62: 'MUMMY G O EPISODE 4' runs 11.7 minutes, under the 12-minute episode floor, so the series stopped at episode 3. Numbered episodes of 10+ minutes are kept.",
+   "replace": [
+    [
+     "^MUMMY G O\\b",
+     "MUMMY G.O"
+    ]
+   ]
   },
   {
    "platform": "youtube",
@@ -1334,9 +1466,11 @@
    "languages": [
     "yo"
    ],
-   "owner": "Kunle Afod, Yoruba actor-producer; his named channel — disabled after review: uploads are mostly interviews/gist",
-   "approved": false,
-   "handle": "@kunleafodtv"
+   "owner": "Kunle Afod, Yoruba actor-producer; his own channel (@kunleafodtv). Approved for Alasepe only in round 63: the channel is mostly interviews, the Ile Imo game show and gist.",
+   "approved": true,
+   "handle": "@kunleafodtv",
+   "skip": "^(?!.*\\balasepe\\b)|\\b(?:trailer|teaser|behind the scenes?|bts)\\b",
+   "why": "Round 63 final review (13 Dec 2026). Channel: Legit.ng reports Kunle Afod interviewing Baba Wande \"in an ongoing series for his YouTube channel\". Listed: Alasepe (34v9cg_Ya1Y, 99 min) only — IMDb and its film record credit Kunle Afod as its producer, director and writer. Held (channel upload, his name in the cast and the channel's own trailers, but no independent producer or rights credit; he also acts in other producers' films on other channels): Esin Baba 1-2, Alagemo, Dearest, Ajoje, Rikisi, Lapalapa, Sanmori 1-2, Ina Emi, Akosejaiye. Also out: Ere Mi, Trampled Upon (no credits), Oba Awure (not credited), the Lolo Omo Ebedi skits (broken run), Ile Imo, interviews."
   },
   {
    "platform": "youtube",
@@ -1509,7 +1643,19 @@
    "approved": true,
    "handle": "@okikitvpluss",
    "family": "okiki",
-   "skip": "^(?!.*\\byoruba movie\\b).*\\b(pasuma|remi aluko|k1 de ultimate|wasiu ayinde|saheed osupa|fuji|juju music|live performance|album)\\b"
+   "skip": "^(?!.*yoruba movie\\b).*\\b(pasuma|remi aluko|k1 de ultimate|wasiu ayinde|saheed osupa|fuji|juju music|live performance|album)\\b",
+   "replace": [
+    [
+     "^IYAWO OBA - Adunni Ade, Saheed Osupa",
+     "OLUDEGUN - Adunni Ade, Saheed Osupa"
+    ]
+   ],
+   "aliases": {
+    "Oludegun": [
+     "Iyawo Oba"
+    ]
+   },
+   "note": "round 62: the music skip exempted titles with 'yoruba movie' only after a word break, so 'Anthar OlaniyanYoruba Movie' (the film Oludegun, Saheed Osupa in the cast) was skipped; the exemption no longer needs the break. 'IYAWO OBA - Adunni Ade, Saheed Osupa…' (sHqzsANa1WI) is the same film as 'OLUDEGUN' (1C1qgqFvOKY): identical frames, description and running time (7633 s); it is filed as Oludegun (another Okiki film is called Iyawo Oba) with Iyawo Oba as a search alias."
   },
   {
    "platform": "youtube",
@@ -2282,7 +2428,7 @@
     ]
    ],
    "partsNote": "Round 45: Onte = one film in 4 chapters (May-Oct 2026; chapter 1 untitled-numbered 'Onte ( Stamp )', 'Final Chapter' = 4), 376 min, following the addon's existing convention that chapters are parts. Okiri Oko and Emi Kan = 2 parts. Okiki Tv+ 'Onte ( Stamp )' (174 min, catalogue) is a separate entry: frames and runtime do not match any chapter; kept apart, uncertain. Held out (0.24.0): Ajumobi and Maso Maro carry no production credit or cast list in their own descriptions; skipped until stronger ownership evidence.",
-   "why": "round 44 owner evidence; round 45 frame check: no copy of any of the films in the catalogue. Okiki Tv+ 'Onte ( Stamp )' is a separate entry (no frame or runtime match; not merged)."
+   "why": "round 44 owner evidence; round 45 frame check: no copy of any of the films in the catalogue. Okiki Tv+ 'Onte ( Stamp )' is a separate entry (no frame or runtime match; not merged). Round 62 (final review): Ajumobi and Maso Maro stay held. Supporting evidence: Anike Ami leads the cast in each title; the channel posted credited trailers before release (Ajumobi 16 Mar 2025; Maso Maro 3 Apr 2025); a biography site (peoplebiog.com.ng) lists Ajumobi among her productions via Anike Ami TV; and a Threads post by @seiilat says \"Maso Maro by @anike_ami is now showing on YouTube via anikeamitv\". None of this is independent proof that the channel holds the publishing rights: there is no producer credit in the films' own descriptions, no press coverage and no distributor statement. Neither matches any catalogue upload by frames."
   },
   {
    "platform": "youtube",
@@ -2315,6 +2461,61 @@
    "handle": "@chikaikenancy",
    "channelId": "UCW6esd6iIQBxBKxIC6Gw8ag",
    "why": "Round 59: The Guardian (Nigeria) names Chika Ike among producers with their own YouTube channels and reports her film 'Who Comes First?' premiering on 10 July; this channel premiered WHO COMES FIRST? (X_4dK4azaSY) on 10 July 2026 after a 'Friday 10th July, 6PM' notice. The handle carries her full name, Chika Nancy Ike (Wikipedia)."
+  },
+  {
+   "platform": "youtube",
+   "name": "Kiitan Bukola TV",
+   "languages": [
+    "yo"
+   ],
+   "owner": "Kiitan Bukola (Bosede Bukola Oloruntimilehin), Yoruba actress-producer; her own channel",
+   "approved": true,
+   "handle": "@kiitanbukolatv",
+   "channelId": "UCmz1UUMYmBNYEis0eeoBSBA",
+   "skip": "^(?!.*\\b(?:oba adekitan|tomorrow \\(ola|believers|frenemy|inequality)\\b)|\\b(?:trailer|teaser|launch)\\b",
+   "why": "Round 63 (13 Dec 2026): QED.ng — Oba Adekiitan \"will premiere on her official YouTube channel, Kiitan Bukola TV\"; The Guardian — \"Kiitan's YouTube channel ( Kiitan bukola tv )\" features Inequality, Frenemy and Believers, and Tomorrow (Ola) \"is currently streaming on the channel\". Only those 5 films are listed. Held: Right Time (Igba Toto), Thanksgiving and God Fearing Baddie (no independent mention; the last two also refuse embedding, oEmbed 401). Upload list read from the channel's public uploads playlist on 13 Dec 2026 (44 uploads); no frame match with the catalogue.",
+   "replace": [
+    [
+     "^OBA ADEKITAN NEW YORUBA EPIC MOVIE 2026\\b",
+     "Oba Adekiitan | 2026"
+    ],
+    [
+     "^TOMORROW \\(OLA\\) YORUBA MOVIE 2025\\b",
+     "Tomorrow (Ola) | 2025"
+    ]
+   ]
+  },
+  {
+   "platform": "youtube",
+   "name": "Bukky Wright TV",
+   "languages": [
+    "yo"
+   ],
+   "owner": "Bukky Wright, Yoruba actress-producer (Omotara Johnson); her own channel",
+   "approved": true,
+   "handle": "@BukkyWrightTV",
+   "channelId": "UCIh6_kxIIretSR-pSItZtng",
+   "skip": "^(?!omotara johnson part)",
+   "replace": [
+    [
+     "^Omotara Johnson Part (\\d)\\b.*$",
+     "Omotara Johnson part $1 | 2008"
+    ]
+   ],
+   "why": "Round 63 (13 Dec 2026): Shockng — \"Omotara Johnson Parts 1 and 2 are currently streaming on BukkyWrightTV, her YouTube channel\"; Nollycritic — \"Bukky wright reintroduced Omotara Johnson on her official YouTube channel\"; the 2008 classic is described as \"Omotara Johnson 1–4\" (WithinNigeria). Listed: the four parts in order. Part 3 runs 40 minutes (parts 1, 2 and 4: 118, 92 and 75); not watched end to end. Upload list read from the channel's public uploads playlist on 13 Dec 2026 (10 uploads); no frame match with the catalogue."
+  },
+  {
+   "platform": "youtube",
+   "name": "Kira Ogogo TV",
+   "languages": [
+    "yo"
+   ],
+   "owner": "Kira Ogogo (Shakirat Taiwo, daughter of Taiwo Hassan), Yoruba filmmaker; her own channel",
+   "approved": true,
+   "handle": "@kiraogogotv",
+   "channelId": "UCptmwq0EA666xRKwfWM1i4w",
+   "skip": "^(?!toriola\\b)|\\b(?:trailer|teaser)\\b",
+   "why": "Round 63 (13 Dec 2026): Legit.ng — her first film Toriola premiered on 20 Nov 2026 \"on YouTube via her channel, Kira Ogogo TV\". Listed: Toriola. Upload list read from the channel's public uploads playlist on 13 Dec 2026 (3 uploads); no frame match with the catalogue."
   }
  ]
 }
