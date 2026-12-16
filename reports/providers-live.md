@@ -1,23 +1,23 @@
-# Live providers — 2026-12-14T21:12:59.159Z
+# Live providers — 2026-12-16T00:35:56.148Z
 
 ## Coverage
 
 - **archive**: 200 title(s)
-  - ODINT NIGERIA Government Passive Reconnaissance 2026 — OSINT Tourism (?) — CC BY 4.0
-  - Clinical, hematobiochemical and histopathological alterations in acute inhalational cypermethrin toxicity in Issa brown commercial layers and treatment protocol: a case report (2026) — CC0
-  - Indo-Africa Cultural Event (Vol.II) (1993) — CC BY-NC 4.0
-  - DC TIMES Solar Induction Cookers (2026) — Public domain
-  - Judge Harr (2011) — CC BY-NC-SA 3.0
-  - DTNS 20240304 (2024) — CC BY-ND 4.0
-  - EN-HB(MM) (?) — CC BY 3.0
-  - Katsina State Television Service Livestream [December 7, 2020] (2020) — CC BY-ND 4.0
-  - Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0
-  - Taraba Television Live Stream [April 12, 2018] (2018) — CC BY-ND 4.0
-  - Digital Tipping Point: Margaret Aranyosi, Executive Director of KITE, Inc. 002 (2004) — CC BY-SA 2.5
-  - Military intel /// Police intel /// 2022/10/14 /// No redemption, no GCR, no bank code, without Kimberley Ann Goguen /// See the important video in the description, a «remote viewing» session (?) — CC BY-NC 4.0
-  - sex show 17 Oct 2011 (?) — CC BY-ND 3.0
-  - RAGED Out On Igbo Matters Maidstone In Kent Rage Room (2025) — Public domain
-  - Nigeria: Terror made in USA (2014) — CC BY 3.0
+  - Sex Show 07 Ene 2013 (?) — CC BY-ND 3.0
+  - INTEGRATING SUSTAINABLE DEVELOPMENT GOALS (SDGS) INTO PUBLIC TOURISM POLICY AND LOCAL GOVERNMENT PLANNING: IMPLICATIONS FOR SUSTAINABLE TOURISM DEVELOPMENT AND COMMUNITY WELL- BEING IN OSUN STATE, NIGERIA (2026) — CC0
+  - Human Touch 68 Democracy And Destabilization (?) — CC BY-NC-ND 4.0
+  - Journeys through food, faith and culture - Jimi Famurewa I RSA REPLAY (2022) — CC BY-NC-ND 4.0
+  - C4I Nov 15Dr Wm Mount and Patricia discuss issues (2016) — CC BY-NC-ND 3.0
+  - NTA News [January 27, 2002] (2002) — CC BY-ND 4.0
+  - ịrị-agha Dance (2022) — CC BY-NC-ND 4.0
+  - Climate Change, Banditry and Food Security in Nigeria: Assessing the Interconnected Drivers of Agricultural Vulnerability and Rural Insecurity (2026) — CC0
+  - Financial Abuse By Narcissists And Psychopaths (2024) — CC BY-NC-ND 4.0
+  - Human Touch 76 Aftermath Of Elections (2023) — CC BY-NC-ND 4.0
+  - In Shot 20221113 184801356 (2022) — CC0
+  - No More Innocent People Dying Official Video (2020) — CC BY-NC-ND 4.0
+  - Antimicrobial Resistance in Food Systems: A Systems-Informed Review of One Health Interventions and Their Global Equity Implications-A Critical Review with a Case Study of the Niger Delta, Nigeria (2026) — CC0
+  - Militarisation and Border Security in Nigeria: State Responses to Transnational Crime, Mi (2026) — CC0
+  - RELIGIOUS TOURISM IN AKWA IBOM STATE, NIGERIA: DIMENSIONS AND MOTIVATIONS (2026) — CC0
 - **commons**: 0 title(s)
 - **faithstream**: 25 title(s) · types {"series_episode/null":19,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":25,"PrayerStreams/Prayer-room":27}
   - BREAKING POINT (61 min)
