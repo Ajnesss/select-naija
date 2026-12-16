@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-15T13:54:50.481Z",
+ "generatedAt": "2026-12-16T04:25:14.500Z",
  "channels": {
   "UCbvdwZvZgdl-pPyomEmaEfg": {
    "name": "Omoni Oboli TV",
    "subscribers": 2140000,
-   "videos": 1423,
+   "videos": 1425,
    "films": 108
   },
   "UC83tx3zGcvQ_rXzsZigTnEA": {
    "name": "APATATV+",
    "subscribers": 2650000,
-   "videos": 2208,
+   "videos": 2210,
    "films": 339
   },
   "UCjcFNZE51DmSrGYBqixs0Ug": {
@@ -34,7 +34,7 @@
   "UCLLA3OKhzK-tzXFvXhnGKZQ": {
    "name": "FAAN TV",
    "subscribers": 1440000,
-   "videos": 2805,
+   "videos": 2808,
    "films": 44
   },
   "UCneM4DHHUWMVwmYktz8X46g": {
@@ -64,12 +64,12 @@
   "UCVVs7iCZgDTBi7nPs4m4ksg": {
    "name": "Uduak Isong TV",
    "subscribers": 830000,
-   "videos": 148,
+   "videos": 149,
    "films": 69
   },
   "UCGRC6hm8mD8WqeY0auwrCrQ": {
    "name": "Uche Montana TV",
-   "subscribers": 2100000,
+   "subscribers": 2110000,
    "videos": 117,
    "films": 25
   },
@@ -94,7 +94,7 @@
   "UCm6NRZvIcYwpj79CIa1Lj9g": {
    "name": "IBAKATV",
    "subscribers": 1470000,
-   "videos": 146,
+   "videos": 147,
    "films": 9
   },
   "UCvpK1k1i23Xi5TM-ZDuSNDw": {
@@ -118,13 +118,13 @@
   "UC1By7koB6TJqjrfCvmYUIxQ": {
    "name": "AFOREVO STAGE",
    "subscribers": 2630000,
-   "videos": 3468,
+   "videos": 3471,
    "films": 2131
   },
   "UCi8vPG6uMxIjoZMhLLX2BkQ": {
    "name": "Nollywoodpicturestv",
    "subscribers": 3020000,
-   "videos": 10675,
+   "videos": 10678,
    "films": 1655
   },
   "UCNq7_TKmIc8J6j-qUcyxNFA": {
@@ -142,8 +142,8 @@
   "UCVsqair_RFTI1K5cuaLaNtg": {
    "name": "Nigerian Movies Plus",
    "subscribers": 1860000,
-   "videos": 3072,
-   "films": 2692
+   "videos": 3076,
+   "films": 2696
   },
   "UCJ1I13e9PN7u4iszJ6M0AXQ": {
    "name": "ROCKCELLY NOLLYWOOD FILMS TV",
@@ -214,7 +214,7 @@
   },
   "UCfY4SmVarak6C7C5M2ebNtA": {
    "name": "UK ENTERTAINMENT",
-   "subscribers": 440000,
+   "subscribers": 442000,
    "videos": 437,
    "films": 6
   },
@@ -226,20 +226,20 @@
   },
   "UC3PkFyrpeoRxfwWpTUp2uUg": {
    "name": "YAKUBU MOHAMMED 2EFFECT TV",
-   "subscribers": 392000,
-   "videos": 378,
+   "subscribers": 393000,
+   "videos": 379,
    "films": 31
   },
   "UCdiI6VrQ4aYI29FW1ChiHsA": {
    "name": "Maishadda Global Resources",
    "subscribers": 1500000,
-   "videos": 602,
+   "videos": 603,
    "films": 16
   },
   "UCJyFkDxxIgPVz-x_0UZPqfg": {
    "name": "AREWA24",
    "subscribers": 925000,
-   "videos": 5965,
+   "videos": 5966,
    "films": 10
   },
   "UClU5QkUqFL4a7AdxScHa2Vg": {
@@ -254,10 +254,15 @@
    "videos": 115,
    "films": 7
   },
+  "UCuoDa0ZOF0h9doIaJIkr8yA": {
+   "name": "NOLLYWOOD STARS TV",
+   "wanted": "NollywoodLove",
+   "skipped": "name mismatch"
+  },
   "UCLgjn9SPLG7BxyuFB_uNfXQ": {
    "name": "BIODUNSTEPHEN TV",
    "subscribers": 479000,
-   "videos": 980,
+   "videos": 981,
    "films": 49
   },
   "UCiZWyHYEvZO-1MFIxy1ojQg": {
@@ -296,6 +301,15 @@
    "videos": 323,
    "films": 116
   },
+  "UCA_cLbPgQBD9mOCVPdToE1Q": {
+   "name": "Mora Films",
+   "wanted": "Movie More",
+   "skipped": "name mismatch"
+  },
+  "undefined": {
+   "error": "no channel found for \"Nollyvids\"",
+   "keptFromPreviousRun": 0
+  },
   "UCgk6r-2ebeVkwaEXMtmXkiw": {
    "name": "EL'S NOLLY TV ",
    "handle": "@elsnollytv77",
@@ -313,7 +327,7 @@
   "UCJ1sz8vDjvbBh0trUOUX0lw": {
    "name": "Dorayi Films TV",
    "handle": "@dorayifilms",
-   "subscribers": 690000,
+   "subscribers": 691000,
    "videos": 577,
    "films": 25
   },
@@ -327,14 +341,14 @@
   "UCj5sfwkIpMOlRWd4xJlmwXg": {
    "name": "DestinyEtiko Tv",
    "handle": "@destinyetikotv",
-   "subscribers": 880000,
+   "subscribers": 881000,
    "videos": 406,
    "films": 22
   },
   "UCkk5FBtIOj-BX-4hJTNYfhw": {
    "name": "Yul Edochie TV",
    "handle": "@yuledochietv",
-   "subscribers": 253000,
+   "subscribers": 255000,
    "videos": 9,
    "films": 3
   },
@@ -356,7 +370,7 @@
    "name": "Wumitoriolatv",
    "handle": "@wumitoriolatv",
    "subscribers": 596000,
-   "videos": 383,
+   "videos": 384,
    "films": 31
   },
   "UC1J-Oy0p_mkYCjfJR0FjwOg": {
@@ -468,7 +482,7 @@
    "name": "wapTVchannel",
    "handle": "@waptvchannel",
    "subscribers": 909000,
-   "videos": 6520,
+   "videos": 6527,
    "films": 48
   },
   "UCmaJwjJJkzMttK8L79g_8zA": {
@@ -488,8 +502,8 @@
   "UCciWvKXX29u-BUq8obrHs-A": {
    "name": "FAUZIYYA D SULAIMAN",
    "handle": "@fauziyadsulaiman",
-   "subscribers": 232000,
-   "videos": 150,
+   "subscribers": 233000,
+   "videos": 151,
    "films": 15
   },
   "UCGn2gfcLRKifEpbNTToKzfA": {
@@ -523,8 +537,8 @@
   "UC2Mcq6YxFFRZqdD-ZAOoCuQ": {
    "name": "kunleafod Tv",
    "handle": "@kunleafodtv",
-   "subscribers": 125000,
-   "videos": 1125,
+   "subscribers": 126000,
+   "videos": 1136,
    "films": 1
   },
   "UCZgRbZW8fWuj3LXuUDvanHQ": {
@@ -558,9 +572,9 @@
   "UC48-kDR7GRJgUw6o9KCiXFA": {
    "name": "AFOREVO MAX TV",
    "handle": "@aforevomaxtv",
-   "subscribers": 39200,
-   "videos": 547,
-   "films": 440
+   "subscribers": 39300,
+   "videos": 549,
+   "films": 442
   },
   "UC8XL1XMlkMct3v5vwwKoQbA": {
    "name": "Sani Danja Tv",
@@ -601,8 +615,8 @@
    "name": "Okiki Tv+",
    "handle": "@okikitvpluss",
    "subscribers": 150000,
-   "videos": 2315,
-   "films": 2114
+   "videos": 2318,
+   "films": 2116
   },
   "UCyDpJVZQmQG7S-othJYN1AA": {
    "name": "TECO BENSON TV",
@@ -656,7 +670,7 @@
   "UCl1g4UZDh44Pbfzsfn79lZA": {
    "name": "Dan Hajiya Films Production",
    "handle": "@nazir_danhajiya",
-   "subscribers": 162000,
+   "subscribers": 163000,
    "videos": 372,
    "films": 6
   },
@@ -719,7 +733,7 @@
   "UCjzmfHlZxnF90zOx6pe0EnQ": {
    "name": "APANKUFOR TV",
    "handle": "@apankufortv1071",
-   "subscribers": 385000,
+   "subscribers": 386000,
    "videos": 166,
    "films": 17
   },
@@ -733,7 +747,7 @@
   "UCauLAKSEycYEUW2oSeAIT3Q": {
    "name": "SeilatTV",
    "handle": "@seilattv",
-   "subscribers": 61300,
+   "subscribers": 61400,
    "videos": 19,
    "films": 9
   },
@@ -747,14 +761,14 @@
   "UCqxprLDy_2hMQ7aQp_4NNuA": {
    "name": "BOLAJI OGUNMOLA TV",
    "handle": "@bolajiogunmolatv",
-   "subscribers": 852000,
+   "subscribers": 853000,
    "videos": 514,
    "films": 48
   },
   "UCeJQws1GtCCM-R5ZNNlMkwA": {
    "name": "TANA ADELANA TV",
    "handle": "@tanaadelanatv",
-   "subscribers": 56300,
+   "subscribers": 56400,
    "videos": 43,
    "films": 15
   },
@@ -769,7 +783,7 @@
    "name": "Uche Jombo Tv",
    "handle": "@uchejombotv",
    "subscribers": 480000,
-   "videos": 734,
+   "videos": 735,
    "films": 53
   },
   "UChKCY9X0CIYtnRgIOH_egFg": {
@@ -804,7 +818,7 @@
    "name": "Blessing Obasi TV",
    "handle": "@blessingobasitv",
    "subscribers": 375000,
-   "videos": 411,
+   "videos": 412,
    "films": 25
   },
   "UCW6esd6iIQBxBKxIC6Gw8ag": {
@@ -818,7 +832,7 @@
    "name": "Kiitan BukolaTV",
    "handle": "@kiitanbukolatv",
    "subscribers": 65300,
-   "videos": 8,
+   "videos": 26,
    "films": 5
   },
   "UCIh6_kxIIretSR-pSItZtng": {
@@ -831,7 +845,7 @@
   "UCptmwq0EA666xRKwfWM1i4w": {
    "name": "kira ogogo tv",
    "handle": "@kiraogogotv",
-   "subscribers": 14900,
+   "subscribers": 15000,
    "videos": 2,
    "films": 1
   }
@@ -108170,6 +108184,152 @@
    "channelName": "Regina Daniels Tv"
   },
   {
+   "id": "snaija-yt-i-urge-every-lady-never-to-skip-this-mindblowing-love-movie-and-learn-from-it-2026",
+   "type": "movie",
+   "name": "I Urge Every Lady Never to Skip This Mindblowing Love Movie and Learn From It",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance"
+   ],
+   "cast": [],
+   "runtime": "158 min",
+   "description": "Our focus is to bring the very best of Nollywood Nigerian Movies to your door step. Stay Tune to our new released movies on AFOREVO STAGE for 2026 Nollywood Nigerian Movies cos giving you an experience that is worth every moment you stay online.",
+   "uploadedAt": "2026-12-15T22:00:19.000Z",
+   "poster": "https://i.ytimg.com/vi/Df-U1eVDx90/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel AFOREVO STAGE (UC1By7koB6TJqjrfCvmYUIxQ)"
+   },
+   "channel": "UC1By7koB6TJqjrfCvmYUIxQ",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "Df-U1eVDx90",
+     "minutes": 158,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "AFOREVO STAGE",
+   "family": "aforevo"
+  },
+  {
+   "id": "snaija-yt-i-plead-with-every-woman-to-watch-this-explosive-love-movie-learn-a-life-lesson-2026",
+   "type": "movie",
+   "name": "I Plead With Every Woman to Watch This Explosive Love Movie & Learn a Life Lesson",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance"
+   ],
+   "cast": [],
+   "runtime": "138 min",
+   "description": "Our focus is to bring the very best of Nollywood Nigerian Movies to your door step. Stay Tune to our new released movies on AFOREVO STAGE for 2026 Nollywood Nigerian Movies cos giving you an experience that is worth every moment you stay online.",
+   "uploadedAt": "2026-12-15T19:00:36.000Z",
+   "poster": "https://i.ytimg.com/vi/1F1TGA0JTGI/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel AFOREVO STAGE (UC1By7koB6TJqjrfCvmYUIxQ)"
+   },
+   "channel": "UC1By7koB6TJqjrfCvmYUIxQ",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "1F1TGA0JTGI",
+     "minutes": 138,
+     "quality": "hd"
+    }
+   ],
+   "alternates": [
+    {
+     "label": "another upload",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "uayXAqQR3bM",
+       "minutes": 133,
+       "quality": "hd"
+      }
+     ]
+    },
+    {
+     "label": "another upload",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "whcp6HZyyHA",
+       "minutes": 135,
+       "quality": "hd"
+      }
+     ]
+    }
+   ],
+   "channelName": "AFOREVO STAGE",
+   "family": "aforevo"
+  },
+  {
+   "id": "snaija-yt-if-your-heart-isn-t-strong-this-emotional-family-movie-will-make-you-shed-tears-2026",
+   "type": "movie",
+   "name": "If Your Heart Isn’t Strong, This Emotional Family Movie Will Make You Shed Tears",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "145 min",
+   "description": "Our focus is to bring the very best of Nollywood Nigerian Movies to your door step. Stay Tune to our new released movies on AFOREVO STAGE for 2026 Nollywood Nigerian Movies cos giving you an experience that is worth every moment you stay online.",
+   "uploadedAt": "2026-12-15T16:00:09.000Z",
+   "poster": "https://i.ytimg.com/vi/qT8l8jPoFpI/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel AFOREVO STAGE (UC1By7koB6TJqjrfCvmYUIxQ)"
+   },
+   "channel": "UC1By7koB6TJqjrfCvmYUIxQ",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "qT8l8jPoFpI",
+     "minutes": 145,
+     "quality": "hd"
+    }
+   ],
+   "alternates": [
+    {
+     "label": "another upload",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "fNpF2kmmFlU",
+       "minutes": 148,
+       "quality": "hd"
+      }
+     ]
+    }
+   ],
+   "channelName": "AFOREVO STAGE",
+   "family": "aforevo"
+  },
+  {
    "id": "snaija-yt-ladies-be-the-first-to-see-this-amazing-love-movie-released-on-youtube-today-2026",
    "type": "movie",
    "name": "Ladies Be the First to See This Amazing Love Movie Released on Youtube Today",
@@ -108769,42 +108929,6 @@
    "family": "aforevo"
   },
   {
-   "id": "snaija-yt-i-urge-every-lady-never-to-skip-this-mindblowing-love-movie-and-learn-from-it-2026",
-   "type": "movie",
-   "name": "I Urge Every Lady Never to Skip This Mindblowing Love Movie and Learn From It",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": true,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Romance"
-   ],
-   "cast": [],
-   "runtime": "158 min",
-   "description": "Our focus is to bring the very best of Nollywood Nigerian Movies to your door step. Stay Tune to our new released movies on AFOREVO STAGE for 2026 Nollywood Nigerian Movies cos giving you an experience that is worth every moment you stay online.",
-   "uploadedAt": "2026-12-08T22:30:08.000Z",
-   "poster": "https://i.ytimg.com/vi/Df-U1eVDx90/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel AFOREVO STAGE (UC1By7koB6TJqjrfCvmYUIxQ)"
-   },
-   "channel": "UC1By7koB6TJqjrfCvmYUIxQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "Df-U1eVDx90",
-     "minutes": 158,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "AFOREVO STAGE",
-   "family": "aforevo"
-  },
-  {
    "id": "snaija-yt-i-plead-with-every-woman-to-watch-dis-explosive-family-movie-learn-a-life-lesson-2026",
    "type": "movie",
    "name": "I Plead With Every Woman to Watch Dis Explosive Family Movie & Learn a Life Lesson",
@@ -108999,66 +109123,6 @@
    "family": "aforevo"
   },
   {
-   "id": "snaija-yt-i-plead-with-every-woman-to-watch-this-explosive-love-movie-learn-a-life-lesson-2026",
-   "type": "movie",
-   "name": "I Plead With Every Woman to Watch This Explosive Love Movie & Learn a Life Lesson",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": true,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Romance"
-   ],
-   "cast": [],
-   "runtime": "138 min",
-   "description": "Our focus is to bring the very best of Nollywood Nigerian Movies to your door step. Stay Tune to our new released movies on AFOREVO STAGE for 2026 Nollywood Nigerian Movies cos giving you an experience that is worth every moment you stay online.",
-   "uploadedAt": "2026-12-07T23:00:08.000Z",
-   "poster": "https://i.ytimg.com/vi/1F1TGA0JTGI/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel AFOREVO STAGE (UC1By7koB6TJqjrfCvmYUIxQ)"
-   },
-   "channel": "UC1By7koB6TJqjrfCvmYUIxQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "1F1TGA0JTGI",
-     "minutes": 138,
-     "quality": "hd"
-    }
-   ],
-   "alternates": [
-    {
-     "label": "another upload",
-     "parts": [
-      {
-       "part": 1,
-       "videoId": "uayXAqQR3bM",
-       "minutes": 133,
-       "quality": "hd"
-      }
-     ]
-    },
-    {
-     "label": "another upload",
-     "parts": [
-      {
-       "part": 1,
-       "videoId": "whcp6HZyyHA",
-       "minutes": 135,
-       "quality": "hd"
-      }
-     ]
-    }
-   ],
-   "channelName": "AFOREVO STAGE",
-   "family": "aforevo"
-  },
-  {
    "id": "snaija-yt-my-mother-in-law-brought-another-wife-for-her-son-because-i-m-barren-but-god-wiped-away-my-teras-2026",
    "type": "movie",
    "name": "My Mother in-Law Brought Another Wife for Her Son Because I'm Barren But God Wiped Away My Teras",
@@ -109185,43 +109249,6 @@
      "part": 1,
      "videoId": "9PUZRTTH1n0",
      "minutes": 135,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "AFOREVO STAGE",
-   "family": "aforevo"
-  },
-  {
-   "id": "snaija-yt-if-your-heart-isn-t-strong-this-emotional-family-movie-will-make-you-shed-tears-2026",
-   "type": "movie",
-   "name": "If Your Heart Isn’t Strong, This Emotional Family Movie Will Make You Shed Tears",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": true,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Romance",
-    "Family"
-   ],
-   "cast": [],
-   "runtime": "145 min",
-   "description": "Our focus is to bring the very best of Nollywood Nigerian Movies to your door step. Stay Tune to our new released movies on AFOREVO STAGE for 2026 Nollywood Nigerian Movies cos giving you an experience that is worth every moment you stay online.",
-   "uploadedAt": "2026-12-06T22:00:07.000Z",
-   "poster": "https://i.ytimg.com/vi/qT8l8jPoFpI/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel AFOREVO STAGE (UC1By7koB6TJqjrfCvmYUIxQ)"
-   },
-   "channel": "UC1By7koB6TJqjrfCvmYUIxQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "qT8l8jPoFpI",
-     "minutes": 145,
      "quality": "hd"
     }
    ],
@@ -200512,6 +200539,71 @@
    "family": "aforevo"
   },
   {
+   "id": "snaija-yt-her-royal-majesty-2026",
+   "type": "movie",
+   "name": "Her Royal Majesty",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance"
+   ],
+   "cast": [],
+   "runtime": "202 min",
+   "description": "She was born into poverty-- a girl who had nothing but a big heart and a strong will to survive. Then fate gave her a second burden. Now she had two battles to fight her own hunger, and the future of a child who was not even hers. Just when she thought her story was finished, a stranger appeared.",
+   "uploadedAt": "2026-12-15T13:15:35.000Z",
+   "poster": "https://i.ytimg.com/vi/WzIXySQAbx8/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
+   },
+   "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "WzIXySQAbx8",
+     "minutes": 35,
+     "quality": "hd"
+    },
+    {
+     "part": 2,
+     "videoId": "ElqA0JcFSg0",
+     "minutes": 31,
+     "quality": "hd"
+    },
+    {
+     "part": 3,
+     "videoId": "sxjrhIN5YHM",
+     "minutes": 32,
+     "quality": "hd"
+    },
+    {
+     "part": 4,
+     "videoId": "L0SeRR-r-Ss",
+     "minutes": 34,
+     "quality": "hd"
+    },
+    {
+     "part": 5,
+     "videoId": "kg5wELBGB1E",
+     "minutes": 34,
+     "quality": "hd"
+    },
+    {
+     "part": 6,
+     "videoId": "DpWfjD0jANQ",
+     "minutes": 36,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nollywoodpicturestv"
+  },
+  {
    "id": "snaija-yt-ulimma-my-love-2026",
    "type": "movie",
    "name": "Ulimma My Love",
@@ -200600,59 +200692,6 @@
      "part": 2,
      "videoId": "k-uiJNtHKeg",
      "minutes": 32,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Nollywoodpicturestv"
-  },
-  {
-   "id": "snaija-yt-her-royal-majesty-2026",
-   "type": "movie",
-   "name": "Her Royal Majesty",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Romance"
-   ],
-   "cast": [],
-   "runtime": "132 min",
-   "description": "She was born into poverty-- a girl who had nothing but a big heart and a strong will to survive. Then fate gave her a second burden. Now she had two battles to fight her own hunger, and the future of a child who was not even hers. Just when she thought her story was finished, a stranger appeared.",
-   "uploadedAt": "2026-12-12T11:30:07.000Z",
-   "poster": "https://i.ytimg.com/vi/WzIXySQAbx8/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Nollywoodpicturestv (UCi8vPG6uMxIjoZMhLLX2BkQ)"
-   },
-   "channel": "UCi8vPG6uMxIjoZMhLLX2BkQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "WzIXySQAbx8",
-     "minutes": 35,
-     "quality": "hd"
-    },
-    {
-     "part": 2,
-     "videoId": "ElqA0JcFSg0",
-     "minutes": 31,
-     "quality": "hd"
-    },
-    {
-     "part": 3,
-     "videoId": "sxjrhIN5YHM",
-     "minutes": 32,
-     "quality": "hd"
-    },
-    {
-     "part": 4,
-     "videoId": "L0SeRR-r-Ss",
-     "minutes": 34,
      "quality": "hd"
     }
    ],
@@ -298264,6 +298303,151 @@
     }
    ],
    "channelName": "Neptune3 Studios"
+  },
+  {
+   "id": "snaija-yt-prisma-the-powerful-ghost-of-my-late-mother-came-to-save-me-from-my-evil-stepmom-2026",
+   "type": "movie",
+   "name": "Prisma: The Powerful Ghost of My Late Mother Came to Save Me from My Evil Stepmom!",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance",
+    "Supernatural",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "128 min",
+   "description": "Young Prisma suffers unimaginable cruelty at the hands of the very woman who should love and protect her. Whenever her father leaves home, her life becomes a living hell filled with pain, fear, and endless abuse. But with no one around to witness her suffering, how much l",
+   "uploadedAt": "2026-12-15T23:00:08.000Z",
+   "poster": "https://i.ytimg.com/vi/p1XT57GJ5MU/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nigerian Movies Plus (UCVsqair_RFTI1K5cuaLaNtg)"
+   },
+   "channel": "UCVsqair_RFTI1K5cuaLaNtg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "p1XT57GJ5MU",
+     "minutes": 128,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nigerian Movies Plus"
+  },
+  {
+   "id": "snaija-yt-beauty-the-ghost-of-the-girl-we-sacrificed-will-not-let-us-have-peace-in-our-coven-2026",
+   "type": "movie",
+   "name": "Beauty: The Ghost of the Girl We Sacrificed Will Not Let Us Have Peace in Our Coven!",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Supernatural"
+   ],
+   "cast": [],
+   "runtime": "97 min",
+   "description": "A ruthless herbalist who has terrorized countless victims through deadly rituals finally meets his match when a stubborn, vengeful spirit turns his life into a living nightmare. Now the man who once controlled dark forces is being tormented by something he cannot control",
+   "uploadedAt": "2026-12-15T19:00:08.000Z",
+   "poster": "https://i.ytimg.com/vi/RU-Z1mYYC9c/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nigerian Movies Plus (UCVsqair_RFTI1K5cuaLaNtg)"
+   },
+   "channel": "UCVsqair_RFTI1K5cuaLaNtg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "RU-Z1mYYC9c",
+     "minutes": 97,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nigerian Movies Plus"
+  },
+  {
+   "id": "snaija-yt-cursed-this-kingdom-will-know-no-peace-until-i-silence-those-who-pioson-my-parents-2026",
+   "type": "movie",
+   "name": "Cursed: This Kingdom Will Know No Peace Until I Silence Those Who Pioson My Parents!",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Epic",
+    "Supernatural",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "120 min",
+   "description": "What begins as a bitter fight over wealth and inheritance quickly spirals into a terrifying battle for power. Driven by jealousy and betrayal, family members turn to dangerous rituals and dark spiritual forces to claim what they believe belongs to them. But as buried sec",
+   "uploadedAt": "2026-12-15T17:00:09.000Z",
+   "poster": "https://i.ytimg.com/vi/5flGXihXugA/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nigerian Movies Plus (UCVsqair_RFTI1K5cuaLaNtg)"
+   },
+   "channel": "UCVsqair_RFTI1K5cuaLaNtg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "5flGXihXugA",
+     "minutes": 120,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nigerian Movies Plus"
+  },
+  {
+   "id": "snaija-yt-ghost-the-powerful-spirit-of-my-late-mother-came-to-save-me-from-my-evil-stepmom-2026",
+   "type": "movie",
+   "name": "Ghost: The Powerful Spirit of My Late Mother Came to Save Me from My Evil Stepmom!",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": true,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Supernatural",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "122 min",
+   "description": "trange deaths, terrifying encounters, and deadly witchcraft turn a family's world upside down as restless spirits unleash a nightmare that refuses to end. With evil lurking in the shadows and the boundary between life and death slowly disappearing, every moment could be t",
+   "uploadedAt": "2026-12-15T11:00:09.000Z",
+   "poster": "https://i.ytimg.com/vi/vXUlKH_cRTk/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Nigerian Movies Plus (UCVsqair_RFTI1K5cuaLaNtg)"
+   },
+   "channel": "UCVsqair_RFTI1K5cuaLaNtg",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "vXUlKH_cRTk",
+     "minutes": 122,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Nigerian Movies Plus"
   },
   {
    "id": "snaija-yt-ebuka-the-strange-man-of-god-came-with-dark-powers-to-stop-the-wicked-chief-priest-2026",
@@ -541858,7 +542042,7 @@
    "genres": [
     "Drama"
    ],
-   "uploadedAt": "2026-12-08T19:00:06.000Z",
+   "uploadedAt": "2026-12-15T19:00:08.000Z",
    "poster": "https://i.ytimg.com/vi/GiqqKGq-Isc/hqdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -542235,6 +542419,11 @@
      "season": 6,
      "episode": 9,
      "released": "2026-12-08T19:00:06.000Z"
+    },
+    {
+     "season": 6,
+     "episode": 10,
+     "released": "2026-12-15T19:00:08.000Z"
     }
    ],
    "episodes": [
@@ -542902,6 +543091,15 @@
      "minutes": 79,
      "quality": "hd",
      "released": "2026-12-08T19:00:06.000Z",
+     "alternates": []
+    },
+    {
+     "season": 6,
+     "episode": 10,
+     "videoId": "-lA5j63vrMQ",
+     "minutes": 89,
+     "quality": "hd",
+     "released": "2026-12-15T19:00:08.000Z",
      "alternates": []
     }
    ],
@@ -640138,6 +640336,79 @@
    "channelName": "Royal Arts TV"
   },
   {
+   "id": "snaija-yt-a-heartless-husband-2026",
+   "type": "movie",
+   "name": "A Heartless Husband",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "127 min",
+   "description": "A HEARTLESS HUSBAND - Latest 2026 Domestic Cruelty & Emotional Family Drama Nollywood Movie Forced to marry her because of a pregnancy he never wanted, he turned their home into a living hell—choosing to be the most wicked husband and cruelest father imaginable until something terrible happened!",
+   "uploadedAt": "2026-12-15T17:00:37.000Z",
+   "poster": "https://i.ytimg.com/vi/yZbIdtkaVgA/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel AFOREVO MAX TV (UC48-kDR7GRJgUw6o9KCiXFA)"
+   },
+   "channel": "UC48-kDR7GRJgUw6o9KCiXFA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "yZbIdtkaVgA",
+     "minutes": 127,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "AFOREVO MAX TV",
+   "family": "aforevo"
+  },
+  {
+   "id": "snaija-yt-mr-tax-force-2026",
+   "type": "movie",
+   "name": "Mr Tax Force",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Romance"
+   ],
+   "cast": [],
+   "runtime": "123 min",
+   "description": "MR TAX FORCE - Latest 2026 Full Nollywood Movie Yesterday, everyone bowed to his authority—today, he has been stripped of his badge, his privileges, and everything he thought made him untouchable, while his marriage hangs by a single thread!",
+   "uploadedAt": "2026-12-15T11:30:38.000Z",
+   "poster": "https://i.ytimg.com/vi/Q9NpCwT4Tjk/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel AFOREVO MAX TV (UC48-kDR7GRJgUw6o9KCiXFA)"
+   },
+   "channel": "UC48-kDR7GRJgUw6o9KCiXFA",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "Q9NpCwT4Tjk",
+     "minutes": 123,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "AFOREVO MAX TV",
+   "family": "aforevo"
+  },
+  {
    "id": "snaija-yt-mama-s-one-condition-2026",
    "type": "movie",
    "name": "Mama's One Condition",
@@ -680480,6 +680751,128 @@
     }
    ],
    "channelName": "LANCELOT IMASUEN TV (LITV)"
+  },
+  {
+   "id": "snaija-yt-seyi-satani-2025",
+   "type": "movie",
+   "name": "Seyi Satani",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Romance",
+    "Family"
+   ],
+   "cast": [],
+   "runtime": "218 min",
+   "description": "A Yoruba movie about the wicked, wealthy Alhaja's son, a woman beater. No woman has stayed with him long enough to be his wife or bear him children, but he is unaware his next wife is Satan's daughter.",
+   "uploadedAt": "2026-12-15T19:00:13.000Z",
+   "poster": "https://i.ytimg.com/vi/UtIusSjGvNs/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Okiki Tv+ (UCYd0cCP962voPp7xUY1P-xw)"
+   },
+   "channel": "UCYd0cCP962voPp7xUY1P-xw",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "UtIusSjGvNs",
+     "minutes": 218,
+     "quality": "hd"
+    }
+   ],
+   "alternates": [
+    {
+     "label": "another upload",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "BvOdqIAWTQ4",
+       "minutes": 218,
+       "quality": "hd"
+      }
+     ]
+    }
+   ],
+   "channelName": "Okiki Tv+",
+   "family": "okiki"
+  },
+  {
+   "id": "snaija-yt-sababi-2026",
+   "type": "movie",
+   "name": "Sababi",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "70 min",
+   "description": "Please watch this wonderful movie and share your opinions and thoughts in the comment section we will reply every comment. ❤️ A man and his new cr",
+   "uploadedAt": "2026-12-15T16:00:27.000Z",
+   "poster": "https://i.ytimg.com/vi/YCMn0Vzl55I/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Okiki Tv+ (UCYd0cCP962voPp7xUY1P-xw)"
+   },
+   "channel": "UCYd0cCP962voPp7xUY1P-xw",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "YCMn0Vzl55I",
+     "minutes": 70,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Okiki Tv+",
+   "family": "okiki"
+  },
+  {
+   "id": "snaija-yt-omo-ajongolo-2026",
+   "type": "movie",
+   "name": "Omo Ajongolo",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "yo"
+   ],
+   "languageFrom": "title",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "194 min",
+   "description": "Please watch this wonderful movie and share your opinions and thoughts in the comment section we will reply every comment. ❤️ A stranger arrives i",
+   "uploadedAt": "2026-12-15T12:00:31.000Z",
+   "poster": "https://i.ytimg.com/vi/HXRGu8SNymU/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Okiki Tv+ (UCYd0cCP962voPp7xUY1P-xw)"
+   },
+   "channel": "UCYd0cCP962voPp7xUY1P-xw",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "HXRGu8SNymU",
+     "minutes": 194,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Okiki Tv+",
+   "family": "okiki"
   },
   {
    "id": "snaija-yt-hired-killers-2026",
@@ -723726,43 +724119,6 @@
      "part": 1,
      "videoId": "tVvZZJolXq8",
      "minutes": 73,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "Okiki Tv+",
-   "family": "okiki"
-  },
-  {
-   "id": "snaija-yt-seyi-satani-2025",
-   "type": "movie",
-   "name": "Seyi Satani",
-   "aliases": [],
-   "year": 2025,
-   "yearIsUpload": false,
-   "languages": [
-    "yo"
-   ],
-   "languageFrom": "title",
-   "category": "film",
-   "genres": [
-    "Romance",
-    "Family"
-   ],
-   "cast": [],
-   "runtime": "218 min",
-   "description": "A Yoruba movie about the wicked, wealthy Alhaja's son, a woman beater. No woman has stayed with him long enough to be his wife or bear him children, but he is unaware his next wife is Satan's daughter.",
-   "uploadedAt": "2025-12-08T19:00:35.000Z",
-   "poster": "https://i.ytimg.com/vi/UtIusSjGvNs/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel Okiki Tv+ (UCYd0cCP962voPp7xUY1P-xw)"
-   },
-   "channel": "UCYd0cCP962voPp7xUY1P-xw",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "UtIusSjGvNs",
-     "minutes": 218,
      "quality": "hd"
     }
    ],
@@ -767971,7 +768327,7 @@
     "Family"
    ],
    "description": "Some secrets are buried, but they never die. Watch the premiere of **Agola**, a gripping new Hausa drama series where a killer's mistake, a hidden child, and a family built on lies collide. When forbidden love crosses the line and betrayal wears a smile, no one is safe. New episodes drop every Fri",
-   "uploadedAt": "2026-12-04T19:00:06.000Z",
+   "uploadedAt": "2026-12-11T19:00:09.000Z",
    "poster": "https://i.ytimg.com/vi/BOajvRh4jaU/maxresdefault.jpg",
    "posterShape": "landscape",
    "sources": {
@@ -767983,6 +768339,11 @@
      "season": 1,
      "episode": 1,
      "released": "2026-12-04T19:00:06.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "released": "2026-12-11T19:00:09.000Z"
     }
    ],
    "episodes": [
@@ -767993,6 +768354,15 @@
      "minutes": 64,
      "quality": "hd",
      "released": "2026-12-04T19:00:06.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "videoId": "gnYjgfNCpfw",
+     "minutes": 59,
+     "quality": "hd",
+     "released": "2026-12-11T19:00:09.000Z",
      "alternates": []
     }
    ],
@@ -769226,7 +769596,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Shirine Me Dauke Da Abubuwan Mamaki Fadakarwa Nishadantarwa Ilimantarwa @DADDYHIKIMAOFFICIAL @alinuhu74 @chiropractorsTV @nasibitv3191 @garzalimiko6853 @gazmikotv665 @yusif-dan-mama @halifainvestment5700 @DorayiFilms @TauraruwaTV @SARAUNIYATV @SairaMovies @BadAboki @ZinariyaHausaTV",
+   "description": "Shirine Me Dauke Da Abubuwan Mamaki Fadakarwa Nishadantarwa Ilimantarwa @DADDYHIKIMAOFFICIAL @alinuhu74 @chiropractorsTV @nasibitv3191 @garzalimiko6853 @gazmikotv665 @yusif-dan-mama @halifainvestment5700 @DorayiFilms @TauraruwaTV @SARAUNIYATV @SairaMovies @Officiallilinbaba @ZinariyaHausaTV",
    "uploadedAt": "2023-03-17T19:27:41.000Z",
    "poster": "https://i.ytimg.com/vi/Cgh9qrTurWE/maxresdefault.jpg",
    "posterShape": "landscape",
@@ -776095,7 +776465,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "@el-mustaphatv4065 @BadAboki @doublegracedg @KannywoodEmpire @kannywoodexclusivetv7597 Kannywood Media TV",
+   "description": "@el-mustaphatv4065 @Officiallilinbaba @doublegracedg @KannywoodEmpire @kannywoodexclusivetv7597 Kannywood Media TV",
    "uploadedAt": "2022-07-08T20:59:32.000Z",
    "poster": "https://i.ytimg.com/vi/lZO2N3P9Hos/hqdefault.jpg",
    "posterShape": "landscape",
@@ -776294,7 +776664,7 @@
    ],
    "cast": [],
    "runtime": "144 min",
-   "description": "@el-mustaphatv4065 @KannywoodEmpire @BadAboki @AmartEntertainmentltd @ZinariyaHausaTV",
+   "description": "@el-mustaphatv4065 @KannywoodEmpire @Officiallilinbaba @AmartEntertainmentltd @ZinariyaHausaTV",
    "uploadedAt": "2021-11-02T10:12:07.000Z",
    "poster": "https://i.ytimg.com/vi/zGbBKKyERm8/hqdefault.jpg",
    "posterShape": "landscape",
@@ -776528,7 +776898,7 @@
    ],
    "cast": [],
    "runtime": "76 min",
-   "description": "@el-mustaphatv4065 @KannywoodEmpire @kannywoodtv2018 @BadAboki",
+   "description": "@el-mustaphatv4065 @KannywoodEmpire @kannywoodtv2018 @Officiallilinbaba",
    "uploadedAt": "2021-10-02T04:32:24.000Z",
    "poster": "https://i.ytimg.com/vi/qsAHOZMwsU8/hqdefault.jpg",
    "posterShape": "landscape",
