@@ -1,25 +1,25 @@
-# Live providers — 2026-12-17T11:06:59.947Z
+# Live providers — 2026-12-18T10:43:05.470Z
 
 ## Coverage
 
 - **archive**: 200 title(s)
-  - programa 29_08_2011 (?) — CC0
-  - Indo-Africa Cultural Event (Vol.II) (1993) — CC BY-NC 4.0
-  - Terrorsekte oder Lohnterroristen? (2014) — CC BY 3.0
-  - DC TIMES Solar Induction Cookers (2026) — Public domain
-  - Judge Harr (2011) — CC BY-NC-SA 3.0
-  - DTNS 20240304 (2024) — CC BY-ND 4.0
+  - ODINT NIGERIA Government Passive Reconnaissance 2026 — OSINT Tourism (?) — CC BY 4.0
+  - Clinical, hematobiochemical and histopathological alterations in acute inhalational cypermethrin toxicity in Issa brown commercial layers and treatment protocol: a case report (2026) — CC0
+  - Other Minds Festival: OM 8: Djerassi Resident Artists Program Panel Discussions (2002) — CC BY-NC-ND 3.0
+  - Vermont Council on World Affairs: New Media Delegation - Programme En Français (Program in French) (2025) — CC BY-NC-SA 4.0
+  - Cooking in Harmony: Mountains to Mountains - Black Life, Food, and Community Across Appalachia & VT (2026) — CC BY-NC-SA 4.0
   - EN-HB(MM) (?) — CC BY 3.0
   - Katsina State Television Service Livestream [December 7, 2020] (2020) — CC BY-ND 4.0
   - Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0
-  - Taraba Television Live Stream [April 12, 2018] (2018) — CC BY-ND 4.0
-  - Cooking in Harmony: Martinis and Cocktails (2026) — CC BY-NC-SA 4.0
-  - Cooking in Harmony: Nigeria’s Most Iconic Street Food - Suya (2026) — CC BY-NC-SA 4.0
-  - Cooking in Harmony: Plantains! (2026) — CC BY-NC-SA 4.0
-  - ANN 2025-04-11 (?) — CC BY-ND 4.0
-  - Copa Mundial De Futbol Brasil 2014 Mis Predicciones (2014) — CC0
+  - RAGED Out On Igbo Matters Maidstone In Kent Rage Room (2025) — Public domain
+  - Digital Tipping Point: Margaret Aranyosi, Executive Director of KITE, Inc. 002 (2004) — CC BY-SA 2.5
+  - Putin to G20: Stop Funding ISIS! - #NewWorldNextWeek (2015) — Public domain
+  - Beginning an open source journey - how we used Python to survive as a code\ \ school and help others (2020) — CC BY 3.0
+  - Mission Africa US - Ndudi Chuku (2014) — CC BY-SA 4.0
+  - Safer Internet Day (SID) 2024 Event - Nigeria ISOC Chapter (2024) — CC BY-SA 4.0
+  - Military intel /// Police intel /// 2022/10/14 /// No redemption, no GCR, no bank code, without Kimberley Ann Goguen /// See the important video in the description, a «remote viewing» session (?) — CC BY-NC 4.0
 - **commons**: 0 title(s)
-- **faithstream**: 25 title(s) · types {"series_episode/null":19,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":25,"PrayerStreams/Prayer-room":27}
+- **faithstream**: 25 title(s) · types {"series_episode/null":19,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":39,"PrayerStreams/Prayer-room":27}
   - BREAKING POINT (61 min)
   - Love & Porridge (77 min)
   - A Witch Doctor was Afraid to Curse Me w/ Pst. Andy Osakwe (78 min)
