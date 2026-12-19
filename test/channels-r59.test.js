@@ -23,12 +23,68 @@ test('both channels are approved with owner, handle, channel ID and evidence', (
   }
 });
 
-test('entries: 25 Blessing Obasi TV + 20 Chika Ike TV films, complete, unique IDs, embedding-refused uploads excluded', () => {
+test('entries: baseline 25 Blessing Obasi TV + 20 Chika Ike TV films present, complete, unique IDs, embedding-refused uploads excluded', () => {
   const yt = read('youtube.json').titles;
   const mine = yt.filter((t) => Object.values(CH).includes(t.channel));
-  assert.ok(mine.filter((t) => t.channel === CH['Blessing Obasi TV']).length >= 25);
-  // At least the 20 verified in round 59; the nightly refresh adds the channel's new uploads (Hearts for Hire, 19 Dec 2026).
-  assert.ok(mine.filter((t) => t.channel === CH['Chika Ike TV']).length >= 20);
+  // Baseline: every film these channels list on production main 445aa19 must still be there, by ID.
+  // The nightly refresh may add the channels' new uploads (Chika Ike TV's Hearts for Hire, 19 Dec 2026);
+  // extra titles are allowed but must pass the same completeness checks below.
+  const BASELINE = {
+    'Blessing Obasi TV': [
+      'snaija-yt-baddie-in-training-2026',
+      'snaija-yt-bitter-sweet-2026',
+      'snaija-yt-chasing-zaya-2025',
+      'snaija-yt-choosing-you-2026-2',
+      'snaija-yt-echoes-of-us-2024',
+      'snaija-yt-finding-me-2024',
+      'snaija-yt-husband-man-2023',
+      'snaija-yt-irresistible-you-2025',
+      'snaija-yt-keep-loving-2026',
+      'snaija-yt-keeping-the-enemy-2023',
+      'snaija-yt-lost-connection-2026',
+      'snaija-yt-love-and-other-problems-2026',
+      'snaija-yt-love-beyond-words-2026',
+      'snaija-yt-love-s-signature-2026',
+      'snaija-yt-our-perfect-match-2026',
+      'snaija-yt-rise-again-2026',
+      'snaija-yt-shattered-grace-2025',
+      'snaija-yt-silver-cord-2024',
+      'snaija-yt-sister-agatha-2026',
+      'snaija-yt-the-ex-in-extra-2025',
+      'snaija-yt-the-recipient-2022',
+      'snaija-yt-the-tenant-2024',
+      'snaija-yt-unguarded-2024',
+      'snaija-yt-walls-between-us-2025',
+      'snaija-yt-work-it-out-2024',
+    ],
+    'Chika Ike TV': [
+      'snaija-yt-a-safe-heart-2026',
+      'snaija-yt-boss-man-2025',
+      'snaija-yt-closure-2025',
+      'snaija-yt-crossed-paths-2024',
+      'snaija-yt-dreaming-of-you-2026-2',
+      'snaija-yt-healing-roxanne-2024',
+      'snaija-yt-in-his-heart-2025',
+      'snaija-yt-lifetime-of-lies-2026',
+      'snaija-yt-love-recipe-2026',
+      'snaija-yt-more-than-love-2024',
+      'snaija-yt-my-father-s-wife-2026',
+      'snaija-yt-paint-my-love-2025',
+      'snaija-yt-the-lens-of-love-2024',
+      'snaija-yt-the-only-way-2024',
+      'snaija-yt-the-wrong-bride-2026',
+      'snaija-yt-the-young-daddy-2024',
+      'snaija-yt-too-much-trouble-2026',
+      'snaija-yt-trouble-for-rent-2026',
+      'snaija-yt-who-comes-first-2026',
+      'snaija-yt-who-he-loves-2024',
+    ],
+  };
+  for (const [name, list] of Object.entries(BASELINE)) {
+    const have = new Set(mine.filter((t) => t.channel === CH[name]).map((t) => t.id));
+    for (const id of list) assert.ok(have.has(id), `${name}: ${id}`);
+    assert.ok(have.size >= list.length, name);
+  }
   assert.ok(mine.every((t) => t.type === 'movie' && !t.partsMissing && t.parts.every((p) => p.minutes >= 60)));
   const vids = mine.flatMap((t) => t.parts.map((p) => p.videoId));
   assert.ok(!vids.includes('4aKTeICUPQs') && !vids.includes('2a-8vXPFN4A'));

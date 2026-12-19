@@ -24,10 +24,137 @@ const CHANNELS = {
   'UCKrjM68uzaA3llVdm1MrR-Q': 2, // Kemz Mama (19 Dec)
 };
 
+const R65_IDS = {
+  'UCm0KZvpCmZC7Jcc9OofIdRQ': [
+    'snaija-yt-bitter-union-2026',
+    'snaija-yt-when-a-gen-z-is-pregnant-2026',
+    'snaija-yt-fool-at-40-2026',
+    'snaija-yt-men-in-love-2026',
+    'snaija-yt-bloodline-2026',
+    'snaija-yt-price-of-fame-2026-2',
+    'snaija-yt-before-you-found-me-2026',
+    'snaija-yt-behind-the-mask-2026',
+    'snaija-yt-trouble-in-lagos-2025',
+    'snaija-yt-azaman-2025',
+    'snaija-yt-black-blood-2025',
+    'snaija-yt-our-husband-2025',
+    'snaija-yt-opposite-sides-2025',
+    'snaija-yt-fast-lane-to-nowhere-2025',
+    'snaija-yt-testament-of-love-2025',
+    'snaija-yt-touched-deep-down-2025',
+    'snaija-yt-love-passion-2025',
+    'snaija-yt-my-name-is-not-duke-2025',
+    'snaija-yt-too-young-to-be-old-2025',
+    'snaija-yt-father-christmas-for-sale-2024',
+    'snaija-yt-adaobi-2024',
+    'snaija-yt-love-at-dusk-2024',
+    'snaija-yt-honeymoon-palava-2024',
+    'snaija-yt-safrifice-my-madnes-2024',
+    'snaija-yt-my-devotion-2024',
+    'snaija-yt-to-love-again-2024',
+    'snaija-yt-until-you-came-2024',
+    'snaija-yt-to-love-a-boy-2024',
+    'snaija-yt-professor-one-mouth-2024',
+    'snaija-yt-the-weekend-with-my-in-laws-2024',
+    'snaija-yt-being-mrs-jerry-master-2024',
+    'snaija-yt-i-am-no-saint-2024',
+    'snaija-yt-i-don-t-love-my-husband-2024'
+  ],
+  'UCqePXuC7OuaB4dueOgn3QHg': [
+    'snaija-yt-my-brother-s-shoes-2026',
+    'snaija-yt-keke-love-2026',
+    'snaija-yt-seed-of-the-ghetto-2026',
+    'snaija-yt-kime-king-in-my-eyes-2026',
+    'snaija-yt-behind-her-smile-2026',
+    'snaija-yt-love-at-sunrise-2025',
+    'snaija-yt-settlement-2025',
+    'snaija-yt-her-shadow-2025',
+    'snaija-yt-trophy-trap-2025',
+    'snaija-yt-excess-luggage-2017',
+    'snaija-yt-out-in-the-rain-2025',
+    'snaija-yt-patrick-or-patricia-2025',
+    'snaija-yt-a-crazy-day-with-dr-olivia-2024',
+    'snaija-yt-as-it-seems-2024'
+  ],
+  'UC_F5rFRNn_VvCz0kEJLjUgg': [
+    'snaija-yt-we-are-all-guilty-2026',
+    'snaija-yt-everything-is-greener-2026',
+    'snaija-yt-50-fifty-2026',
+    'snaija-yt-to-hold-or-to-blow-2026',
+    'snaija-yt-behind-holy-doors-2026',
+    'snaija-yt-for-better-or-worse-2026',
+    'snaija-yt-the-best-of-us-2026',
+    'snaija-yt-third-party-2026',
+    'snaija-yt-grease-to-grace-2026',
+    'snaija-yt-house-419-2025',
+    'snaija-yt-christmas-with-livinus-2025',
+    'snaija-yt-brown-sugar-2025'
+  ],
+  'UCKnp918QQ3gQIsmDXEZ0gdA': [
+    'snaija-yt-holy-things-2026',
+    'snaija-yt-when-silence-sings-2026',
+    'snaija-yt-she-stole-everything-she-touched-2026',
+    'snaija-yt-zero-balance-2026',
+    'snaija-yt-the-bitter-wife-2026',
+    'snaija-yt-capital-bond-2026',
+    'snaija-yt-blue-honeymoon-2026',
+    'snaija-yt-mummy-g-o-2026',
+    'snaija-yt-when-moremi-falls-2026',
+    'snaija-yt-good-girl-bad-boy-2026',
+    'snaija-yt-hey-dad-2025',
+    'snaija-yt-better-fit-2025',
+    'snaija-yt-tehilah-2025',
+    'snaija-yt-colourless-2025'
+  ],
+  'UCBZYak7vSw-YXMKlKDzWrHg': [
+    'snaija-yt-unforgivable-2026',
+    'snaija-yt-that-which-binds-us-2026',
+    'snaija-yt-aroba-2025',
+    'snaija-yt-ikeyinsi-2025',
+    'snaija-yt-bontiri-2025',
+    'snaija-yt-iso-inu-eku-2025',
+    'snaija-yt-jobele-2024',
+    'snaija-yt-pathetic-2024',
+    'snaija-yt-ere-2024',
+    'snaija-yt-indu-2022'
+  ],
+  'UCh2akGXil3MezYYgFs5vfAQ': [
+    'snaija-yt-the-wrongs-2026',
+    'snaija-yt-arinola-2026',
+    'snaija-yt-mine-alone-2026',
+    'snaija-yt-complete-me-2025',
+    'snaija-yt-love-wahala-2025'
+  ],
+  'UCLgCbCi64CFBRbhmAwuiUMg': [
+    'snaija-yt-bro-code-2026',
+    'snaija-yt-no-signal-2026',
+    'snaija-yt-love-and-spice-2026',
+    'snaija-yt-chisom-the-agent-2026',
+    'snaija-yt-celine-2026',
+    'snaija-yt-the-bet-2026',
+    'snaija-yt-you-drove-me-crazy-2026',
+    'snaija-yt-christmas-mission-2025',
+    'snaija-yt-sade-eleja-2025',
+    'snaija-yt-chisom-and-the-law-2025',
+    'snaija-yt-not-like-us-2025',
+    'snaija-yt-cheers-in-the-dark-2024',
+    'snaija-yt-stubborn-man-2025',
+    'snaija-yt-sapa-dey-choke-2024',
+    'snaija-yt-small-feet-drama-2024',
+    'snaija-yt-beyond-perfection-2024'
+  ],
+  'UCKrjM68uzaA3llVdm1MrR-Q': [
+    'snaija-yt-my-alien-lover-2026',
+    'snaija-yt-my-sunshine-2024'
+  ]
+};
+
 test('round 65 channels list (at least) their verified full films', () => {
   for (const [c, n] of Object.entries(CHANNELS)) {
     const list = byChannel(c);
-    assert.ok(list.length >= n, c); // nightly refresh may add new uploads
+    assert.ok(list.length >= n, c); // the nightly refresh may add new uploads; extra titles must pass the checks below
+    const have = new Set(list.map((t) => t.id));
+    for (const id of R65_IDS[c]) assert.ok(have.has(id), `${c}: ${id}`);
     for (const t of list) {
       assert.equal(t.type, 'movie', t.id);
       assert.ok(!t.partsMissing && !t.incomplete, t.id);
