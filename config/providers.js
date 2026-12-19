@@ -49,6 +49,18 @@ module.exports = {
       validate: true, // check each stream (playlist → variant → segments) before handing it to Nuvio
       relay: true, // links expire after an hour: Nuvio gets relay links that fetch a fresh one on every start/resume
     },
+    plex: {
+      name: 'Plex (free)',
+      // OFF until Plex gives written permission (its terms make content non-transferable). See src/providers/plex.js.
+      enabled: false,
+      baseUrls: ['https://vod.provider.plex.tv'],
+      timeoutMs: 7000,
+      rateLimit: 2,
+      headers: {},
+      auth: { token: 'PLEX_TOKEN', permission: 'PLEX_AUTHORISED' },
+      cacheHours: 6,
+      validate: true, // playlist → variant → segments checked, and the running time measured for name matches
+    },
     template: {
       name: 'Template',
       enabled: false, // reference implementation only (src/providers/_template.js)
