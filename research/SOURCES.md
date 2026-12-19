@@ -710,3 +710,34 @@ TK OPOMULERO (Tunde Kelani) is already approved; the 0.22.8.1 suggestion to add 
 | Fawesome, Tubi UK, Dailymotion partner channels, FaithStream | Unchanged since rounds 12–33: plain streams, but in-app use needs the service's or owner's authorisation | Candidates only with authorisation |
 
 Structural finding: Stremio-protocol clients cannot pass DRM licences, so every DRM platform (Netflix, Prime, Plex, Circuits, Mansa, AVO TV, NolliStream) is technically impossible in Nuvio. Every remaining DRM-free free catalogue is ad-funded in its own player or owner-locked. With no outreach allowed, no new provider passes. Watchlist: 0 of 15 on any provider that could legitimately play in Nuvio.
+
+## Round 68 (19 Dec 2026): non-YouTube routes, watchlist by rights holder (research only, branch r68)
+
+Scope: only leads that are new since round 48 (7 Dec) or where new evidence appeared. Platforms ruled out in rounds 1–48 were not re-tested.
+
+| Lead | New evidence | In-app (Nuvio) verdict |
+| --- | --- | --- |
+| NolliStream (free with ads since Aug 2026) | Press (Legit.ng, Get Creative Money, Aug 2026) describes an ad-funded, mobile-first service with anti-piracy systems; site: "sign up for free and download our app" | No: account and DRM (rounds 7, 21, 48 unchanged) |
+| MTN TV | Announced Nigeria-first, country by country | No: country-gated (as MTN One TV) |
+| Dailymotion partner channels (already live: Extra Nolly TV, YORUBAWOOD) | Owner-key resolver already built (src/resolvers/dailymotion.js) | Only with the channel owner's Private API key, which needs outreach (not allowed). Without it, outside-app link only |
+| Fawesome, Tubi UK | Unchanged | Need the service's authorisation (rounds 12–33) |
+| Kava | Now holds Warlord: Olori Ogun (WhatKeptMeUp, Oct 2026), plus Owambe Thieves and Ori: Rebirth | No: paid, signed Vimeo OTT streams |
+
+Result: no new non-YouTube source can play inside Nuvio without breaking a provider's terms or contacting an owner. No proof of concept was built because no route passed. The only working non-YouTube in-app source is still FaithStream (private installs).
+
+Watchlist (13 titles), by rights holder and distributor:
+- Available in Nuvio: none.
+- Free, but only in an outside app:
+  - Ada Omo Daddy: Tubi UK.
+  - The Thin Line: a 2024 Nigerian film of that name is free on Tubi US (117 min). It is not in the Tubi UK collection, and it is unconfirmed whether it is the film Mum means.
+- Paid:
+  - Jagun Jagun 2: Netflix.
+  - Oversabi Aunty: Netflix (charted in Nigeria and Kenya, Oct 2026).
+  - Orisa, Lakatabu: Prime Video.
+  - Ori: Rebirth, Owambe Thieves, Warlord: Olori Ogun: Kava.
+- Not available outside cinemas:
+  - King Kosoko: FilmOne, cinemas 28 Aug 2026.
+  - Eleko (Oba Esugbayi): Jide Kosoko, cinemas 20 Mar 2026.
+  - The Four, Bestie, The Secret Lives of Baba Segi's Wives: cinemas, December 2026.
+
+Igbo and Hausa libraries: no authorised free catalogue found beyond producer YouTube channels. Arewa24 On Demand and Kallo are paid, Northflix is closed, and ArewaFlix is app-only with protection (rounds 15, 21). Daily Trust confirms Al Ismail (Ismail Umar Muhammed, Al-Isma'il Trading and General Merchants Ltd) as a Hausa film producer, which supports R67's Jakada Hausa TV approval.
