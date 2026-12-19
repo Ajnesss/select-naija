@@ -1640,8 +1640,8 @@
    "family": "kok",
    "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so",
    "channelId": "UCm0KZvpCmZC7Jcc9OofIdRQ",
-   "skip": "^(?!.*\\bkanayo\\b)|^ekwueme\\b|\\bfull episode\\b|\\b(?:try on|haul|chieftaincy|conferr?ment|interview|trailer|teaser|bts|behind the scenes|podcast|gist)\\b",
-   "why": "Round 65 (15 Dec 2026): re-enabled on new evidence (see owner). The earlier doubt came from non-film uploads (interviews, a chieftaincy video, one unrelated clothing try-on clip); those stay out. Listed: the full-length films that credit Kanayo O. Kanayo in their titles, released weekly on the channel since January 2024. Held: Everything In-Between (R5e0vKa9Wi0) and Beyond Betrayal (VVraNUxoOf8), whose titles do not name him. Ekwueme (zHDNbFPdHmg) is the same film as KOK TV's two-part Ekwueme (frame match), so it is not listed again; Lethargy (uBlLDokbNSw) is one 31-minute series episode.",
+   "skip": "^(?!.*\\bkanayo\\b)|^(?:ekwueme|old wounds|faded memories|the hashtag|family pharaoh|the last feast|lord of the sanctum|the white brotherhood|loving a gen z|secret pain|weight of loyalty)\\b|\\bfull episode\\b|\\b(?:try on|haul|chieftaincy|conferr?ment|interview|trailer|teaser|bts|behind the scenes|podcast|gist)\\b",
+   "why": "Round 65 (15 Dec 2026): re-enabled on new evidence (see owner). The earlier doubt came from non-film uploads (interviews, a chieftaincy video, one unrelated clothing try-on clip); those stay out. Listed: the full-length films that credit Kanayo O. Kanayo in their titles, released weekly on the channel since January 2024. Held: Everything In-Between (R5e0vKa9Wi0) and Beyond Betrayal (VVraNUxoOf8), whose titles do not name him. Ekwueme (zHDNbFPdHmg) is the same film as KOK TV's two-part Ekwueme (frame match), so it is not listed again; Lethargy (uBlLDokbNSw) is one 31-minute series episode. Frame check (19 Dec 2026): ten more of its films are already in the catalogue as retitled uploads on AFOREVO STAGE, AFOREVO MAX TV or NollyReel (same frames, same running time): Old Wounds, Faded Memories, The Hashtag, Family Pharaoh, The Last Feast, Lord of the Sanctum, The White Brotherhood, Loving a Gen Z, Secret Pain, Weight of Loyalty. They are not listed twice. The upload titled \"Transparent Lingerie Try on Haul\" (BkBvflSvdZo) is a 114-minute copy of Weight of Loyalty.",
    "replace": [
     [
      "^TROUBLE IN LAGOS \\(2025\\).*$",
@@ -2871,6 +2871,71 @@
    "channelId": "UCh2akGXil3MezYYgFs5vfAQ",
    "skip": "\\b(?:trailer|teaser|bts|behind the scenes|interview)\\b|^right thing\\b",
    "why": "Round 65 (15 Dec 2026): Legit.ng (Mar 2026) — Right Thing \"premiered on her YouTube channel\" (this channel, dXSk_6V3chk). Upload list read from the channel's public uploads playlist on 15 Dec 2026 (8 uploads: 6 full films). Listed: 5 films. Held: Right Thing (dXSk_6V3chk) refuses playback outside YouTube (oEmbed 401), so it cannot play in Nuvio."
+  },
+  {
+   "platform": "youtube",
+   "name": "Deza The Great TV",
+   "languages": [
+    "en"
+   ],
+   "owner": "Deza The Great (actor-producer); his own channel",
+   "approved": true,
+   "handle": "@dezathegreat",
+   "channelId": "UCLgCbCi64CFBRbhmAwuiUMg",
+   "skip": "\\b(?:trailer|teaser|bts|behind the scenes|hot seat|interview)\\b",
+   "replace": [
+    [
+     "^CHEERS IN THE DARK\\s+STARRING.*$",
+     "Cheers in the Dark | 2024"
+    ],
+    [
+     "^SAPA DEY CHOKE\\. STARRING.*$",
+     "Sapa Dey Choke | 2024"
+    ]
+   ],
+   "why": "Round 65 (19 Dec 2026): The Guardian (\"Deza The Great Makes Giant Strides in Nollywood\"): after starring in films on Ruth Kadiri's channel, \"Deza has recently been uploading on his own YouTube channel, too.\" Upload list read from the channel's public uploads playlist on 19 Dec 2026 (355 uploads): 16 full films, all with Deza in the lead. No film matches a catalogue title or another upload by frames. Held: an 81-minute interview (Shaznay Okawa on the hot seat)."
+  },
+  {
+   "platform": "youtube",
+   "name": "Kemz Mama",
+   "languages": [
+    "en"
+   ],
+   "owner": "Kemi Ikuseedun (Kemz Mama), creator-producer; her own channel",
+   "approved": true,
+   "handle": "@kemzmama",
+   "channelId": "UCKrjM68uzaA3llVdm1MrR-Q",
+   "skip": "^(?!(?:my alien lover|my sunshine)\\b)",
+   "replace": [
+    [
+     "^MY ALIEN LOVER \\(2026\\).*$",
+     "My Alien Lover | 2026"
+    ],
+    [
+     "^MY SUNSHINE- KOREAN NAIJA.*$",
+     "My Sunshine | 2024"
+    ]
+   ],
+   "why": "Round 65 (19 Dec 2026): Shockng — My Alien Lover was \"shot, edited, and released directly through Ikuseedun's Kemzmama YouTube channel\", \"as with her previous work\" (My Sunshine, the Korean-Nigerian romance it follows). Upload list read from the uploads playlist on 19 Dec 2026 (1,401 uploads, nearly all vlogs and shorts): only these two films."
+  },
+  {
+   "platform": "youtube",
+   "name": "With Chude",
+   "languages": [
+    "en"
+   ],
+   "owner": "Chude Jideonwo's Joy, Inc. (the #WithChude talk show); Madam President is its first scripted production",
+   "approved": true,
+   "handle": "@WithChude",
+   "channelId": "UC3C0OxzGKuFKJUpv-Dn-6fA",
+   "skip": "^(?!madam president \\d\\b)",
+   "replace": [
+    [
+     "^MADAM PRESIDENT (\\d) - .*$",
+     "Madam President Episode $1 | 2026"
+    ]
+   ],
+   "why": "Round 65 (19 Dec 2026): Brand Spur and BellaNaija (Jul 2026) — Madam President is a three-part series, \"the first scripted project executive produced by\" Chude Jideonwo, \"Produced by Joy, Inc. in collaboration with YNaija Studios\", premiering episode by episode on YouTube. The three episodes are uploaded on @WithChude (oEmbed author With Chude; the ChudeFilms channel holds only trailers and clips). Only the three episodes are listed."
   }
  ]
 }
