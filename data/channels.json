@@ -2994,6 +2994,77 @@
     "Matar Aure": "ha"
    },
    "why": "Round 66 (19 Dec 2026): Sadau Pictures is Rahama Sadau's production company (Wikipedia; Daily Trust). Daily Trust: Matar Aure is \"a Sadau production series\" (her post: \"sadaupictures, new project, MatarAureSeries\"). The Nollywood Reporter quotes Amaryar Lalle's producer Dan Hausa: \"Starting on 12 August 2025 on YouTube of Sadau Pictures TV\" — this channel. Upload list read from the uploads playlist on 19 Dec 2026 (141 uploads). Listed: Amaryar Lalle seasons 1 and 2 (13 episodes each, complete) and season 3 (episodes 1-7, still airing weekly), Matar Aure season 2 (13 episodes, the last marked Final); it appears in Nuvio as season 2 only, because season 1 is on another channel (Dee Dee Films, not approved). Held: Ruwan Ido (2 seasons) — no source ties it to Sadau Pictures; previews (\"Kadan daga ciki\"), trailers, songs and a live stream."
+  },
+  {
+   "platform": "youtube",
+   "name": "Jakada Hausa TV",
+   "languages": [
+    "ha"
+   ],
+   "owner": "Al Ismail Motion Picture (executive producer Alh. Ismail); the channel description says it is owned and operated by Al Ismail Motion Picture",
+   "approved": true,
+   "handle": "@jakadahausatvofficial",
+   "channelId": "UCqwyWlcTwlbgLu2XPN_kR9Q",
+   "skip": "^(?!darasi\\b)|\\b(?:kadan daga|trailer|teaser|chikekken)\\b",
+   "replace": [
+    [
+     "^DARASI SEASON 4 EPISODE 13 WITH ENGLISH SUBTITLE.*$",
+     "Darasi Season 4 Episode 13 Part 1 | 2024"
+    ],
+    [
+     "^DARASI SEASON 4 EPISODE 13 \\(KARSHE/CONTINUATION\\)$",
+     "Darasi Season 4 Episode 13 Part 2 | 2024"
+    ],
+    [
+     "^DARASI\\s*SEASON\\s*(\\d+)\\s*EPISODE\\s*(\\d+)\\b(?! Part).*$",
+     "Darasi Season $1 Episode $2 | 2024"
+    ]
+   ],
+   "titleLanguages": {
+    "Darasi": "ha"
+   },
+   "why": "Round 67 (19 Dec 2026): the release posts of Darasi's executive producer (@alh_ismail_) and of Abdul D One name this channel: \"Darasi (official video) … akan YouTube channel din mu mai suna JAKADA HAUSA TV — Director @safzorofficial, Producer @sadiq_shanawa3sp, Ex producer @alh_ismail_\" (\"on our YouTube channel named JAKADA HAUSA TV\"). The channel description names its owner, Al Ismail Motion Picture. Upload list read on 19 Dec 2026 (232 uploads). Listed: Darasi seasons 1-4, 13 episodes each; season 4 episode 13 is in two uploads (the episode and its 12-minute \"karshe/continuation\"), played in order. Held: Hisabi (still airing; no title-specific evidence yet) and everything else on the channel; previews (\"kadan daga ciki\")."
+  },
+  {
+   "platform": "youtube",
+   "name": "Al-Rahuz Films Production",
+   "languages": [
+    "ha"
+   ],
+   "owner": "Al-Rahuz Films Production Ltd (producer Sani Haruna Alrahuz)",
+   "approved": true,
+   "handle": "@ALRAHUZFILMSPRODUCTIONLIMITED",
+   "channelId": "UCrgGRuVw2NFcbhy8PV811GQ",
+   "skip": "^(?!wani dare\\b)|\\b(?:trailer|daka bakin|video song)\\b",
+   "replace": [
+    [
+     "^WANI DARE (?:SEASON (\\d+)|(\\d+) SEASON) EPISODE (\\d+)\\b.*$",
+     "Wani Dare Season $1$2 Episode $3 | 2026"
+    ]
+   ],
+   "titleLanguages": {
+    "Wani Dare": "ha"
+   },
+   "why": "Round 67 (19 Dec 2026): Wani Dare's director Hassan Giggs (Threads): \"Yanzu haka wani dare episode 1,2,3,4 yana kan Youtube channel din Alrahuz films production. Screenplay @yakubukumo Produced by @sani_haruna_alrahuz\" — the series is produced by Sani Haruna Alrahuz and released on this channel (also on Algaita TV). Upload list read on 19 Dec 2026 (1,388 uploads). Listed: Wani Dare seasons 1 and 2, 13 episodes each (complete). Held: everything else (Matan Gida, Duniya Labari and the older films) — no title-specific evidence yet."
+  },
+  {
+   "platform": "youtube",
+   "name": "KenomaTV",
+   "languages": [
+    "en"
+   ],
+   "owner": "Oma Nnadi (actress-producer, Kenoma Film Villa); creator of the channel",
+   "approved": true,
+   "handle": "@kenomatv",
+   "channelId": "UCCtYbqwGBCsPE7G8Z3M4V5g",
+   "skip": "^(?!keleke full movie part\\d)",
+   "replace": [
+    [
+     "^KELEKE FULL MOVIE PART(\\d).*$",
+     "Keleke Part $1 | 2026"
+    ]
+   ],
+   "why": "Round 67 (19 Dec 2026): Oma Nnadi's own X profile: \"Creator Kenomatv on YouTube. Producer of #beingannabel, #keleke, #Yemoja\", and her pinned post: \"my latest movie KELEKE is showing on kenomatv on youtube\". Clipkulture (2021) credits KenomaTV as production company with \"FILM OWNERSHIP – OMA NNADI & KEN ENEM (for KenomaTv on YouTube)\". Listed: Keleke, parts 1 and 2 (143 + 135 min, uploaded together on the announced date, 24 Jul 2026). Held: Yemoja (part 2 uploaded today; release may not be finished), Being Annabel (the original two parts were removed; the 105-minute re-upload cannot be confirmed complete), and the channel's other films (Udochukwu, Egedege, Spirit of Wakanda, Love Over Love, 12 Children and Above) — no title-specific evidence beyond the channel's own uploads."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T23:55:59.910Z",
+ "generatedAt": "2026-12-20T00:54:33.005Z",
  "channels": {
   "UCbvdwZvZgdl-pPyomEmaEfg": {
    "name": "Omoni Oboli TV",
@@ -254,11 +254,6 @@
    "videos": 117,
    "films": 7
   },
-  "UCuoDa0ZOF0h9doIaJIkr8yA": {
-   "name": "NOLLYWOOD STARS TV",
-   "wanted": "NollywoodLove",
-   "skipped": "name mismatch"
-  },
   "UCLgjn9SPLG7BxyuFB_uNfXQ": {
    "name": "BIODUNSTEPHEN TV",
    "subscribers": 480000,
@@ -300,15 +295,6 @@
    "subscribers": 223000,
    "videos": 327,
    "films": 117
-  },
-  "UCA_cLbPgQBD9mOCVPdToE1Q": {
-   "name": "Mora Films",
-   "wanted": "Movie More",
-   "skipped": "name mismatch"
-  },
-  "undefined": {
-   "error": "no channel found for \"Nollyvids\"",
-   "keptFromPreviousRun": 0
   },
   "UCgk6r-2ebeVkwaEXMtmXkiw": {
    "name": "EL'S NOLLY TV ",
@@ -430,8 +416,11 @@
    "films": 8
   },
   "UCkhXBbY_VSxpIGBTlStjlZA": {
-   "error": "channel not found (@toyinajeyemitv)",
-   "keptFromPreviousRun": 4
+   "name": "ToyinAjeyemiTV",
+   "handle": "@toyinajeyemitv",
+   "subscribers": 25800,
+   "videos": 40,
+   "films": 4
   },
   "UCJvspAiM9Md-DD5burA0zMA": {
    "name": "Eniola Ajao Films Tv",
@@ -922,6 +911,27 @@
    "subscribers": 160000,
    "videos": 46,
    "films": 2
+  },
+  "UCqwyWlcTwlbgLu2XPN_kR9Q": {
+   "name": "JAKADA HAUSA TV",
+   "handle": "@jakadahausatvofficial",
+   "subscribers": 277000,
+   "videos": 53,
+   "films": 1
+  },
+  "UCrgGRuVw2NFcbhy8PV811GQ": {
+   "name": "AL-RAHUZ FILMS PRODUCTION LIMITED",
+   "handle": "@ALRAHUZFILMSPRODUCTIONLIMITED",
+   "subscribers": 944000,
+   "videos": 26,
+   "films": 1
+  },
+  "UCCtYbqwGBCsPE7G8Z3M4V5g": {
+   "name": "Kenomatv",
+   "handle": "@kenomatv",
+   "subscribers": 129000,
+   "videos": 2,
+   "films": 1
   }
  },
  "titles": [
@@ -799787,6 +799797,1206 @@
     }
    ],
    "channelName": "SADAU PICTURES TV"
+  },
+  {
+   "id": "snaija-yt-darasi-2024",
+   "type": "series",
+   "name": "Darasi",
+   "aliases": [],
+   "year": 2024,
+   "languages": [
+    "ha"
+   ],
+   "languageFrom": "channel",
+   "category": "series",
+   "genres": [
+    "Drama"
+   ],
+   "uploadedAt": "2026-08-12T19:00:00.000Z",
+   "poster": "https://i.ytimg.com/vi/ldvQQ2S7zjQ/hqdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Jakada Hausa TV (UCqwyWlcTwlbgLu2XPN_kR9Q)"
+   },
+   "channel": "UCqwyWlcTwlbgLu2XPN_kR9Q",
+   "videos": [
+    {
+     "season": 1,
+     "episode": 1,
+     "released": "2024-05-01T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "released": "2024-05-08T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "released": "2024-05-15T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "released": "2024-05-22T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 5,
+     "released": "2024-05-29T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 6,
+     "released": "2024-06-05T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 7,
+     "released": "2024-06-12T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 8,
+     "released": "2024-06-19T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 9,
+     "released": "2024-06-26T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 10,
+     "released": "2024-07-03T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 11,
+     "released": "2024-07-10T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 12,
+     "released": "2024-07-17T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 13,
+     "released": "2024-07-24T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 1,
+     "released": "2024-09-15T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 2,
+     "released": "2024-09-22T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 3,
+     "released": "2024-09-29T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 4,
+     "released": "2024-10-06T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 5,
+     "released": "2024-10-13T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 6,
+     "released": "2024-10-20T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 7,
+     "released": "2024-10-27T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 8,
+     "released": "2024-11-03T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 9,
+     "released": "2024-11-10T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 10,
+     "released": "2024-11-17T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 11,
+     "released": "2024-11-24T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 12,
+     "released": "2024-12-01T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 13,
+     "released": "2024-12-08T19:00:00.000Z"
+    },
+    {
+     "season": 3,
+     "episode": 1,
+     "released": "2025-03-01T19:00:00.000Z"
+    },
+    {
+     "season": 3,
+     "episode": 2,
+     "released": "2025-03-08T19:00:00.000Z"
+    },
+    {
+     "season": 3,
+     "episode": 3,
+     "released": "2025-03-15T19:00:00.000Z"
+    },
+    {
+     "season": 3,
+     "episode": 4,
+     "released": "2025-03-22T19:00:00.000Z"
+    },
+    {
+     "season": 3,
+     "episode": 5,
+     "released": "2025-03-29T19:00:00.000Z"
+    },
+    {
+     "season": 3,
+     "episode": 6,
+     "released": "2025-04-05T19:00:00.000Z"
+    },
+    {
+     "season": 3,
+     "episode": 7,
+     "released": "2025-04-12T19:00:00.000Z"
+    },
+    {
+     "season": 3,
+     "episode": 8,
+     "released": "2025-04-19T19:00:00.000Z"
+    },
+    {
+     "season": 3,
+     "episode": 9,
+     "released": "2025-04-26T19:00:00.000Z"
+    },
+    {
+     "season": 3,
+     "episode": 10,
+     "released": "2025-05-03T19:00:00.000Z"
+    },
+    {
+     "season": 3,
+     "episode": 11,
+     "released": "2025-05-10T19:00:00.000Z"
+    },
+    {
+     "season": 3,
+     "episode": 12,
+     "released": "2025-05-17T19:00:00.000Z"
+    },
+    {
+     "season": 3,
+     "episode": 13,
+     "released": "2025-05-24T19:00:00.000Z"
+    },
+    {
+     "season": 4,
+     "episode": 1,
+     "released": "2026-05-20T19:00:00.000Z"
+    },
+    {
+     "season": 4,
+     "episode": 2,
+     "released": "2026-05-27T19:00:00.000Z"
+    },
+    {
+     "season": 4,
+     "episode": 3,
+     "released": "2026-06-03T19:00:00.000Z"
+    },
+    {
+     "season": 4,
+     "episode": 4,
+     "released": "2026-06-10T19:00:00.000Z"
+    },
+    {
+     "season": 4,
+     "episode": 5,
+     "released": "2026-06-17T19:00:00.000Z"
+    },
+    {
+     "season": 4,
+     "episode": 6,
+     "released": "2026-06-24T19:00:00.000Z"
+    },
+    {
+     "season": 4,
+     "episode": 7,
+     "released": "2026-07-01T19:00:00.000Z"
+    },
+    {
+     "season": 4,
+     "episode": 8,
+     "released": "2026-07-08T19:00:00.000Z"
+    },
+    {
+     "season": 4,
+     "episode": 9,
+     "released": "2026-07-15T19:00:00.000Z"
+    },
+    {
+     "season": 4,
+     "episode": 10,
+     "released": "2026-07-22T19:00:00.000Z"
+    },
+    {
+     "season": 4,
+     "episode": 11,
+     "released": "2026-07-29T19:00:00.000Z"
+    },
+    {
+     "season": 4,
+     "episode": 12,
+     "released": "2026-08-05T19:00:00.000Z"
+    },
+    {
+     "season": 4,
+     "episode": 13,
+     "released": "2026-08-12T19:00:00.000Z"
+    }
+   ],
+   "episodes": [
+    {
+     "season": 1,
+     "episode": 1,
+     "videoId": "ldvQQ2S7zjQ",
+     "minutes": 37,
+     "quality": "hd",
+     "released": "2024-05-01T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "videoId": "lU5pwocNZpA",
+     "minutes": 65,
+     "quality": "hd",
+     "released": "2024-05-08T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "videoId": "sloBJ3V2HLA",
+     "minutes": 47,
+     "quality": "hd",
+     "released": "2024-05-15T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "videoId": "kXt6QnQ9yAI",
+     "minutes": 48,
+     "quality": "hd",
+     "released": "2024-05-22T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 5,
+     "videoId": "a1mhAmXs0IY",
+     "minutes": 45,
+     "quality": "hd",
+     "released": "2024-05-29T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 6,
+     "videoId": "yncDxrSaBuY",
+     "minutes": 42,
+     "quality": "hd",
+     "released": "2024-06-05T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 7,
+     "videoId": "nnMZOCNRISw",
+     "minutes": 45,
+     "quality": "hd",
+     "released": "2024-06-12T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 8,
+     "videoId": "WiyaUyXQMMs",
+     "minutes": 43,
+     "quality": "hd",
+     "released": "2024-06-19T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 9,
+     "videoId": "LRa97-LapY0",
+     "minutes": 43,
+     "quality": "hd",
+     "released": "2024-06-26T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 10,
+     "videoId": "S6bD-vqtxlM",
+     "minutes": 47,
+     "quality": "hd",
+     "released": "2024-07-03T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 11,
+     "videoId": "gOL3x4qEv6Y",
+     "minutes": 42,
+     "quality": "hd",
+     "released": "2024-07-10T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 12,
+     "videoId": "q-5xeIjqAr4",
+     "minutes": 44,
+     "quality": "hd",
+     "released": "2024-07-17T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 13,
+     "videoId": "khMHh-kBd8E",
+     "minutes": 72,
+     "quality": "hd",
+     "released": "2024-07-24T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 1,
+     "videoId": "OUHoISbm6YM",
+     "minutes": 62,
+     "quality": "hd",
+     "released": "2024-09-15T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 2,
+     "videoId": "ywzVuqHz3cY",
+     "minutes": 57,
+     "quality": "hd",
+     "released": "2024-09-22T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 3,
+     "videoId": "RgoLSniqFnM",
+     "minutes": 63,
+     "quality": "hd",
+     "released": "2024-09-29T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 4,
+     "videoId": "1LHMk4z_6pg",
+     "minutes": 56,
+     "quality": "hd",
+     "released": "2024-10-06T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 5,
+     "videoId": "RmUzeacWp2k",
+     "minutes": 60,
+     "quality": "hd",
+     "released": "2024-10-13T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 6,
+     "videoId": "-TnLyKjBSoA",
+     "minutes": 59,
+     "quality": "hd",
+     "released": "2024-10-20T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 7,
+     "videoId": "vE3MjlBM3eo",
+     "minutes": 63,
+     "quality": "hd",
+     "released": "2024-10-27T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 8,
+     "videoId": "NDrr0_vTz0g",
+     "minutes": 74,
+     "quality": "hd",
+     "released": "2024-11-03T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 9,
+     "videoId": "UgHumhQQ15k",
+     "minutes": 77,
+     "quality": "hd",
+     "released": "2024-11-10T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 10,
+     "videoId": "Z3k2XtlHfAE",
+     "minutes": 73,
+     "quality": "hd",
+     "released": "2024-11-17T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 11,
+     "videoId": "7_7xBw6Uycc",
+     "minutes": 68,
+     "quality": "hd",
+     "released": "2024-11-24T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 12,
+     "videoId": "et30YeRjLGY",
+     "minutes": 62,
+     "quality": "hd",
+     "released": "2024-12-01T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 13,
+     "videoId": "PjSC3lMgcf8",
+     "minutes": 71,
+     "quality": "hd",
+     "released": "2024-12-08T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 3,
+     "episode": 1,
+     "videoId": "t9nBiB97b04",
+     "minutes": 53,
+     "quality": "hd",
+     "released": "2025-03-01T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 3,
+     "episode": 2,
+     "videoId": "dJnSVm-Xrrw",
+     "minutes": 53,
+     "quality": "hd",
+     "released": "2025-03-08T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 3,
+     "episode": 3,
+     "videoId": "1N7MEHd9vcE",
+     "minutes": 49,
+     "quality": "hd",
+     "released": "2025-03-15T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 3,
+     "episode": 4,
+     "videoId": "CV4n8Iq4LL8",
+     "minutes": 59,
+     "quality": "hd",
+     "released": "2025-03-22T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 3,
+     "episode": 5,
+     "videoId": "mgTO5tBAvFw",
+     "minutes": 44,
+     "quality": "hd",
+     "released": "2025-03-29T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 3,
+     "episode": 6,
+     "videoId": "tzxouW6VxQo",
+     "minutes": 44,
+     "quality": "hd",
+     "released": "2025-04-05T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 3,
+     "episode": 7,
+     "videoId": "pVhzfDiYKuk",
+     "minutes": 53,
+     "quality": "hd",
+     "released": "2025-04-12T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 3,
+     "episode": 8,
+     "videoId": "96A-bLBCqzI",
+     "minutes": 53,
+     "quality": "hd",
+     "released": "2025-04-19T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 3,
+     "episode": 9,
+     "videoId": "Iy6gYoi5taM",
+     "minutes": 52,
+     "quality": "hd",
+     "released": "2025-04-26T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 3,
+     "episode": 10,
+     "videoId": "O4ScyA_96zM",
+     "minutes": 47,
+     "quality": "hd",
+     "released": "2025-05-03T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 3,
+     "episode": 11,
+     "videoId": "HIav4gqjJrE",
+     "minutes": 46,
+     "quality": "hd",
+     "released": "2025-05-10T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 3,
+     "episode": 12,
+     "videoId": "nRII2n2Op6E",
+     "minutes": 46,
+     "quality": "hd",
+     "released": "2025-05-17T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 3,
+     "episode": 13,
+     "videoId": "PFI5sAOKF_g",
+     "minutes": 50,
+     "quality": "hd",
+     "released": "2025-05-24T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 4,
+     "episode": 1,
+     "videoId": "CZYNnKyKQ1U",
+     "minutes": 45,
+     "quality": "hd",
+     "released": "2026-05-20T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 4,
+     "episode": 2,
+     "videoId": "xteDdDe0zmE",
+     "minutes": 50,
+     "quality": "hd",
+     "released": "2026-05-27T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 4,
+     "episode": 3,
+     "videoId": "xv79kqck2UU",
+     "minutes": 47,
+     "quality": "hd",
+     "released": "2026-06-03T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 4,
+     "episode": 4,
+     "videoId": "6BavS_NuXjg",
+     "minutes": 53,
+     "quality": "hd",
+     "released": "2026-06-10T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 4,
+     "episode": 5,
+     "videoId": "25UFcDSqtA4",
+     "minutes": 44,
+     "quality": "hd",
+     "released": "2026-06-17T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 4,
+     "episode": 6,
+     "videoId": "I8eMc76MktA",
+     "minutes": 50,
+     "quality": "hd",
+     "released": "2026-06-24T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 4,
+     "episode": 7,
+     "videoId": "gih0nm9I9A8",
+     "minutes": 50,
+     "quality": "hd",
+     "released": "2026-07-01T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 4,
+     "episode": 8,
+     "videoId": "BZjY9UvmjVU",
+     "minutes": 37,
+     "quality": "hd",
+     "released": "2026-07-08T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 4,
+     "episode": 9,
+     "videoId": "dFjNZ0yf0sM",
+     "minutes": 48,
+     "quality": "hd",
+     "released": "2026-07-15T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 4,
+     "episode": 10,
+     "videoId": "807_eZnYkbg",
+     "minutes": 46,
+     "quality": "hd",
+     "released": "2026-07-22T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 4,
+     "episode": 11,
+     "videoId": "oFGovjIaFBI",
+     "minutes": 51,
+     "quality": "hd",
+     "released": "2026-07-29T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 4,
+     "episode": 12,
+     "videoId": "rrdvfbA9ky4",
+     "minutes": 47,
+     "quality": "hd",
+     "released": "2026-08-05T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 4,
+     "episode": 13,
+     "videoId": "_sLQkAzJeMY",
+     "minutes": 55,
+     "quality": "hd",
+     "released": "2026-08-12T19:00:00.000Z",
+     "parts": [
+      {
+       "part": 1,
+       "videoId": "_sLQkAzJeMY",
+       "minutes": 42,
+       "quality": "hd"
+      },
+      {
+       "part": 2,
+       "videoId": "VzvxJGoYDj8",
+       "minutes": 13,
+       "quality": "hd"
+      }
+     ],
+     "alternates": []
+    }
+   ],
+   "channelName": "JAKADA HAUSA TV"
+  },
+  {
+   "id": "snaija-yt-wani-dare-2026",
+   "type": "series",
+   "name": "Wani Dare",
+   "aliases": [],
+   "year": 2026,
+   "languages": [
+    "ha"
+   ],
+   "languageFrom": "title",
+   "category": "series",
+   "genres": [
+    "Drama"
+   ],
+   "uploadedAt": "2026-10-08T19:00:00.000Z",
+   "poster": "https://i.ytimg.com/vi/F5uCJWXxh18/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel Al-Rahuz Films Production (UCrgGRuVw2NFcbhy8PV811GQ)"
+   },
+   "channel": "UCrgGRuVw2NFcbhy8PV811GQ",
+   "videos": [
+    {
+     "season": 1,
+     "episode": 1,
+     "released": "2026-04-09T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "released": "2026-04-16T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "released": "2026-04-23T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "released": "2026-04-30T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 5,
+     "released": "2026-05-07T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 6,
+     "released": "2026-05-14T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 7,
+     "released": "2026-05-21T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 8,
+     "released": "2026-05-28T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 9,
+     "released": "2026-06-04T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 10,
+     "released": "2026-06-11T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 11,
+     "released": "2026-06-18T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 12,
+     "released": "2026-06-25T19:00:00.000Z"
+    },
+    {
+     "season": 1,
+     "episode": 13,
+     "released": "2026-07-02T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 1,
+     "released": "2026-07-16T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 2,
+     "released": "2026-07-23T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 3,
+     "released": "2026-07-30T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 4,
+     "released": "2026-08-06T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 5,
+     "released": "2026-08-13T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 6,
+     "released": "2026-08-20T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 7,
+     "released": "2026-08-27T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 8,
+     "released": "2026-09-03T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 9,
+     "released": "2026-09-10T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 10,
+     "released": "2026-09-17T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 11,
+     "released": "2026-09-24T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 12,
+     "released": "2026-10-01T19:00:00.000Z"
+    },
+    {
+     "season": 2,
+     "episode": 13,
+     "released": "2026-10-08T19:00:00.000Z"
+    }
+   ],
+   "episodes": [
+    {
+     "season": 1,
+     "episode": 1,
+     "videoId": "F5uCJWXxh18",
+     "minutes": 54,
+     "quality": "hd",
+     "released": "2026-04-09T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 2,
+     "videoId": "oOSdgQx1W5I",
+     "minutes": 64,
+     "quality": "hd",
+     "released": "2026-04-16T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 3,
+     "videoId": "XnV82TRDGK4",
+     "minutes": 60,
+     "quality": "hd",
+     "released": "2026-04-23T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 4,
+     "videoId": "GCpQdSXbzH0",
+     "minutes": 57,
+     "quality": "hd",
+     "released": "2026-04-30T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 5,
+     "videoId": "09YJO03evNs",
+     "minutes": 51,
+     "quality": "hd",
+     "released": "2026-05-07T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 6,
+     "videoId": "_XriZRtV1pc",
+     "minutes": 60,
+     "quality": "hd",
+     "released": "2026-05-14T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 7,
+     "videoId": "ZZJoH14nttU",
+     "minutes": 60,
+     "quality": "hd",
+     "released": "2026-05-21T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 8,
+     "videoId": "Cb9j4iB8XDI",
+     "minutes": 56,
+     "quality": "hd",
+     "released": "2026-05-28T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 9,
+     "videoId": "YJrlg1h2ACY",
+     "minutes": 65,
+     "quality": "hd",
+     "released": "2026-06-04T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 10,
+     "videoId": "CdC-ZJ-LZlg",
+     "minutes": 74,
+     "quality": "hd",
+     "released": "2026-06-11T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 11,
+     "videoId": "sk21hVyWLPI",
+     "minutes": 66,
+     "quality": "hd",
+     "released": "2026-06-18T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 12,
+     "videoId": "BcrpqS4ksrU",
+     "minutes": 65,
+     "quality": "hd",
+     "released": "2026-06-25T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 1,
+     "episode": 13,
+     "videoId": "HTzdRjyZgrE",
+     "minutes": 70,
+     "quality": "hd",
+     "released": "2026-07-02T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 1,
+     "videoId": "rmQrVHmujQw",
+     "minutes": 71,
+     "quality": "hd",
+     "released": "2026-07-16T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 2,
+     "videoId": "QYTUWwLjarA",
+     "minutes": 73,
+     "quality": "hd",
+     "released": "2026-07-23T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 3,
+     "videoId": "ed3sumlw29U",
+     "minutes": 77,
+     "quality": "hd",
+     "released": "2026-07-30T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 4,
+     "videoId": "e6sYsk7fAfc",
+     "minutes": 79,
+     "quality": "hd",
+     "released": "2026-08-06T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 5,
+     "videoId": "WNLP78l4Qfs",
+     "minutes": 81,
+     "quality": "hd",
+     "released": "2026-08-13T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 6,
+     "videoId": "so_LpOGzTss",
+     "minutes": 73,
+     "quality": "hd",
+     "released": "2026-08-20T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 7,
+     "videoId": "Mlp_oRurrVg",
+     "minutes": 92,
+     "quality": "hd",
+     "released": "2026-08-27T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 8,
+     "videoId": "pcPzGLedWP8",
+     "minutes": 72,
+     "quality": "hd",
+     "released": "2026-09-03T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 9,
+     "videoId": "75HWpnsUGs0",
+     "minutes": 74,
+     "quality": "hd",
+     "released": "2026-09-10T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 10,
+     "videoId": "qnEzlYnRub8",
+     "minutes": 74,
+     "quality": "hd",
+     "released": "2026-09-17T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 11,
+     "videoId": "8VBu11HV3ts",
+     "minutes": 81,
+     "quality": "hd",
+     "released": "2026-09-24T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 12,
+     "videoId": "cJzxXByF5LU",
+     "minutes": 80,
+     "quality": "hd",
+     "released": "2026-10-01T19:00:00.000Z",
+     "alternates": []
+    },
+    {
+     "season": 2,
+     "episode": 13,
+     "videoId": "jI9wFIQSFUw",
+     "minutes": 86,
+     "quality": "hd",
+     "released": "2026-10-08T19:00:00.000Z",
+     "alternates": []
+    }
+   ],
+   "channelName": "AL-RAHUZ FILMS PRODUCTION LIMITED"
+  },
+  {
+   "id": "snaija-yt-keleke-2026",
+   "type": "movie",
+   "name": "Keleke",
+   "aliases": [],
+   "year": 2026,
+   "yearIsUpload": false,
+   "languages": [
+    "en"
+   ],
+   "languageFrom": "channel",
+   "category": "film",
+   "genres": [
+    "Drama"
+   ],
+   "cast": [],
+   "runtime": "278 min",
+   "uploadedAt": "2026-07-24T19:00:00.000Z",
+   "poster": "https://i.ytimg.com/vi/0AU85IrqeFc/maxresdefault.jpg",
+   "posterShape": "landscape",
+   "sources": {
+    "all": "YouTube channel KenomaTV (UCCtYbqwGBCsPE7G8Z3M4V5g)"
+   },
+   "channel": "UCCtYbqwGBCsPE7G8Z3M4V5g",
+   "parts": [
+    {
+     "part": 1,
+     "videoId": "0AU85IrqeFc",
+     "minutes": 143,
+     "quality": "hd"
+    },
+    {
+     "part": 2,
+     "videoId": "wZbEXbpRUF0",
+     "minutes": 135,
+     "quality": "hd"
+    }
+   ],
+   "channelName": "Kenomatv"
   }
  ]
 }

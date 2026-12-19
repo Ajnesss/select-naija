@@ -30,3 +30,21 @@
 - Tests: 326/326 pass.
 - Every new film and episode resolves to its in-app YouTube stream and is found by name.
 - Frame check: the Funmi Awelewa films match nothing among 42,598 stored hashes.
+
+# Round 67 (19 Dec 2026, branch r67 from production f265b6b)
+- Added:
+  - Darasi (Jakada Hausa TV, Al Ismail Motion Picture), Hausa, S1–S4 × 13 = 52 episodes. The S4 finale is two uploads, joined in order.
+  - Wani Dare (Al-Rahuz Films Production), Hausa, S1–S2 × 13 = 26 episodes.
+  - Keleke (KenomaTV, Oma Nnadi), one film in 2 parts.
+- Evidence (producer-side release posts naming each channel, quoted in channels.json):
+  - Darasi: the executive producer's post.
+  - Wani Dare: the director's post.
+  - Keleke: Oma Nnadi's X profile and pinned post.
+- Held:
+  - KenomaTV: Yemoja (part 2 uploaded today), Being Annabel (re-upload, completeness unconfirmed), Udochukwu and the other films (no title-specific evidence).
+  - Uche Nnanna TV: no source names the channel or credits the producer for Ijenwa, Kasarachi or Agbu Omenana. Guardian 2022 confirms Uchenna Nnanna Maduka produces Igbo films, but names no channel.
+  - Jakada Hausa TV: Hisabi (still airing, no title-specific evidence).
+  - Al-Rahuz: Matan Gida, Duniya Labari, older films.
+  - Aforevo: its channels are already approved and imported; no film on them has language evidence of being Igbo-language.
+- Watchlist: no change.
+- Catalogue: 18,500 → 18,503 (+1 film, +2 series, 78 episodes). 0 changed, 0 removed. Manifest identical.
