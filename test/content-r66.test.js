@@ -13,18 +13,19 @@ const titles = JSON.parse(fs.readFileSync(path.join(DATA, 'youtube.json'), 'utf8
 const FUNMI = 'UCyVllV51e1ilmavqavvMMLA';
 const SADAU = 'UCvY-fP6OOMc4WmyGzujJDOw';
 
-test('Funmi Awelewa TV: baseline films present, complete, Yoruba', () => {
+test('Funmi Awelewa TV: only A Wish (the film with independent release evidence); the other films held', () => {
   const list = titles.filter((t) => t.channel === FUNMI);
-  const have = new Map(list.map((t) => [t.id, t]));
-  for (const id of ['snaija-yt-abawon-ife-2026', 'snaija-yt-lanlehin-2025', 'snaija-yt-alice-mama-latest-comedy-2025', 'snaija-yt-a-wish-2023']) assert.ok(have.has(id), id);
-  for (const t of list) {
-    assert.equal(t.type, 'movie', t.id);
-    assert.deepEqual(t.languages, ['yo'], t.id);
-    assert.ok(!t.partsMissing && !t.incomplete, t.id);
-    assert.ok(t.parts.reduce((m, p) => m + p.minutes, 0) >= 70, t.id);
-  }
-  // Alice Mama and Alice Mama 2: one story, one trailer, uploaded a week apart, in order.
-  assert.deepEqual(have.get('snaija-yt-alice-mama-latest-comedy-2025').parts.map((p) => p.videoId), ['RMy6j4POJE8', '1HQpIJYGTSU']);
+  assert.deepEqual(list.map((t) => t.id), ['snaija-yt-a-wish-2023']);
+  const t = list[0];
+  assert.equal(t.type, 'movie');
+  assert.deepEqual(t.languages, ['yo']);
+  assert.deepEqual(t.parts.map((p) => p.videoId), ['Wcc9JrEqEVw']);
+  assert.ok(!t.partsMissing && !t.incomplete && t.parts[0].minutes >= 70);
+  const used = new Set(titles.flatMap((x) => (x.parts || x.episodes || []).map((v) => v.videoId)));
+  // Held: Abawon Ife, Lanlehin, Alice Mama 1 & 2 (no independent production/release evidence).
+  for (const v of ['H0Zo01WAtOM', '1tJhFVQxndw', 'RMy6j4POJE8', '1HQpIJYGTSU']) assert.ok(!used.has(v), v);
+  const reg = JSON.parse(fs.readFileSync(path.join(DATA, 'id-registry.json'), 'utf8')).ids;
+  for (const id of ['snaija-yt-abawon-ife-2026', 'snaija-yt-lanlehin-2025', 'snaija-yt-alice-mama-latest-comedy-2025']) assert.ok(!reg[id], id);
 });
 
 test('Sadau Pictures TV: complete seasons of Amaryar Lalle and Matar Aure season 2; Ruwan Ido and previews held', () => {
@@ -49,8 +50,8 @@ test('round 66 titles play in Nuvio (YouTube in-app) and are found by name', asy
   const base = `http://127.0.0.1:${server.address().port}`;
   const get = async (p) => (await (await fetch(base + p)).json());
   try {
-    assert.deepEqual((await get('/stream/movie/snaija-yt-lanlehin-2025.json')).streams.map((s) => s.ytId).filter(Boolean), ['1tJhFVQxndw']);
-    assert.ok((await get('/catalog/movie/snaija-search/search=Lanlehin.json')).metas.some((m) => m.id === 'snaija-yt-lanlehin-2025'));
+    assert.deepEqual((await get('/stream/movie/snaija-yt-a-wish-2023.json')).streams.map((s) => s.ytId).filter(Boolean), ['Wcc9JrEqEVw']);
+    assert.ok((await get('/catalog/movie/snaija-search/search=A%20Wish.json')).metas.some((m) => m.id === 'snaija-yt-a-wish-2023'));
     assert.deepEqual((await get('/stream/series/snaija-yt-amaryar-lalle-2025:1:1.json')).streams.map((s) => s.ytId).filter(Boolean), ['eRW18PkyGj8']);
     assert.deepEqual((await get('/stream/series/snaija-yt-matar-aure-2023:2:13.json')).streams.map((s) => s.ytId).filter(Boolean), ['-vCq17cT9mI']);
     assert.ok((await get('/catalog/series/snaija-search/search=Amaryar%20Lalle.json')).metas.some((m) => m.id === 'snaija-yt-amaryar-lalle-2025'));

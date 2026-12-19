@@ -1,8 +1,7 @@
 # Round 66 (19 Dec 2026): final content day, branch r66 from production a82758e
 
 ## Added
-- **Funmi Awelewa TV (FAAB TV)**, Yoruba: 4 complete films.
-  - Films: A Wish, Alice Mama (2 parts), Lanlehin, Abawon Ife.
+- **Funmi Awelewa TV (FAAB TV)**, Yoruba: 1 complete film, A Wish. (Review on 19 Dec held Alice Mama, Lanlehin and Abawon Ife: no independent source credits them to her or FAAB Entertainment.)
   - Evidence: The Sun and PM Express (Oct 2023). Her production company FAAB Entertainment made A Wish, and it "started screening via her YouTube channel, FAAB TV". This channel holds A Wish and its trailer "Showing Next on Faabtv".
 - **Sadau Pictures TV**, Hausa: 46 complete episodes.
   - Series: Amaryar Lalle S1 (13/13), S2 (13/13), S3 (1–7, still airing weekly); Matar Aure S2 (13/13, the last marked Final).
@@ -24,7 +23,7 @@
 - No changes. The Oversabi Aunty uploads found are re-uploads on unrelated channels (CineVora Orisun Studios, MUILI SEUN, Yorubanood, OBAS STUDIOS). The only official upload is the FilmOne trailer.
 
 ## Checks against production a82758e
-- Titles: 18,497 → 18,503 (+6: 4 films, 2 series with 46 episodes).
+- Titles: 18,497 → 18,500 (+3: 1 film, 2 series with 46 episodes).
 - Stream keys: 0 changed, 0 removed, 100 added.
 - Aliases: 1,369 unchanged.
 - Manifest: identical.
