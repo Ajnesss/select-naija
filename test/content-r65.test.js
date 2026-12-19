@@ -24,10 +24,10 @@ const CHANNELS = {
   'UCKrjM68uzaA3llVdm1MrR-Q': 2, // Kemz Mama (19 Dec)
 };
 
-test('round 65 channels list exactly their verified full films', () => {
+test('round 65 channels list (at least) their verified full films', () => {
   for (const [c, n] of Object.entries(CHANNELS)) {
     const list = byChannel(c);
-    assert.equal(list.length, n, c);
+    assert.ok(list.length >= n, c); // nightly refresh may add new uploads
     for (const t of list) {
       assert.equal(t.type, 'movie', t.id);
       assert.ok(!t.partsMissing && !t.incomplete, t.id);

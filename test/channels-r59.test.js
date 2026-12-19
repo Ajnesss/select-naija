@@ -26,8 +26,9 @@ test('both channels are approved with owner, handle, channel ID and evidence', (
 test('entries: 25 Blessing Obasi TV + 20 Chika Ike TV films, complete, unique IDs, embedding-refused uploads excluded', () => {
   const yt = read('youtube.json').titles;
   const mine = yt.filter((t) => Object.values(CH).includes(t.channel));
-  assert.equal(mine.filter((t) => t.channel === CH['Blessing Obasi TV']).length, 25);
-  assert.equal(mine.filter((t) => t.channel === CH['Chika Ike TV']).length, 20);
+  assert.ok(mine.filter((t) => t.channel === CH['Blessing Obasi TV']).length >= 25);
+  // At least the 20 verified in round 59; the nightly refresh adds the channel's new uploads (Hearts for Hire, 19 Dec 2026).
+  assert.ok(mine.filter((t) => t.channel === CH['Chika Ike TV']).length >= 20);
   assert.ok(mine.every((t) => t.type === 'movie' && !t.partsMissing && t.parts.every((p) => p.minutes >= 60)));
   const vids = mine.flatMap((t) => t.parts.map((p) => p.videoId));
   assert.ok(!vids.includes('4aKTeICUPQs') && !vids.includes('2a-8vXPFN4A'));
