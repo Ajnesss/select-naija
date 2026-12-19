@@ -2838,7 +2838,7 @@
    "approved": true,
    "handle": "@amzadolproductionTV",
    "channelId": "UCBZYak7vSw-YXMKlKDzWrHg",
-   "skip": "\\b(?:launching|trailer|teaser|bts|behind the scenes|interview)\\b|^dayo amusa - dewunmi",
+   "skip": "\\b(?:launching|trailer|teaser|bts|behind the scenes|interview)\\b|^dayo amusa - dewunmi|^twin pranks\\b",
    "titleLanguages": [
     [
      "^THAT WHICH BINDS US\\b",
@@ -2851,7 +2851,7 @@
      "the upload title says \"Latest Nollywood Movies\" with an English-language cast (Mike Ezuruonye, Bukky Wright)"
     ]
    ],
-   "why": "Round 65 (15 Dec 2026): Vanguard (8 Mar 2026) — Dayo Amusa's That Which Binds Us \"is currently streaming on her official channel on YouTube\", \"Produced by Dayo Amusa's Amzadol Productions house\" (this upload, -1u4mROMqtQ). The Guardian (2022): Indu \"powered by Amzadol Productions\". Wikipedia: Omoniyun produced by Dayo Amusa under Amzadol Productions. Upload list read from the channel's public uploads playlist on 15 Dec 2026 (112 uploads). Listed: her full films since 2024 (Aroba is one film in two parts). Held: the 2017 Dewunmi Iberu music launch videos. Indu first came out on 18 Nov 2022 (The Guardian), so it is listed as 2022.",
+   "why": "Round 65 (15 Dec 2026): Vanguard (8 Mar 2026) — Dayo Amusa's That Which Binds Us \"is currently streaming on her official channel on YouTube\", \"Produced by Dayo Amusa's Amzadol Productions house\" (this upload, -1u4mROMqtQ). The Guardian (2022): Indu \"powered by Amzadol Productions\". Wikipedia: Omoniyun produced by Dayo Amusa under Amzadol Productions. Upload list read from the channel's public uploads playlist on 15 Dec 2026 (112 uploads). Listed: her full films since 2024 (Aroba is one film in two parts). Held: the 2017 Dewunmi Iberu music launch videos. Indu first came out on 18 Nov 2022 (The Guardian), so it is listed as 2022. Held (19 Dec 2026): Twin Pranks, because all three sampled frames of the upload are the same still image, so its content cannot be checked.",
    "replace": [
     [
      "^INDU Latest Yoruba Movie 2024\\b.*$",
