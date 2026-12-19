@@ -2936,6 +2936,64 @@
     ]
    ],
    "why": "Round 65 (19 Dec 2026): Brand Spur and BellaNaija (Jul 2026) — Madam President is a three-part series, \"the first scripted project executive produced by\" Chude Jideonwo, \"Produced by Joy, Inc. in collaboration with YNaija Studios\", premiering episode by episode on YouTube. The three episodes are uploaded on @WithChude (oEmbed author With Chude; the ChudeFilms channel holds only trailers and clips). Only the three episodes are listed."
+  },
+  {
+   "platform": "youtube",
+   "name": "Funmi Awelewa TV (FAAB TV)",
+   "languages": [
+    "yo"
+   ],
+   "owner": "Funmi Awelewa (Morili), actress-producer; her production company FAAB Entertainment",
+   "approved": true,
+   "handle": "@funmiawelewatv",
+   "channelId": "UCyVllV51e1ilmavqavvMMLA",
+   "skip": "\\b(?:trailer|teaser|bts|behind the scenes|interview|the making of)\\b|^finding love in ibadan\\b",
+   "replace": [
+    [
+     "^LANLEHIN \\(Iyaafin Owonifaari\\).*$",
+     "Lanlehin (Iyaafin Owonifaari) | 2025"
+    ],
+    [
+     "^A WISH \\|.*$",
+     "A Wish | 2023"
+    ],
+    [
+     "^ALICE MAMA( 2)? Latest Comedy Yoruba Movie 2025/.*$",
+     "Alice Mama$1 | 2025"
+    ]
+   ],
+   "why": "Round 66 (19 Dec 2026): The Sun and PM Express (13 Oct 2023) — Funmi Awelewa directed A Wish, shot \"by her production company, Faab Entertainment\"; \"The movie started screening via her YouTube channel, FAAB TV\" on 12 Oct 2023. This channel holds A Wish (Wcc9JrEqEVw) and its trailer \"Showing Next on Faabtv\" (UtUqfEbR9lM): it is that channel, since renamed. The Sun also lists her FAAB Entertainment production credits. Upload list read from the uploads playlist on 19 Dec 2026 (15 uploads): 5 full films, each with its own trailer on the channel. Held: Finding Love in Ibadan (a dating show, not a film). No film matches a catalogue title or another upload by frames."
+  },
+  {
+   "platform": "youtube",
+   "name": "Sadau Pictures TV",
+   "languages": [
+    "ha"
+   ],
+   "owner": "Sadau Pictures, Rahama Sadau's production company",
+   "approved": true,
+   "handle": "@SADAUPICTURES",
+   "channelId": "UCvY-fP6OOMc4WmyGzujJDOw",
+   "skip": "\\b(?:trailer|teaser|kadan daga ciki|official song|official video|live stream|coming soon)\\b|^(?!(?:amaryar lalle|matar aure) season)",
+   "replace": [
+    [
+     "^AMARYAR LALLE SEASON EPISODE 4$",
+     "Amaryar Lalle Season 2 Episode 4"
+    ],
+    [
+     "^AMARYAR LALLE SEASON (?:SEASON )?(\\d+) EPISODE (\\d+)\\b.*$",
+     "Amaryar Lalle Season $1 Episode $2 | 2025"
+    ],
+    [
+     "^MATAR AURE SEASON 2 EPISODE +(\\d+)\\b.*$",
+     "Matar Aure Season 2 Episode $1 | 2025"
+    ]
+   ],
+   "titleLanguages": {
+    "Amaryar Lalle": "ha",
+    "Matar Aure": "ha"
+   },
+   "why": "Round 66 (19 Dec 2026): Sadau Pictures is Rahama Sadau's production company (Wikipedia; Daily Trust). Daily Trust: Matar Aure is \"a Sadau production series\" (her post: \"sadaupictures, new project, MatarAureSeries\"). The Nollywood Reporter quotes Amaryar Lalle's producer Dan Hausa: \"Starting on 12 August 2025 on YouTube of Sadau Pictures TV\" — this channel. Upload list read from the uploads playlist on 19 Dec 2026 (141 uploads). Listed: Amaryar Lalle seasons 1 and 2 (13 episodes each, complete) and season 3 (episodes 1-7, still airing weekly), Matar Aure season 2 (13 episodes, the last marked Final); it appears in Nuvio as season 2 only, because season 1 is on another channel (Dee Dee Films, not approved). Held: Ruwan Ido (2 seasons) — no source ties it to Sadau Pictures; previews (\"Kadan daga ciki\"), trailers, songs and a live stream."
   }
  ]
 }
