@@ -56,3 +56,25 @@ BammybestowedTV has no full films; When Silence Sings premiered on Love Story Me
 - Redirects: 1,369 unchanged; redirectsRejected 0.
 - Manifest: identical.
 - Tests: 323/323 pass.
+
+## 19 Dec 2026: final 48-hour push (branch r65-rc, rebuilt on production main 445aa19)
+
+Added:
+- Deza The Great TV: 16 English films. Evidence: The Guardian says he "has recently been uploading on his own YouTube channel". The 81-minute interview is held.
+- Kemz Mama: 2 English films (My Alien Lover, My Sunshine). Evidence: Shockng says the films were released directly through her channel.
+- With Chude: Madam President, an English series, 3/3 episodes. Evidence: Brand Spur and BellaNaija name Joy, Inc. / Chude Jideonwo as producer; oEmbed author is With Chude.
+
+Removed from the R65 set before release:
+- 10 Kanayo O Kanayo TV films. Their frames match AFOREVO STAGE, AFOREVO MAX TV and NollyReel uploads already in the catalogue under other titles (2 of 3 frames ≤12 bits). The films are already in the catalogue under those titles.
+- Twin Pranks (Amzadol). All three sampled frames are one still image, so the content can't be checked.
+
+Rejected:
+- Abazee Productions TV: the same films uploaded repeatedly under new titles.
+- ChudeFilms: trailers and clips only.
+
+Watchlist (15 titles), result on 19 Dec:
+- Adunni: already playable in-app.
+- Ada Omo Daddy: Tubi external link only.
+- No legitimate free in-app source for the other 13: Jagun Jagun 2, Oversabi Aunty, The Thin Line, Orisa, Lakatabu, Ori: Rebirth, The Four, Bestie, Owambe Thieves, Baba Segi's Wives, King Kosoko, Warlord: Olori Ogun, Eleko. They are cinema, Netflix or Prime releases, or (The Thin Line) have no source found. YouTube copies found were re-uploads on unrelated channels, or different films with the same name.
+
+Test fix: channel film counts are now minimums. The nightly refresh on main added Chika Ike TV's Hearts for Hire on 19 Dec, which made test/channels-r59.test.js fail on production main itself.
