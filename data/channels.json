@@ -1634,11 +1634,28 @@
    "languages": [
     "en"
    ],
-   "owner": "Kanayo O. Kanayo, actor-producer; his named channel — disabled after review: uploads are mostly interviews/gist and unrelated videos (e.g. a clothing try-on), so ownership is doubtful",
-   "approved": false,
+   "owner": "Kanayo O. Kanayo, actor-producer; his named channel. Round 65: confirmed by BellaNaija (Nov 2026: \"Bitter Union on Kanayo O. Kanayo TV\", produced \"under the Kanayo O. Kanayo TV banner\"; the upload JGyZkAPYxqU belongs to @kanayookanayotv by oEmbed) and by IK Ogbonna TV (\"Have you seen Old wounds - showing on Kanayo O Kanayo tv\", ic5lTMhYG4Q on this channel).",
+   "approved": true,
    "handle": "@kanayookanayotv",
    "family": "kok",
-   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so"
+   "languageNote": "English (round 37): uploads declare English audio and carry English titles; Igbo only where a film's own title or description says so",
+   "channelId": "UCm0KZvpCmZC7Jcc9OofIdRQ",
+   "skip": "^(?!.*\\bkanayo\\b)|^ekwueme\\b|\\bfull episode\\b|\\b(?:try on|haul|chieftaincy|conferr?ment|interview|trailer|teaser|bts|behind the scenes|podcast|gist)\\b",
+   "why": "Round 65 (15 Dec 2026): re-enabled on new evidence (see owner). The earlier doubt came from non-film uploads (interviews, a chieftaincy video, one unrelated clothing try-on clip); those stay out. Listed: the full-length films that credit Kanayo O. Kanayo in their titles, released weekly on the channel since January 2024. Held: Everything In-Between (R5e0vKa9Wi0) and Beyond Betrayal (VVraNUxoOf8), whose titles do not name him. Ekwueme (zHDNbFPdHmg) is the same film as KOK TV's two-part Ekwueme (frame match), so it is not listed again; Lethargy (uBlLDokbNSw) is one 31-minute series episode.",
+   "replace": [
+    [
+     "^TROUBLE IN LAGOS \\(2025\\).*$",
+     "Trouble in Lagos | 2025"
+    ],
+    [
+     "^(.+?)\\s*[./]\\s*KANAYO\\b.*$",
+     "$1"
+    ],
+    [
+     "^(.+?)\\s*-\\s*KANAYO\\b.*$",
+     "$1"
+    ]
+   ]
   },
   {
    "platform": "youtube",
@@ -2665,6 +2682,195 @@
    "channelId": "UCptmwq0EA666xRKwfWM1i4w",
    "skip": "^(?!toriola\\b)|\\b(?:trailer|teaser)\\b",
    "why": "Round 63 (13 Dec 2026): Legit.ng — her first film Toriola premiered on 20 Nov 2026 \"on YouTube via her channel, Kira Ogogo TV\". Listed: Toriola. Upload list read from the channel's public uploads playlist on 13 Dec 2026 (3 uploads); no frame match with the catalogue."
+  },
+  {
+   "platform": "youtube",
+   "name": "IK Ogbonna TV",
+   "languages": [
+    "en"
+   ],
+   "owner": "IK Ogbonna (Ikechukwu Mitchel Ogbonna), Nollywood actor and producer; his own channel, launched 2024 for his productions (QED.ng)",
+   "approved": true,
+   "handle": "@ikogbonnatv",
+   "channelId": "UCqePXuC7OuaB4dueOgn3QHg",
+   "skip": "^(?!(?:my brothers shoes|keke love|seed of the ghetto|kime|behind her smile|love at sunrise|settlement|her shadow|trophy trap|excess luggage|out in the rain|patrick or patrica|a crazy day with dr olivia|as it seems)\\b)|\\b(?:trailer|teaser|bts|behind the scenes)\\b",
+   "replace": [
+    [
+     "^MY BROTHERS SHOES-.*$",
+     "My Brother's Shoes | 2026"
+    ],
+    [
+     "^KIME - .*$",
+     "Kime (King in My Eyes) | 2026"
+    ],
+    [
+     "^EXCESS LUGGAGE\\s+-.*$",
+     "Excess Luggage | 2017"
+    ],
+    [
+     "^PATRICK OR PATRICA - .*$",
+     "Patrick or Patricia | 2025"
+    ],
+    [
+     "^A CRAZY DAY WITH DR OLIVIA - .*$",
+     "A Crazy Day with Dr. Olivia | 2024"
+    ],
+    [
+     "^OUT IN THE RAIN - .*$",
+     "Out in the Rain | 2025"
+    ],
+    [
+     "^HER SHADOW - .*$",
+     "Her Shadow | 2025"
+    ],
+    [
+     "^TROPHY TRAP - .*$",
+     "Trophy Trap | 2025"
+    ]
+   ],
+   "why": "Round 65 (15 Dec 2026): IK Ogbonna premieres his own productions on this channel. BellaNaija (Nov 2026): My Brother's Shoes on IK Ogbonna TV, \"directed by Benjamin Barnabas and produced by IK Ogbonna\". The Guardian and BellaNaija (2017): Excess Luggage \"produced by IK Ogbonna\". QED.ng: he launched the channel to share original content from his productions. Each of the 14 films premiered here first, announced beforehand by teasers on the same channel (release dates for Dr Olivia 30 Dec 2024, Out in the Rain 28 Feb 2025, Trophy Trap, Her Shadow 4 Jul 2025, Kime, Seed of the Ghetto). FilmFlux lists all 14 under this channel. No film is on any other catalogue channel. Upload list read from the channel's public uploads playlist on 15 Dec 2026 (154 uploads: 14 full films, the rest shorts, teasers and BTS clips). My Bestie (ZRHIwe69IKs) is on Ini Edo TV, not here.",
+   "titleLanguages": [
+    [
+     "^LOVE AT SUNRISE\\b",
+     "en",
+     "\"Edo\" in the title is the actress Ini Edo; the film is an English-language romantic drama (IK Ogbonna TV upload, \"Nollywood Romantic Drama 2025\")"
+    ]
+   ]
+  },
+  {
+   "platform": "youtube",
+   "name": "Only Good Films TV",
+   "languages": [
+    "en"
+   ],
+   "owner": "Only Good Films (CEO Lydia Lawrence-Nze; producers Vincent Nwachukwu and Jide \"JBlaze\" Oyegbile); the studio's own channel",
+   "approved": true,
+   "handle": "@Onlygoodfilmstv",
+   "channelId": "UC_F5rFRNn_VvCz0kEJLjUgg",
+   "skip": "\\b(?:trailer|teaser|bts|behind the scenes|review)\\b",
+   "replace": [
+    [
+     "^50-FIFTY\\b.*$",
+     "50-Fifty | 2026"
+    ],
+    [
+     "^GREASE to GRACE\\b.*$",
+     "Grease to Grace | 2026"
+    ],
+    [
+     "^House 419 \\(2025\\).*$",
+     "House 419 | 2025"
+    ],
+    [
+     "^Brown Sugar \\(2025\\).*$",
+     "Brown Sugar | 2025"
+    ]
+   ],
+   "why": "Round 65 (15 Dec 2026): Shockng (Dec 2025) — \"OGFTV, a new YouTube channel called Only Good Films TV\" releases one film every 10 days, led by producers Vincent Nwachukwu and Jide \"JBlaze\" Oyegbile. BellaNaija (Mar 2026): Only Good Films launched with For Better Or Worse, \"produced by Vincent Nwachukwu and Directed by Jblaze\", its seventh title. BellaNaija (Dec 2026): We Are All Guilty on Only Good Films TV, produced by Vincent Nwachukwu. Upload list read from the channel's public uploads playlist on 15 Dec 2026 (139 uploads; 12 full films). No film matches a catalogue title except Brown Sugar (a different 2018 film)."
+  },
+  {
+   "platform": "youtube",
+   "name": "Love Story Media",
+   "languages": [
+    "en"
+   ],
+   "owner": "Stan Nze and Blessing Obasi-Nze's production banner (\"Love Story Media present … Producer, Stan Nze; Executive Producers, Stan Nze/Blessing Obasi-Nze\", AfricanMovieStar)",
+   "approved": true,
+   "handle": "@LoveStoryMedia247",
+   "channelId": "UCKnp918QQ3gQIsmDXEZ0gdA",
+   "skip": "\\b(?:trailer|teaser|bts|behind the scenes|review)\\b|^split\\b|^why i will not carry\\b|^unbound\\b",
+   "replace": [
+    [
+     "^She Could Buy Any Man\\.\\.\\. Until She Fell in Love \\| WHEN MOREMI FALLS.*$",
+     "When Moremi Falls | 2026"
+    ],
+    [
+     "^SHE STOLE EVERYTHING SHE TOUCHED\\b.*$",
+     "She Stole Everything She Touched | 2026"
+    ],
+    [
+     "^The Bitter Wife \\(Capital Bond 2\\).*$",
+     "The Bitter Wife | 2026"
+    ],
+    [
+     "^GOOD GIRL, BAD BOY\\b.*$",
+     "Good Girl, Bad Boy | 2026"
+    ],
+    [
+     "^SPLIT:.*$",
+     "Split"
+    ],
+    [
+     "^COLOURLESS - .*$",
+     "Colourless"
+    ],
+    [
+     "^TEHILAH - .*$",
+     "Tehilah"
+    ],
+    [
+     "^BETTER FIT \\|.*$",
+     "Better Fit | 2025"
+    ],
+    [
+     "^HEY DAD - .*$",
+     "Hey Dad | 2025"
+    ],
+    [
+     "^MUMMY G\\.O \\|.*$",
+     "Mummy G.O. | 2026"
+    ]
+   ],
+   "aliases": {
+    "The Bitter Wife": [
+     "Capital Bond 2"
+    ]
+   },
+   "why": "Round 65 (15 Dec 2026): BellaNaija (Dec 2026) lists When Silence Sings on Love Story Media. AfricanMovieStar credits Love Story Media as the presenting banner of Stan Nze's productions (Stan Nze producer, Stan Nze and Blessing Obasi-Nze executive producers). Upload list read from the channel's public uploads playlist on 15 Dec 2026 (144 uploads). Listed: full films of an hour or more. Held: Split (the 2019 film is already in the catalogue from Tubi), the 30-40 minute shorts (Unbound, Why I Will Not Carry My Sister's Baby) and a review video. Years for Tehilah and Colourless are the upload year."
+  },
+  {
+   "platform": "youtube",
+   "name": "Amzadol Production TV",
+   "languages": [
+    "yo"
+   ],
+   "owner": "Dayo Amusa's Amzadol Productions, her official channel",
+   "approved": true,
+   "handle": "@amzadolproductionTV",
+   "channelId": "UCBZYak7vSw-YXMKlKDzWrHg",
+   "skip": "\\b(?:launching|trailer|teaser|bts|behind the scenes|interview)\\b|^dayo amusa - dewunmi",
+   "titleLanguages": [
+    [
+     "^THAT WHICH BINDS US\\b",
+     "en",
+     "the upload title says \"Latest Nollywood English Movie\"; Vanguard lists an English-language cast (Uche Jombo, Desmond Elliot)"
+    ],
+    [
+     "^UNFORGIVABLE\\b",
+     "en",
+     "the upload title says \"Latest Nollywood Movies\" with an English-language cast (Mike Ezuruonye, Bukky Wright)"
+    ]
+   ],
+   "why": "Round 65 (15 Dec 2026): Vanguard (8 Mar 2026) — Dayo Amusa's That Which Binds Us \"is currently streaming on her official channel on YouTube\", \"Produced by Dayo Amusa's Amzadol Productions house\" (this upload, -1u4mROMqtQ). The Guardian (2022): Indu \"powered by Amzadol Productions\". Wikipedia: Omoniyun produced by Dayo Amusa under Amzadol Productions. Upload list read from the channel's public uploads playlist on 15 Dec 2026 (112 uploads). Listed: her full films since 2024 (Aroba is one film in two parts). Held: the 2017 Dewunmi Iberu music launch videos. Indu first came out on 18 Nov 2022 (The Guardian), so it is listed as 2022.",
+   "replace": [
+    [
+     "^INDU Latest Yoruba Movie 2024\\b.*$",
+     "Indu | 2022"
+    ]
+   ]
+  },
+  {
+   "platform": "youtube",
+   "name": "Peju Johnson TV",
+   "languages": [
+    "yo"
+   ],
+   "owner": "Peju Johnson, Yoruba actress and producer; her channel",
+   "approved": true,
+   "handle": "@pejujohnsontv",
+   "channelId": "UCh2akGXil3MezYYgFs5vfAQ",
+   "skip": "\\b(?:trailer|teaser|bts|behind the scenes|interview)\\b|^right thing\\b",
+   "why": "Round 65 (15 Dec 2026): Legit.ng (Mar 2026) — Right Thing \"premiered on her YouTube channel\" (this channel, dXSk_6V3chk). Upload list read from the channel's public uploads playlist on 15 Dec 2026 (8 uploads: 6 full films). Listed: 5 films. Held: Right Thing (dXSk_6V3chk) refuses playback outside YouTube (oEmbed 401), so it cannot play in Nuvio."
   }
  ]
 }
