@@ -1,23 +1,23 @@
-# Live providers — 2026-12-18T10:43:05.470Z
+# Live providers — 2026-12-19T10:14:02.737Z
 
 ## Coverage
 
 - **archive**: 200 title(s)
+  - 2022-10-09 - BTWRLM493 - Politically Economic Nuking (2022) — CC BY-NC-SA 4.0
+  - 2023-10-08 - BTWRLM545 - Revenge Appropriations (2023) — CC BY-NC-SA 4.0
   - ODINT NIGERIA Government Passive Reconnaissance 2026 — OSINT Tourism (?) — CC BY 4.0
   - Clinical, hematobiochemical and histopathological alterations in acute inhalational cypermethrin toxicity in Issa brown commercial layers and treatment protocol: a case report (2026) — CC0
-  - Other Minds Festival: OM 8: Djerassi Resident Artists Program Panel Discussions (2002) — CC BY-NC-ND 3.0
-  - Vermont Council on World Affairs: New Media Delegation - Programme En Français (Program in French) (2025) — CC BY-NC-SA 4.0
-  - Cooking in Harmony: Mountains to Mountains - Black Life, Food, and Community Across Appalachia & VT (2026) — CC BY-NC-SA 4.0
+  - BRAZILIAN CANDOMBLÉ - ORISHA OYA CELEBRATION (2015) — CC BY-ND 3.0
+  - Angola and Nigeria (part 3) (1930) — CC BY-NC-ND 3.0
+  - 2022-11-27 - BTWRLM500 - Global Financial Surveillance (2022) — CC BY-NC-SA 4.0
   - EN-HB(MM) (?) — CC BY 3.0
   - Katsina State Television Service Livestream [December 7, 2020] (2020) — CC BY-ND 4.0
   - Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0
+  - Politics and Religion in a Kanuri Festival (1979) — CC BY-NC-SA 3.0
+  - sex show 17 Oct 2011 (?) — CC BY-ND 3.0
   - RAGED Out On Igbo Matters Maidstone In Kent Rage Room (2025) — Public domain
+  - Cooking in Harmony: Gobble on a Budget (2025) — CC BY-NC-SA 4.0
   - Digital Tipping Point: Margaret Aranyosi, Executive Director of KITE, Inc. 002 (2004) — CC BY-SA 2.5
-  - Putin to G20: Stop Funding ISIS! - #NewWorldNextWeek (2015) — Public domain
-  - Beginning an open source journey - how we used Python to survive as a code\ \ school and help others (2020) — CC BY 3.0
-  - Mission Africa US - Ndudi Chuku (2014) — CC BY-SA 4.0
-  - Safer Internet Day (SID) 2024 Event - Nigeria ISOC Chapter (2024) — CC BY-SA 4.0
-  - Military intel /// Police intel /// 2022/10/14 /// No redemption, no GCR, no bank code, without Kimberley Ann Goguen /// See the important video in the description, a «remote viewing» session (?) — CC BY-NC 4.0
 - **commons**: 0 title(s)
 - **faithstream**: 25 title(s) · types {"series_episode/null":19,"Movies/movie":52,"movie/null":23,"Animations/Animation":7,"Podcasts/podcast":5,"Devotionals/daily-devotionals":3,"Series/series-episode":39,"PrayerStreams/Prayer-room":27}
   - BREAKING POINT (61 min)
@@ -59,7 +59,7 @@
 | Lionheart (2018) | no-match | no-match | no-match |
 | Ajani Ogun (1976) | no-match | no-match | no-match |
 | Shaihu Umar (1976) | no-match | no-match | no-match |
-| Daybreak in Udi (1949) | no-match | 2 link(s), 0 answered | no-match |
+| Daybreak in Udi (1949) | no-match | no-match | no-match |
 | Kongi's Harvest (1970) | no-match | no-match | no-match |
 | Saworoide (1999) | no-match | no-match | no-match |
 | Thunderbolt (2000) | no-match | no-match | no-match |
