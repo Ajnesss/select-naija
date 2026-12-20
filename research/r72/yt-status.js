@@ -6,11 +6,12 @@
 const C = require('../../data/youtube-videos.json');
 const channels = require('../../data/channels.json').channels.filter((c) => c.platform === 'youtube' && c.approved);
 const key = process.env.YOUTUBE_API_KEY;
+const names = new Set(channels.map((c) => String(c.name || '').toLowerCase()));
 const handles = new Set(channels.map((c) => String(c.handle || '').toLowerCase()).filter(Boolean));
 const ids = [];
 const meta = new Map();
 for (const [cid, c] of Object.entries(C)) {
-  if (!handles.has(String(c.handle || '').toLowerCase()) && !channels.some((x) => x.channelId === cid)) continue;
+  if (!handles.has(String(c.handle || '').toLowerCase()) && !names.has(String(c.title || '').toLowerCase()) && !channels.some((x) => x.channelId === cid)) continue;
   for (const v of c.videos || []) if (v.private && v.duration >= 3600) { ids.push(v.id); meta.set(v.id, [c.title, v.title, Math.round(v.duration / 60)]); }
 }
 (async () => {
