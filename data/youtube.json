@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T00:54:33.005Z",
+ "generatedAt": "2026-12-20T06:40:55.153Z",
  "channels": {
   "UCbvdwZvZgdl-pPyomEmaEfg": {
    "name": "Omoni Oboli TV",
@@ -254,6 +254,11 @@
    "videos": 117,
    "films": 7
   },
+  "UCuoDa0ZOF0h9doIaJIkr8yA": {
+   "name": "NOLLYWOOD STARS TV",
+   "wanted": "NollywoodLove",
+   "skipped": "name mismatch"
+  },
   "UCLgjn9SPLG7BxyuFB_uNfXQ": {
    "name": "BIODUNSTEPHEN TV",
    "subscribers": 480000,
@@ -287,14 +292,23 @@
   "UC6izPafX_9ydQCa7xctxcuQ": {
    "name": "NollyReel",
    "subscribers": 150000,
-   "videos": 376,
-   "films": 358
+   "videos": 368,
+   "films": 350
   },
   "UCjS6UnmKjrBX3krk8oVZocg": {
    "name": "nollynetwork",
    "subscribers": 223000,
-   "videos": 327,
+   "videos": 328,
    "films": 117
+  },
+  "UCA_cLbPgQBD9mOCVPdToE1Q": {
+   "name": "Mora Films",
+   "wanted": "Movie More",
+   "skipped": "name mismatch"
+  },
+  "undefined": {
+   "error": "no channel found for \"Nollyvids\"",
+   "keptFromPreviousRun": 0
   },
   "UCgk6r-2ebeVkwaEXMtmXkiw": {
    "name": "EL'S NOLLY TV ",
@@ -416,11 +430,8 @@
    "films": 8
   },
   "UCkhXBbY_VSxpIGBTlStjlZA": {
-   "name": "ToyinAjeyemiTV",
-   "handle": "@toyinajeyemitv",
-   "subscribers": 25800,
-   "videos": 40,
-   "films": 4
+   "error": "channel not found (@toyinajeyemitv)",
+   "keptFromPreviousRun": 4
   },
   "UCJvspAiM9Md-DD5burA0zMA": {
    "name": "Eniola Ajao Films Tv",
@@ -453,8 +464,8 @@
   "UCNL6JutHsTjziKjmVtWnB1A": {
    "name": "EKENE UMENWA OGBODO TV",
    "handle": "@ekeneumenwatv",
-   "subscribers": 958000,
-   "videos": 323,
+   "subscribers": 959000,
+   "videos": 324,
    "films": 26
   },
   "UCDHPAuCA5JKzq_ujcy4meXg": {
@@ -559,7 +570,7 @@
    "name": "Royal Arts TV",
    "handle": "@royalartstv",
    "subscribers": 713000,
-   "videos": 816,
+   "videos": 817,
    "films": 90
   },
   "UC48-kDR7GRJgUw6o9KCiXFA": {
@@ -607,7 +618,7 @@
   "UCYd0cCP962voPp7xUY1P-xw": {
    "name": "Okiki Tv+",
    "handle": "@okikitvpluss",
-   "subscribers": 150000,
+   "subscribers": 151000,
    "videos": 2332,
    "films": 2129
   },
@@ -754,7 +765,7 @@
   "UCqxprLDy_2hMQ7aQp_4NNuA": {
    "name": "BOLAJI OGUNMOLA TV",
    "handle": "@bolajiogunmolatv",
-   "subscribers": 855000,
+   "subscribers": 856000,
    "videos": 516,
    "films": 48
   },
@@ -817,7 +828,7 @@
   "UCW6esd6iIQBxBKxIC6Gw8ag": {
    "name": "Chika Ike TV",
    "handle": "@chikaikenancy",
-   "subscribers": 235000,
+   "subscribers": 236000,
    "videos": 132,
    "films": 21
   },
@@ -916,21 +927,21 @@
    "name": "JAKADA HAUSA TV",
    "handle": "@jakadahausatvofficial",
    "subscribers": 277000,
-   "videos": 53,
+   "videos": 73,
    "films": 1
   },
   "UCrgGRuVw2NFcbhy8PV811GQ": {
    "name": "AL-RAHUZ FILMS PRODUCTION LIMITED",
    "handle": "@ALRAHUZFILMSPRODUCTIONLIMITED",
    "subscribers": 944000,
-   "videos": 26,
+   "videos": 54,
    "films": 1
   },
   "UCCtYbqwGBCsPE7G8Z3M4V5g": {
    "name": "Kenomatv",
    "handle": "@kenomatv",
    "subscribers": 129000,
-   "videos": 2,
+   "videos": 27,
    "films": 1
   }
  },
@@ -568125,40 +568136,6 @@
    "channelName": "NollyReel"
   },
   {
-   "id": "snaija-yt-flirty-neighbour-efe-irele-saga-adeolu-2026",
-   "type": "movie",
-   "name": "Flirty Neighbour (Efe Irele Saga Adeolu)",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "96 min",
-   "uploadedAt": "2026-07-04T17:00:06.000Z",
-   "poster": "https://i.ytimg.com/vi/3YfRur1-gTg/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel NollyReel (UC6izPafX_9ydQCa7xctxcuQ)"
-   },
-   "channel": "UC6izPafX_9ydQCa7xctxcuQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "3YfRur1-gTg",
-     "minutes": 96,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "NollyReel"
-  },
-  {
    "id": "snaija-yt-love-birds-2026",
    "type": "movie",
    "name": "Love Birds",
@@ -568261,40 +568238,6 @@
    "channelName": "NollyReel"
   },
   {
-   "id": "snaija-yt-my-ex-and-why-2026",
-   "type": "movie",
-   "name": "My Ex and Why",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "103 min",
-   "uploadedAt": "2026-07-01T17:00:02.000Z",
-   "poster": "https://i.ytimg.com/vi/UpdNEtNW89E/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel NollyReel (UC6izPafX_9ydQCa7xctxcuQ)"
-   },
-   "channel": "UC6izPafX_9ydQCa7xctxcuQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "UpdNEtNW89E",
-     "minutes": 103,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "NollyReel"
-  },
-  {
    "id": "snaija-yt-married-twice-2026",
    "type": "movie",
    "name": "Married Twice",
@@ -568323,41 +568266,6 @@
      "part": 1,
      "videoId": "hiHEvy67WM4",
      "minutes": 193,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "NollyReel"
-  },
-  {
-   "id": "snaija-yt-a-wife-for-my-son-2026",
-   "type": "movie",
-   "name": "A Wife for My Son",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Romance",
-    "Family"
-   ],
-   "cast": [],
-   "runtime": "90 min",
-   "uploadedAt": "2026-06-30T17:00:32.000Z",
-   "poster": "https://i.ytimg.com/vi/9YH-QfYGZ0w/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel NollyReel (UC6izPafX_9ydQCa7xctxcuQ)"
-   },
-   "channel": "UC6izPafX_9ydQCa7xctxcuQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "9YH-QfYGZ0w",
-     "minutes": 90,
      "quality": "hd"
     }
    ],
@@ -568426,40 +568334,6 @@
      "part": 1,
      "videoId": "CX68ooAzPR0",
      "minutes": 119,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "NollyReel"
-  },
-  {
-   "id": "snaija-yt-wife-in-waiting-2026",
-   "type": "movie",
-   "name": "Wife in Waiting",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Romance"
-   ],
-   "cast": [],
-   "runtime": "90 min",
-   "uploadedAt": "2026-06-27T17:00:15.000Z",
-   "poster": "https://i.ytimg.com/vi/b0FoNStuxEc/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel NollyReel (UC6izPafX_9ydQCa7xctxcuQ)"
-   },
-   "channel": "UC6izPafX_9ydQCa7xctxcuQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "b0FoNStuxEc",
-     "minutes": 90,
      "quality": "hd"
     }
    ],
@@ -568806,40 +568680,6 @@
    "channelName": "NollyReel"
   },
   {
-   "id": "snaija-yt-once-upon-a-cheat-2026",
-   "type": "movie",
-   "name": "Once Upon a Cheat",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "149 min",
-   "uploadedAt": "2026-06-14T17:00:32.000Z",
-   "poster": "https://i.ytimg.com/vi/NmH98_bL754/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel NollyReel (UC6izPafX_9ydQCa7xctxcuQ)"
-   },
-   "channel": "UC6izPafX_9ydQCa7xctxcuQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "NmH98_bL754",
-     "minutes": 149,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "NollyReel"
-  },
-  {
    "id": "snaija-yt-a-lover-boy-2026",
    "type": "movie",
    "name": "A Lover Boy",
@@ -569106,40 +568946,6 @@
      "part": 1,
      "videoId": "07vxMM_eD2g",
      "minutes": 135,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "NollyReel"
-  },
-  {
-   "id": "snaija-yt-celebrity-hubby-2026",
-   "type": "movie",
-   "name": "Celebrity Hubby",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "128 min",
-   "uploadedAt": "2026-06-07T17:00:33.000Z",
-   "poster": "https://i.ytimg.com/vi/YRSHh_8PLl0/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel NollyReel (UC6izPafX_9ydQCa7xctxcuQ)"
-   },
-   "channel": "UC6izPafX_9ydQCa7xctxcuQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "YRSHh_8PLl0",
-     "minutes": 128,
      "quality": "hd"
     }
    ],
@@ -569686,40 +569492,6 @@
      "part": 1,
      "videoId": "SrNrs6mqA08",
      "minutes": 66,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "NollyReel"
-  },
-  {
-   "id": "snaija-yt-the-other-woman-2026",
-   "type": "movie",
-   "name": "The Other Woman",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "149 min",
-   "uploadedAt": "2026-05-27T19:00:27.000Z",
-   "poster": "https://i.ytimg.com/vi/CD4nRJLyLfg/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel NollyReel (UC6izPafX_9ydQCa7xctxcuQ)"
-   },
-   "channel": "UC6izPafX_9ydQCa7xctxcuQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "CD4nRJLyLfg",
-     "minutes": 149,
      "quality": "hd"
     }
    ],
@@ -570808,40 +570580,6 @@
      "part": 1,
      "videoId": "AIDFSzvpLec",
      "minutes": 95,
-     "quality": "hd"
-    }
-   ],
-   "channelName": "NollyReel"
-  },
-  {
-   "id": "snaija-yt-school-prefect-2026",
-   "type": "movie",
-   "name": "School Prefect",
-   "aliases": [],
-   "year": 2026,
-   "yearIsUpload": false,
-   "languages": [
-    "en"
-   ],
-   "languageFrom": "channel",
-   "category": "film",
-   "genres": [
-    "Drama"
-   ],
-   "cast": [],
-   "runtime": "215 min",
-   "uploadedAt": "2026-04-19T17:00:06.000Z",
-   "poster": "https://i.ytimg.com/vi/5MgA7uXZjdM/maxresdefault.jpg",
-   "posterShape": "landscape",
-   "sources": {
-    "all": "YouTube channel NollyReel (UC6izPafX_9ydQCa7xctxcuQ)"
-   },
-   "channel": "UC6izPafX_9ydQCa7xctxcuQ",
-   "parts": [
-    {
-     "part": 1,
-     "videoId": "5MgA7uXZjdM",
-     "minutes": 215,
      "quality": "hd"
     }
    ],
