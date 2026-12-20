@@ -12,8 +12,17 @@ const root = path.join(__dirname, '..', '..');
 try { fs.unlinkSync(path.join(root, 'data', 'tubi-extra.json')); } catch { /* first run */ }
 const data = loadData(path.join(root, 'data'));
 const tubi = JSON.parse(fs.readFileSync(path.join(root, 'data', 'tubi.json'), 'utf8'));
-const films = JSON.parse(fs.readFileSync(path.join(__dirname, 'tubi-films-raw.json'), 'utf8'));
-const series = JSON.parse(fs.readFileSync(path.join(__dirname, 'tubi-series-raw.json'), 'utf8'));
+// R71: Nigerian productions Tubi labels with another country, checked by hand (research/r71/tubi-relabelled-raw.json).
+const relabelled = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'r71', 'tubi-relabelled-raw.json'), 'utf8'));
+const films = [...JSON.parse(fs.readFileSync(path.join(__dirname, 'tubi-films-raw.json'), 'utf8')), ...relabelled.films];
+const series = [...JSON.parse(fs.readFileSync(path.join(__dirname, 'tubi-series-raw.json'), 'utf8')), ...relabelled.series];
+// IMDb ids are issued in order: an id far below what titles of that year received is someone else's film.
+const plausibleImdb = (imdb, year) => {
+  const n = Number(String(imdb || '').match(/^tt(\d+)$/)?.[1]);
+  if (!n || !year) return false;
+  const min = year >= 2019 ? 8e6 : year >= 2016 ? 4e6 : year >= 2013 ? 2.3e6 : year >= 2010 ? 1.2e6 : year >= 2005 ? 4e5 : 0;
+  return n >= min * 0.6;
+};
 
 const strip = (id) => String(id).replace(/^0+/, '');
 const known = new Map(tubi.titles.map((e) => [strip(e.tubiId), e]));
@@ -33,7 +42,8 @@ const out = { generatedAt: new Date().toISOString(), source: 'Tubi UK search swe
 const report = { filmsSeen: films.length, filmsAlready: 0, filmsNew: 0, filmsJoined: 0, filmsShort: [], filmsNameTaken: [], filmsNotNigerian: [], seriesNew: [], seriesEpisodesFor: [], seriesSkipped: [] };
 
 for (const f of films) {
-  const [id, title, year, minutes, lang, imdb, res, actors, directors, genres, desc, poster, bg, country] = f;
+  const [id, title, year, minutes, lang, imdbRaw, res, actors, directors, genres, desc, poster, bg, country] = f;
+  const imdb = plausibleImdb(imdbRaw, year) ? imdbRaw : '';
   if (known.has(strip(id))) { report.filmsAlready++; continue; }
   if (!/nigeria/i.test(country || '')) { report.filmsNotNigerian.push(title); continue; }
   if (minutes < 45) { report.filmsShort.push(`${title} (${minutes} min)`); continue; }
@@ -69,7 +79,7 @@ for (const s of series) {
   if (eps.length < 2) { report.seriesSkipped.push(`${s.title}: ${eps.length} episode listed (not a complete series)`); continue; }
   if (/staywellworld/i.test(s.title)) { report.seriesSkipped.push(`${s.title}: health-education anthology, not drama`); continue; }
   seenSeries.add(dupKey);
-  out.titles.push({ tubiId: s.id, type: 'series', name: s.title, year: s.year, languages: langs(s.lang).length ? langs(s.lang) : ['en'], genres: s.tags, description: s.desc, cast: s.actors, director: s.directors, poster: s.poster, background: s.bg, collection: 'search', firstSeen: today, lastListed: today, country: s.country, imdbId: s.imdb || undefined });
+  out.titles.push({ tubiId: s.id, type: 'series', name: s.title, year: s.year, languages: langs(s.lang).length ? langs(s.lang) : ['en'], genres: s.tags, description: s.desc, cast: s.actors, director: s.directors, poster: s.poster, background: s.bg, collection: 'search', firstSeen: today, lastListed: today, country: s.country, imdbId: plausibleImdb(s.imdb, s.year) ? s.imdb : undefined });
   out.episodes[s.id] = eps;
   report.seriesNew.push(`${s.title} (${s.year}): ${eps.length}`);
 }

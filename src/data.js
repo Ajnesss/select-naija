@@ -17,6 +17,16 @@ const LANGUAGES = {
   bin: 'Edo',
 };
 
+// IMDb ids are issued in order, so an id far below what titles of that year received belongs to another, older film
+// (Tubi lists the 2016 Nigerian "Made in Heaven" with the 1952 film's id). Such ids never route Xperience requests.
+function plausibleImdb(imdb, year) {
+  const n = Number(String(imdb || '').match(/^tt(\d+)$/)?.[1]);
+  if (!n) return false;
+  if (!year) return true;
+  const min = year >= 2019 ? 8e6 : year >= 2016 ? 4e6 : year >= 2013 ? 2.3e6 : year >= 2010 ? 1.2e6 : year >= 2005 ? 4e5 : 0;
+  return n >= min * 0.6;
+}
+
 function readJson(file, fallback) {
   try {
     return JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -563,7 +573,7 @@ function loadData(
     // A live-provider title whose IMDb ID was confirmed at discovery (e.g. FaithStream's "SIMS 1" = tt11953834) answers
     // Nuvio requests made with that IMDb ID from other catalogues, unless a title of ours already has that ID.
     for (const t of titles) {
-      if (/^snaija-(fs|tubi|plex)-/.test(t.id) && /^tt\d+$/.test(t.imdbId || '') && !byId.has(t.imdbId) && !alias.has(t.imdbId)) alias.set(t.imdbId, t.id);
+      if (/^snaija-(fs|tubi|plex)-/.test(t.id) && plausibleImdb(t.imdbId, t.year) && !byId.has(t.imdbId) && !alias.has(t.imdbId)) alias.set(t.imdbId, t.id);
     }
     for (const [k] of alias) { let v = alias.get(k); const seen = new Set([k]); while (alias.has(v) && !seen.has(v)) { seen.add(v); v = alias.get(v); } alias.set(k, v); }
     if (alias.size) {
