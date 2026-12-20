@@ -17,6 +17,11 @@
 const fs = require('fs');
 const path = require('path');
 const { credentialsFor } = require('../resolvers/dailymotion');
+const { DEFAULT_UA } = require('../engine/http');
+
+// Dailymotion ties a player address to the client that asked for it (address, and browser identity): the playlist
+// and pieces must be fetched with the same User-Agent and page as the player record (403 otherwise, 20 Dec 2026).
+const STREAM_HEADERS = { 'User-Agent': DEFAULT_UA, Referer: 'https://www.dailymotion.com/', Origin: 'https://www.dailymotion.com' };
 
 const DATA = path.join(__dirname, '..', '..', 'data');
 let index = null;
@@ -49,6 +54,7 @@ module.exports = {
   types: ['movie'],
   private: true,
   fromRecord,
+  STREAM_HEADERS,
   loadIndex,
 
   async resolve(request, ctx) {
@@ -60,7 +66,7 @@ module.exports = {
     if (credentialsFor(channels.get(film.channel) || {}, env)) { ctx.log(`${film.channel}: served by the owner's API key`); return []; }
     const parts = (film.parts || []).slice().sort((a, b) => a.part - b.part);
     const got = await Promise.all(parts.map(async (p) => {
-      const j = await client.getJson(`https://www.dailymotion.com/player/metadata/video/${encodeURIComponent(p.videoId)}`).catch((e) => ({ error: { title: e.message } }));
+      const j = await client.getJson(`https://www.dailymotion.com/player/metadata/video/${encodeURIComponent(p.videoId)}`, { headers: STREAM_HEADERS }).catch((e) => ({ error: { title: e.message } }));
       return { p, ...fromRecord(j, film.channel) };
     }));
     const missing = got.filter((g) => !g.url);
@@ -70,6 +76,7 @@ module.exports = {
     return got.map((g) => ({
       title: request.name,
       url: g.url,
+      headers: STREAM_HEADERS, // used by the server's pass-through and the stream check, never sent by Nuvio
       part: parts.length > 1 ? g.p.part : undefined,
       partCount: parts.length > 1 ? parts.length : undefined,
       groupKey: `dm:${film.id}`,

@@ -132,7 +132,8 @@ function createServer(options = {}) {
         if (error) return plain(error === 'expired' ? 410 : 403, error === 'expired' ? 'link expired: pick the stream again in Nuvio' : 'bad link');
         const fresh = await engine.refresh(job, { data, tmdbApiKey }).catch(() => null);
         if (!fresh) return plain(502, 'the provider did not issue a playback link right now');
-        const location = engine.settings[job.p]?.proxy ? (proxy ? proxy.link(`${req.headers['x-forwarded-proto'] || 'https'}://${req.headers['x-forwarded-host'] || req.headers.host}`, fresh) : null) : fresh;
+        const upstream = engine.settings[job.p]?.upstreamHeaders === 'dailymotion' ? require('./providers/dailymotion').STREAM_HEADERS : undefined;
+        const location = engine.settings[job.p]?.proxy ? (proxy ? proxy.link(`${req.headers['x-forwarded-proto'] || 'https'}://${req.headers['x-forwarded-host'] || req.headers.host}`, fresh, upstream) : null) : fresh;
         if (!location) return plain(502, 'pass-through not available');
         res.writeHead(302, { location, 'access-control-allow-origin': '*', 'cache-control': 'no-store' });
         return res.end();

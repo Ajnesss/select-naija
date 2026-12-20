@@ -87,6 +87,8 @@ module.exports = {
       relay: true, // player addresses are short-lived
       proxy: true, // and only play from the connection that asked: passed through this server (src/engine/hlsproxy.js)
       proxyHosts: ['.dailymotion.com', '.dmcdn.net', '.dailymotion.net'],
+      // Sent upstream by the pass-through for addresses the relay renews (the provider sends the same with each stream)
+      upstreamHeaders: 'dailymotion',
       validate: true,
     },
     template: {
