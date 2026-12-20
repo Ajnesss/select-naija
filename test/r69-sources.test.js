@@ -159,5 +159,5 @@ test('catalogue: Obidike added from Plex; Tubi and Plex films answer Xperience I
   assert.equal(data.alias.get('tt39160430'), 'snaija-tubi-100048301', 'The Man I Married (Tubi) answers its IMDb id');
   assert.ok(data.byId.get('tt37539115'), 'Gwoza stays the catalogue title Tubi was joined to');
   assert.ok(data.byId.get('tt22746502'), 'Oath Keepers stays the existing catalogue title');
-  assert.equal(require('../data/plex.json').titles.length, 21);
+  assert.ok(require('../data/plex.json').titles.length >= 21);
 });

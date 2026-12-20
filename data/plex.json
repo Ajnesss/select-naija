@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-20T00:07:44.366Z",
- "note": "Plex free (AVOD) Nigerian films checked from the UK on 20 Dec 2026: drm:false HLS, IMDb id on Plex. scripts: R69 browser check (research/r69-selectde-integration.md).",
+ "note": "Plex free (AVOD) Nigerian films checked from the UK on 20 Dec 2026: drm:false HLS, IMDb id on Plex. scripts: R69 browser check (research/r69-selectde-integration.md). R70: full UK free catalogue crawled (18,742 titles; every Filmhub/Echelon title checked for country): 2 more Nigerian films.",
  "titles": [
   {
    "ratingKey": "69453e0767a5ed4a238d7fc7",
@@ -232,6 +232,28 @@
    "studio": "Karr Resources Entertainment",
    "titleId": null,
    "why": "Nigerian film on Plex (country Nigeria, IMDb tt23134206), not yet in the catalogue"
+  },
+  {
+   "ratingKey": "5f40d76803883a0040d1f8ac",
+   "name": "Across the Rising Sun",
+   "year": 2020,
+   "imdb": "tt8323996",
+   "minutes": 90,
+   "country": "Nigeria/United States of America",
+   "studio": "Lake Street Films",
+   "titleId": "snaija-tubi-621828",
+   "why": "IMDb id on Plex = IMDb id of the Tubi UK title (R70)"
+  },
+  {
+   "ratingKey": "5d7770d935102a0020ed9c20",
+   "name": "Funke!",
+   "year": 2018,
+   "imdb": "tt9038270",
+   "minutes": 87,
+   "country": "Nigeria",
+   "studio": "Jerusalem Dzuamo",
+   "titleId": null,
+   "why": "Nigerian film on Plex (country Nigeria, IMDb tt9038270), not yet in the catalogue (R70 full-catalogue crawl)"
   }
  ]
 }

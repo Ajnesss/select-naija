@@ -318,9 +318,15 @@ function loadData(
   // not shown unless it is Nigerian/Ghanaian and no catalogue film has its name. These links are checked every
   // night through the London check point like any hand-added link.
   const tubi = readJson(path.join(dataDir, 'tubi.json'), { titles: [] });
+  // R70: Nigerian Tubi UK films and series found through Tubi's search (data/tubi-extra.json, kept apart from the
+  // nightly tubi.json), and episode lists for Tubi series. Same rules as below: joined only on proven identity.
+  const tubiExtra = readJson(path.join(dataDir, 'tubi-extra.json'), { titles: [], episodes: {} });
+  const tubiEpisodes = tubiExtra.episodes || {};
+  const tubiKnown = new Set((tubi.titles || []).map((e) => e.tubiId));
+  const tubiAll = [...(tubi.titles || []), ...(tubiExtra.titles || []).filter((e) => !tubiKnown.has(e.tubiId))];
   const moves = readJson(path.join(dataDir, 'id-moves.json'), {});
   const names = new Set(titles.map((t) => normalizeName(t.name)));
-  for (const e of tubi.titles || []) {
+  for (const e of tubiAll) {
     const verified = e.identity?.verdict === 'same' && e.identity.titleId;
     let t = verified ? byId.get(e.identity.titleId) || byId.get(moves[e.identity.titleId]) : null;
     if (!t && e.collection !== 'nollywood_naija_tales') {
@@ -346,6 +352,9 @@ function loadData(
         sources: { all: 'Tubi UK title page' },
         imdbId: /^tt\d+$/.test(e.imdbId || '') ? e.imdbId : undefined, // Tubi's own IMDb id: Xperience requests (R69)
       };
+      if (e.type === 'series' && Array.isArray(tubiEpisodes[e.tubiId])) {
+        t.videos = tubiEpisodes[e.tubiId].map((v) => ({ season: v.season, episode: v.episode, title: v.title, minutes: v.minutes }));
+      }
       if (byId.has(t.id)) continue;
       titles.push(t);
       byId.set(t.id, t);
@@ -364,8 +373,9 @@ function loadData(
   // protection, IMDb id on Plex). They play through the Plex provider on private installs (R69); public installs see
   // the title only. Plex films that are already catalogue titles (by IMDb id) need nothing here.
   const plex = readJson(path.join(dataDir, 'plex.json'), { titles: [] });
+  const imdbHeld = new Set(titles.map((t) => t.imdbId).filter(Boolean));
   for (const e of plex.titles || []) {
-    if (e.titleId || !/^tt\d+$/.test(e.imdb || '')) continue;
+    if (e.titleId || !/^tt\d+$/.test(e.imdb || '') || imdbHeld.has(e.imdb)) continue;
     const id = `snaija-plex-${normalize(e.name).replace(/\s+/g, '-')}-${e.year}`;
     if (byId.has(id) || byId.has(e.imdb)) continue;
     const t = { id, type: 'movie', name: e.name.replace(/\b\w/g, (c) => c.toUpperCase()), aliases: [], year: e.year, languages: ['en'], category: 'film', genres: [], runtime: e.minutes ? `${e.minutes} min` : undefined, description: '', cast: [], sources: { all: 'Plex (free)' }, imdbId: e.imdb };

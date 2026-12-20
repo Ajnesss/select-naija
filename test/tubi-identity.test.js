@@ -56,6 +56,8 @@ test('uncertain matches are kept apart: never attached, reported with their iden
 
 test('every Tubi link on a catalogue film has identity "same" for that film (hand-added links aside)', () => {
   const doc = JSON.parse(fs.readFileSync(path.join(dataDir, 'tubi.json'), 'utf8'));
+  // R70: titles from the Tubi search sweep (data/tubi-extra.json) follow the same rule
+  try { doc.titles.push(...JSON.parse(fs.readFileSync(path.join(dataDir, 'tubi-extra.json'), 'utf8')).titles); } catch { /* none */ }
   const hand = new Set(JSON.parse(fs.readFileSync(path.join(dataDir, 'links.json'), 'utf8')).links.map((l) => l.id));
   let n = 0;
   for (const [tid, L] of data.linksByTitle) {
