@@ -382,6 +382,23 @@ function loadData(
     titles.push(t);
     byId.set(id, t);
   }
+
+  // Tubi and Plex titles play inside Nuvio on private installs (the providers are private-only), like FaithStream
+  // titles: mark them so private installs list them even with "other free sources" off. Only titles checked as
+  // playable (DRM-free, full length): data/tubi-extra.json "playable", and the Plex films in data/plex.json.
+  const markLive = (id, source) => {
+    const t = id && byId.get(id);
+    if (t) t.live = [...new Set([...(t.live || []), source])];
+  };
+  const tubiPlayable = new Set(tubiExtra.playable || []);
+  for (const e of tubiAll) {
+    if (!tubiPlayable.has(e.tubiId)) continue;
+    markLive(`snaija-tubi-${e.tubiId}`, 'tubi');
+    if (e.identity?.verdict === 'same') markLive(e.identity.titleId, 'tubi');
+  }
+  for (const e of plex.titles || []) {
+    markLive(e.titleId || `snaija-plex-${normalize(e.name).replace(/\s+/g, '-')}-${e.year}`, 'plex');
+  }
   // A direct Tubi page beats a Tubi search link from the JustWatch route for the same title.
   const tubiTitles = new Set(extraLinks.filter((l) => l.id.startsWith('tubi:')).map((l) => l.titleId));
   for (let i = extraLinks.length - 1; i >= 0; i--) {

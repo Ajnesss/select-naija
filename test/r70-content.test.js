@@ -53,3 +53,18 @@ test('Tubi episode pages carry every episode: the record is read by its own id, 
   assert.equal(tubi.recordFromPage(html, '999'), null);
   assert.equal(tubi.recordFromPage('<html>no state</html>', '200039807'), null);
 });
+
+test('private installs list playable Tubi and Plex titles even with "other free sources" off; public installs unchanged', () => {
+  const { isAvailable } = require('../src/catalog');
+  const now = Date.now();
+  const priv = { private: true, apps: false };
+  const pub = { private: false, apps: false };
+  for (const id of ['snaija-tubi-300000732', 'snaija-tubi-0300008372', 'snaija-plex-funke-2018', 'snaija-tubi-100025543']) {
+    const t = data.byId.get(id);
+    assert.ok(isAvailable(t, data, now, priv), `${id} listed on private installs`);
+    assert.ok(!isAvailable(t, data, now, pub), `${id} not listed on public installs (no public stream)`);
+  }
+  // A Tubi title without a checked stream stays hidden
+  const fading = data.byId.get('snaija-tubi-100022908');
+  if (fading) assert.ok(!isAvailable(fading, data, now, priv));
+});

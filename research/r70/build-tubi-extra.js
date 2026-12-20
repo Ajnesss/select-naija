@@ -77,6 +77,10 @@ for (const s of series) {
 const knownSeriesNames = new Set(tubi.titles.filter((e) => e.type === 'series').map((e) => normalize(e.name)));
 out.titles = out.titles.filter((e) => e.type !== 'series' || !knownSeriesNames.has(normalize(e.name)) || (report.seriesSkipped.push(`${e.name} (${e.tubiId}): already in tubi.json`), delete out.episodes[e.tubiId], false));
 
+// Tubi ids with a DRM-free, full-length stream from the UK, checked title by title: the R69 check of data/tubi.json
+// (research/r69/tubi-scan.json) and every title of this sweep. Private installs list these titles (data.js).
+const r69 = JSON.parse(fs.readFileSync(path.join(root, 'research', 'r69', 'tubi-scan.json'), 'utf8'));
+out.playable = [...new Set([...r69.clearHls, ...out.titles.map((e) => e.tubiId), ...Object.keys(out.episodes)])];
 fs.writeFileSync(path.join(root, 'data', 'tubi-extra.json'), `${JSON.stringify(out, null, 1)}\n`);
 fs.writeFileSync(path.join(__dirname, 'tubi-extra-report.json'), `${JSON.stringify(report, null, 1)}\n`);
 console.log(JSON.stringify({ ...report, filmsShort: report.filmsShort.length, filmsNameTaken: report.filmsNameTaken.length, notNigerian: report.filmsNotNigerian.length }, null, 1));
