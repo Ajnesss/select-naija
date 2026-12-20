@@ -237,7 +237,8 @@ function queryCatalog(type, id, extra, data, now = Date.now(), cfg = ALL) {
   const row = ROWS.find((r) => r.id === id && r.type === type);
   if (!row) return [];
   const snap = snapshot(data, now);
-  const langKey = `${cfg.langs.join('.')}|${cfg.apps === false ? 'yt' : 'all'}`;
+  // Private installs list more titles (live providers), so their rows are cached apart from public installs'.
+  const langKey = `${cfg.langs.join('.')}|${cfg.apps === false ? 'yt' : 'all'}|${cfg.private ? 'private' : 'public'}`;
   const key = `${row.id}|${extra.genre || ''}|${langKey}`;
   let list = snap.sorted.get(key);
   if (!list) {

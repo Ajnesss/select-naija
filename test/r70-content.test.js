@@ -68,3 +68,17 @@ test('private installs list playable Tubi and Plex titles even with "other free 
   const fading = data.byId.get('snaija-tubi-100022908');
   if (fading) assert.ok(!isAvailable(fading, data, now, priv));
 });
+
+test('catalogue rows: private and public installs never share a cached row (same data, either order)', () => {
+  const { queryCatalog, PAGE_SIZE } = require('../src/catalog');
+  const fresh = loadData(path.join(__dirname, '..', 'data'));
+  const cfg = (p) => ({ langs: ['en', 'yo', 'ig', 'ha', 'other'], rows: ['series'], yt: 'nuvio', apps: false, private: p });
+  const ids = (p) => { const out = []; for (let s = 0; ; s += PAGE_SIZE) { const r = queryCatalog('series', 'snaija-series', { skip: s }, fresh, 1, cfg(p)); out.push(...r.map((m) => m.id)); if (r.length < PAGE_SIZE) break; } return out; };
+  const pub1 = ids(false);
+  const priv = ids(true);
+  const pub2 = ids(false);
+  assert.ok(priv.includes('snaija-tubi-300000732'), 'Jemeji in the private series row');
+  assert.ok(!pub1.includes('snaija-tubi-300000732') && !pub2.includes('snaija-tubi-300000732'), 'not in the public row');
+  assert.deepEqual(pub1, pub2);
+  assert.ok(priv.length > pub1.length);
+});
