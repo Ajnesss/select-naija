@@ -77,7 +77,11 @@ module.exports = {
     dailymotion: {
       name: 'Dailymotion',
       // Owner-authorised channels only (DM_AUTHORISED; research/AUTHORISATIONS.md). Private installs.
-      enabled: true,
+      // OFF (20 Dec 2026): Dailymotion's stream director refuses player addresses requested by a server (403, from
+      // the same connection where a browser plays them; not cookies, headers or IPv4/IPv6). Making the server look like
+      // a browser would be getting round Dailymotion's delivery protection, so the authorised route is the owners'
+      // Partner API keys (src/resolvers/dailymotion.js, already built). Kept for reference.
+      enabled: false,
       baseUrls: ['https://www.dailymotion.com'],
       timeoutMs: 9000,
       rateLimit: 4,

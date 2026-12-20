@@ -88,7 +88,7 @@ test('Dailymotion: the owner API key route takes over when the owner supplies a 
 });
 
 test('engine: proxied providers reach Nuvio only through the pass-through, never as bare addresses', async () => {
-  const config = { engine: { ...defaults.engine, providerTimeoutMs: 3000, totalTimeoutMs: 4000 }, providers: { dailymotion: { ...defaults.providers.dailymotion, validate: false } } };
+  const config = { engine: { ...defaults.engine, providerTimeoutMs: 3000, totalTimeoutMs: 4000 }, providers: { dailymotion: { ...defaults.providers.dailymotion, enabled: true, validate: false } } };
   const f = async (url) => json(dmRecord(String(url).split('/').pop()));
   const engine = createEngine({ config, env: { DM_AUTHORISED: 'realnollywoodmovies' }, fetchImpl: f, providers: [dm] });
   const without = await engine.run({ ...POWER, private: true, requestId: POWER.id }, {});
