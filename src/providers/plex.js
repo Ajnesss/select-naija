@@ -24,7 +24,25 @@
 
 const { scoreMatch, cleanTitle } = require('../engine/matcher');
 
+const fs = require('fs');
+const path = require('path');
+
 const VOD = 'https://vod.provider.plex.tv';
+const DATA = path.join(__dirname, '..', '..', 'data');
+let known = null; // data/plex.json: Plex films already checked and tied to a catalogue title (by IMDb id)
+function knownFor(request, dataDir = DATA) {
+  if (!known || known.dir !== dataDir) {
+    let j = { titles: [] };
+    try { j = JSON.parse(fs.readFileSync(path.join(dataDir, 'plex.json'), 'utf8')); } catch { /* none */ }
+    const m = new Map();
+    for (const e of j.titles || []) {
+      if (e.titleId) m.set(e.titleId, e);
+      if (e.imdb) m.set(e.imdb, e);
+    }
+    known = { dir: dataDir, m };
+  }
+  return known.m.get(request.id) || (request.imdb && known.m.get(request.imdb)) || null;
+}
 const DISCOVER = 'https://discover.provider.plex.tv';
 const PRODUCT = 'Select Naija';
 
@@ -60,6 +78,7 @@ const sameImdb = (meta, imdb) => Boolean(imdb) && (meta?.Guid || []).some((g) =>
 
 module.exports = {
   key: 'plex',
+  knownFor,
   types: ['movie', 'series'],
   private: true,
   playable,
@@ -75,9 +94,11 @@ module.exports = {
     const series = request.type === 'series';
     const want = { name: request.name, aliases: request.aliases, year: request.year };
 
-    // 1. Plex's free titles for the name (discover search, AVOD only).
+    // 1. A Plex film already checked for this title (data/plex.json), else Plex's free titles for the name.
     const found = new Map();
-    for (const q of [request.name, ...(request.aliases || [])].filter(Boolean).slice(0, 3)) {
+    const pinned = series ? null : knownFor(request, env.SELECT_NAIJA_DATA_DIR || DATA);
+    if (pinned) { found.set(pinned.ratingKey, { ratingKey: pinned.ratingKey, title: pinned.name, year: pinned.year, score: 2, pinned: true }); ctx.log(`known Plex film ${pinned.ratingKey}`); }
+    for (const q of (pinned ? [] : [request.name, ...(request.aliases || [])]).filter(Boolean).slice(0, 3)) {
       const url = `${DISCOVER}/library/search?query=${encodeURIComponent(cleanTitle(q))}&limit=20&searchTypes=${series ? 'tv' : 'movies'}&searchProviders=discover,plexAVOD&includeMetadata=1`;
       const d = await get(url);
       ctx.log(`search "${q}"`);
@@ -98,7 +119,7 @@ module.exports = {
     for (const hit of hits) {
       const item = ((await get(`${VOD}/library/metadata/${hit.ratingKey}`)) || {}).Metadata?.[0];
       if (!item) continue;
-      const byId = sameImdb(item, request.imdb);
+      const byId = sameImdb(item, request.imdb) || (hit.pinned && sameImdb(item, pinned.imdb));
       if (request.imdb && (item.Guid || []).some((g) => /^imdb:\/\//.test(g.id)) && !byId) { ctx.log(`${item.title}: Plex record is another IMDb title`); continue; }
       let target = item;
       if (series) {

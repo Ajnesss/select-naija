@@ -51,8 +51,8 @@ module.exports = {
     },
     plex: {
       name: 'Plex (free)',
-      // OFF until Plex gives written permission (its terms make content non-transferable). See src/providers/plex.js.
-      enabled: false,
+      // Authorised by Plex (research/AUTHORISATIONS.md). Runs only with PLEX_TOKEN and PLEX_AUTHORISED set; private installs.
+      enabled: true,
       baseUrls: ['https://vod.provider.plex.tv'],
       timeoutMs: 7000,
       rateLimit: 2,
@@ -60,6 +60,34 @@ module.exports = {
       auth: { token: 'PLEX_TOKEN', permission: 'PLEX_AUTHORISED' },
       cacheHours: 6,
       validate: true, // playlist → variant → segments checked, and the running time measured for name matches
+    },
+    tubi: {
+      name: 'Tubi UK',
+      // Authorised by Tubi (research/AUTHORISATIONS.md). Runs only with TUBI_AUTHORISED set; private installs.
+      enabled: true,
+      baseUrls: ['https://tubitv.com'],
+      timeoutMs: 9000,
+      rateLimit: 2,
+      headers: {},
+      auth: { permission: 'TUBI_AUTHORISED' },
+      cacheHours: 6,
+      relay: true, // stream tokens last ~7 days; Continue Watching gets a renewed address
+      validate: true,
+    },
+    dailymotion: {
+      name: 'Dailymotion',
+      // Owner-authorised channels only (DM_AUTHORISED; research/AUTHORISATIONS.md). Private installs.
+      enabled: true,
+      baseUrls: ['https://www.dailymotion.com'],
+      timeoutMs: 9000,
+      rateLimit: 4,
+      headers: {},
+      auth: { permission: 'DM_AUTHORISED' },
+      cacheHours: 1,
+      relay: true, // player addresses are short-lived
+      proxy: true, // and only play from the connection that asked: passed through this server (src/engine/hlsproxy.js)
+      proxyHosts: ['.dailymotion.com', '.dmcdn.net', '.dailymotion.net'],
+      validate: true,
     },
     template: {
       name: 'Template',

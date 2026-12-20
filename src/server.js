@@ -8,6 +8,7 @@ const { buildStreams } = require('./streams');
 const { DEFAULT, decodeConfig, configurePage } = require('./config');
 const { createEngine } = require('./engine');
 const { createRelay } = require('./engine/relay');
+const { createHlsProxy } = require('./engine/hlsproxy');
 const pkg = require('../package.json');
 
 const RELOAD_MS = 10 * 60 * 1000;
@@ -83,6 +84,9 @@ function createServer(options = {}) {
   const isPrivateInstall = (cfg) => Boolean(privateKey && privateKey.length >= 16 && cfg.k === privateKey);
   // Expired-link relay for live providers whose links lapse (src/engine/relay.js); only where private installs exist.
   const relay = engine ? createRelay({ secret: privateKey }) : null;
+  // HLS pass-through for providers whose addresses only play from this server (config `proxy: true`); same key.
+  const proxyHosts = engine ? [...new Set(Object.values(engine.settings).filter((x) => x?.proxy).flatMap((x) => x.proxyHosts || []))] : [];
+  const proxy = engine && proxyHosts.length ? createHlsProxy({ secret: privateKey, hosts: proxyHosts, fetchImpl: fetchImpl || fetch }) : null;
   let data = loadData(dataDir);
   let loadedAt = new Date().toISOString();
 
@@ -117,6 +121,10 @@ function createServer(options = {}) {
       if (req.method === 'OPTIONS') return send(res, 204, {});
       const url = new URL(req.url, 'http://localhost');
       // Relay link of a live provider stream: look the stream up again and send the player to its current address.
+      if (url.pathname.startsWith('/p/')) {
+        if (!proxy) { res.writeHead(404, { 'content-type': 'text/plain' }); return res.end('not found'); }
+        return await proxy.handle(req, res, url.pathname, `${req.headers['x-forwarded-proto'] || 'https'}://${req.headers['x-forwarded-host'] || req.headers.host}`);
+      }
       if (url.pathname.startsWith('/r/')) {
         const plain = (status, text) => { res.writeHead(status, { 'content-type': 'text/plain; charset=utf-8', 'access-control-allow-origin': '*', 'cache-control': 'no-store' }); res.end(text); };
         if (!relay) return plain(404, 'not found');
@@ -124,7 +132,9 @@ function createServer(options = {}) {
         if (error) return plain(error === 'expired' ? 410 : 403, error === 'expired' ? 'link expired: pick the stream again in Nuvio' : 'bad link');
         const fresh = await engine.refresh(job, { data, tmdbApiKey }).catch(() => null);
         if (!fresh) return plain(502, 'the provider did not issue a playback link right now');
-        res.writeHead(302, { location: fresh, 'access-control-allow-origin': '*', 'cache-control': 'no-store' });
+        const location = engine.settings[job.p]?.proxy ? (proxy ? proxy.link(`${req.headers['x-forwarded-proto'] || 'https'}://${req.headers['x-forwarded-host'] || req.headers.host}`, fresh) : null) : fresh;
+        if (!location) return plain(502, 'pass-through not available');
+        res.writeHead(302, { location, 'access-control-allow-origin': '*', 'cache-control': 'no-store' });
         return res.end();
       }
       let rawParts = url.pathname.replace(/^\/+/, '').replace(/\.json$/, '').split('/');
@@ -170,7 +180,7 @@ function createServer(options = {}) {
       if (parts[0] === 'stream' && parts.length === 3) {
         const [catalogue, live] = await Promise.all([
           buildStreams(parts[1], parts[2], data, { tmdbApiKey, fetchImpl, youtube: cfg.yt, apps: cfg.apps === true, fallback: false }),
-          engine ? engine.streamsFor(parts[1], parts[2], { data, tmdbApiKey, private: cfg.private === true, relayLink: relay ? (job) => relay.link(origin, job) : null }) : [],
+          engine ? engine.streamsFor(parts[1], parts[2], { data, tmdbApiKey, private: cfg.private === true, relayLink: relay ? (job) => relay.link(origin, job) : null, proxyLink: proxy ? (u, h) => proxy.link(origin, u, h) : null }) : [],
         ]);
         // Streams that play in Nuvio first (catalogue, then live providers), links that open elsewhere last.
         const plays = (s) => Boolean(s.url || s.ytId);
@@ -200,6 +210,14 @@ function createServer(options = {}) {
 if (require.main === module) {
   const port = Number(process.env.PORT) || 8100;
   const host = process.env.HOST || '127.0.0.1';
+  // A Plex link made with scripts/plex-link.js on this machine (token file, mode 600) when PLEX_TOKEN is not set.
+  if (!process.env.PLEX_TOKEN) {
+    try {
+      const f = require('path').join(process.env.STATE_DIR || require('path').join(require('os').homedir(), '.select-naija'), 'plex.json');
+      const st = JSON.parse(require('fs').readFileSync(f, 'utf8'));
+      if (st.token) { process.env.PLEX_TOKEN = st.token; process.env.PLEX_CLIENT_ID = process.env.PLEX_CLIENT_ID || st.clientId; console.log('Plex: using the account linked on this machine'); }
+    } catch { /* not linked here */ }
+  }
   createServer().listen(port, host, () => console.log(`Select Naija ${pkg.version} on http://${host}:${port}`));
 }
 

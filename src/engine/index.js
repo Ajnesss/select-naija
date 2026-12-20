@@ -173,8 +173,15 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
     // Providers whose links expire (config `relay: true`) are handed to Nuvio as relay links (src/engine/relay.js)
     // when the caller can make them; copies, so the cached report keeps the provider's own addresses.
     const viaRelay = (res) => (opts.relayLink && settings[res.provider]?.relay && res.relayKey && request.requestId
-      ? { ...res, url: opts.relayLink({ p: res.provider, t: request.type, i: request.requestId, k: res.relayKey }) } : res);
-    const streams = finalize(reports.flatMap((r) => r.results.map((res) => build(viaRelay(res)))));
+      ? { ...res, url: opts.relayLink({ p: res.provider, t: request.type, i: request.requestId, k: res.relayKey }), relayed: true } : res);
+    // Providers whose addresses only play from the connection that asked (config `proxy: true`) reach Nuvio through
+    // this server's HLS pass-through (src/engine/hlsproxy.js), private installs only. A relayed stream is wrapped
+    // when the relay answers instead (server.js), so its renewed address is passed through too.
+    const viaProxy = (res) => (settings[res.provider]?.proxy && opts.proxyLink && !res.relayed
+      ? { ...res, url: opts.proxyLink(res.url, res.headers), headers: undefined } : res);
+    const streams = finalize(reports.flatMap((r) => r.results
+      .filter((res) => !settings[res.provider]?.proxy || opts.proxyLink) // proxied sources cannot play without it
+      .map((res) => build(viaProxy(viaRelay(res))))));
     return { streams, reports };
   }
 
@@ -212,14 +219,14 @@ function createEngine({ config = defaults, env = process.env, fetchImpl = fetch,
   }
 
   /** For the addon: Nuvio's (type, id) → stream objects. Never throws; capped by totalTimeoutMs. */
-  async function streamsFor(type, id, { data, tmdbApiKey, private: isPrivate = false, relayLink = null } = {}) {
+  async function streamsFor(type, id, { data, tmdbApiKey, private: isPrivate = false, relayLink = null, proxyLink = null } = {}) {
     if (!mods.length) return [];
     try {
       return await withTimeout((async () => {
         const request = await resolveRequest(type, id, { data, fetchImpl, tmdbApiKey });
         // Select Naija answers only for titles in its own (Nigerian) catalogue.
         if (!request || request.source !== 'catalogue') return [];
-        return (await run({ ...request, private: isPrivate, requestId: id }, { relayLink: isPrivate ? relayLink : null })).streams;
+        return (await run({ ...request, private: isPrivate, requestId: id }, { relayLink: isPrivate ? relayLink : null, proxyLink: isPrivate ? proxyLink : null })).streams;
       })(), engineCfg.totalTimeoutMs, 'live providers');
     } catch (err) {
       console.error(`[providers] ${type}/${id}: ${err.message}`);

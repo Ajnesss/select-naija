@@ -31,50 +31,46 @@ resolvers). Those are excluded here.
 4. **Open JSON feeds with plain HLS (dailyme/wedotv pattern).** No Nollywood distributor found publishing one. Fawesome and Tubi have feeds only for partners, so it is a permission route.
 5. **Audio-track language check.** Plex exposes audio language in metadata, which is used. A general HLS check can be added if a multi-audio source appears.
 
-## 3. Integrations built in R69
+## 3. Integrations built in R69 (revised 20 Dec 2026: permission obtained, research/AUTHORISATIONS.md)
 
-`src/providers/plex.js`: a private-installs-only provider, **off** in config/providers.js. It needs PLEX_TOKEN (the owner's
-own account, linked by PIN) **and** PLEX_AUTHORISED (a reference to Plex's written permission). Without both, the engine
-skips it and no request reaches Plex.
+All three run on private installs only, each gated by its permission variable, and keep every existing check:
+- engine timeouts, pausing and the negative cache;
+- validation of playlist → variant → pieces;
+- identity by provider id (or running time for name matches);
+- the relay for expiring links.
 
-- Search: discover.provider.plex.tv, Plex's free titles only.
-- Record: vod.provider.plex.tv/library/metadata. A different IMDb id is rejected; an id match counts as identity `id`; otherwise it is a name match that the engine keeps only if the measured running time agrees.
-- Series: season, then episode children.
-- Playback: the HLS Part URL is given to Nuvio with the token as a request header to Plex only, never in the address. There is no relay, so the video comes straight to the viewer's own UK connection (Plex free titles vary by region).
-- Engine validation (playlist → variant → segments) stays on.
+| Source | Code | How it plays in Nuvio | Live evidence (UK, built-in browser, 20 Dec 2026) |
+| --- | --- | --- | --- |
+| Plex free | `src/providers/plex.js` (+ `data/plex.json`, `scripts/plex-link.js`) | Plex's HLS master with the linked token as a request header; pieces from Plex's CDN | Link flow completed (account approved "Select Naija"). Obidike: drm:false, IMDb tt23134206, 1,106 pieces = 1h50m40s, up to 1280×714, no encryption key, pieces 200 |
+| Tubi UK | `src/providers/tubi.js` | Tubi's plain HLS (token valid ~7 days, plays anywhere), renewed through the relay | 190 of 209 catalogue Tubi films have DRM-free HLS now (168 at 720p); every stream length matches the listed running time. Gwoza: 1,603 pieces = 1h54m29s, no key |
+| Dailymotion (owner-authorised channels) | `src/providers/dailymotion.js` + `src/engine/hlsproxy.js` (from Select DE's stream.js) | Player record → HLS address (locked to the asking connection) → passed through this server under signed /p/ links; whole films only, parts in order | Power Parade part 1 (Extra Nolly TV): protected_delivery false, 1,140 pieces = 57 min, no key, pieces 200. Sample of 100 catalogue films: see research/r69/dm-sample.json |
 
-`scripts/plex-link.js`: Plex's official PIN flow. The owner signs in on plex.tv himself, and the token is saved mode 600 and never printed.
+Catalogue additions:
+- Obidike (2022) is a new title, `snaija-plex-obidike-2022`.
+- 79 new IMDb aliases mean Xperience's IMDb requests reach the Tubi and Plex films, as FaithStream titles already did.
 
-Tests: `test/plex-provider.test.js` (7). Off and skipped without permission; drm:true rejected; token never in the URL; a
-different IMDb id is rejected; a name match is flagged for the runtime check; correct episode; a Plex outage leaves other
-providers working; public installs never reach Plex.
+Fawesome: not built. From the UK its site API returned no categories and no Nigerian titles. Its access method is
+recorded as an open item in research/AUTHORISATIONS.md.
 
-**Playback proof:** not run live. Plex's terms ("shall not … use the Plex Solution to create any service … that performs
-substantially the same functionality"; content "non-transferable") mean linking and playing through Select Naija before
-Plex agrees would breach them, so the proof is the stubbed contract tests. Live proof is step 1 after permission:
-`node scripts/plex-link.js start` → approve → `finish` → run one known free title (e.g. Obidike, 2022, shown "Watch Free"
-on watch.plex.tv in the UK) through `/debug` on a private install.
+## 4. New complete titles playable in Nuvio (private installs, once the variables are set)
 
-## 4. New complete titles
+- Tubi UK: 189 catalogue films (DRM-free, full length).
+- Plex: 21 films. 17 are a second source for Tubi films; 4 are Plex-only (Obidike, Oath Keepers, Love Me a Little
+  More, Butterflies). In total, Tubi and Plex give 193 complete films.
+- Dailymotion: up to 1,511 catalogue films (2,949 parts) from Extra Nolly TV and YORUBAWOOD. Each film is checked
+  part by part at play time; the sampled availability is in research/r69/dm-sample.json.
+- R67, still waiting for deployment approval: 52 + 26 episodes and Keleke.
 
-R69 adds **0** new playable films or episodes; it is infrastructure that waits on permission. Already built and awaiting
-deployment approval: R67, with 79 additions (Darasi 52 episodes, Wani Dare 26 episodes, Keleke 1 film in 2 parts).
-Gate vs production f265b6b: 18,500 → 18,503 titles, 0 changed, 0 removed.
+## 5. Still technically needed (no further permission requests)
 
-## 5. Permissions needed
-
-| Who | What | Unlocks |
-|---|---|---|
-| Plex (partnerships / legal) | Written OK for a private household addon to play Plex free drm:false titles through the owner's own linked account | Plex's free Nollywood titles (count unknown until linked; they need a token to list) |
-| Extra Nolly TV (Dailymotion "realnollywoodmovies") | A Dailymotion Private API key with "Generate Stream URLs" | Their Dailymotion catalogue via the built, tested owner resolver |
-| iBAKATV / YORUBAWOOD (Dailymotion "yorubaplay", "yorubahood") | Same | Same |
-| NollyExtra (Dailymotion) | Same | Same |
-| Tubi (Fox) content/partner team | A partner feed or written OK | Free Nollywood titles on Tubi UK (e.g. Ada Omo Daddy) |
-| Fawesome (Future Today) | A partner feed or written OK | Their free Nollywood catalogue |
-
-Draft messages are in the chat reply for the owner to approve. None has been sent.
+See research/AUTHORISATIONS.md:
+- PLEX_TOKEN on the server;
+- UK_EDGE_URL and UK_EDGE_TOKEN on the server (Tubi UK lists titles only to UK connections);
+- DM_AUTHORISED;
+- the written authorisation records and their scope (outside-player playback, adverts);
+- NollyExtra's catalogue import;
+- Fawesome's access method.
 
 ## 6. Tests
 
-337/337 pass (330 before + 7 Plex). The production content gate is unchanged apart from R67's 3 titles. The manifest is
-identical, FaithStream is untouched, and the relay, IDs and redirects are unchanged.
+See the R69 report. Production is untouched: nothing pushed, merged or deployed.

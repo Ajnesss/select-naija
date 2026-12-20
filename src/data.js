@@ -344,6 +344,7 @@ function loadData(
         poster: e.poster,
         background: e.background,
         sources: { all: 'Tubi UK title page' },
+        imdbId: /^tt\d+$/.test(e.imdbId || '') ? e.imdbId : undefined, // Tubi's own IMDb id: Xperience requests (R69)
       };
       if (byId.has(t.id)) continue;
       titles.push(t);
@@ -357,6 +358,19 @@ function loadData(
       url: `https://tubitv.com/${e.type === 'series' ? 'series' : 'movies'}/${e.tubiId}`,
       expectTitle: e.name,
     });
+  }
+
+  // Plex's free Nigerian films not otherwise in the catalogue (data/plex.json, checked from the UK: no copy
+  // protection, IMDb id on Plex). They play through the Plex provider on private installs (R69); public installs see
+  // the title only. Plex films that are already catalogue titles (by IMDb id) need nothing here.
+  const plex = readJson(path.join(dataDir, 'plex.json'), { titles: [] });
+  for (const e of plex.titles || []) {
+    if (e.titleId || !/^tt\d+$/.test(e.imdb || '')) continue;
+    const id = `snaija-plex-${normalize(e.name).replace(/\s+/g, '-')}-${e.year}`;
+    if (byId.has(id) || byId.has(e.imdb)) continue;
+    const t = { id, type: 'movie', name: e.name.replace(/\b\w/g, (c) => c.toUpperCase()), aliases: [], year: e.year, languages: ['en'], category: 'film', genres: [], runtime: e.minutes ? `${e.minutes} min` : undefined, description: '', cast: [], sources: { all: 'Plex (free)' }, imdbId: e.imdb };
+    titles.push(t);
+    byId.set(id, t);
   }
   // A direct Tubi page beats a Tubi search link from the JustWatch route for the same title.
   const tubiTitles = new Set(extraLinks.filter((l) => l.id.startsWith('tubi:')).map((l) => l.titleId));
@@ -522,7 +536,7 @@ function loadData(
     // A live-provider title whose IMDb ID was confirmed at discovery (e.g. FaithStream's "SIMS 1" = tt11953834) answers
     // Nuvio requests made with that IMDb ID from other catalogues, unless a title of ours already has that ID.
     for (const t of titles) {
-      if (t.id.startsWith('snaija-fs-') && /^tt\d+$/.test(t.imdbId || '') && !byId.has(t.imdbId) && !alias.has(t.imdbId)) alias.set(t.imdbId, t.id);
+      if (/^snaija-(fs|tubi|plex)-/.test(t.id) && /^tt\d+$/.test(t.imdbId || '') && !byId.has(t.imdbId) && !alias.has(t.imdbId)) alias.set(t.imdbId, t.id);
     }
     for (const [k] of alias) { let v = alias.get(k); const seen = new Set([k]); while (alias.has(v) && !seen.has(v)) { seen.add(v); v = alias.get(v); } alias.set(k, v); }
     if (alias.size) {

@@ -34,8 +34,8 @@ const ctxFor = (env, fetchImpl, steps = []) => ({
 });
 const req = { type: 'movie', name: 'Obidike', year: 2022, aliases: [], imdb: 'tt22222222' };
 
-test('Plex is off in the shipped config and skipped without the permission reference', async () => {
-  assert.equal(defaults.providers.plex.enabled, false);
+test('Plex is skipped without the permission reference (shipped enabled, gated by PLEX_TOKEN + PLEX_AUTHORISED)', async () => {
+  assert.equal(defaults.providers.plex.enabled, true);
   assert.deepEqual(defaults.providers.plex.auth, { token: 'PLEX_TOKEN', permission: 'PLEX_AUTHORISED' });
   const log = [];
   const out = await plex.resolve(req, ctxFor({ PLEX_TOKEN: 'tok' }, plexStub({ log })));

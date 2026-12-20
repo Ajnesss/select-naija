@@ -10,8 +10,9 @@
    ],
    "approved": true,
    "why": "Dailymotion-verified partner channel; 5,800+ Nollywood films published free by the channel.",
-   "ownerAuthorised": false,
-   "credentialsEnv": "DM_REALNOLLYWOODMOVIES"
+   "ownerAuthorised": true,
+   "credentialsEnv": "DM_REALNOLLYWOODMOVIES",
+   "authorisation": "research/AUTHORISATIONS.md"
   },
   {
    "platform": "dailymotion",
@@ -22,8 +23,9 @@
    ],
    "approved": true,
    "why": "Dailymotion-verified; official channel of distributor iBAKATV.",
-   "ownerAuthorised": false,
-   "credentialsEnv": "DM_YORUBAPLAY"
+   "ownerAuthorised": true,
+   "credentialsEnv": "DM_YORUBAPLAY",
+   "authorisation": "research/AUTHORISATIONS.md"
   },
   {
    "platform": "dailymotion",
@@ -46,8 +48,9 @@
    ],
    "approved": false,
    "why": "Partner but not verified; mixed uploads (music, episodes).",
-   "ownerAuthorised": false,
-   "credentialsEnv": "DM_NOLLYEXTRA"
+   "ownerAuthorised": true,
+   "credentialsEnv": "DM_NOLLYEXTRA",
+   "authorisation": "research/AUTHORISATIONS.md"
   },
   {
    "platform": "youtube",
