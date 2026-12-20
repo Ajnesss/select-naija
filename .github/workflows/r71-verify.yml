@@ -1,0 +1,23 @@
+name: R71 production check (branch only, one-off)
+# Runs only on a push to the r71-verify branch. Reads production; commits nothing.
+on:
+  push:
+    branches: [r71-verify]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Full test suite on the deployed commit's code
+        run: node --test test/*.test.js 2>&1 | tail -12
+      - name: Production checks
+        env:
+          UK_EDGE_URL: https://select-naija-uk-edge.vercel.app
+          UK_EDGE_TOKEN: ${{ secrets.UK_EDGE_TOKEN }}
+        run: node research/r71/verify/verify-production.js
