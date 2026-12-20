@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T15:12:02.990Z",
+ "generatedAt": "2026-12-20T15:23:40.226Z",
  "titles": {
   "snaija-yt-japa-2023": {
    "tmdbId": 1267757,
@@ -612,6 +612,27 @@
    "evidence": [],
    "conflicts": []
   },
+  "snaija-yt-men-in-love-2026": {
+   "tmdbId": 437195,
+   "key": "movie|men in love|2026",
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: Kanayo O. Kanayo, Hafiz Oyetoro, Chioma Okafor; TMDB: John Dumelo, Tonto Dikeh, Muna Obiekwe)",
+    "running time 141 min on TMDB, 97 min uploaded"
+   ]
+  },
+  "snaija-yt-our-husband-2025": {
+   "tmdbId": 454701,
+   "key": "movie|our husband|2025",
+   "verdict": "different",
+   "confidence": "high",
+   "evidence": [],
+   "conflicts": [
+    "credited casts share no one (upload: Kanayo O. Kanayo, Iyabo Ojo, Jennifer Eliogu; TMDB: Mercy Johnson, Emem Ufot, Ada Ameh)"
+   ]
+  },
   "snaija-yt-iyalode-2026": {
    "tmdbId": 1514507,
    "key": "movie|iyalode|2026",
@@ -832,6 +853,16 @@
    "conflicts": [
     "TMDB release 2025-03-15 is after the upload (2024-03-01)"
    ]
+  },
+  "snaija-yt-excess-luggage-2017": {
+   "tmdbId": 1007859,
+   "key": "movie|exces luggage|2017",
+   "verdict": "same",
+   "confidence": "high",
+   "evidence": [
+    "credited on both: Shaffy Bello, Queen Nwokoye, Ik Ogbonna"
+   ],
+   "conflicts": []
   },
   "snaija-dm-fight-for-freedom-2018": {
    "tmdbId": 1444007,
