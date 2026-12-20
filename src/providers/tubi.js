@@ -7,8 +7,8 @@
 // scripts/discover-tubi.js), tied to a catalogue title by Tubi id (snaija-tubi-<id>) or by scripts/tubi-identity.js
 // ("same": IMDb id, credited people or synopsis). No title search, so no wrong-film risk: identity is 'id'.
 //
-// How: Tubi's title content record (tubitv.com/oz/videos/<id>/content, the record its web player reads) lists the
-// streams. Only plain HLS without a licence server is used (hlsv6, else hlsv3); anything with DRM is left out.
+// How: the public title page (tubitv.com/movies/<id>, as served to any UK visitor without signing in) carries the
+// title's stream list (research/SOURCES.md, 12 Nov 2026). Only plain HLS without a licence server is used (hlsv6, else hlsv3); anything with DRM is left out.
 // Tubi UK titles are only listed to UK connections, so the record is read through the London check point
 // (uk-edge/, UK_EDGE_URL + UK_EDGE_TOKEN) or, on a server/laptop in the UK, directly with TUBI_DIRECT=1. The
 // stream address it returns carries a token valid about 7 days and plays from any connection (tested 12 Nov and
@@ -46,6 +46,37 @@ function tokenExpiry(url) {
   } catch { return null; }
 }
 
+/** The title's own record ({ duration, video_resources }) from a Tubi title page, or null. */
+function recordFromPage(html, tubiId) {
+  const text = String(html || '');
+  let best = null;
+  for (let i = text.indexOf('"video_resources":'); i !== -1; i = text.indexOf('"video_resources":', i + 1)) {
+    const start = text.indexOf('[', i);
+    let depth = 0;
+    let end = -1;
+    let inStr = false;
+    for (let k = start; k < text.length; k++) {
+      const c = text[k];
+      if (inStr) { if (c === '\\') k++; else if (c === '"') inStr = false; continue; }
+      if (c === '"') inStr = true;
+      else if (c === '[') depth++;
+      else if (c === ']') { depth--; if (depth === 0) { end = k; break; } }
+    }
+    if (end === -1) break;
+    let list;
+    try { list = JSON.parse(text.slice(start, end + 1)); } catch { continue; }
+    if (!list.length) continue;
+    // The record holding this list: nearest "id":"<tubiId>" before it (related titles have their own ids).
+    const before = text.slice(Math.max(0, i - 20000), i);
+    const ids = [...before.matchAll(/"id":"(\d+)"/g)].map((m) => m[1]);
+    const own = ids.length && ids[ids.length - 1] === String(tubiId);
+    const rec = { video_resources: list, duration: list[0]?.manifest?.duration || null };
+    if (own) return rec;
+    if (!best) best = rec;
+  }
+  return best && String(text).includes(`"id":"${tubiId}"`) ? best : null;
+}
+
 /** The best stream without DRM from a Tubi content record, or null. */
 function pickStream(record) {
   const clear = (record?.video_resources || []).filter((r) => !r.license_server && /^hls/.test(r.type || '') && r.manifest?.url);
@@ -62,6 +93,7 @@ module.exports = {
   types: ['movie'],
   private: true,
   pickStream,
+  recordFromPage,
   tokenExpiry,
   loadIndex,
 
@@ -69,16 +101,18 @@ module.exports = {
     const { client, env } = ctx;
     const entry = loadIndex(env.SELECT_NAIJA_DATA_DIR || DATA).byTitle.get(request.id);
     if (!entry || entry.type !== 'movie') { ctx.log('not a Tubi UK title in the catalogue'); return []; }
-    const record = `https://tubitv.com/oz/videos/${encodeURIComponent(entry.tubiId)}/content?video_resources[]=hlsv6&video_resources[]=hlsv3`;
-    let j;
+    // The public title page (what any UK visitor's browser receives, no sign-in) carries the title's stream list.
+    const page = `https://tubitv.com/movies/${encodeURIComponent(entry.tubiId)}`;
+    let html;
     if (env.UK_EDGE_URL && env.UK_EDGE_TOKEN) {
-      j = await client.getJson(`${env.UK_EDGE_URL.replace(/\/$/, '')}/api/fetch?url=${encodeURIComponent(record)}`, { headers: { 'x-select-naija-token': env.UK_EDGE_TOKEN } });
+      html = await client.getText(`${env.UK_EDGE_URL.replace(/\/$/, '')}/api/fetch?url=${encodeURIComponent(page)}`, { headers: { 'x-select-naija-token': env.UK_EDGE_TOKEN } });
     } else if (env.TUBI_DIRECT === '1') {
-      j = await client.getJson(record);
+      html = await client.getText(page);
     } else {
       ctx.log('needs UK_EDGE_URL + UK_EDGE_TOKEN (London check point) or TUBI_DIRECT=1 on a UK connection');
       return [];
     }
+    const j = recordFromPage(html, entry.tubiId);
     ctx.log(`Tubi ${entry.tubiId}: ${(j?.video_resources || []).length} stream(s)`);
     const s = pickStream(j);
     if (!s) { ctx.log('no stream without DRM'); return []; }

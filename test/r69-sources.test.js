@@ -18,13 +18,18 @@ const { loadData } = require('../src/data');
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
 const ctxFor = (env, fetchImpl, steps = []) => ({
   env, log: (s) => steps.push(s), match: () => {},
-  client: { getJson: async (url, opts) => { const r = await fetchImpl(url, opts); if (!r.ok) { const e = new Error(`HTTP ${r.status}`); e.status = r.status; throw e; } return r.json(); } },
+  client: {
+    getJson: async (url, opts) => { const r = await fetchImpl(url, opts); if (!r.ok) { const e = new Error(`HTTP ${r.status}`); e.status = r.status; throw e; } return r.json(); },
+    getText: async (url, opts) => { const r = await fetchImpl(url, opts); if (!r.ok) { const e = new Error(`HTTP ${r.status}`); e.status = r.status; throw e; } return r.text(); },
+  },
 });
 const jwt = (exp) => `e30.${Buffer.from(JSON.stringify({ exp })).toString('base64url')}.sig`;
 
 // ---------- Tubi ----------
 const GWOZA = { id: 'snaija-tubi-100047943', type: 'movie', name: 'Gwoza', year: 2025, minutes: 114 };
-const tubiRecord = (resources) => ({ duration: 6869, country: 'Nigeria', video_resources: resources });
+// Shaped like the public title page: the title's record (id, then video_resources) inside the page's data, plus a
+// related title with its own id and streams that must not be picked.
+const tubiRecord = (resources) => new Response(`<html><script>window.__data={"video":{"byId":{"100047943":{"id":"100047943","title":"Gwoza","duration":6869,"video_resources":${JSON.stringify(resources).replace(/\//g, '\\u002F')}},"555":{"id":"555","video_resources":[{"type":"hlsv6","manifest":{"url":"https://nc-cf.tubi.video/other.m3u8","duration":60}}]}}}}</script></html>`, { headers: { 'content-type': 'text/html' } });
 const CLEAR = { type: 'hlsv6', resolution: 'VIDEO_RESOLUTION_720P', manifest: { url: `https://nc-aka.tubi.video/x/ch4heto5lp.m3u8?token=${jwt(1798326000)}`, duration: 6869 } };
 const DRM = { type: 'hlsv6_widevine_nonclearlead', license_server: { url: 'https://lic.example' }, resolution: 'VIDEO_RESOLUTION_1080P', manifest: { url: 'https://nc-aka.tubi.video/drm.m3u8', duration: 6869 } };
 
@@ -35,10 +40,10 @@ test('Tubi: off without TUBI_AUTHORISED in the shipped config', () => {
 
 test('Tubi: a catalogue Tubi film resolves through the London check point to its DRM-free stream, by id', async () => {
   const seen = [];
-  const f = async (url, opts) => { seen.push({ url: String(url), token: opts?.headers?.['x-select-naija-token'] }); return json(tubiRecord([DRM, CLEAR])); };
+  const f = async (url, opts) => { seen.push({ url: String(url), token: opts?.headers?.['x-select-naija-token'] }); return tubiRecord([DRM, CLEAR]); };
   const [r, ...rest] = await tubi.resolve(GWOZA, ctxFor({ TUBI_AUTHORISED: 'ref', UK_EDGE_URL: 'https://edge.example', UK_EDGE_TOKEN: 'secret' }, f));
   assert.equal(rest.length, 0);
-  assert.ok(seen[0].url.startsWith('https://edge.example/api/fetch?url=https%3A%2F%2Ftubitv.com%2Foz%2Fvideos%2F100047943%2Fcontent'));
+  assert.equal(seen[0].url, 'https://edge.example/api/fetch?url=https%3A%2F%2Ftubitv.com%2Fmovies%2F100047943');
   assert.equal(seen[0].token, 'secret');
   assert.equal(r.url, CLEAR.manifest.url);
   assert.equal(r.identity, 'id');
@@ -48,11 +53,11 @@ test('Tubi: a catalogue Tubi film resolves through the London check point to its
 
 test('Tubi: DRM-only, wrong length, unknown title or no UK route → nothing', async () => {
   const env = { TUBI_AUTHORISED: 'ref', TUBI_DIRECT: '1' };
-  assert.deepEqual(await tubi.resolve(GWOZA, ctxFor(env, async () => json(tubiRecord([DRM])))), []);
-  assert.deepEqual(await tubi.resolve({ ...GWOZA, minutes: 60 }, ctxFor(env, async () => json(tubiRecord([CLEAR])))), []);
-  assert.deepEqual(await tubi.resolve({ ...GWOZA, id: 'tt0000001' }, ctxFor(env, async () => json(tubiRecord([CLEAR])))), []);
+  assert.deepEqual(await tubi.resolve(GWOZA, ctxFor(env, async () => (tubiRecord([DRM])))), []);
+  assert.deepEqual(await tubi.resolve({ ...GWOZA, minutes: 60 }, ctxFor(env, async () => (tubiRecord([CLEAR])))), []);
+  assert.deepEqual(await tubi.resolve({ ...GWOZA, id: 'tt0000001' }, ctxFor(env, async () => (tubiRecord([CLEAR])))), []);
   const steps = [];
-  assert.deepEqual(await tubi.resolve(GWOZA, ctxFor({ TUBI_AUTHORISED: 'ref' }, async () => json(tubiRecord([CLEAR])), steps)), []);
+  assert.deepEqual(await tubi.resolve(GWOZA, ctxFor({ TUBI_AUTHORISED: 'ref' }, async () => (tubiRecord([CLEAR])), steps)), []);
   assert.ok(steps.some((s) => /UK_EDGE_URL/.test(s)));
 });
 
