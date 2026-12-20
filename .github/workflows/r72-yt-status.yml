@@ -1,0 +1,19 @@
+name: R72 YouTube status research (branch only, one-off)
+# Runs only on a push to r72-yt-status. Reads the YouTube Data API; commits nothing.
+on:
+  push:
+    branches: [r72-yt-status]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node research/r72/yt-status.js
