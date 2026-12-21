@@ -1,31 +1,33 @@
 {
-  "generatedAt": "2026-12-19T10:14:02.737Z",
+  "generatedAt": "2026-12-21T12:11:35.177Z",
   "providers": [
     "archive",
     "commons",
-    "faithstream"
+    "faithstream",
+    "plex",
+    "tubi"
   ],
   "coverage": [
     {
       "provider": "archive",
       "titles": 200,
-      "matchedQuery": 447,
+      "matchedQuery": 448,
       "sample": [
-        "2022-10-09 - BTWRLM493 - Politically Economic Nuking (2022) — CC BY-NC-SA 4.0",
-        "2023-10-08 - BTWRLM545 - Revenge Appropriations (2023) — CC BY-NC-SA 4.0",
-        "ODINT NIGERIA Government Passive Reconnaissance 2026 — OSINT Tourism (?) — CC BY 4.0",
-        "Clinical, hematobiochemical and histopathological alterations in acute inhalational cypermethrin toxicity in Issa brown commercial layers and treatment protocol: a case report (2026) — CC0",
-        "BRAZILIAN CANDOMBLÉ - ORISHA OYA CELEBRATION (2015) — CC BY-ND 3.0",
-        "Angola and Nigeria (part 3) (1930) — CC BY-NC-ND 3.0",
-        "2022-11-27 - BTWRLM500 - Global Financial Surveillance (2022) — CC BY-NC-SA 4.0",
-        "EN-HB(MM) (?) — CC BY 3.0",
-        "Katsina State Television Service Livestream [December 7, 2020] (2020) — CC BY-ND 4.0",
-        "Sex Show 16 Abril 2012 (?) — CC BY-ND 3.0",
-        "Politics and Religion in a Kanuri Festival (1979) — CC BY-NC-SA 3.0",
-        "sex show 17 Oct 2011 (?) — CC BY-ND 3.0",
-        "RAGED Out On Igbo Matters Maidstone In Kent Rage Room (2025) — Public domain",
-        "Cooking in Harmony: Gobble on a Budget (2025) — CC BY-NC-SA 4.0",
-        "Digital Tipping Point: Margaret Aranyosi, Executive Director of KITE, Inc. 002 (2004) — CC BY-SA 2.5"
+        "Sex Show 07 Ene 2013 (?) — CC BY-ND 3.0",
+        "THIS IS THE TIME!!! | TB Joshua Viewers Prayer (2021) — Public domain",
+        "Country Roads and City Pavements with Roland L. Freeman (1983) — Public domain",
+        "Niobnat (2021) — Public domain",
+        "New World Next Week: Episode203 - 9/11+13, CFR World Order, Good News GoTenna (2014) — CC BY-NC-SA 4.0",
+        "Ngozi Okonjo-Iweala on aid versus trade (2007) — CC BY-NC-ND 3.0",
+        "INTEGRATING SUSTAINABLE DEVELOPMENT GOALS (SDGS) INTO PUBLIC TOURISM POLICY AND LOCAL GOVERNMENT PLANNING: IMPLICATIONS FOR SUSTAINABLE TOURISM DEVELOPMENT AND COMMUNITY WELL- BEING IN OSUN STATE, NIGERIA (2026) — CC0",
+        "MULTI OBJECTIVE PARTICLE SWARM OPTIMISATION FOR COVERAGE AND COST TRADE OFFS IN NIGERIAN 6G ORIENTED SMALL CELL DEPLOYMENT (2026) — CC0",
+        "Vermont Council on World Affairs: New Media Delegation - Programme En Français (Program in French) (2025) — CC BY-NC-SA 4.0",
+        "Egypt Accepts United Nations Cease-Fire, 1967/06/09 (1967) — Public domain",
+        "Climate Change, Banditry and Food Security in Nigeria: Assessing the Interconnected Drivers of Agricultural Vulnerability and Rural Insecurity (2026) — CC0",
+        "Financial Abuse By Narcissists And Psychopaths (2024) — CC BY-NC-ND 4.0",
+        "How To Write a Case Study (CIAPS Class) (2024) — CC BY-NC-ND 4.0",
+        "Militarisation and Border Security in Nigeria: State Responses to Transnational Crime, Mi (2026) — CC0",
+        "RELIGIOUS TOURISM IN AKWA IBOM STATE, NIGERIA: DIMENSIONS AND MOTIVATIONS (2026) — CC0"
       ]
     },
     {
@@ -74,6 +76,14 @@
         "The Ark (88 min)",
         "Ithaca (93 min)"
       ]
+    },
+    {
+      "provider": "plex",
+      "error": "no coverage() method"
+    },
+    {
+      "provider": "tubi",
+      "error": "no coverage() method"
     }
   ],
   "runs": [
@@ -82,19 +92,17 @@
       "reports": [
         {
           "provider": "archive",
-          "status": "no-match",
-          "ms": 496,
-          "error": null,
-          "steps": [
-            "search \"Living in Bondage\": 0 Nigeria-related items, 0 with an open licence"
-          ],
+          "status": "error",
+          "ms": 14003,
+          "error": "timeout after 7000 ms",
+          "steps": [],
           "matches": [],
           "results": []
         },
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 427,
+          "ms": 346,
           "error": null,
           "steps": [
             "search \"Living in Bondage\": 0 video files, 0 tied to Nigeria"
@@ -105,8 +113,26 @@
         {
           "provider": "faithstream",
           "status": "no-match",
-          "ms": 6,
+          "ms": 5,
           "error": null,
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
           "steps": [],
           "matches": [],
           "results": []
@@ -119,7 +145,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 719,
+          "ms": 546,
           "error": null,
           "steps": [
             "search \"Osuofia in London\": 0 Nigeria-related items, 0 with an open licence"
@@ -130,7 +156,7 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 340,
+          "ms": 354,
           "error": null,
           "steps": [
             "search \"Osuofia in London\": 0 video files, 0 tied to Nigeria"
@@ -146,6 +172,24 @@
           "steps": [],
           "matches": [],
           "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
         }
       ]
     },
@@ -155,7 +199,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 276,
+          "ms": 589,
           "error": null,
           "steps": [
             "search \"Blood Sisters\": 0 Nigeria-related items, 0 with an open licence"
@@ -166,7 +210,7 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 720,
+          "ms": 725,
           "error": null,
           "steps": [
             "search \"Blood Sisters\": 5 video files, 0 tied to Nigeria"
@@ -177,8 +221,26 @@
         {
           "provider": "faithstream",
           "status": "no-match",
-          "ms": 1,
+          "ms": 3,
           "error": null,
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
           "steps": [],
           "matches": [],
           "results": []
@@ -191,7 +253,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 213,
+          "ms": 498,
           "error": null,
           "steps": [
             "search \"Anikulapo\": 0 Nigeria-related items, 0 with an open licence"
@@ -202,7 +264,7 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 350,
+          "ms": 279,
           "error": null,
           "steps": [
             "search \"Anikulapo\": 0 video files, 0 tied to Nigeria"
@@ -218,6 +280,24 @@
           "steps": [],
           "matches": [],
           "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
         }
       ]
     },
@@ -227,7 +307,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 353,
+          "ms": 736,
           "error": null,
           "steps": [
             "search \"King of Boys\": 0 Nigeria-related items, 0 with an open licence"
@@ -238,7 +318,7 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 800,
+          "ms": 711,
           "error": null,
           "steps": [
             "search \"King of Boys\": 21 video files, 0 tied to Nigeria"
@@ -254,6 +334,24 @@
           "steps": [],
           "matches": [],
           "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
         }
       ]
     },
@@ -263,7 +361,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 491,
+          "ms": 1051,
           "error": null,
           "steps": [
             "search \"The Wedding Party\": 0 Nigeria-related items, 0 with an open licence"
@@ -274,10 +372,10 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 484,
+          "ms": 674,
           "error": null,
           "steps": [
-            "search \"The Wedding Party\": 0 video files, 0 tied to Nigeria"
+            "search \"The Wedding Party\": 9 video files, 0 tied to Nigeria"
           ],
           "matches": [],
           "results": []
@@ -285,8 +383,26 @@
         {
           "provider": "faithstream",
           "status": "no-match",
-          "ms": 2,
+          "ms": 1,
           "error": null,
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
           "steps": [],
           "matches": [],
           "results": []
@@ -299,7 +415,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 363,
+          "ms": 1061,
           "error": null,
           "steps": [
             "search \"Lionheart\": 0 Nigeria-related items, 0 with an open licence"
@@ -310,7 +426,7 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 669,
+          "ms": 524,
           "error": null,
           "steps": [
             "search \"Lionheart\": 4 video files, 0 tied to Nigeria"
@@ -326,6 +442,24 @@
           "steps": [],
           "matches": [],
           "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
         }
       ]
     },
@@ -335,7 +469,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 331,
+          "ms": 1413,
           "error": null,
           "steps": [
             "search \"Ajani Ogun\": 0 Nigeria-related items, 0 with an open licence"
@@ -346,7 +480,7 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 312,
+          "ms": 279,
           "error": null,
           "steps": [
             "search \"Ajani Ogun\": 0 video files, 0 tied to Nigeria"
@@ -362,6 +496,24 @@
           "steps": [],
           "matches": [],
           "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
         }
       ]
     },
@@ -371,7 +523,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 196,
+          "ms": 2531,
           "error": null,
           "steps": [
             "search \"Shaihu Umar\": 0 Nigeria-related items, 0 with an open licence"
@@ -382,7 +534,7 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 367,
+          "ms": 409,
           "error": null,
           "steps": [
             "search \"Shaihu Umar\": 0 video files, 0 tied to Nigeria"
@@ -398,6 +550,24 @@
           "steps": [],
           "matches": [],
           "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
         }
       ]
     },
@@ -407,7 +577,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 243,
+          "ms": 3179,
           "error": null,
           "steps": [
             "search \"Daybreak in Udi\": 0 Nigeria-related items, 0 with an open licence"
@@ -417,20 +587,70 @@
         },
         {
           "provider": "commons",
-          "status": "no-match",
-          "ms": 354,
+          "status": "ok",
+          "ms": 837,
           "error": null,
           "steps": [
-            "search \"Daybreak in Udi\": 0 video files, 0 tied to Nigeria"
+            "search \"Daybreak in Udi\": 1 video files, 1 tied to Nigeria",
+            "File:Daybreak in Udi (1949).webm: 2 playable version(s)"
           ],
-          "matches": [],
-          "results": []
+          "matches": [
+            {
+              "title": "Daybreak in Udi (1949)",
+              "year": 1949,
+              "score": 0.86,
+              "ref": "https://commons.wikimedia.org/wiki/File:Daybreak_in_Udi_(1949).webm",
+              "licence": "Public domain"
+            }
+          ],
+          "results": [
+            {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Daybreak_in_Udi_%281949%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "quality": 240,
+              "licence": "Public domain",
+              "verified": {
+                "ok": false,
+                "status": "HTTP 429 on range request",
+                "type": "file",
+                "length": null
+              }
+            },
+            {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c7/Daybreak_in_Udi_%281949%29.webm/Daybreak_in_Udi_%281949%29.webm.240p.vp9.webm",
+              "quality": 240,
+              "licence": "Public domain",
+              "verified": {
+                "ok": false,
+                "status": "HTTP 429 on range request",
+                "type": "file",
+                "length": null
+              }
+            }
+          ]
         },
         {
           "provider": "faithstream",
           "status": "no-match",
-          "ms": 1,
+          "ms": 2,
           "error": null,
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
           "steps": [],
           "matches": [],
           "results": []
@@ -443,7 +663,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 301,
+          "ms": 4974,
           "error": null,
           "steps": [
             "search \"Kongi's Harvest\": 0 Nigeria-related items, 0 with an open licence"
@@ -454,7 +674,7 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 435,
+          "ms": 415,
           "error": null,
           "steps": [
             "search \"Kongi's Harvest\": 0 video files, 0 tied to Nigeria"
@@ -465,8 +685,26 @@
         {
           "provider": "faithstream",
           "status": "no-match",
-          "ms": 1,
+          "ms": 2,
           "error": null,
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
           "steps": [],
           "matches": [],
           "results": []
@@ -479,7 +717,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 251,
+          "ms": 3500,
           "error": null,
           "steps": [
             "search \"Saworoide\": 0 Nigeria-related items, 0 with an open licence"
@@ -501,8 +739,26 @@
         {
           "provider": "faithstream",
           "status": "no-match",
-          "ms": 1,
+          "ms": 3,
           "error": null,
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
           "steps": [],
           "matches": [],
           "results": []
@@ -515,7 +771,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 329,
+          "ms": 392,
           "error": null,
           "steps": [
             "search \"Thunderbolt\": 0 Nigeria-related items, 0 with an open licence"
@@ -526,82 +782,10 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 632,
+          "ms": 161,
           "error": null,
           "steps": [
-            "search \"Thunderbolt\": 30 video files, 0 tied to Nigeria"
-          ],
-          "matches": [],
-          "results": []
-        },
-        {
-          "provider": "faithstream",
-          "status": "no-match",
-          "ms": 1,
-          "error": null,
-          "steps": [],
-          "matches": [],
-          "results": []
-        }
-      ]
-    },
-    {
-      "query": "Ije (2010)",
-      "reports": [
-        {
-          "provider": "archive",
-          "status": "no-match",
-          "ms": 267,
-          "error": null,
-          "steps": [
-            "search \"Ije\": 1 Nigeria-related items, 1 with an open licence"
-          ],
-          "matches": [],
-          "results": []
-        },
-        {
-          "provider": "commons",
-          "status": "no-match",
-          "ms": 657,
-          "error": null,
-          "steps": [
-            "search \"Ije\": 8 video files, 1 tied to Nigeria"
-          ],
-          "matches": [],
-          "results": []
-        },
-        {
-          "provider": "faithstream",
-          "status": "no-match",
-          "ms": 1,
-          "error": null,
-          "steps": [],
-          "matches": [],
-          "results": []
-        }
-      ]
-    },
-    {
-      "query": "Half of a Yellow Sun (2013)",
-      "reports": [
-        {
-          "provider": "archive",
-          "status": "no-match",
-          "ms": 295,
-          "error": null,
-          "steps": [
-            "search \"Half of a Yellow Sun\": 0 Nigeria-related items, 0 with an open licence"
-          ],
-          "matches": [],
-          "results": []
-        },
-        {
-          "provider": "commons",
-          "status": "no-match",
-          "ms": 354,
-          "error": null,
-          "steps": [
-            "search \"Half of a Yellow Sun\": 0 video files, 0 tied to Nigeria"
+            "search \"Thunderbolt\": 0 video files, 0 tied to Nigeria"
           ],
           "matches": [],
           "results": []
@@ -614,6 +798,132 @@
           "steps": [],
           "matches": [],
           "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        }
+      ]
+    },
+    {
+      "query": "Ije (2010)",
+      "reports": [
+        {
+          "provider": "archive",
+          "status": "no-match",
+          "ms": 6501,
+          "error": null,
+          "steps": [
+            "search \"Ije\": 1 Nigeria-related items, 1 with an open licence"
+          ],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "commons",
+          "status": "no-match",
+          "ms": 614,
+          "error": null,
+          "steps": [
+            "search \"Ije\": 8 video files, 1 tied to Nigeria"
+          ],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "faithstream",
+          "status": "no-match",
+          "ms": 2,
+          "error": null,
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        }
+      ]
+    },
+    {
+      "query": "Half of a Yellow Sun (2013)",
+      "reports": [
+        {
+          "provider": "archive",
+          "status": "no-match",
+          "ms": 2673,
+          "error": null,
+          "steps": [
+            "search \"Half of a Yellow Sun\": 0 Nigeria-related items, 0 with an open licence"
+          ],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "commons",
+          "status": "no-match",
+          "ms": 385,
+          "error": null,
+          "steps": [
+            "search \"Half of a Yellow Sun\": 0 video files, 0 tied to Nigeria"
+          ],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "faithstream",
+          "status": "no-match",
+          "ms": 3,
+          "error": null,
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
         }
       ]
     },
@@ -622,22 +932,20 @@
       "reports": [
         {
           "provider": "archive",
-          "status": "no-match",
-          "ms": 449,
-          "error": null,
-          "steps": [
-            "search \"October 1\": 0 Nigeria-related items, 0 with an open licence"
-          ],
+          "status": "error",
+          "ms": 14000,
+          "error": "timeout after 7000 ms",
+          "steps": [],
           "matches": [],
           "results": []
         },
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 845,
+          "ms": 1757,
           "error": null,
           "steps": [
-            "search \"October 1\": 0 video files, 0 tied to Nigeria"
+            "search \"October 1\": 30 video files, 0 tied to Nigeria"
           ],
           "matches": [],
           "results": []
@@ -650,6 +958,24 @@
           "steps": [],
           "matches": [],
           "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
         }
       ]
     },
@@ -658,19 +984,17 @@
       "reports": [
         {
           "provider": "archive",
-          "status": "no-match",
-          "ms": 271,
-          "error": null,
-          "steps": [
-            "search \"The Figurine\": 0 Nigeria-related items, 0 with an open licence"
-          ],
+          "status": "error",
+          "ms": 14000,
+          "error": "timeout after 7000 ms",
+          "steps": [],
           "matches": [],
           "results": []
         },
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 348,
+          "ms": 405,
           "error": null,
           "steps": [
             "search \"The Figurine\": 0 video files, 0 tied to Nigeria"
@@ -681,8 +1005,26 @@
         {
           "provider": "faithstream",
           "status": "no-match",
-          "ms": 1,
+          "ms": 3,
           "error": null,
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
           "steps": [],
           "matches": [],
           "results": []
@@ -695,7 +1037,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 250,
+          "ms": 12191,
           "error": null,
           "steps": [
             "search \"Eyimofe\": 0 Nigeria-related items, 0 with an open licence"
@@ -706,7 +1048,7 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 395,
+          "ms": 350,
           "error": null,
           "steps": [
             "search \"Eyimofe\": 0 video files, 0 tied to Nigeria"
@@ -717,8 +1059,26 @@
         {
           "provider": "faithstream",
           "status": "no-match",
-          "ms": 1,
+          "ms": 3,
           "error": null,
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
           "steps": [],
           "matches": [],
           "results": []
@@ -731,7 +1091,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 242,
+          "ms": 546,
           "error": null,
           "steps": [
             "search \"Juju Stories\": 0 Nigeria-related items, 0 with an open licence"
@@ -742,7 +1102,7 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 217,
+          "ms": 331,
           "error": null,
           "steps": [
             "search \"Juju Stories\": 0 video files, 0 tied to Nigeria"
@@ -753,8 +1113,26 @@
         {
           "provider": "faithstream",
           "status": "no-match",
-          "ms": 1,
+          "ms": 3,
           "error": null,
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
           "steps": [],
           "matches": [],
           "results": []
@@ -767,7 +1145,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 248,
+          "ms": 11610,
           "error": null,
           "steps": [
             "search \"Mami Wata\": 0 Nigeria-related items, 0 with an open licence"
@@ -778,7 +1156,7 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 78,
+          "ms": 155,
           "error": null,
           "steps": [
             "search \"Mami Wata\": 0 video files, 0 tied to Nigeria"
@@ -789,8 +1167,26 @@
         {
           "provider": "faithstream",
           "status": "no-match",
-          "ms": 1,
+          "ms": 2,
           "error": null,
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
           "steps": [],
           "matches": [],
           "results": []
@@ -803,7 +1199,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 510,
+          "ms": 6444,
           "error": null,
           "steps": [
             "search \"God Calling\": 0 Nigeria-related items, 0 with an open licence"
@@ -817,7 +1213,7 @@
           "ms": 82,
           "error": null,
           "steps": [
-            "search \"God Calling\": 0 video files, 0 tied to Nigeria"
+            "search \"God Calling\": 14 video files, 0 tied to Nigeria"
           ],
           "matches": [],
           "results": []
@@ -825,10 +1221,10 @@
         {
           "provider": "faithstream",
           "status": "ok",
-          "ms": 2896,
+          "ms": 4159,
           "error": null,
           "steps": [
-            "God Calling: playback URL issued, expires 2026-12-19T11:13:52.708Z",
+            "God Calling: playback URL issued, expires 2026-12-21T13:11:07.233Z",
             "would leave out God Calling 1080: no running time to confirm a title-search match (title ? min, stream 120 min)",
             "would leave out God Calling 480: no running time to confirm a title-search match (title ? min, stream 120 min)"
           ],
@@ -864,6 +1260,24 @@
               }
             }
           ]
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
         }
       ]
     },
@@ -873,7 +1287,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 627,
+          "ms": 4141,
           "error": null,
           "steps": [
             "search \"Stranded\": 0 Nigeria-related items, 0 with an open licence"
@@ -884,7 +1298,7 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 843,
+          "ms": 86,
           "error": null,
           "steps": [
             "search \"Stranded\": 30 video files, 0 tied to Nigeria"
@@ -895,10 +1309,10 @@
         {
           "provider": "faithstream",
           "status": "ok",
-          "ms": 1262,
+          "ms": 1513,
           "error": null,
           "steps": [
-            "STRANDED: playback URL issued, expires 2026-12-19T11:13:55.271Z",
+            "STRANDED: playback URL issued, expires 2026-12-21T13:11:13.011Z",
             "would leave out Stranded 1080: no running time to confirm a title-search match (title ? min, stream 49 min)",
             "would leave out Stranded 480: no running time to confirm a title-search match (title ? min, stream 49 min)"
           ],
@@ -934,6 +1348,24 @@
               }
             }
           ]
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
         }
       ]
     },
@@ -943,7 +1375,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 129,
+          "ms": 5479,
           "error": null,
           "steps": [
             "search \"Land of Fury\": 0 Nigeria-related items, 0 with an open licence"
@@ -954,10 +1386,10 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 8,
+          "ms": 176,
           "error": null,
           "steps": [
-            "search \"Land of Fury\": 24 video files, 0 tied to Nigeria"
+            "search \"Land of Fury\": 0 video files, 0 tied to Nigeria"
           ],
           "matches": [],
           "results": []
@@ -965,11 +1397,11 @@
         {
           "provider": "faithstream",
           "status": "ok",
-          "ms": 2389,
+          "ms": 3458,
           "error": null,
           "steps": [
-            "LAND OF FURY: playback URL issued, expires 2026-12-19T11:13:56.365Z",
-            "Land of Fury: playback URL issued, expires 2026-12-19T11:13:56.876Z",
+            "LAND OF FURY: playback URL issued, expires 2026-12-21T13:11:17.143Z",
+            "Land of Fury: playback URL issued, expires 2026-12-21T13:11:17.746Z",
             "would leave out Land of Fury 1080: no running time to confirm a title-search match (title ? min, stream 80 min)",
             "would leave out Land of Fury 480: no running time to confirm a title-search match (title ? min, stream 80 min)",
             "would leave out Land of Fury 1080: no running time to confirm a title-search match (title ? min, stream 80 min)",
@@ -1035,6 +1467,24 @@
               }
             }
           ]
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
         }
       ]
     },
@@ -1044,7 +1494,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 116,
+          "ms": 4899,
           "error": null,
           "steps": [
             "search \"The Train\": 0 Nigeria-related items, 0 with an open licence"
@@ -1055,10 +1505,10 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 474,
+          "ms": 213,
           "error": null,
           "steps": [
-            "search \"The Train\": 30 video files, 0 tied to Nigeria"
+            "search \"The Train\": 0 video files, 0 tied to Nigeria"
           ],
           "matches": [],
           "results": []
@@ -1066,10 +1516,10 @@
         {
           "provider": "faithstream",
           "status": "ok",
-          "ms": 1330,
+          "ms": 2965,
           "error": null,
           "steps": [
-            "THE TRAIN: playback URL issued, expires 2026-12-19T11:13:58.912Z",
+            "THE TRAIN: playback URL issued, expires 2026-12-21T13:11:23.059Z",
             "would leave out The Train 1080: no running time to confirm a title-search match (title ? min, stream 164 min)",
             "would leave out The Train 480: no running time to confirm a title-search match (title ? min, stream 164 min)"
           ],
@@ -1105,6 +1555,24 @@
               }
             }
           ]
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
         }
       ]
     },
@@ -1114,7 +1582,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 132,
+          "ms": 2399,
           "error": null,
           "steps": [
             "search \"Ipenija\": 0 Nigeria-related items, 0 with an open licence"
@@ -1125,7 +1593,7 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 65,
+          "ms": 291,
           "error": null,
           "steps": [
             "search \"Ipenija\": 0 video files, 0 tied to Nigeria"
@@ -1136,10 +1604,10 @@
         {
           "provider": "faithstream",
           "status": "ok",
-          "ms": 1376,
+          "ms": 1854,
           "error": null,
           "steps": [
-            "Ipenija: playback URL issued, expires 2026-12-19T11:14:00.086Z",
+            "Ipenija: playback URL issued, expires 2026-12-21T13:11:27.701Z",
             "would leave out Ipenija 1080: no running time to confirm a title-search match (title ? min, stream 116 min)",
             "would leave out Ipenija 480: no running time to confirm a title-search match (title ? min, stream 116 min)"
           ],
@@ -1175,6 +1643,24 @@
               }
             }
           ]
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
         }
       ]
     },
@@ -1184,7 +1670,7 @@
         {
           "provider": "archive",
           "status": "no-match",
-          "ms": 334,
+          "ms": 5428,
           "error": null,
           "steps": [
             "search \"Eternal Verdict\": 0 Nigeria-related items, 0 with an open licence"
@@ -1195,7 +1681,7 @@
         {
           "provider": "commons",
           "status": "no-match",
-          "ms": 297,
+          "ms": 205,
           "error": null,
           "steps": [
             "search \"Eternal Verdict\": 0 video files, 0 tied to Nigeria"
@@ -1206,10 +1692,10 @@
         {
           "provider": "faithstream",
           "status": "ok",
-          "ms": 1429,
+          "ms": 2019,
           "error": null,
           "steps": [
-            "ETERNAL VERDICT: playback URL issued, expires 2026-12-19T11:14:01.563Z",
+            "ETERNAL VERDICT: playback URL issued, expires 2026-12-21T13:11:29.935Z",
             "would leave out Eternal Verdict 1080: no running time to confirm a title-search match (title ? min, stream 24 min)",
             "would leave out Eternal Verdict 480: no running time to confirm a title-search match (title ? min, stream 24 min)"
           ],
@@ -1245,6 +1731,24 @@
               }
             }
           ]
+        },
+        {
+          "provider": "plex",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs PLEX_TOKEN, PLEX_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
+        },
+        {
+          "provider": "tubi",
+          "status": "skipped",
+          "ms": 0,
+          "error": "needs TUBI_AUTHORISED",
+          "steps": [],
+          "matches": [],
+          "results": []
         }
       ]
     }
