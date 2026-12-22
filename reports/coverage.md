@@ -1,6 +1,6 @@
 # Select Naija coverage report
 
-Generated 2026-12-21T19:34:21.837Z. Links last verified 2026-12-21T19:34:21.795Z.
+Generated 2026-12-22T17:20:54.405Z. Links last verified 2026-12-22T17:20:54.353Z.
 A title counts as covered only if a verified Select Naija link is shown for it.
 
 ## Test catalogue by group
@@ -14,8 +14,8 @@ A title counts as covered only if a verified Select Naija link is shown for it.
 
 | Language | Catalogued | Covered | Coverage | Without TMDB/IMDb ID |
 | --- | --- | --- | --- | --- |
-| English | 15089 | 13437 | 89.1% | 14888 |
-| Yoruba | 2929 | 2814 | 96.1% | 2880 |
+| English | 15093 | 13441 | 89.1% | 14892 |
+| Yoruba | 2924 | 2815 | 96.3% | 2875 |
 | Igbo | 32 | 13 | 40.6% | 19 |
 | Hausa | 716 | 705 | 98.5% | 710 |
 | fr | 1 | 1 | 100% | 1 |
@@ -25,55 +25,55 @@ A title counts as covered only if a verified Select Naija link is shown for it.
 
 ## Stream health (YouTube)
 
-Videos checked through the official API: 36111 (2026-12-21T19:09:27.187Z).
+Videos checked through the official API: 36114 (2026-12-22T16:57:29.528Z).
 | API status | Videos |
 | --- | --- |
-| ok | 35942 |
-| gone | 132 |
+| ok | 35949 |
+| gone | 128 |
 | age | 37 |
 
-HD (720p or better, as YouTube reports it): 31174; SD: 4937.
-Playback in YouTube's official embedded player: played 0, failed 0, inconclusive 0, not yet tested 35942.
-Last playback run: 30 tested in 2 min ({"timeout":30}) — not applied, YouTube appeared to refuse the test server.
+HD (720p or better, as YouTube reports it): 31177; SD: 4937.
+Playback in YouTube's official embedded player: played 0, failed 0, inconclusive 0, not yet tested 35949.
+Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTube asks the test server to sign in ("confirm you are not a bot"), so playback cannot be confirmed from GitHub.
 
 ## Source breakdown (plays inside Nuvio)
 
-16911 playable titles; 16549 (97.9%) rely on YouTube alone.
+16916 playable titles; 16553 (97.9%) rely on YouTube alone.
 
-**Unique non-YouTube playable titles: 362** (titles with a working source other than YouTube: a file that plays in Nuvio, or the film's own page in a free UK service's app; searches, live channels, trailers and YouTube duplicates are not counted).
+**Unique non-YouTube playable titles: 363** (titles with a working source other than YouTube: a file that plays in Nuvio, or the film's own page in a free UK service's app; searches, live channels, trailers and YouTube duplicates are not counted).
 
 | Independent provider | Playable titles |
 | --- | --- |
-| Tubi | 346 |
+| Tubi | 347 |
 | Prime Video | 20 |
 | Plex | 14 |
 
 | Provider | Playable titles |
 | --- | --- |
-| YouTube | 16558 |
-| Tubi | 346 |
+| YouTube | 16563 |
+| Tubi | 347 |
 | Prime Video | 20 |
 | Plex | 14 |
 
 | Provider: channel | Playable titles |
 | --- | --- |
-| YouTube: Nigerian Movies Plus | 2689 |
+| YouTube: Nigerian Movies Plus | 2691 |
 | YouTube: AFOREVO STAGE | 1814 |
 | YouTube: Nollywoodpicturestv | 1657 |
-| YouTube: Okiki Tv+ | 1570 |
+| YouTube: Okiki Tv+ | 1572 |
 | YouTube: BTAtv | 1401 |
 | YouTube: ROCKCELLY NOLLYWOOD FILMS TV | 800 |
 | YouTube: Nollywood RealnollyTV | 660 |
 | YouTube: Uche Nancy tv | 638 |
-| YouTube: AFOREVO MAX TV | 446 |
+| YouTube: AFOREVO MAX TV | 447 |
 | YouTube: Amart Entertainment ltd | 442 |
 | YouTube: NollyReel | 350 |
-| Tubi: - | 346 |
+| Tubi: - | 347 |
 | YouTube: APATATV+ | 339 |
 | YouTube: Sylvester Uwadiae TV | 251 |
 | YouTube: Damilola Mike-Bamiloye | 230 |
 | YouTube: RuthKadiri247 | 179 |
-| YouTube: LibraTv | 169 |
+| YouTube: LibraTv | 168 |
 | YouTube: Uchenna Mbunabo Tv | 165 |
 | YouTube: Global Update Movies Nollywood | 142 |
 | YouTube: OrjiTv | 119 |
@@ -109,8 +109,8 @@ Last playback run: 30 tested in 2 min ({"timeout":30}) — not applied, YouTube 
 | YouTube: One And Two Films Tv | 31 |
 | YouTube: EDDIE WATSON TV | 30 |
 | YouTube: Frederick Leonard TV. | 29 |
+| YouTube: EKENE UMENWA OGBODO TV | 27 |
 | YouTube: Adakirikiri Studios  | 27 |
-| YouTube: EKENE UMENWA OGBODO TV | 26 |
 | YouTube: Uche Montana TV | 25 |
 | YouTube: Dorayi Films TV | 25 |
 | YouTube: Blessing Obasi TV | 25 |
@@ -204,7 +204,7 @@ Last playback run: 30 tested in 2 min ({"timeout":30}) — not applied, YouTube 
 
 | Provider | Score | Reliability 30d | Accuracy | Freshness | Checks 30d |
 | --- | --- | --- | --- | --- | --- |
-| Tubi | 96 | 94% | 100% | 100% | 5636 |
+| Tubi | 96 | 94% | 100% | 100% | 5934 |
 | Plex | 100 | 100% | 100% | 100% | 32 |
 | Select Naija test file | 100 | 100% | 100% | 100% | 32 |
 | YouTube | 93 | 88% | 100% | 100% | 32 |
