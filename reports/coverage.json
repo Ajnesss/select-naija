@@ -1,28 +1,28 @@
 {
- "playable": 16916,
- "youtubeOnly": 16553,
+ "playable": 16929,
+ "youtubeOnly": 16566,
  "youtubeShare": 97.9,
  "nonYoutube": 363,
  "nonYoutubeBySource": {
-  "Plex": 14,
-  "Tubi": 347,
+  "Plex": 13,
+  "Tubi": 348,
   "Prime Video": 20
  },
  "bySource": {
-  "Plex": 14,
-  "Tubi": 347,
+  "Plex": 13,
+  "Tubi": 348,
   "Prime Video": 20,
-  "YouTube": 16563
+  "YouTube": 16576
  },
  "byChannel": {
-  "Plex: -": 14,
-  "Tubi: -": 347,
+  "Plex: -": 13,
+  "Tubi: -": 348,
   "Prime Video: -": 20,
   "YouTube: Omoni Oboli TV": 109,
   "YouTube: APATATV+": 339,
   "YouTube: RuthKadiri247": 179,
   "YouTube: Uchenna Mbunabo Tv": 165,
-  "YouTube: Maurice Sam TV": 102,
+  "YouTube: Maurice Sam TV": 103,
   "YouTube: FAAN TV": 44,
   "YouTube: Bimbo Ademoye TV": 17,
   "YouTube: SANDRA OKUNZUWA TV": 45,
@@ -36,13 +36,13 @@
   "YouTube: IBAKATV": 9,
   "YouTube: LibraTv": 168,
   "YouTube: OrjiTv": 119,
-  "YouTube: AFOREVO STAGE": 1814,
+  "YouTube: AFOREVO STAGE": 1816,
   "YouTube: Regina Daniels Tv": 4,
-  "YouTube: Nollywoodpicturestv": 1657,
+  "YouTube: Nollywoodpicturestv": 1658,
   "YouTube: Bconceptnetwork": 13,
   "YouTube: Neptune3 Studios": 21,
-  "YouTube: Nigerian Movies Plus": 2691,
-  "YouTube: ROCKCELLY NOLLYWOOD FILMS TV": 800,
+  "YouTube: Nigerian Movies Plus": 2694,
+  "YouTube: ROCKCELLY NOLLYWOOD FILMS TV": 801,
   "YouTube: BTAtv": 1401,
   "YouTube: Global Update Movies Nollywood": 142,
   "YouTube: EbonyLife Films": 1,
@@ -104,14 +104,14 @@
   "YouTube: Kanayo O Kanayo Tv": 34,
   "YouTube: KOK TV": 8,
   "YouTube: KING TONTO DIKEH": 3,
-  "YouTube: Royal Arts TV": 91,
-  "YouTube: AFOREVO MAX TV": 447,
+  "YouTube: Royal Arts TV": 90,
+  "YouTube: AFOREVO MAX TV": 449,
   "YouTube: Sani Danja Tv": 4,
   "YouTube: MOUNTZIONFILMS": 3,
   "YouTube: THE PHILM REPUBLIC": 11,
   "YouTube: Amart Entertainment ltd": 442,
   "YouTube: LANCELOT IMASUEN TV (LITV)": 11,
-  "YouTube: Okiki Tv+": 1572,
+  "YouTube: Okiki Tv+": 1575,
   "YouTube: TECO BENSON TV": 23,
   "YouTube: Toyin Abraham TV": 17,
   "YouTube: Itelediconstudio": 10,
@@ -129,7 +129,7 @@
   "YouTube: Obi Emelonye PhD": 3,
   "YouTube: APANKUFOR TV": 17,
   "YouTube: THE DAMILOLA ONI TV": 18,
-  "YouTube: SeilatTV": 9,
+  "YouTube: SeilatTV": 10,
   "YouTube: FESPRIS TV": 17,
   "YouTube: BOLAJI OGUNMOLA TV": 48,
   "YouTube: TANA ADELANA TV": 15,
@@ -158,8 +158,8 @@
   "YouTube: AL-RAHUZ FILMS PRODUCTION LIMITED": 1,
   "YouTube: Kenomatv": 1
  },
- "generatedAt": "2026-12-22T17:20:54.405Z",
- "statusGeneratedAt": "2026-12-22T17:20:54.353Z",
+ "generatedAt": "2026-12-23T17:06:38.804Z",
+ "statusGeneratedAt": "2026-12-23T17:06:38.755Z",
  "groups": {
   "classics": {
    "total": 1,
@@ -174,15 +174,15 @@
  },
  "languages": {
   "en": {
-   "catalogued": 15093,
-   "covered": 13441,
-   "withoutTmdb": 14892,
+   "catalogued": 15104,
+   "covered": 13451,
+   "withoutTmdb": 14903,
    "coverage": 89.1
   },
   "yo": {
-   "catalogued": 2924,
-   "covered": 2815,
-   "withoutTmdb": 2875,
+   "catalogued": 2928,
+   "covered": 2819,
+   "withoutTmdb": 2879,
    "coverage": 96.3
   },
   "ig": {
@@ -201,12 +201,6 @@
    "catalogued": 1,
    "covered": 1,
    "withoutTmdb": 1,
-   "coverage": 100
-  },
-  "de": {
-   "catalogued": 1,
-   "covered": 1,
-   "withoutTmdb": 0,
    "coverage": 100
   },
   "bin": {
@@ -228,28 +222,28 @@
    "reliability30d": 94,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 5934
+   "checks30d": 6233
   },
   "plex": {
    "score": 100,
    "reliability30d": 100,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 32
+   "checks30d": 33
   },
   "selftest": {
    "score": 100,
    "reliability30d": 100,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 32
+   "checks30d": 33
   },
   "youtube": {
    "score": 93,
    "reliability30d": 88,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 32
+   "checks30d": 33
   }
  },
  "gaps": [
