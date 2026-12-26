@@ -1,22 +1,22 @@
 {
- "playable": 16964,
- "youtubeOnly": 16598,
+ "playable": 16974,
+ "youtubeOnly": 16607,
  "youtubeShare": 97.8,
- "nonYoutube": 366,
+ "nonYoutube": 367,
  "nonYoutubeBySource": {
   "Plex": 14,
-  "Tubi": 350,
+  "Tubi": 351,
   "Prime Video": 20
  },
  "bySource": {
   "Plex": 14,
-  "Tubi": 350,
+  "Tubi": 351,
   "Prime Video": 20,
-  "YouTube": 16608
+  "YouTube": 16617
  },
  "byChannel": {
   "Plex: -": 14,
-  "Tubi: -": 350,
+  "Tubi: -": 351,
   "Prime Video: -": 20,
   "YouTube: Omoni Oboli TV": 110,
   "YouTube: APATATV+": 338,
@@ -36,12 +36,12 @@
   "YouTube: IBAKATV": 8,
   "YouTube: LibraTv": 169,
   "YouTube: OrjiTv": 120,
-  "YouTube: AFOREVO STAGE": 1818,
+  "YouTube: AFOREVO STAGE": 1820,
   "YouTube: Regina Daniels Tv": 4,
   "YouTube: Nollywoodpicturestv": 1659,
   "YouTube: Bconceptnetwork": 13,
   "YouTube: Neptune3 Studios": 21,
-  "YouTube: Nigerian Movies Plus": 2697,
+  "YouTube: Nigerian Movies Plus": 2700,
   "YouTube: ROCKCELLY NOLLYWOOD FILMS TV": 803,
   "YouTube: BTAtv": 1401,
   "YouTube: Global Update Movies Nollywood": 142,
@@ -49,7 +49,7 @@
   "YouTube: OLUCHI AFUNDU TV": 65,
   "YouTube: EDDIE WATSON TV": 30,
   "YouTube: Uche Nancy tv": 639,
-  "YouTube: TK ÒPÓMÚLÉRÓ": 58,
+  "YouTube: TK ÒPÓMÚLÉRÓ": 59,
   "YouTube: Damilola Mike-Bamiloye": 230,
   "YouTube: Saira Movies": 8,
   "YouTube: BAKORI TV": 12,
@@ -105,13 +105,13 @@
   "YouTube: KOK TV": 8,
   "YouTube: KING TONTO DIKEH": 3,
   "YouTube: Royal Arts TV": 91,
-  "YouTube: AFOREVO MAX TV": 453,
+  "YouTube: AFOREVO MAX TV": 455,
   "YouTube: Sani Danja Tv": 4,
   "YouTube: MOUNTZIONFILMS": 3,
   "YouTube: THE PHILM REPUBLIC": 11,
   "YouTube: Amart Entertainment ltd": 442,
   "YouTube: LANCELOT IMASUEN TV (LITV)": 11,
-  "YouTube: Okiki Tv+": 1581,
+  "YouTube: Okiki Tv+": 1582,
   "YouTube: TECO BENSON TV": 23,
   "YouTube: Toyin Abraham TV": 17,
   "YouTube: Itelediconstudio": 10,
@@ -158,8 +158,8 @@
   "YouTube: AL-RAHUZ FILMS PRODUCTION LIMITED": 1,
   "YouTube: Kenomatv": 1
  },
- "generatedAt": "2026-12-25T17:05:29.565Z",
- "statusGeneratedAt": "2026-12-25T17:05:29.507Z",
+ "generatedAt": "2026-12-26T16:14:44.252Z",
+ "statusGeneratedAt": "2026-12-26T16:14:44.192Z",
  "groups": {
   "classics": {
    "total": 1,
@@ -174,16 +174,16 @@
  },
  "languages": {
   "en": {
-   "catalogued": 15136,
-   "covered": 13478,
-   "withoutTmdb": 14933,
-   "coverage": 89
+   "catalogued": 15120,
+   "covered": 13486,
+   "withoutTmdb": 14917,
+   "coverage": 89.2
   },
   "yo": {
-   "catalogued": 2938,
-   "covered": 2826,
-   "withoutTmdb": 2889,
-   "coverage": 96.2
+   "catalogued": 2937,
+   "covered": 2828,
+   "withoutTmdb": 2888,
+   "coverage": 96.3
   },
   "ig": {
    "catalogued": 32,
@@ -224,11 +224,11 @@
  },
  "providers": {
   "tubi": {
-   "score": 96,
+   "score": 97,
    "reliability30d": 94,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 6705
+   "checks30d": 6937
   },
   "plex": {
    "score": 100,
