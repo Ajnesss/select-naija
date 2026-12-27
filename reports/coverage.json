@@ -1,6 +1,6 @@
 {
- "playable": 16974,
- "youtubeOnly": 16607,
+ "playable": 16992,
+ "youtubeOnly": 16625,
  "youtubeShare": 97.8,
  "nonYoutube": 367,
  "nonYoutubeBySource": {
@@ -12,7 +12,7 @@
   "Plex": 14,
   "Tubi": 351,
   "Prime Video": 20,
-  "YouTube": 16617
+  "YouTube": 16635
  },
  "byChannel": {
   "Plex: -": 14,
@@ -21,7 +21,7 @@
   "YouTube: Omoni Oboli TV": 110,
   "YouTube: APATATV+": 338,
   "YouTube: RuthKadiri247": 179,
-  "YouTube: Uchenna Mbunabo Tv": 165,
+  "YouTube: Uchenna Mbunabo Tv": 164,
   "YouTube: Maurice Sam TV": 103,
   "YouTube: FAAN TV": 44,
   "YouTube: Bimbo Ademoye TV": 18,
@@ -36,12 +36,12 @@
   "YouTube: IBAKATV": 8,
   "YouTube: LibraTv": 169,
   "YouTube: OrjiTv": 120,
-  "YouTube: AFOREVO STAGE": 1820,
+  "YouTube: AFOREVO STAGE": 1822,
   "YouTube: Regina Daniels Tv": 4,
   "YouTube: Nollywoodpicturestv": 1659,
   "YouTube: Bconceptnetwork": 13,
   "YouTube: Neptune3 Studios": 21,
-  "YouTube: Nigerian Movies Plus": 2700,
+  "YouTube: Nigerian Movies Plus": 2702,
   "YouTube: ROCKCELLY NOLLYWOOD FILMS TV": 803,
   "YouTube: BTAtv": 1401,
   "YouTube: Global Update Movies Nollywood": 142,
@@ -63,7 +63,7 @@
   "YouTube: BIODUNSTEPHEN TV": 50,
   "YouTube: The Chioma Chukwuka TV": 9,
   "YouTube: AMCChannels": 75,
-  "YouTube: Okiki Premium TV": 51,
+  "YouTube: Okiki Premium TV": 52,
   "YouTube: YORUBAPLAY": 3,
   "YouTube: NollyReel": 352,
   "YouTube: nollynetwork": 118,
@@ -95,23 +95,23 @@
   "YouTube: REDTV": 11,
   "YouTube: Matashiya Films": 7,
   "YouTube: FAUZIYYA D SULAIMAN": 15,
-  "YouTube: Sylvester Uwadiae TV": 252,
+  "YouTube: Sylvester Uwadiae TV": 253,
   "YouTube: Sadiq Sani Sadiq": 5,
   "YouTube: HADIZA GABON OFFICIAL": 1,
   "YouTube: MercyAigbeTV": 4,
   "YouTube: kunleafod Tv": 1,
   "YouTube: Patience Ozokwo TV": 5,
   "YouTube: Kanayo O Kanayo Tv": 35,
-  "YouTube: KOK TV": 8,
+  "YouTube: KOK TV": 9,
   "YouTube: KING TONTO DIKEH": 3,
-  "YouTube: Royal Arts TV": 91,
-  "YouTube: AFOREVO MAX TV": 455,
+  "YouTube: Royal Arts TV": 90,
+  "YouTube: AFOREVO MAX TV": 457,
   "YouTube: Sani Danja Tv": 4,
   "YouTube: MOUNTZIONFILMS": 3,
   "YouTube: THE PHILM REPUBLIC": 11,
   "YouTube: Amart Entertainment ltd": 442,
   "YouTube: LANCELOT IMASUEN TV (LITV)": 11,
-  "YouTube: Okiki Tv+": 1582,
+  "YouTube: Okiki Tv+": 1586,
   "YouTube: TECO BENSON TV": 23,
   "YouTube: Toyin Abraham TV": 17,
   "YouTube: Itelediconstudio": 10,
@@ -119,6 +119,7 @@
   "YouTube: Adakirikiri Studios ": 27,
   "YouTube: BIMBO OSHIN STUDIOS": 6,
   "YouTube: Accelerate TV": 7,
+  "YouTube: Dan Hajiya Films Production": 7,
   "YouTube: Zinariya Hausa TV": 4,
   "YouTube: MURYAR HAUSA TV": 1,
   "YouTube: Mansurah Isah TV": 3,
@@ -158,8 +159,8 @@
   "YouTube: AL-RAHUZ FILMS PRODUCTION LIMITED": 1,
   "YouTube: Kenomatv": 1
  },
- "generatedAt": "2026-12-26T16:14:44.252Z",
- "statusGeneratedAt": "2026-12-26T16:14:44.192Z",
+ "generatedAt": "2026-12-27T16:47:36.893Z",
+ "statusGeneratedAt": "2026-12-27T16:47:36.848Z",
  "groups": {
   "classics": {
    "total": 1,
@@ -174,15 +175,15 @@
  },
  "languages": {
   "en": {
-   "catalogued": 15120,
-   "covered": 13486,
-   "withoutTmdb": 14917,
+   "catalogued": 15127,
+   "covered": 13491,
+   "withoutTmdb": 14924,
    "coverage": 89.2
   },
   "yo": {
-   "catalogued": 2937,
-   "covered": 2828,
-   "withoutTmdb": 2888,
+   "catalogued": 2941,
+   "covered": 2833,
+   "withoutTmdb": 2892,
    "coverage": 96.3
   },
   "ig": {
@@ -192,10 +193,10 @@
    "coverage": 40.6
   },
   "ha": {
-   "catalogued": 716,
-   "covered": 705,
-   "withoutTmdb": 710,
-   "coverage": 98.5
+   "catalogued": 717,
+   "covered": 712,
+   "withoutTmdb": 711,
+   "coverage": 99.3
   },
   "fr": {
    "catalogued": 1,
@@ -210,9 +211,9 @@
    "coverage": 100
   },
   "bin": {
-   "catalogued": 275,
-   "covered": 275,
-   "withoutTmdb": 275,
+   "catalogued": 276,
+   "covered": 276,
+   "withoutTmdb": 276,
    "coverage": 100
   },
   "pcm": {
@@ -225,10 +226,10 @@
  "providers": {
   "tubi": {
    "score": 97,
-   "reliability30d": 94,
+   "reliability30d": 95,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 6937
+   "checks30d": 7163
   },
   "plex": {
    "score": 100,
