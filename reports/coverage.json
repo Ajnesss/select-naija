@@ -1,27 +1,27 @@
 {
- "playable": 16992,
- "youtubeOnly": 16625,
+ "playable": 17001,
+ "youtubeOnly": 16633,
  "youtubeShare": 97.8,
- "nonYoutube": 367,
+ "nonYoutube": 368,
  "nonYoutubeBySource": {
   "Plex": 14,
-  "Tubi": 351,
+  "Tubi": 352,
   "Prime Video": 20
  },
  "bySource": {
   "Plex": 14,
-  "Tubi": 351,
+  "Tubi": 352,
   "Prime Video": 20,
-  "YouTube": 16635
+  "YouTube": 16643
  },
  "byChannel": {
   "Plex: -": 14,
-  "Tubi: -": 351,
+  "Tubi: -": 352,
   "Prime Video: -": 20,
   "YouTube: Omoni Oboli TV": 110,
   "YouTube: APATATV+": 338,
   "YouTube: RuthKadiri247": 179,
-  "YouTube: Uchenna Mbunabo Tv": 164,
+  "YouTube: Uchenna Mbunabo Tv": 163,
   "YouTube: Maurice Sam TV": 103,
   "YouTube: FAAN TV": 44,
   "YouTube: Bimbo Ademoye TV": 18,
@@ -36,13 +36,13 @@
   "YouTube: IBAKATV": 8,
   "YouTube: LibraTv": 169,
   "YouTube: OrjiTv": 120,
-  "YouTube: AFOREVO STAGE": 1822,
+  "YouTube: AFOREVO STAGE": 1823,
   "YouTube: Regina Daniels Tv": 4,
   "YouTube: Nollywoodpicturestv": 1659,
   "YouTube: Bconceptnetwork": 13,
   "YouTube: Neptune3 Studios": 21,
-  "YouTube: Nigerian Movies Plus": 2702,
-  "YouTube: ROCKCELLY NOLLYWOOD FILMS TV": 803,
+  "YouTube: Nigerian Movies Plus": 2705,
+  "YouTube: ROCKCELLY NOLLYWOOD FILMS TV": 804,
   "YouTube: BTAtv": 1401,
   "YouTube: Global Update Movies Nollywood": 142,
   "YouTube: EbonyLife Films": 1,
@@ -95,23 +95,23 @@
   "YouTube: REDTV": 11,
   "YouTube: Matashiya Films": 7,
   "YouTube: FAUZIYYA D SULAIMAN": 15,
-  "YouTube: Sylvester Uwadiae TV": 253,
+  "YouTube: Sylvester Uwadiae TV": 251,
   "YouTube: Sadiq Sani Sadiq": 5,
   "YouTube: HADIZA GABON OFFICIAL": 1,
   "YouTube: MercyAigbeTV": 4,
   "YouTube: kunleafod Tv": 1,
-  "YouTube: Patience Ozokwo TV": 5,
+  "YouTube: Patience Ozokwo TV": 6,
   "YouTube: Kanayo O Kanayo Tv": 35,
   "YouTube: KOK TV": 9,
   "YouTube: KING TONTO DIKEH": 3,
-  "YouTube: Royal Arts TV": 90,
-  "YouTube: AFOREVO MAX TV": 457,
+  "YouTube: Royal Arts TV": 88,
+  "YouTube: AFOREVO MAX TV": 459,
   "YouTube: Sani Danja Tv": 4,
   "YouTube: MOUNTZIONFILMS": 3,
   "YouTube: THE PHILM REPUBLIC": 11,
   "YouTube: Amart Entertainment ltd": 442,
   "YouTube: LANCELOT IMASUEN TV (LITV)": 11,
-  "YouTube: Okiki Tv+": 1586,
+  "YouTube: Okiki Tv+": 1590,
   "YouTube: TECO BENSON TV": 23,
   "YouTube: Toyin Abraham TV": 17,
   "YouTube: Itelediconstudio": 10,
@@ -140,7 +140,7 @@
   "YouTube: BabarexTV": 22,
   "YouTube: MRLATINTV": 109,
   "YouTube: ANIKE AMI TV": 12,
-  "YouTube: Blessing Obasi TV": 25,
+  "YouTube: Blessing Obasi TV": 26,
   "YouTube: Chika Ike TV": 21,
   "YouTube: Kiitan BukolaTV": 5,
   "YouTube: Bukky Wright TV": 1,
@@ -159,8 +159,8 @@
   "YouTube: AL-RAHUZ FILMS PRODUCTION LIMITED": 1,
   "YouTube: Kenomatv": 1
  },
- "generatedAt": "2026-12-27T16:47:36.893Z",
- "statusGeneratedAt": "2026-12-27T16:47:36.848Z",
+ "generatedAt": "2026-12-28T20:34:25.773Z",
+ "statusGeneratedAt": "2026-12-28T20:34:25.719Z",
  "groups": {
   "classics": {
    "total": 1,
@@ -175,15 +175,15 @@
  },
  "languages": {
   "en": {
-   "catalogued": 15127,
-   "covered": 13491,
-   "withoutTmdb": 14924,
+   "catalogued": 15131,
+   "covered": 13496,
+   "withoutTmdb": 14928,
    "coverage": 89.2
   },
   "yo": {
-   "catalogued": 2941,
-   "covered": 2833,
-   "withoutTmdb": 2892,
+   "catalogued": 2945,
+   "covered": 2837,
+   "withoutTmdb": 2896,
    "coverage": 96.3
   },
   "ig": {
@@ -211,9 +211,9 @@
    "coverage": 100
   },
   "bin": {
-   "catalogued": 276,
-   "covered": 276,
-   "withoutTmdb": 276,
+   "catalogued": 274,
+   "covered": 274,
+   "withoutTmdb": 274,
    "coverage": 100
   },
   "pcm": {
@@ -229,28 +229,28 @@
    "reliability30d": 95,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 7163
+   "checks30d": 7248
   },
   "plex": {
    "score": 100,
    "reliability30d": 100,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 33
+   "checks30d": 32
   },
   "selftest": {
    "score": 100,
    "reliability30d": 100,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 33
+   "checks30d": 32
   },
   "youtube": {
    "score": 93,
    "reliability30d": 88,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 33
+   "checks30d": 32
   }
  },
  "gaps": [
