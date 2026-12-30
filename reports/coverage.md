@@ -1,6 +1,6 @@
 # Select Naija coverage report
 
-Generated 2026-12-29T17:50:09.225Z. Links last verified 2026-12-29T17:50:09.155Z.
+Generated 2026-12-30T17:38:22.622Z. Links last verified 2026-12-30T17:38:22.578Z.
 A title counts as covered only if a verified Select Naija link is shown for it.
 
 ## Test catalogue by group
@@ -14,8 +14,8 @@ A title counts as covered only if a verified Select Naija link is shown for it.
 
 | Language | Catalogued | Covered | Coverage | Without TMDB/IMDb ID |
 | --- | --- | --- | --- | --- |
-| English | 15139 | 13504 | 89.2% | 14936 |
-| Yoruba | 2947 | 2839 | 96.3% | 2898 |
+| English | 15149 | 13513 | 89.2% | 14946 |
+| Yoruba | 2950 | 2842 | 96.3% | 2901 |
 | Igbo | 32 | 13 | 40.6% | 19 |
 | Hausa | 717 | 712 | 99.3% | 711 |
 | fr | 1 | 1 | 100% | 1 |
@@ -25,20 +25,20 @@ A title counts as covered only if a verified Select Naija link is shown for it.
 
 ## Stream health (YouTube)
 
-Videos checked through the official API: 36195 (2026-12-29T17:25:03.283Z).
+Videos checked through the official API: 36210 (2026-12-30T17:09:43.155Z).
 | API status | Videos |
 | --- | --- |
-| ok | 36156 |
+| ok | 36167 |
 | age | 37 |
-| gone | 2 |
+| gone | 6 |
 
-HD (720p or better, as YouTube reports it): 31256; SD: 4939.
-Playback in YouTube's official embedded player: played 0, failed 0, inconclusive 0, not yet tested 36156.
-Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTube asks the test server to sign in ("confirm you are not a bot"), so playback cannot be confirmed from GitHub.
+HD (720p or better, as YouTube reports it): 31271; SD: 4939.
+Playback in YouTube's official embedded player: played 0, failed 0, inconclusive 0, not yet tested 36167.
+Last playback run: 30 tested in 2 min ({"timeout":30}) — not applied, YouTube appeared to refuse the test server.
 
 ## Source breakdown (plays inside Nuvio)
 
-17011 playable titles; 16643 (97.8%) rely on YouTube alone.
+17023 playable titles; 16655 (97.8%) rely on YouTube alone.
 
 **Unique non-YouTube playable titles: 368** (titles with a working source other than YouTube: a file that plays in Nuvio, or the film's own page in a free UK service's app; searches, live channels, trailers and YouTube duplicates are not counted).
 
@@ -50,22 +50,22 @@ Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTub
 
 | Provider | Playable titles |
 | --- | --- |
-| YouTube | 16653 |
+| YouTube | 16665 |
 | Tubi | 352 |
 | Prime Video | 20 |
 | Plex | 14 |
 
 | Provider: channel | Playable titles |
 | --- | --- |
-| YouTube: Nigerian Movies Plus | 2708 |
-| YouTube: AFOREVO STAGE | 1825 |
+| YouTube: Nigerian Movies Plus | 2711 |
+| YouTube: AFOREVO STAGE | 1827 |
 | YouTube: Nollywoodpicturestv | 1659 |
-| YouTube: Okiki Tv+ | 1592 |
+| YouTube: Okiki Tv+ | 1595 |
 | YouTube: BTAtv | 1401 |
 | YouTube: ROCKCELLY NOLLYWOOD FILMS TV | 804 |
 | YouTube: Nollywood RealnollyTV | 660 |
 | YouTube: Uche Nancy tv | 639 |
-| YouTube: AFOREVO MAX TV | 461 |
+| YouTube: AFOREVO MAX TV | 463 |
 | YouTube: Amart Entertainment ltd | 442 |
 | Tubi: - | 352 |
 | YouTube: NollyReel | 352 |
@@ -74,9 +74,9 @@ Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTub
 | YouTube: Damilola Mike-Bamiloye | 230 |
 | YouTube: RuthKadiri247 | 179 |
 | YouTube: LibraTv | 169 |
-| YouTube: Uchenna Mbunabo Tv | 163 |
+| YouTube: Uchenna Mbunabo Tv | 164 |
 | YouTube: Global Update Movies Nollywood | 142 |
-| YouTube: OrjiTv | 120 |
+| YouTube: OrjiTv | 121 |
 | YouTube: nollynetwork | 118 |
 | YouTube: AdaKirikiriTv | 118 |
 | YouTube: Omoni Oboli TV | 110 |
@@ -205,10 +205,10 @@ Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTub
 
 | Provider | Score | Reliability 30d | Accuracy | Freshness | Checks 30d |
 | --- | --- | --- | --- | --- | --- |
-| Tubi | 97 | 95% | 100% | 100% | 7611 |
+| Tubi | 97 | 95% | 100% | 100% | 7826 |
 | Plex | 100 | 100% | 100% | 100% | 33 |
 | Select Naija test file | 100 | 100% | 100% | 100% | 33 |
-| YouTube | 93 | 88% | 100% | 100% | 33 |
+| YouTube | 91 | 85% | 100% | 100% | 33 |
 
 ## Gaps: test titles with no verified source
 

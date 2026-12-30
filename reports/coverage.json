@@ -1,6 +1,6 @@
 {
- "playable": 17011,
- "youtubeOnly": 16643,
+ "playable": 17023,
+ "youtubeOnly": 16655,
  "youtubeShare": 97.8,
  "nonYoutube": 368,
  "nonYoutubeBySource": {
@@ -12,7 +12,7 @@
   "Plex": 14,
   "Tubi": 352,
   "Prime Video": 20,
-  "YouTube": 16653
+  "YouTube": 16665
  },
  "byChannel": {
   "Plex: -": 14,
@@ -21,7 +21,7 @@
   "YouTube: Omoni Oboli TV": 110,
   "YouTube: APATATV+": 338,
   "YouTube: RuthKadiri247": 179,
-  "YouTube: Uchenna Mbunabo Tv": 163,
+  "YouTube: Uchenna Mbunabo Tv": 164,
   "YouTube: Maurice Sam TV": 103,
   "YouTube: FAAN TV": 44,
   "YouTube: Bimbo Ademoye TV": 18,
@@ -35,13 +35,13 @@
   "YouTube: Nollywood RealnollyTV": 660,
   "YouTube: IBAKATV": 8,
   "YouTube: LibraTv": 169,
-  "YouTube: OrjiTv": 120,
-  "YouTube: AFOREVO STAGE": 1825,
+  "YouTube: OrjiTv": 121,
+  "YouTube: AFOREVO STAGE": 1827,
   "YouTube: Regina Daniels Tv": 4,
   "YouTube: Nollywoodpicturestv": 1659,
   "YouTube: Bconceptnetwork": 13,
   "YouTube: Neptune3 Studios": 21,
-  "YouTube: Nigerian Movies Plus": 2708,
+  "YouTube: Nigerian Movies Plus": 2711,
   "YouTube: ROCKCELLY NOLLYWOOD FILMS TV": 804,
   "YouTube: BTAtv": 1401,
   "YouTube: Global Update Movies Nollywood": 142,
@@ -105,13 +105,13 @@
   "YouTube: KOK TV": 9,
   "YouTube: KING TONTO DIKEH": 3,
   "YouTube: Royal Arts TV": 88,
-  "YouTube: AFOREVO MAX TV": 461,
+  "YouTube: AFOREVO MAX TV": 463,
   "YouTube: Sani Danja Tv": 4,
   "YouTube: MOUNTZIONFILMS": 3,
   "YouTube: THE PHILM REPUBLIC": 11,
   "YouTube: Amart Entertainment ltd": 442,
   "YouTube: LANCELOT IMASUEN TV (LITV)": 11,
-  "YouTube: Okiki Tv+": 1592,
+  "YouTube: Okiki Tv+": 1595,
   "YouTube: TECO BENSON TV": 23,
   "YouTube: Toyin Abraham TV": 17,
   "YouTube: Itelediconstudio": 10,
@@ -159,8 +159,8 @@
   "YouTube: AL-RAHUZ FILMS PRODUCTION LIMITED": 1,
   "YouTube: Kenomatv": 1
  },
- "generatedAt": "2026-12-29T17:50:09.225Z",
- "statusGeneratedAt": "2026-12-29T17:50:09.155Z",
+ "generatedAt": "2026-12-30T17:38:22.622Z",
+ "statusGeneratedAt": "2026-12-30T17:38:22.578Z",
  "groups": {
   "classics": {
    "total": 1,
@@ -175,15 +175,15 @@
  },
  "languages": {
   "en": {
-   "catalogued": 15139,
-   "covered": 13504,
-   "withoutTmdb": 14936,
+   "catalogued": 15149,
+   "covered": 13513,
+   "withoutTmdb": 14946,
    "coverage": 89.2
   },
   "yo": {
-   "catalogued": 2947,
-   "covered": 2839,
-   "withoutTmdb": 2898,
+   "catalogued": 2950,
+   "covered": 2842,
+   "withoutTmdb": 2901,
    "coverage": 96.3
   },
   "ig": {
@@ -229,7 +229,7 @@
    "reliability30d": 95,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 7611
+   "checks30d": 7826
   },
   "plex": {
    "score": 100,
@@ -246,8 +246,8 @@
    "checks30d": 33
   },
   "youtube": {
-   "score": 93,
-   "reliability30d": 88,
+   "score": 91,
+   "reliability30d": 85,
    "accuracy": 100,
    "freshness": 100,
    "checks30d": 33
