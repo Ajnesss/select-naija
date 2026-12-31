@@ -1,6 +1,6 @@
 {
- "playable": 17023,
- "youtubeOnly": 16655,
+ "playable": 17032,
+ "youtubeOnly": 16664,
  "youtubeShare": 97.8,
  "nonYoutube": 368,
  "nonYoutubeBySource": {
@@ -12,15 +12,15 @@
   "Plex": 14,
   "Tubi": 352,
   "Prime Video": 20,
-  "YouTube": 16665
+  "YouTube": 16674
  },
  "byChannel": {
   "Plex: -": 14,
   "Tubi: -": 352,
   "Prime Video: -": 20,
   "YouTube: Omoni Oboli TV": 110,
-  "YouTube: APATATV+": 338,
-  "YouTube: RuthKadiri247": 179,
+  "YouTube: APATATV+": 337,
+  "YouTube: RuthKadiri247": 180,
   "YouTube: Uchenna Mbunabo Tv": 164,
   "YouTube: Maurice Sam TV": 103,
   "YouTube: FAAN TV": 44,
@@ -36,12 +36,12 @@
   "YouTube: IBAKATV": 8,
   "YouTube: LibraTv": 169,
   "YouTube: OrjiTv": 121,
-  "YouTube: AFOREVO STAGE": 1827,
+  "YouTube: AFOREVO STAGE": 1830,
   "YouTube: Regina Daniels Tv": 4,
   "YouTube: Nollywoodpicturestv": 1659,
   "YouTube: Bconceptnetwork": 13,
   "YouTube: Neptune3 Studios": 21,
-  "YouTube: Nigerian Movies Plus": 2711,
+  "YouTube: Nigerian Movies Plus": 2712,
   "YouTube: ROCKCELLY NOLLYWOOD FILMS TV": 804,
   "YouTube: BTAtv": 1401,
   "YouTube: Global Update Movies Nollywood": 142,
@@ -105,13 +105,13 @@
   "YouTube: KOK TV": 9,
   "YouTube: KING TONTO DIKEH": 3,
   "YouTube: Royal Arts TV": 88,
-  "YouTube: AFOREVO MAX TV": 463,
+  "YouTube: AFOREVO MAX TV": 465,
   "YouTube: Sani Danja Tv": 4,
   "YouTube: MOUNTZIONFILMS": 3,
   "YouTube: THE PHILM REPUBLIC": 11,
   "YouTube: Amart Entertainment ltd": 442,
   "YouTube: LANCELOT IMASUEN TV (LITV)": 11,
-  "YouTube: Okiki Tv+": 1595,
+  "YouTube: Okiki Tv+": 1598,
   "YouTube: TECO BENSON TV": 23,
   "YouTube: Toyin Abraham TV": 17,
   "YouTube: Itelediconstudio": 10,
@@ -132,7 +132,7 @@
   "YouTube: THE DAMILOLA ONI TV": 18,
   "YouTube: SeilatTV": 10,
   "YouTube: FESPRIS TV": 17,
-  "YouTube: BOLAJI OGUNMOLA TV": 49,
+  "YouTube: BOLAJI OGUNMOLA TV": 48,
   "YouTube: TANA ADELANA TV": 15,
   "YouTube: Sarian Martin Tv": 39,
   "YouTube: Uche Jombo Tv": 53,
@@ -146,7 +146,7 @@
   "YouTube: Bukky Wright TV": 1,
   "YouTube: kira ogogo tv": 1,
   "YouTube: Ik Ogbonna tv": 14,
-  "YouTube: ONLY GOOD FILMS TV": 12,
+  "YouTube: ONLY GOOD FILMS TV": 13,
   "YouTube: Love Story Media": 14,
   "YouTube: Amzadol Production TV": 10,
   "YouTube: PejuJohnsonTV": 5,
@@ -159,8 +159,8 @@
   "YouTube: AL-RAHUZ FILMS PRODUCTION LIMITED": 1,
   "YouTube: Kenomatv": 1
  },
- "generatedAt": "2026-12-30T17:38:22.622Z",
- "statusGeneratedAt": "2026-12-30T17:38:22.578Z",
+ "generatedAt": "2026-12-31T17:52:48.990Z",
+ "statusGeneratedAt": "2026-12-31T17:52:48.939Z",
  "groups": {
   "classics": {
    "total": 1,
@@ -175,15 +175,15 @@
  },
  "languages": {
   "en": {
-   "catalogued": 15149,
-   "covered": 13513,
-   "withoutTmdb": 14946,
+   "catalogued": 15159,
+   "covered": 13520,
+   "withoutTmdb": 14956,
    "coverage": 89.2
   },
   "yo": {
-   "catalogued": 2950,
-   "covered": 2842,
-   "withoutTmdb": 2901,
+   "catalogued": 2953,
+   "covered": 2844,
+   "withoutTmdb": 2904,
    "coverage": 96.3
   },
   "ig": {
@@ -226,10 +226,10 @@
  "providers": {
   "tubi": {
    "score": 97,
-   "reliability30d": 95,
+   "reliability30d": 96,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 7826
+   "checks30d": 8039
   },
   "plex": {
    "score": 100,

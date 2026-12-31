@@ -1,13 +1,8 @@
 {
- "generatedAt": "2026-12-30T17:38:22.578Z",
+ "generatedAt": "2026-12-31T17:52:48.939Z",
  "links": {
   "selftest:bbb-10s": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:11.034Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:05.035Z",
      "ok": true,
@@ -302,20 +297,20 @@
      "at": "2026-12-30T17:17:41.367Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:31:41.630Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:17:41.367Z",
+   "lastCheck": "2026-12-31T17:31:41.630Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:17:41.367Z",
+   "lastOk": "2026-12-31T17:31:41.630Z",
    "finalUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4"
   },
   "plex:nollywood-babylon": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:12.704Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:06.037Z",
      "ok": true,
@@ -610,22 +605,22 @@
      "at": "2026-12-30T17:17:42.945Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:31:42.968Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:17:42.945Z",
+   "lastCheck": "2026-12-31T17:31:42.968Z",
    "lastReason": null,
    "ukListed": "Filmzie (ads)",
-   "lastOk": "2026-12-30T17:17:42.945Z",
+   "lastOk": "2026-12-31T17:31:42.968Z",
    "finalUrl": "https://watch.plex.tv/en-GB/movie/nollywood-babylon-2008?supportsPublicPosts=1&supportsUdpDiscussionUgcCards=1&supportsUdpReviewUgcCards=1&supportsMentions=1",
    "ukSignal": "uk-check"
   },
   "tubi:100014072": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:11.978Z",
-     "ok": false,
-     "reason": "unavailable:content unavailable"
-    },
     {
      "at": "2026-11-12T21:53:05.544Z",
      "ok": false,
@@ -920,19 +915,19 @@
      "at": "2026-12-30T17:17:42.803Z",
      "ok": false,
      "reason": "unavailable:content unavailable"
+    },
+    {
+     "at": "2026-12-31T17:31:42.973Z",
+     "ok": false,
+     "reason": "unavailable:content unavailable"
     }
    ],
-   "lastCheck": "2026-12-30T17:17:42.803Z",
+   "lastCheck": "2026-12-31T17:31:42.973Z",
    "lastReason": "unavailable:content unavailable",
    "ukListed": "Apple TV Store (rent), Amazon Video (rent), Sky Store (rent), YouTube (rent), Apple TV Store (buy), Amazon Video (buy), Sky Store (buy), YouTube (buy)"
   },
   "tubi:100047943": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:15.434Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:08.712Z",
      "ok": true,
@@ -1227,21 +1222,21 @@
      "at": "2026-12-30T17:17:46.003Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:31:46.176Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:17:46.003Z",
+   "lastCheck": "2026-12-31T17:31:46.176Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:17:46.003Z",
+   "lastOk": "2026-12-31T17:31:46.176Z",
    "finalUrl": "https://tubitv.com/movies/100047943/gwoza",
    "ukSignal": "uk-check"
   },
   "tubi:100048301": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:18.789Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:11.868Z",
      "ok": true,
@@ -1536,21 +1531,21 @@
      "at": "2026-12-30T17:17:49.552Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:31:49.698Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:17:49.552Z",
+   "lastCheck": "2026-12-31T17:31:49.698Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:17:49.552Z",
+   "lastOk": "2026-12-31T17:31:49.698Z",
    "finalUrl": "https://tubitv.com/movies/100048301/the-man-i-married",
    "ukSignal": "uk-check"
   },
   "tubi:100061282": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:22.232Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:15.171Z",
      "ok": true,
@@ -1845,21 +1840,21 @@
      "at": "2026-12-30T17:17:53.081Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:31:53.316Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:17:53.081Z",
+   "lastCheck": "2026-12-31T17:31:53.316Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:17:53.081Z",
+   "lastOk": "2026-12-31T17:31:53.316Z",
    "finalUrl": "https://tubitv.com/movies/100061282/rattlesnake-the-ahanna-story",
    "ukSignal": "uk-check"
   },
   "tubi:100027151": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:25.788Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:18.602Z",
      "ok": true,
@@ -2154,21 +2149,21 @@
      "at": "2026-12-30T17:17:56.376Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:31:56.628Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:17:56.376Z",
+   "lastCheck": "2026-12-31T17:31:56.628Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:17:56.376Z",
+   "lastOk": "2026-12-31T17:31:56.628Z",
    "finalUrl": "https://tubitv.com/movies/100027151/a-romantic-comedy-featuring-lara-tobi",
    "ukSignal": "uk-check"
   },
   "tubi:559737": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:29.141Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:22.089Z",
      "ok": true,
@@ -2463,21 +2458,21 @@
      "at": "2026-12-30T17:17:59.886Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:00.035Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:17:59.886Z",
+   "lastCheck": "2026-12-31T17:32:00.035Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:17:59.886Z",
+   "lastOk": "2026-12-31T17:32:00.035Z",
    "finalUrl": "https://tubitv.com/movies/559737/payday",
    "ukSignal": "uk-check"
   },
   "tubi:100021696": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:32.578Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:25.343Z",
      "ok": true,
@@ -2772,21 +2767,21 @@
      "at": "2026-12-30T17:18:03.072Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:03.689Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:03.072Z",
+   "lastCheck": "2026-12-31T17:32:03.689Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:03.072Z",
+   "lastOk": "2026-12-31T17:32:03.689Z",
    "finalUrl": "https://tubitv.com/movies/100021696/rust",
    "ukSignal": "uk-check"
   },
   "tubi:100055846": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:35.940Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:28.435Z",
      "ok": true,
@@ -3081,21 +3076,21 @@
      "at": "2026-12-30T17:18:06.388Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:07.035Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:06.388Z",
+   "lastCheck": "2026-12-31T17:32:07.035Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:06.388Z",
+   "lastOk": "2026-12-31T17:32:07.035Z",
    "finalUrl": "https://tubitv.com/movies/100055846/brotherhood",
    "ukSignal": "uk-check"
   },
   "tubi:100050308": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:39.312Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:31.583Z",
      "ok": true,
@@ -3390,21 +3385,21 @@
      "at": "2026-12-30T17:18:09.662Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:10.634Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:09.662Z",
+   "lastCheck": "2026-12-31T17:32:10.634Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:09.662Z",
+   "lastOk": "2026-12-31T17:32:10.634Z",
    "finalUrl": "https://tubitv.com/movies/100050308/emotional-healer",
    "ukSignal": "uk-check"
   },
   "tubi:100046151": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:42.941Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:35.008Z",
      "ok": true,
@@ -3699,21 +3694,21 @@
      "at": "2026-12-30T17:18:13.282Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:14.237Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:13.282Z",
+   "lastCheck": "2026-12-31T17:32:14.237Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:13.282Z",
+   "lastOk": "2026-12-31T17:32:14.237Z",
    "finalUrl": "https://tubitv.com/movies/100046151/love-don-t-cost-a-thing",
    "ukSignal": "uk-check"
   },
   "tubi:100054434": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:46.552Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:38.199Z",
      "ok": true,
@@ -4008,21 +4003,21 @@
      "at": "2026-12-30T17:18:17.111Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:17.692Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:17.111Z",
+   "lastCheck": "2026-12-31T17:32:17.692Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:17.111Z",
+   "lastOk": "2026-12-31T17:32:17.692Z",
    "finalUrl": "https://tubitv.com/movies/100054434/still-falling",
    "ukSignal": "uk-check"
   },
   "tubi:100036029": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:50.196Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:41.329Z",
      "ok": true,
@@ -4317,21 +4312,21 @@
      "at": "2026-12-30T17:18:20.470Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:21.267Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:20.470Z",
+   "lastCheck": "2026-12-31T17:32:21.267Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:20.470Z",
+   "lastOk": "2026-12-31T17:32:21.267Z",
    "finalUrl": "https://tubitv.com/movies/100036029/the-wrong-guy",
    "ukSignal": "uk-check"
   },
   "tubi:100064657": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:53.579Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:44.485Z",
      "ok": true,
@@ -4626,21 +4621,21 @@
      "at": "2026-12-30T17:18:23.810Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:24.911Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:23.810Z",
+   "lastCheck": "2026-12-31T17:32:24.911Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:23.810Z",
+   "lastOk": "2026-12-31T17:32:24.911Z",
    "finalUrl": "https://tubitv.com/movies/100064657/club",
    "ukSignal": "uk-check"
   },
   "tubi:632806": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:56.959Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:47.607Z",
      "ok": true,
@@ -4935,21 +4930,21 @@
      "at": "2026-12-30T17:18:27.374Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:28.252Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:27.374Z",
+   "lastCheck": "2026-12-31T17:32:28.252Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:27.374Z",
+   "lastOk": "2026-12-31T17:32:28.252Z",
    "finalUrl": "https://tubitv.com/movies/632806/4th-republic",
    "ukSignal": "uk-check"
   },
   "tubi:627987": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:00.586Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:50.726Z",
      "ok": true,
@@ -5244,21 +5239,21 @@
      "at": "2026-12-30T17:18:30.957Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:31.909Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:30.957Z",
+   "lastCheck": "2026-12-31T17:32:31.909Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:30.957Z",
+   "lastOk": "2026-12-31T17:32:31.909Z",
    "finalUrl": "https://tubitv.com/movies/627987/sylvia",
    "ukSignal": "uk-check"
   },
   "tubi:100054255": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:04.013Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:53.867Z",
      "ok": true,
@@ -5553,21 +5548,21 @@
      "at": "2026-12-30T17:18:34.285Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:35.253Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:34.285Z",
+   "lastCheck": "2026-12-31T17:32:35.253Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:34.285Z",
+   "lastOk": "2026-12-31T17:32:35.253Z",
    "finalUrl": "https://tubitv.com/movies/100054255/ada-omo-daddy",
    "ukSignal": "uk-check"
   },
   "tubi:100050088": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:07.357Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:57.262Z",
      "ok": true,
@@ -5862,21 +5857,21 @@
      "at": "2026-12-30T17:18:37.789Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:38.814Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:37.789Z",
+   "lastCheck": "2026-12-31T17:32:38.814Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:37.789Z",
+   "lastOk": "2026-12-31T17:32:38.814Z",
    "finalUrl": "https://tubitv.com/movies/100050088/when-i-see-you",
    "ukSignal": "uk-check"
   },
   "tubi:627725": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:10.946Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:00.635Z",
      "ok": true,
@@ -6171,21 +6166,21 @@
      "at": "2026-12-30T17:18:41.215Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:42.661Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:41.215Z",
+   "lastCheck": "2026-12-31T17:32:42.661Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:41.215Z",
+   "lastOk": "2026-12-31T17:32:42.661Z",
    "finalUrl": "https://tubitv.com/movies/627725/merry-men",
    "ukSignal": "uk-check"
   },
   "tubi:100043824": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:14.029Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:03.865Z",
      "ok": true,
@@ -6480,21 +6475,21 @@
      "at": "2026-12-30T17:18:44.496Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:46.271Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:44.496Z",
+   "lastCheck": "2026-12-31T17:32:46.271Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:44.496Z",
+   "lastOk": "2026-12-31T17:32:46.271Z",
    "finalUrl": "https://tubitv.com/movies/100043824/conversations-in-transit",
    "ukSignal": "uk-check"
   },
   "tubi:100050327": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:17.388Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:07.040Z",
      "ok": true,
@@ -6789,21 +6784,21 @@
      "at": "2026-12-30T17:18:47.774Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:49.760Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:47.774Z",
+   "lastCheck": "2026-12-31T17:32:49.760Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:47.774Z",
+   "lastOk": "2026-12-31T17:32:49.760Z",
    "finalUrl": "https://tubitv.com/movies/100050327/appealing",
    "ukSignal": "uk-check"
   },
   "tubi:100048274": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:20.728Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:10.203Z",
      "ok": true,
@@ -7098,21 +7093,21 @@
      "at": "2026-12-30T17:18:51.306Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:53.144Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:51.306Z",
+   "lastCheck": "2026-12-31T17:32:53.144Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:51.306Z",
+   "lastOk": "2026-12-31T17:32:53.144Z",
    "finalUrl": "https://tubitv.com/movies/100048274/iwo",
    "ukSignal": "uk-check"
   },
   "tubi:100058024": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:24.062Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:13.513Z",
      "ok": true,
@@ -7407,21 +7402,21 @@
      "at": "2026-12-30T17:18:54.829Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:32:56.790Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:54.829Z",
+   "lastCheck": "2026-12-31T17:32:56.790Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:54.829Z",
+   "lastOk": "2026-12-31T17:32:56.790Z",
    "finalUrl": "https://tubitv.com/movies/100058024/perfect-wife-for-dad",
    "ukSignal": "uk-check"
   },
   "tubi:100056772": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:27.432Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:16.714Z",
      "ok": true,
@@ -7716,21 +7711,21 @@
      "at": "2026-12-30T17:18:58.118Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:00.484Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:18:58.118Z",
+   "lastCheck": "2026-12-31T17:33:00.484Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:18:58.118Z",
+   "lastOk": "2026-12-31T17:33:00.484Z",
    "finalUrl": "https://tubitv.com/movies/100056772/i-found-you",
    "ukSignal": "uk-check"
   },
   "tubi:100050306": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:30.754Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:20.407Z",
      "ok": true,
@@ -8025,21 +8020,21 @@
      "at": "2026-12-30T17:19:01.935Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:03.813Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:01.935Z",
+   "lastCheck": "2026-12-31T17:33:03.813Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:01.935Z",
+   "lastOk": "2026-12-31T17:33:03.813Z",
    "finalUrl": "https://tubitv.com/movies/100050306/mama-cash",
    "ukSignal": "uk-check"
   },
   "tubi:100061938": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:34.151Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:23.539Z",
      "ok": true,
@@ -8334,21 +8329,21 @@
      "at": "2026-12-30T17:19:05.511Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:07.295Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:05.511Z",
+   "lastCheck": "2026-12-31T17:33:07.295Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:05.511Z",
+   "lastOk": "2026-12-31T17:33:07.295Z",
    "finalUrl": "https://tubitv.com/movies/100061938/when-love-ends",
    "ukSignal": "uk-check"
   },
   "tubi:100059229": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:37.535Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:26.858Z",
      "ok": true,
@@ -8643,21 +8638,21 @@
      "at": "2026-12-30T17:19:08.918Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:10.987Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:08.918Z",
+   "lastCheck": "2026-12-31T17:33:10.987Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:08.918Z",
+   "lastOk": "2026-12-31T17:33:10.987Z",
    "finalUrl": "https://tubitv.com/movies/100059229/abujaa",
    "ukSignal": "uk-check"
   },
   "tubi:100056709": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:40.968Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:29.990Z",
      "ok": true,
@@ -8952,21 +8947,21 @@
      "at": "2026-12-30T17:19:12.324Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:14.403Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:12.324Z",
+   "lastCheck": "2026-12-31T17:33:14.403Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:12.324Z",
+   "lastOk": "2026-12-31T17:33:14.403Z",
    "finalUrl": "https://tubitv.com/movies/100056709/dinner",
    "ukSignal": "uk-check"
   },
   "tubi:100021702": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:44.850Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:33.433Z",
      "ok": true,
@@ -9261,21 +9256,21 @@
      "at": "2026-12-30T17:19:16.165Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:17.785Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:16.165Z",
+   "lastCheck": "2026-12-31T17:33:17.785Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:16.165Z",
+   "lastOk": "2026-12-31T17:33:17.785Z",
    "finalUrl": "https://tubitv.com/movies/100021702/one-lagos-night",
    "ukSignal": "uk-check"
   },
   "tubi:100051250": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:48.205Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:36.563Z",
      "ok": true,
@@ -9570,21 +9565,21 @@
      "at": "2026-12-30T17:19:19.736Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:21.382Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:19.736Z",
+   "lastCheck": "2026-12-31T17:33:21.382Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:19.736Z",
+   "lastOk": "2026-12-31T17:33:21.382Z",
    "finalUrl": "https://tubitv.com/movies/100051250/naked-lies",
    "ukSignal": "uk-check"
   },
   "tubi:100041881": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:51.808Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:39.708Z",
      "ok": true,
@@ -9879,21 +9874,21 @@
      "at": "2026-12-30T17:19:23.017Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:25.026Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:23.017Z",
+   "lastCheck": "2026-12-31T17:33:25.026Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:23.017Z",
+   "lastOk": "2026-12-31T17:33:25.026Z",
    "finalUrl": "https://tubitv.com/movies/100041881/the-drop",
    "ukSignal": "uk-check"
   },
   "tubi:100027182": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:55.004Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:43.165Z",
      "ok": true,
@@ -10188,21 +10183,21 @@
      "at": "2026-12-30T17:19:26.318Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:29.001Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:26.318Z",
+   "lastCheck": "2026-12-31T17:33:29.001Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:26.318Z",
+   "lastOk": "2026-12-31T17:33:29.001Z",
    "finalUrl": "https://tubitv.com/movies/100027182/roommate-couple",
    "ukSignal": "uk-check"
   },
   "tubi:100056850": {
    "checks": [
-    {
-     "at": "2026-11-12T21:28:58.390Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:46.399Z",
      "ok": true,
@@ -10497,21 +10492,21 @@
      "at": "2026-12-30T17:19:29.876Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:32.595Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:29.876Z",
+   "lastCheck": "2026-12-31T17:33:32.595Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:29.876Z",
+   "lastOk": "2026-12-31T17:33:32.595Z",
    "finalUrl": "https://tubitv.com/movies/100056850/will-you-marry-my-husband",
    "ukSignal": "uk-check"
   },
   "tubi:100061371": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:01.740Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:49.445Z",
      "ok": true,
@@ -10806,21 +10801,21 @@
      "at": "2026-12-30T17:19:33.189Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:35.914Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:33.189Z",
+   "lastCheck": "2026-12-31T17:33:35.914Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:33.189Z",
+   "lastOk": "2026-12-31T17:33:35.914Z",
    "finalUrl": "https://tubitv.com/movies/100061371/a-one-night-sin",
    "ukSignal": "uk-check"
   },
   "tubi:100048260": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:05.121Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:52.894Z",
      "ok": true,
@@ -11115,21 +11110,21 @@
      "at": "2026-12-30T17:19:36.749Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:39.506Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:36.749Z",
+   "lastCheck": "2026-12-31T17:33:39.506Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:36.749Z",
+   "lastOk": "2026-12-31T17:33:39.506Z",
    "finalUrl": "https://tubitv.com/movies/100048260/african-man",
    "ukSignal": "uk-check"
   },
   "tubi:100050326": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:08.554Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:56.047Z",
      "ok": true,
@@ -11424,21 +11419,21 @@
      "at": "2026-12-30T17:19:40.040Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:42.875Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:40.040Z",
+   "lastCheck": "2026-12-31T17:33:42.875Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:40.040Z",
+   "lastOk": "2026-12-31T17:33:42.875Z",
    "finalUrl": "https://tubitv.com/movies/100050326/roses-capsule",
    "ukSignal": "uk-check"
   },
   "tubi:100057318": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:11.915Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:54:59.496Z",
      "ok": true,
@@ -11733,21 +11728,21 @@
      "at": "2026-12-30T17:19:43.344Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:46.352Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:43.344Z",
+   "lastCheck": "2026-12-31T17:33:46.352Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:43.344Z",
+   "lastOk": "2026-12-31T17:33:46.352Z",
    "finalUrl": "https://tubitv.com/movies/100057318/love-stood-still",
    "ukSignal": "uk-check"
   },
   "tubi:100044750": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:15.518Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:02.920Z",
      "ok": true,
@@ -12042,21 +12037,21 @@
      "at": "2026-12-30T17:19:46.864Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:49.930Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:46.864Z",
+   "lastCheck": "2026-12-31T17:33:49.930Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:46.864Z",
+   "lastOk": "2026-12-31T17:33:49.930Z",
    "finalUrl": "https://tubitv.com/movies/100044750/a-family-affair",
    "ukSignal": "uk-check"
   },
   "tubi:100053116": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:18.888Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:06.065Z",
      "ok": true,
@@ -12351,21 +12346,21 @@
      "at": "2026-12-30T17:19:50.136Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:53.264Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:50.136Z",
+   "lastCheck": "2026-12-31T17:33:53.264Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:50.136Z",
+   "lastOk": "2026-12-31T17:33:53.264Z",
    "finalUrl": "https://tubitv.com/movies/100053116/moji",
    "ukSignal": "uk-check"
   },
   "tubi:100052531": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:22.249Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:09.160Z",
      "ok": true,
@@ -12660,21 +12655,21 @@
      "at": "2026-12-30T17:19:53.688Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:33:56.826Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:53.688Z",
+   "lastCheck": "2026-12-31T17:33:56.826Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:53.688Z",
+   "lastOk": "2026-12-31T17:33:56.826Z",
    "finalUrl": "https://tubitv.com/movies/100052531/the-silent-intruder",
    "ukSignal": "uk-check"
   },
   "tubi:100056800": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:25.624Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:12.492Z",
      "ok": true,
@@ -12969,21 +12964,21 @@
      "at": "2026-12-30T17:19:57.049Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:00.294Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:19:57.049Z",
+   "lastCheck": "2026-12-31T17:34:00.294Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:19:57.049Z",
+   "lastOk": "2026-12-31T17:34:00.294Z",
    "finalUrl": "https://tubitv.com/movies/100056800/here-comes-the-bride",
    "ukSignal": "uk-check"
   },
   "tubi:100058534": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:29.516Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:15.937Z",
      "ok": true,
@@ -13278,21 +13273,21 @@
      "at": "2026-12-30T17:20:00.343Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:03.687Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:00.343Z",
+   "lastCheck": "2026-12-31T17:34:03.687Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:00.343Z",
+   "lastOk": "2026-12-31T17:34:03.687Z",
    "finalUrl": "https://tubitv.com/movies/100058534/mutual-benefits",
    "ukSignal": "uk-check"
   },
   "tubi:100057297": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:33.113Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:19.043Z",
      "ok": true,
@@ -13587,21 +13582,21 @@
      "at": "2026-12-30T17:20:03.873Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:07.729Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:03.873Z",
+   "lastCheck": "2026-12-31T17:34:07.729Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:03.873Z",
+   "lastOk": "2026-12-31T17:34:07.729Z",
    "finalUrl": "https://tubitv.com/movies/100057297/chef-for-hire",
    "ukSignal": "uk-check"
   },
   "tubi:100060292": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:36.481Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:22.245Z",
      "ok": true,
@@ -13896,21 +13891,21 @@
      "at": "2026-12-30T17:20:07.142Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:11.054Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:07.142Z",
+   "lastCheck": "2026-12-31T17:34:11.054Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:07.142Z",
+   "lastOk": "2026-12-31T17:34:11.054Z",
    "finalUrl": "https://tubitv.com/movies/100060292/goodluck-charm",
    "ukSignal": "uk-check"
   },
   "tubi:100027191": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:40.373Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:25.351Z",
      "ok": true,
@@ -14205,21 +14200,21 @@
      "at": "2026-12-30T17:20:10.678Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:14.466Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:10.678Z",
+   "lastCheck": "2026-12-31T17:34:14.466Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:10.678Z",
+   "lastOk": "2026-12-31T17:34:14.466Z",
    "finalUrl": "https://tubitv.com/movies/100027191/a-necessary-step",
    "ukSignal": "uk-check"
   },
   "tubi:100059194": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:47.529Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:31.743Z",
      "ok": true,
@@ -14514,21 +14509,21 @@
      "at": "2026-12-30T17:20:17.501Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:21.332Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:17.501Z",
+   "lastCheck": "2026-12-31T17:34:21.332Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:17.501Z",
+   "lastOk": "2026-12-31T17:34:21.332Z",
    "finalUrl": "https://tubitv.com/movies/100059194/mama-drama",
    "ukSignal": "uk-check"
   },
   "tubi:100054340": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:51.185Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:34.864Z",
      "ok": true,
@@ -14823,21 +14818,21 @@
      "at": "2026-12-30T17:20:21.061Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:24.955Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:21.061Z",
+   "lastCheck": "2026-12-31T17:34:24.955Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:21.061Z",
+   "lastOk": "2026-12-31T17:34:24.955Z",
    "finalUrl": "https://tubitv.com/movies/100054340/over-and-over-again",
    "ukSignal": "uk-check"
   },
   "tubi:100052484": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:54.781Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:38.287Z",
      "ok": true,
@@ -15132,21 +15127,21 @@
      "at": "2026-12-30T17:20:24.353Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:28.274Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:24.353Z",
+   "lastCheck": "2026-12-31T17:34:28.274Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:24.353Z",
+   "lastOk": "2026-12-31T17:34:28.274Z",
    "finalUrl": "https://tubitv.com/movies/100052484/devil-in-disguise",
    "ukSignal": "uk-check"
   },
   "tubi:100058530": {
    "checks": [
-    {
-     "at": "2026-11-12T21:29:58.421Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:41.394Z",
      "ok": true,
@@ -15441,21 +15436,21 @@
      "at": "2026-12-30T17:20:27.669Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:31.871Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:27.669Z",
+   "lastCheck": "2026-12-31T17:34:31.871Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:27.669Z",
+   "lastOk": "2026-12-31T17:34:31.871Z",
    "finalUrl": "https://tubitv.com/movies/100058530/fiance-for-hire",
    "ukSignal": "uk-check"
   },
   "tubi:100059322": {
    "checks": [
-    {
-     "at": "2026-11-12T21:30:01.836Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:44.620Z",
      "ok": true,
@@ -15750,21 +15745,21 @@
      "at": "2026-12-30T17:20:30.792Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:35.237Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:30.792Z",
+   "lastCheck": "2026-12-31T17:34:35.237Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:30.792Z",
+   "lastOk": "2026-12-31T17:34:35.237Z",
    "finalUrl": "https://tubitv.com/movies/100059322/meet-me-halfway",
    "ukSignal": "uk-check"
   },
   "tubi:100060268": {
    "checks": [
-    {
-     "at": "2026-11-12T21:30:05.530Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:48.118Z",
      "ok": true,
@@ -16059,21 +16054,21 @@
      "at": "2026-12-30T17:20:34.138Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:38.569Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:34.138Z",
+   "lastCheck": "2026-12-31T17:34:38.569Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:34.138Z",
+   "lastOk": "2026-12-31T17:34:38.569Z",
    "finalUrl": "https://tubitv.com/movies/100060268/merry-men-2",
    "ukSignal": "uk-check"
   },
   "tubi:100045559": {
    "checks": [
-    {
-     "at": "2026-11-12T21:30:08.885Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:51.231Z",
      "ok": true,
@@ -16368,21 +16363,21 @@
      "at": "2026-12-30T17:20:37.541Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:42.190Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:37.541Z",
+   "lastCheck": "2026-12-31T17:34:42.190Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:37.541Z",
+   "lastOk": "2026-12-31T17:34:42.190Z",
    "finalUrl": "https://tubitv.com/movies/100045559/the-thing-about-pain",
    "ukSignal": "uk-check"
   },
   "tubi:100027178": {
    "checks": [
-    {
-     "at": "2026-11-12T21:30:12.384Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:54.614Z",
      "ok": true,
@@ -16677,21 +16672,21 @@
      "at": "2026-12-30T17:20:40.893Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:45.254Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:40.893Z",
+   "lastCheck": "2026-12-31T17:34:45.254Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:40.893Z",
+   "lastOk": "2026-12-31T17:34:45.254Z",
    "finalUrl": "https://tubitv.com/movies/100027178/switched-up",
    "ukSignal": "uk-check"
   },
   "tubi:100058435": {
    "checks": [
-    {
-     "at": "2026-11-12T21:30:16.090Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:55:58.025Z",
      "ok": true,
@@ -16986,21 +16981,21 @@
      "at": "2026-12-30T17:20:44.218Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:48.622Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:44.218Z",
+   "lastCheck": "2026-12-31T17:34:48.622Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:44.218Z",
+   "lastOk": "2026-12-31T17:34:48.622Z",
    "finalUrl": "https://tubitv.com/movies/100058435/living-in-bondage-breaking-free",
    "ukSignal": "uk-check"
   },
   "tubi:100048327": {
    "checks": [
-    {
-     "at": "2026-11-12T21:30:19.795Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:56:01.165Z",
      "ok": true,
@@ -17295,21 +17290,21 @@
      "at": "2026-12-30T17:20:47.815Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:51.974Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:47.815Z",
+   "lastCheck": "2026-12-31T17:34:51.974Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:47.815Z",
+   "lastOk": "2026-12-31T17:34:51.974Z",
    "finalUrl": "https://tubitv.com/movies/100048327/rejected",
    "ukSignal": "uk-check"
   },
   "tubi:100050071": {
    "checks": [
-    {
-     "at": "2026-11-12T21:30:23.205Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:56:04.307Z",
      "ok": true,
@@ -17604,21 +17599,21 @@
      "at": "2026-12-30T17:20:51.105Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:55.331Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:51.105Z",
+   "lastCheck": "2026-12-31T17:34:55.331Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:51.105Z",
+   "lastOk": "2026-12-31T17:34:55.331Z",
    "finalUrl": "https://tubitv.com/movies/100050071/mothers-in-love",
    "ukSignal": "uk-check"
   },
   "youtube:1FfwOJzNxfQ": {
    "checks": [
-    {
-     "at": "2026-11-12T21:27:11.539Z",
-     "ok": true,
-     "reason": null
-    },
     {
      "at": "2026-11-12T21:53:05.673Z",
      "ok": true,
@@ -17913,11 +17908,16 @@
      "at": "2026-12-30T17:17:41.838Z",
      "ok": false,
      "reason": "http_429"
+    },
+    {
+     "at": "2026-12-31T17:31:42.352Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:17:41.838Z",
-   "lastReason": "http_429",
-   "lastOk": "2026-12-29T17:29:07.917Z",
+   "lastCheck": "2026-12-31T17:31:42.352Z",
+   "lastReason": null,
+   "lastOk": "2026-12-31T17:31:42.352Z",
    "finalUrl": "https://www.youtube.com/watch?v=1FfwOJzNxfQ"
   },
   "tubi:100056985": {
@@ -18211,11 +18211,16 @@
      "at": "2026-12-30T17:20:54.356Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:58.964Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:54.356Z",
+   "lastCheck": "2026-12-31T17:34:58.964Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:54.356Z",
+   "lastOk": "2026-12-31T17:34:58.964Z",
    "finalUrl": "https://tubitv.com/movies/100056985/situationship",
    "ukSignal": "uk-check"
   },
@@ -18510,11 +18515,16 @@
      "at": "2026-12-30T17:20:57.617Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:02.603Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:57.617Z",
+   "lastCheck": "2026-12-31T17:35:02.603Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:57.617Z",
+   "lastOk": "2026-12-31T17:35:02.603Z",
    "finalUrl": "https://tubitv.com/movies/100064942/turning-tables",
    "ukSignal": "uk-check"
   },
@@ -18809,11 +18819,16 @@
      "at": "2026-12-30T17:21:00.895Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:06.231Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:00.895Z",
+   "lastCheck": "2026-12-31T17:35:06.231Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:00.895Z",
+   "lastOk": "2026-12-31T17:35:06.231Z",
    "finalUrl": "https://tubitv.com/movies/100065870/lisabi-the-legend-is-born",
    "ukSignal": "uk-check"
   },
@@ -19108,11 +19123,16 @@
      "at": "2026-12-30T17:21:04.151Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:09.845Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:04.151Z",
+   "lastCheck": "2026-12-31T17:35:09.845Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:04.151Z",
+   "lastOk": "2026-12-31T17:35:09.845Z",
    "finalUrl": "https://tubitv.com/movies/100061376/anywhere-but-home",
    "ukSignal": "uk-check"
   },
@@ -19407,11 +19427,16 @@
      "at": "2026-12-30T17:21:07.744Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:13.220Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:07.744Z",
+   "lastCheck": "2026-12-31T17:35:13.220Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:07.744Z",
+   "lastOk": "2026-12-31T17:35:13.220Z",
    "finalUrl": "https://tubitv.com/movies/100048288/shades-of-love",
    "ukSignal": "uk-check"
   },
@@ -19706,11 +19731,16 @@
      "at": "2026-12-30T17:21:11.271Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:16.773Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:11.271Z",
+   "lastCheck": "2026-12-31T17:35:16.773Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:11.271Z",
+   "lastOk": "2026-12-31T17:35:16.773Z",
    "finalUrl": "https://tubitv.com/movies/100061659/lily-s-voice",
    "ukSignal": "uk-check"
   },
@@ -20005,9 +20035,14 @@
      "at": "2026-12-30T17:21:14.619Z",
      "ok": false,
      "reason": "unavailable:content unavailable"
+    },
+    {
+     "at": "2026-12-31T17:35:20.183Z",
+     "ok": false,
+     "reason": "unavailable:content unavailable"
     }
    ],
-   "lastCheck": "2026-12-30T17:21:14.619Z",
+   "lastCheck": "2026-12-31T17:35:20.183Z",
    "lastReason": "unavailable:content unavailable",
    "lastOk": "2026-11-25T19:31:33.118Z",
    "finalUrl": "https://tubitv.com/movies/100022908/fading",
@@ -20304,11 +20339,16 @@
      "at": "2026-12-30T17:21:17.901Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:23.551Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:17.901Z",
+   "lastCheck": "2026-12-31T17:35:23.551Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:17.901Z",
+   "lastOk": "2026-12-31T17:35:23.551Z",
    "finalUrl": "https://tubitv.com/movies/100056965/for-the-love-of-zaram",
    "ukSignal": "uk-check"
   },
@@ -20598,11 +20638,16 @@
      "at": "2026-12-30T17:21:21.166Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:26.906Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:21.166Z",
+   "lastCheck": "2026-12-31T17:35:26.906Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:21.166Z",
+   "lastOk": "2026-12-31T17:35:26.906Z",
    "finalUrl": "https://tubitv.com/movies/100062605/handsome-demon",
    "ukSignal": "uk-check"
   },
@@ -20892,11 +20937,16 @@
      "at": "2026-12-30T17:21:24.993Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:31.316Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:24.993Z",
+   "lastCheck": "2026-12-31T17:35:31.316Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:24.993Z",
+   "lastOk": "2026-12-31T17:35:31.316Z",
    "finalUrl": "https://tubitv.com/series/300008372/halita",
    "ukSignal": "uk-check"
   },
@@ -21181,11 +21231,16 @@
      "at": "2026-12-30T17:21:28.331Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:34.685Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:28.331Z",
+   "lastCheck": "2026-12-31T17:35:34.685Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:28.331Z",
+   "lastOk": "2026-12-31T17:35:34.685Z",
    "finalUrl": "https://tubitv.com/series/300016637/father-forgive-me",
    "ukSignal": "uk-check"
   },
@@ -21470,11 +21525,16 @@
      "at": "2026-12-30T17:21:31.632Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:38.061Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:31.632Z",
+   "lastCheck": "2026-12-31T17:35:38.061Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:31.632Z",
+   "lastOk": "2026-12-31T17:35:38.061Z",
    "finalUrl": "https://tubitv.com/movies/100066807/who-s-the-boss",
    "ukSignal": "uk-check"
   },
@@ -21759,9 +21819,14 @@
      "at": "2026-12-30T17:21:34.893Z",
      "ok": false,
      "reason": "unavailable:content unavailable"
+    },
+    {
+     "at": "2026-12-31T17:35:41.558Z",
+     "ok": false,
+     "reason": "unavailable:content unavailable"
     }
    ],
-   "lastCheck": "2026-12-30T17:21:34.893Z",
+   "lastCheck": "2026-12-31T17:35:41.558Z",
    "lastReason": "unavailable:content unavailable",
    "lastOk": "2026-12-07T23:06:54.191Z",
    "finalUrl": "https://tubitv.com/movies/100054600/timini",
@@ -22048,11 +22113,16 @@
      "at": "2026-12-30T17:21:38.020Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:44.871Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:38.020Z",
+   "lastCheck": "2026-12-31T17:35:44.871Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:38.020Z",
+   "lastOk": "2026-12-31T17:35:44.871Z",
    "finalUrl": "https://tubitv.com/movies/100045588/green-faith",
    "ukSignal": "uk-check"
   },
@@ -22337,11 +22407,16 @@
      "at": "2026-12-30T17:21:41.475Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:47.945Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:41.475Z",
+   "lastCheck": "2026-12-31T17:35:47.945Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:41.475Z",
+   "lastOk": "2026-12-31T17:35:47.945Z",
    "finalUrl": "https://tubitv.com/movies/100029525/ca-hing-out",
    "ukSignal": "uk-check"
   },
@@ -22621,11 +22696,16 @@
      "at": "2026-12-30T17:21:44.767Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:51.529Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:44.767Z",
+   "lastCheck": "2026-12-31T17:35:51.529Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:44.767Z",
+   "lastOk": "2026-12-31T17:35:51.529Z",
    "finalUrl": "https://tubitv.com/movies/100026684/agabala-goddess-of-justice",
    "ukSignal": "uk-check"
   },
@@ -22890,11 +22970,16 @@
      "at": "2026-12-30T17:21:48.119Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:54.850Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:48.119Z",
+   "lastCheck": "2026-12-31T17:35:54.850Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:48.119Z",
+   "lastOk": "2026-12-31T17:35:54.850Z",
    "finalUrl": "https://tubitv.com/movies/100060265/fate-of-alakada",
    "ukSignal": "uk-check"
   },
@@ -23159,11 +23244,16 @@
      "at": "2026-12-30T17:21:51.602Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:35:58.202Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:51.602Z",
+   "lastCheck": "2026-12-31T17:35:58.202Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:51.602Z",
+   "lastOk": "2026-12-31T17:35:58.202Z",
    "finalUrl": "https://tubitv.com/movies/100052995/taxi-driver-oko-ashewo",
    "ukSignal": "uk-check"
   },
@@ -23428,11 +23518,16 @@
      "at": "2026-12-30T17:21:54.800Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:01.488Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:54.800Z",
+   "lastCheck": "2026-12-31T17:36:01.488Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:54.800Z",
+   "lastOk": "2026-12-31T17:36:01.488Z",
    "finalUrl": "https://tubitv.com/movies/100021690/desecrated",
    "ukSignal": "uk-check"
   },
@@ -23697,11 +23792,16 @@
      "at": "2026-12-30T17:21:58.125Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:04.917Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:21:58.125Z",
+   "lastCheck": "2026-12-31T17:36:04.917Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:21:58.125Z",
+   "lastOk": "2026-12-31T17:36:04.917Z",
    "finalUrl": "https://tubitv.com/movies/100026497/love-interest",
    "ukSignal": "uk-check"
   },
@@ -23961,11 +24061,16 @@
      "at": "2026-12-30T17:22:01.704Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:08.575Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:01.704Z",
+   "lastCheck": "2026-12-31T17:36:08.575Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:01.704Z",
+   "lastOk": "2026-12-31T17:36:08.575Z",
    "finalUrl": "https://tubitv.com/movies/100065869/lisabi-the-uprising",
    "ukSignal": "uk-check"
   },
@@ -24225,11 +24330,16 @@
      "at": "2026-12-30T17:22:05.277Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:11.793Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:05.277Z",
+   "lastCheck": "2026-12-31T17:36:11.793Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:05.277Z",
+   "lastOk": "2026-12-31T17:36:11.793Z",
    "finalUrl": "https://tubitv.com/movies/680822/the-love-between-us",
    "ukSignal": "uk-check"
   },
@@ -24489,11 +24599,16 @@
      "at": "2026-12-30T17:22:08.684Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:15.738Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:08.684Z",
+   "lastCheck": "2026-12-31T17:36:15.738Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:08.684Z",
+   "lastOk": "2026-12-31T17:36:15.738Z",
    "finalUrl": "https://tubitv.com/movies/100063447/day-of-destiny",
    "ukSignal": "uk-check"
   },
@@ -24753,11 +24868,16 @@
      "at": "2026-12-30T17:22:11.967Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:19.327Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:11.967Z",
+   "lastCheck": "2026-12-31T17:36:19.327Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:11.967Z",
+   "lastOk": "2026-12-31T17:36:19.327Z",
    "finalUrl": "https://tubitv.com/movies/100020752/otiti",
    "ukSignal": "uk-check"
   },
@@ -25017,11 +25137,16 @@
      "at": "2026-12-30T17:22:15.215Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:22.703Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:15.215Z",
+   "lastCheck": "2026-12-31T17:36:22.703Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:15.215Z",
+   "lastOk": "2026-12-31T17:36:22.703Z",
    "finalUrl": "https://tubitv.com/movies/627666/moms-at-war",
    "ukSignal": "uk-check"
   },
@@ -25281,11 +25406,16 @@
      "at": "2026-12-30T17:22:18.507Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:26.073Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:18.507Z",
+   "lastCheck": "2026-12-31T17:36:26.073Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:18.507Z",
+   "lastOk": "2026-12-31T17:36:26.073Z",
    "finalUrl": "https://tubitv.com/movies/100048070/yeni",
    "ukSignal": "uk-check"
   },
@@ -25545,11 +25675,16 @@
      "at": "2026-12-30T17:22:21.872Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:29.738Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:21.872Z",
+   "lastCheck": "2026-12-31T17:36:29.738Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:21.872Z",
+   "lastOk": "2026-12-31T17:36:29.738Z",
    "finalUrl": "https://tubitv.com/movies/100062963/the-man-for-the-job",
    "ukSignal": "uk-check"
   },
@@ -25809,11 +25944,16 @@
      "at": "2026-12-30T17:22:25.184Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:33.082Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:25.184Z",
+   "lastCheck": "2026-12-31T17:36:33.082Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:25.184Z",
+   "lastOk": "2026-12-31T17:36:33.082Z",
    "finalUrl": "https://tubitv.com/movies/100065514/love-you-me-single",
    "ukSignal": "uk-check"
   },
@@ -26073,11 +26213,16 @@
      "at": "2026-12-30T17:22:28.952Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:36.381Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:28.952Z",
+   "lastCheck": "2026-12-31T17:36:36.381Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:28.952Z",
+   "lastOk": "2026-12-31T17:36:36.381Z",
    "finalUrl": "https://tubitv.com/movies/100051712/a-country-called-ghana",
    "ukSignal": "uk-check"
   },
@@ -26337,11 +26482,16 @@
      "at": "2026-12-30T17:22:32.485Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:39.581Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:32.485Z",
+   "lastCheck": "2026-12-31T17:36:39.581Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:32.485Z",
+   "lastOk": "2026-12-31T17:36:39.581Z",
    "finalUrl": "https://tubitv.com/movies/100052032/curse-of-the-river",
    "ukSignal": "uk-check"
   },
@@ -26601,11 +26751,16 @@
      "at": "2026-12-30T17:22:36.098Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:42.974Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:36.098Z",
+   "lastCheck": "2026-12-31T17:36:42.974Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:36.098Z",
+   "lastOk": "2026-12-31T17:36:42.974Z",
    "finalUrl": "https://tubitv.com/movies/100066811/out-of-luck",
    "ukSignal": "uk-check"
   },
@@ -26865,11 +27020,16 @@
      "at": "2026-12-30T17:22:39.617Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:46.599Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:39.617Z",
+   "lastCheck": "2026-12-31T17:36:46.599Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:39.617Z",
+   "lastOk": "2026-12-31T17:36:46.599Z",
    "finalUrl": "https://tubitv.com/movies/627965/three-thieves",
    "ukSignal": "uk-check"
   },
@@ -27129,11 +27289,16 @@
      "at": "2026-12-30T17:22:43.008Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:36:49.869Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:43.008Z",
+   "lastCheck": "2026-12-31T17:36:49.869Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:43.008Z",
+   "lastOk": "2026-12-31T17:36:49.869Z",
    "finalUrl": "https://tubitv.com/movies/100048281/munachi",
    "ukSignal": "uk-check"
   },
@@ -27393,9 +27558,14 @@
      "at": "2026-12-30T17:22:46.292Z",
      "ok": false,
      "reason": "unavailable:content unavailable"
+    },
+    {
+     "at": "2026-12-31T17:36:53.488Z",
+     "ok": false,
+     "reason": "unavailable:content unavailable"
     }
    ],
-   "lastCheck": "2026-12-30T17:22:46.292Z",
+   "lastCheck": "2026-12-31T17:36:53.488Z",
    "lastReason": "unavailable:content unavailable",
    "lastOk": "2026-11-25T19:33:22.581Z",
    "finalUrl": "https://tubitv.com/movies/100021910/light-in-the-dark",
@@ -27647,9 +27817,14 @@
      "at": "2026-12-30T17:22:49.569Z",
      "ok": false,
      "reason": "unavailable:content unavailable"
+    },
+    {
+     "at": "2026-12-31T17:36:56.950Z",
+     "ok": false,
+     "reason": "unavailable:content unavailable"
     }
    ],
-   "lastCheck": "2026-12-30T17:22:49.569Z",
+   "lastCheck": "2026-12-31T17:36:56.950Z",
    "lastReason": "unavailable:content unavailable"
   },
   "tubi:100049698": {
@@ -27898,9 +28073,14 @@
      "at": "2026-12-30T17:22:52.851Z",
      "ok": false,
      "reason": "unavailable:content unavailable"
+    },
+    {
+     "at": "2026-12-31T17:37:00.326Z",
+     "ok": false,
+     "reason": "unavailable:content unavailable"
     }
    ],
-   "lastCheck": "2026-12-30T17:22:52.851Z",
+   "lastCheck": "2026-12-31T17:37:00.326Z",
    "lastReason": "unavailable:content unavailable"
   },
   "tubi:100057241": {
@@ -28144,11 +28324,16 @@
      "at": "2026-12-30T17:22:56.122Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:03.368Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:56.122Z",
+   "lastCheck": "2026-12-31T17:37:03.368Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:56.122Z",
+   "lastOk": "2026-12-31T17:37:03.368Z",
    "finalUrl": "https://tubitv.com/movies/100057241/forever-is-not-long-enough",
    "ukSignal": "uk-check"
   },
@@ -28388,11 +28573,16 @@
      "at": "2026-12-30T17:22:59.941Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:06.808Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:22:59.941Z",
+   "lastCheck": "2026-12-31T17:37:06.808Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:22:59.941Z",
+   "lastOk": "2026-12-31T17:37:06.808Z",
    "finalUrl": "https://tubitv.com/movies/100053306/the-arbitration",
    "ukSignal": "uk-check"
   },
@@ -28632,11 +28822,16 @@
      "at": "2026-12-30T17:23:03.213Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:10.125Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:03.213Z",
+   "lastCheck": "2026-12-31T17:37:10.125Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:03.213Z",
+   "lastOk": "2026-12-31T17:37:10.125Z",
    "finalUrl": "https://tubitv.com/movies/100048285/real-man",
    "ukSignal": "uk-check"
   },
@@ -28876,11 +29071,16 @@
      "at": "2026-12-30T17:23:06.515Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:13.511Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:06.515Z",
+   "lastCheck": "2026-12-31T17:37:13.511Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:06.515Z",
+   "lastOk": "2026-12-31T17:37:13.511Z",
    "finalUrl": "https://tubitv.com/movies/100057507/a-ride-to-love",
    "ukSignal": "uk-check"
   },
@@ -29120,11 +29320,16 @@
      "at": "2026-12-30T17:23:09.832Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:16.917Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:09.832Z",
+   "lastCheck": "2026-12-31T17:37:16.917Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:09.832Z",
+   "lastOk": "2026-12-31T17:37:16.917Z",
    "finalUrl": "https://tubitv.com/movies/100021698/split",
    "ukSignal": "uk-check"
   },
@@ -29359,11 +29564,16 @@
      "at": "2026-12-30T17:23:13.479Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:20.257Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:13.479Z",
+   "lastCheck": "2026-12-31T17:37:20.257Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:13.479Z",
+   "lastOk": "2026-12-31T17:37:20.257Z",
    "finalUrl": "https://tubitv.com/movies/100056711/the-accidental-spy",
    "ukSignal": "uk-check"
   },
@@ -29598,11 +29808,16 @@
      "at": "2026-12-30T17:23:16.986Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:23.606Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:16.986Z",
+   "lastCheck": "2026-12-31T17:37:23.606Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:16.986Z",
+   "lastOk": "2026-12-31T17:37:23.606Z",
    "finalUrl": "https://tubitv.com/movies/100061368/friends-only",
    "ukSignal": "uk-check"
   },
@@ -29832,11 +30047,16 @@
      "at": "2026-12-30T17:23:20.649Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:27.638Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:20.649Z",
+   "lastCheck": "2026-12-31T17:37:27.638Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:20.649Z",
+   "lastOk": "2026-12-31T17:37:27.638Z",
    "finalUrl": "https://tubitv.com/movies/100021701/stay-at-home-dad",
    "ukSignal": "uk-check"
   },
@@ -30066,11 +30286,16 @@
      "at": "2026-12-30T17:23:24.154Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:31.071Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:24.154Z",
+   "lastCheck": "2026-12-31T17:37:31.071Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:24.154Z",
+   "lastOk": "2026-12-31T17:37:31.071Z",
    "finalUrl": "https://tubitv.com/movies/100022906/grim",
    "ukSignal": "uk-check"
   },
@@ -30300,11 +30525,16 @@
      "at": "2026-12-30T17:23:27.450Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:34.703Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:27.450Z",
+   "lastCheck": "2026-12-31T17:37:34.703Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:27.450Z",
+   "lastOk": "2026-12-31T17:37:34.703Z",
    "finalUrl": "https://tubitv.com/movies/100051695/ajitu-the-hidden-peril",
    "ukSignal": "uk-check"
   },
@@ -30529,11 +30759,16 @@
      "at": "2026-12-30T17:23:30.631Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:38.295Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:30.631Z",
+   "lastCheck": "2026-12-31T17:37:38.295Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:30.631Z",
+   "lastOk": "2026-12-31T17:37:38.295Z",
    "finalUrl": "https://tubitv.com/movies/100055487/a-ride-with-forever",
    "ukSignal": "uk-check"
   },
@@ -30758,11 +30993,16 @@
      "at": "2026-12-30T17:23:34.191Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:41.903Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:34.191Z",
+   "lastCheck": "2026-12-31T17:37:41.903Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:34.191Z",
+   "lastOk": "2026-12-31T17:37:41.903Z",
    "finalUrl": "https://tubitv.com/movies/100055486/the-department",
    "ukSignal": "uk-check"
   },
@@ -30987,11 +31227,16 @@
      "at": "2026-12-30T17:23:37.720Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:45.759Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:37.720Z",
+   "lastCheck": "2026-12-31T17:37:45.759Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:37.720Z",
+   "lastOk": "2026-12-31T17:37:45.759Z",
    "finalUrl": "https://tubitv.com/movies/100048276/just-the-two-of-us",
    "ukSignal": "uk-check"
   },
@@ -31216,11 +31461,16 @@
      "at": "2026-12-30T17:23:40.994Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:49.479Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:40.994Z",
+   "lastCheck": "2026-12-31T17:37:49.479Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:40.994Z",
+   "lastOk": "2026-12-31T17:37:49.479Z",
    "finalUrl": "https://tubitv.com/movies/100048320/oosa-aafin-palace-deity",
    "ukSignal": "uk-check"
   },
@@ -31445,11 +31695,16 @@
      "at": "2026-12-30T17:23:44.517Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:52.940Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:44.517Z",
+   "lastCheck": "2026-12-31T17:37:52.940Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:44.517Z",
+   "lastOk": "2026-12-31T17:37:52.940Z",
    "finalUrl": "https://tubitv.com/movies/100048263/arun",
    "ukSignal": "uk-check"
   },
@@ -31674,11 +31929,16 @@
      "at": "2026-12-30T17:23:48.047Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:56.301Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:48.047Z",
+   "lastCheck": "2026-12-31T17:37:56.301Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:48.047Z",
+   "lastOk": "2026-12-31T17:37:56.301Z",
    "finalUrl": "https://tubitv.com/movies/100021691/entangled",
    "ukSignal": "uk-check"
   },
@@ -31903,11 +32163,16 @@
      "at": "2026-12-30T17:23:51.577Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:37:59.778Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:51.577Z",
+   "lastCheck": "2026-12-31T17:37:59.778Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:51.577Z",
+   "lastOk": "2026-12-31T17:37:59.778Z",
    "finalUrl": "https://tubitv.com/movies/100022915/soft-work",
    "ukSignal": "uk-check"
   },
@@ -32132,11 +32397,16 @@
      "at": "2026-12-30T17:23:55.113Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:03.103Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:55.113Z",
+   "lastCheck": "2026-12-31T17:38:03.103Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:55.113Z",
+   "lastOk": "2026-12-31T17:38:03.103Z",
    "finalUrl": "https://tubitv.com/movies/632808/couple-of-days",
    "ukSignal": "uk-check"
   },
@@ -32361,11 +32631,16 @@
      "at": "2026-12-30T17:23:58.952Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:06.485Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:23:58.952Z",
+   "lastCheck": "2026-12-31T17:38:06.485Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:23:58.952Z",
+   "lastOk": "2026-12-31T17:38:06.485Z",
    "finalUrl": "https://tubitv.com/movies/704115/in-my-head",
    "ukSignal": "uk-check"
   },
@@ -32590,11 +32865,16 @@
      "at": "2026-12-30T17:24:02.520Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:10.161Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:02.520Z",
+   "lastCheck": "2026-12-31T17:38:10.161Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:02.520Z",
+   "lastOk": "2026-12-31T17:38:10.161Z",
    "finalUrl": "https://tubitv.com/movies/627971/power-of-1",
    "ukSignal": "uk-check"
   },
@@ -32814,11 +33094,16 @@
      "at": "2026-12-30T17:24:05.793Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:13.521Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:05.793Z",
+   "lastCheck": "2026-12-31T17:38:13.521Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:05.793Z",
+   "lastOk": "2026-12-31T17:38:13.521Z",
    "finalUrl": "https://tubitv.com/movies/100062083/the-good-wife",
    "ukSignal": "uk-check"
   },
@@ -33038,11 +33323,16 @@
      "at": "2026-12-30T17:24:09.050Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:16.826Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:09.050Z",
+   "lastCheck": "2026-12-31T17:38:16.826Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:09.050Z",
+   "lastOk": "2026-12-31T17:38:16.826Z",
    "finalUrl": "https://tubitv.com/movies/100061374/friendly-enemies",
    "ukSignal": "uk-check"
   },
@@ -33262,11 +33552,16 @@
      "at": "2026-12-30T17:24:12.643Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:20.422Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:12.643Z",
+   "lastCheck": "2026-12-31T17:38:20.422Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:12.643Z",
+   "lastOk": "2026-12-31T17:38:20.422Z",
    "finalUrl": "https://tubitv.com/movies/100061683/a-happy-ending",
    "ukSignal": "uk-check"
   },
@@ -33486,11 +33781,16 @@
      "at": "2026-12-30T17:24:16.217Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:23.847Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:16.217Z",
+   "lastCheck": "2026-12-31T17:38:23.847Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:16.217Z",
+   "lastOk": "2026-12-31T17:38:23.847Z",
    "finalUrl": "https://tubitv.com/movies/574320/blood-oil",
    "ukSignal": "uk-check"
   },
@@ -33705,11 +34005,16 @@
      "at": "2026-12-30T17:24:19.812Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:27.219Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:19.812Z",
+   "lastCheck": "2026-12-31T17:38:27.219Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:19.812Z",
+   "lastOk": "2026-12-31T17:38:27.219Z",
    "finalUrl": "https://tubitv.com/movies/100022911/tide",
    "ukSignal": "uk-check"
   },
@@ -33924,11 +34229,16 @@
      "at": "2026-12-30T17:24:23.103Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:30.846Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:23.103Z",
+   "lastCheck": "2026-12-31T17:38:30.846Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:23.103Z",
+   "lastOk": "2026-12-31T17:38:30.846Z",
    "finalUrl": "https://tubitv.com/movies/100064940/ghost-story",
    "ukSignal": "uk-check"
   },
@@ -34143,11 +34453,16 @@
      "at": "2026-12-30T17:24:26.380Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:34.177Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:26.380Z",
+   "lastCheck": "2026-12-31T17:38:34.177Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:26.380Z",
+   "lastOk": "2026-12-31T17:38:34.177Z",
    "finalUrl": "https://tubitv.com/movies/100027179/surviving-you",
    "ukSignal": "uk-check"
   },
@@ -34357,11 +34672,16 @@
      "at": "2026-12-30T17:24:29.903Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:37.592Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:29.903Z",
+   "lastCheck": "2026-12-31T17:38:37.592Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:29.903Z",
+   "lastOk": "2026-12-31T17:38:37.592Z",
    "finalUrl": "https://tubitv.com/series/300023034/apartment-13",
    "ukSignal": "uk-check"
   },
@@ -34571,11 +34891,16 @@
      "at": "2026-12-30T17:24:33.206Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:40.953Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:33.206Z",
+   "lastCheck": "2026-12-31T17:38:40.953Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:33.206Z",
+   "lastOk": "2026-12-31T17:38:40.953Z",
    "finalUrl": "https://tubitv.com/movies/100061372/all-it-s-takes",
    "ukSignal": "uk-check"
   },
@@ -34780,11 +35105,16 @@
      "at": "2026-12-30T17:24:36.705Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:44.571Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:36.705Z",
+   "lastCheck": "2026-12-31T17:38:44.571Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:36.705Z",
+   "lastOk": "2026-12-31T17:38:44.571Z",
    "finalUrl": "https://tubitv.com/movies/100029563/lost",
    "ukSignal": "uk-check"
   },
@@ -34989,11 +35319,16 @@
      "at": "2026-12-30T17:24:40.241Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:48.209Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:40.241Z",
+   "lastCheck": "2026-12-31T17:38:48.209Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:40.241Z",
+   "lastOk": "2026-12-31T17:38:48.209Z",
    "finalUrl": "https://tubitv.com/movies/100027184/love-official",
    "ukSignal": "uk-check"
   },
@@ -35193,11 +35528,16 @@
      "at": "2026-12-30T17:24:43.519Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:51.603Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:43.519Z",
+   "lastCheck": "2026-12-31T17:38:51.603Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:43.519Z",
+   "lastOk": "2026-12-31T17:38:51.603Z",
    "finalUrl": "https://tubitv.com/movies/100026466/benignity",
    "ukSignal": "uk-check"
   },
@@ -35397,11 +35737,16 @@
      "at": "2026-12-30T17:24:47.075Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:55.458Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:47.075Z",
+   "lastCheck": "2026-12-31T17:38:55.458Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:47.075Z",
+   "lastOk": "2026-12-31T17:38:55.458Z",
    "finalUrl": "https://tubitv.com/movies/100041666/loving-belinda",
    "ukSignal": "uk-check"
   },
@@ -35601,11 +35946,16 @@
      "at": "2026-12-30T17:24:50.621Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:38:59.162Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:50.621Z",
+   "lastCheck": "2026-12-31T17:38:59.162Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:50.621Z",
+   "lastOk": "2026-12-31T17:38:59.162Z",
    "finalUrl": "https://tubitv.com/movies/100037889/what-no-one-knows",
    "ukSignal": "uk-check"
   },
@@ -35805,11 +36155,16 @@
      "at": "2026-12-30T17:24:54.186Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:02.473Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:54.186Z",
+   "lastCheck": "2026-12-31T17:39:02.473Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:54.186Z",
+   "lastOk": "2026-12-31T17:39:02.473Z",
    "finalUrl": "https://tubitv.com/movies/576694/knockout-blessing",
    "ukSignal": "uk-check"
   },
@@ -36009,11 +36364,16 @@
      "at": "2026-12-30T17:24:57.968Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:05.794Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:24:57.968Z",
+   "lastCheck": "2026-12-31T17:39:05.794Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:24:57.968Z",
+   "lastOk": "2026-12-31T17:39:05.794Z",
    "finalUrl": "https://tubitv.com/movies/100009054/mary-mary",
    "ukSignal": "uk-check"
   },
@@ -36208,11 +36568,16 @@
      "at": "2026-12-30T17:25:01.523Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:09.386Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:01.523Z",
+   "lastCheck": "2026-12-31T17:39:09.386Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:01.523Z",
+   "lastOk": "2026-12-31T17:39:09.386Z",
    "finalUrl": "https://tubitv.com/movies/100038604/complicity",
    "ukSignal": "uk-check"
   },
@@ -36407,11 +36772,16 @@
      "at": "2026-12-30T17:25:04.833Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:12.760Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:04.833Z",
+   "lastCheck": "2026-12-31T17:39:12.760Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:04.833Z",
+   "lastOk": "2026-12-31T17:39:12.760Z",
    "finalUrl": "https://tubitv.com/movies/100027183/room-102",
    "ukSignal": "uk-check"
   },
@@ -36606,11 +36976,16 @@
      "at": "2026-12-30T17:25:08.161Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:16.383Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:08.161Z",
+   "lastCheck": "2026-12-31T17:39:16.383Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:08.161Z",
+   "lastOk": "2026-12-31T17:39:16.383Z",
    "finalUrl": "https://tubitv.com/movies/100044747/memories-unforgotten",
    "ukSignal": "uk-check"
   },
@@ -36800,11 +37175,16 @@
      "at": "2026-12-30T17:25:11.435Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:20.217Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:11.435Z",
+   "lastCheck": "2026-12-31T17:39:20.217Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:11.435Z",
+   "lastOk": "2026-12-31T17:39:20.217Z",
    "finalUrl": "https://tubitv.com/movies/100057615/sugar-babies",
    "ukSignal": "uk-check"
   },
@@ -36994,11 +37374,16 @@
      "at": "2026-12-30T17:25:14.738Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:23.539Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:14.738Z",
+   "lastCheck": "2026-12-31T17:39:23.539Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:14.738Z",
+   "lastOk": "2026-12-31T17:39:23.539Z",
    "finalUrl": "https://tubitv.com/movies/100043149/checkers",
    "ukSignal": "uk-check"
   },
@@ -37188,11 +37573,16 @@
      "at": "2026-12-30T17:25:18.064Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:26.865Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:18.064Z",
+   "lastCheck": "2026-12-31T17:39:26.865Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:18.064Z",
+   "lastOk": "2026-12-31T17:39:26.865Z",
    "finalUrl": "https://tubitv.com/movies/100064658/playing-heart",
    "ukSignal": "uk-check"
   },
@@ -37382,11 +37772,16 @@
      "at": "2026-12-30T17:25:21.397Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:30.244Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:21.397Z",
+   "lastCheck": "2026-12-31T17:39:30.244Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:21.397Z",
+   "lastOk": "2026-12-31T17:39:30.244Z",
    "finalUrl": "https://tubitv.com/movies/100058531/love-thy-neighbor",
    "ukSignal": "uk-check"
   },
@@ -37576,11 +37971,16 @@
      "at": "2026-12-30T17:25:24.914Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:33.557Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:24.914Z",
+   "lastCheck": "2026-12-31T17:39:33.557Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:24.914Z",
+   "lastOk": "2026-12-31T17:39:33.557Z",
    "finalUrl": "https://tubitv.com/movies/100063108/hearttraction",
    "ukSignal": "uk-check"
   },
@@ -37770,11 +38170,16 @@
      "at": "2026-12-30T17:25:28.344Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:37.017Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:28.344Z",
+   "lastCheck": "2026-12-31T17:39:37.017Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:28.344Z",
+   "lastOk": "2026-12-31T17:39:37.017Z",
    "finalUrl": "https://tubitv.com/movies/100054631/terms-of-engagement",
    "ukSignal": "uk-check"
   },
@@ -37959,11 +38364,16 @@
      "at": "2026-12-30T17:25:31.951Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:40.325Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:31.951Z",
+   "lastCheck": "2026-12-31T17:39:40.325Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:31.951Z",
+   "lastOk": "2026-12-31T17:39:40.325Z",
    "finalUrl": "https://tubitv.com/movies/100066557/caution-in-the-storm",
    "ukSignal": "uk-check"
   },
@@ -38148,11 +38558,16 @@
      "at": "2026-12-30T17:25:35.473Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:43.704Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:35.473Z",
+   "lastCheck": "2026-12-31T17:39:43.704Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:35.473Z",
+   "lastOk": "2026-12-31T17:39:43.704Z",
    "finalUrl": "https://tubitv.com/movies/100064678/just-us",
    "ukSignal": "uk-check"
   },
@@ -38332,11 +38747,16 @@
      "at": "2026-12-30T17:25:39.031Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:47.328Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:39.031Z",
+   "lastCheck": "2026-12-31T17:39:47.328Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:39.031Z",
+   "lastOk": "2026-12-31T17:39:47.328Z",
    "finalUrl": "https://tubitv.com/movies/100032646/twin-flame",
    "ukSignal": "uk-check"
   },
@@ -38516,11 +38936,16 @@
      "at": "2026-12-30T17:25:46.313Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:54.519Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:46.313Z",
+   "lastCheck": "2026-12-31T17:39:54.519Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:46.313Z",
+   "lastOk": "2026-12-31T17:39:54.519Z",
    "finalUrl": "https://tubitv.com/movies/100058445/the-bling-lagosians",
    "ukSignal": "uk-check"
   },
@@ -38695,11 +39120,16 @@
      "at": "2026-12-30T17:25:49.834Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:58.350Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:49.834Z",
+   "lastCheck": "2026-12-31T17:39:58.350Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:49.834Z",
+   "lastOk": "2026-12-31T17:39:58.350Z",
    "finalUrl": "https://tubitv.com/movies/100061776/guilty-pleasures",
    "ukSignal": "uk-check"
   },
@@ -38874,11 +39304,16 @@
      "at": "2026-12-30T17:25:53.627Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:01.730Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:53.627Z",
+   "lastCheck": "2026-12-31T17:40:01.730Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:53.627Z",
+   "lastOk": "2026-12-31T17:40:01.730Z",
    "finalUrl": "https://tubitv.com/movies/100061377/strange-affections",
    "ukSignal": "uk-check"
   },
@@ -39053,11 +39488,16 @@
      "at": "2026-12-30T17:25:56.933Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:04.918Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:56.933Z",
+   "lastCheck": "2026-12-31T17:40:04.918Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:56.933Z",
+   "lastOk": "2026-12-31T17:40:04.918Z",
    "finalUrl": "https://tubitv.com/movies/100061375/the-signature",
    "ukSignal": "uk-check"
   },
@@ -39232,11 +39672,16 @@
      "at": "2026-12-30T17:26:00.491Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:08.163Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:00.491Z",
+   "lastCheck": "2026-12-31T17:40:08.163Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:00.491Z",
+   "lastOk": "2026-12-31T17:40:08.163Z",
    "finalUrl": "https://tubitv.com/movies/100059238/contention",
    "ukSignal": "uk-check"
   },
@@ -39411,11 +39856,16 @@
      "at": "2026-12-30T17:26:04.042Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:11.892Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:04.042Z",
+   "lastCheck": "2026-12-31T17:40:11.892Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:04.042Z",
+   "lastOk": "2026-12-31T17:40:11.892Z",
    "finalUrl": "https://tubitv.com/movies/100044748/love-don-t-cost-a-dime",
    "ukSignal": "uk-check"
   },
@@ -39590,11 +40040,16 @@
      "at": "2026-12-30T17:26:07.346Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:15.520Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:07.346Z",
+   "lastCheck": "2026-12-31T17:40:15.520Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:07.346Z",
+   "lastOk": "2026-12-31T17:40:15.520Z",
    "finalUrl": "https://tubitv.com/movies/100057321/forever-yours",
    "ukSignal": "uk-check"
   },
@@ -39769,11 +40224,16 @@
      "at": "2026-12-30T17:26:10.807Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:19.290Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:10.807Z",
+   "lastCheck": "2026-12-31T17:40:19.290Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:10.807Z",
+   "lastOk": "2026-12-31T17:40:19.290Z",
    "finalUrl": "https://tubitv.com/movies/100061795/secrets-of-the-crown",
    "ukSignal": "uk-check"
   },
@@ -39948,9 +40408,14 @@
      "at": "2026-12-30T17:26:14.078Z",
      "ok": false,
      "reason": "unavailable:content unavailable"
+    },
+    {
+     "at": "2026-12-31T17:40:22.955Z",
+     "ok": false,
+     "reason": "unavailable:content unavailable"
     }
    ],
-   "lastCheck": "2026-12-30T17:26:14.078Z",
+   "lastCheck": "2026-12-31T17:40:22.955Z",
    "lastReason": "unavailable:content unavailable"
   },
   "tubi:100038213": {
@@ -40119,11 +40584,16 @@
      "at": "2026-12-30T17:26:17.959Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:27.062Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:17.959Z",
+   "lastCheck": "2026-12-31T17:40:27.062Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:17.959Z",
+   "lastOk": "2026-12-31T17:40:27.062Z",
    "finalUrl": "https://tubitv.com/movies/100038213/the-stone-drew-ripples",
    "ukSignal": "uk-check"
   },
@@ -40293,11 +40763,16 @@
      "at": "2026-12-30T17:26:21.510Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:30.415Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:21.510Z",
+   "lastCheck": "2026-12-31T17:40:30.415Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:21.510Z",
+   "lastOk": "2026-12-31T17:40:30.415Z",
    "finalUrl": "https://tubitv.com/movies/100058532/finding-hubby-the-oyin-clegg-story",
    "ukSignal": "uk-check"
   },
@@ -40462,11 +40937,16 @@
      "at": "2026-12-30T17:26:24.960Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:33.938Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:24.960Z",
+   "lastCheck": "2026-12-31T17:40:33.938Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:24.960Z",
+   "lastOk": "2026-12-31T17:40:33.938Z",
    "finalUrl": "https://tubitv.com/movies/100056864/out-of-time",
    "ukSignal": "uk-check"
   },
@@ -40631,11 +41111,16 @@
      "at": "2026-12-30T17:26:28.297Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:37.321Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:28.297Z",
+   "lastCheck": "2026-12-31T17:40:37.321Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:28.297Z",
+   "lastOk": "2026-12-31T17:40:37.321Z",
    "finalUrl": "https://tubitv.com/movies/100064939/purgare",
    "ukSignal": "uk-check"
   },
@@ -40800,11 +41285,16 @@
      "at": "2026-12-30T17:26:31.721Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:40.917Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:31.721Z",
+   "lastCheck": "2026-12-31T17:40:40.917Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:31.721Z",
+   "lastOk": "2026-12-31T17:40:40.917Z",
    "finalUrl": "https://tubitv.com/movies/100065427/once-upon-a-honeymoon",
    "ukSignal": "uk-check"
   },
@@ -40969,11 +41459,16 @@
      "at": "2026-12-30T17:26:35.061Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:44.507Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:35.061Z",
+   "lastCheck": "2026-12-31T17:40:44.507Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:35.061Z",
+   "lastOk": "2026-12-31T17:40:44.507Z",
    "finalUrl": "https://tubitv.com/movies/100057417/heartbeat",
    "ukSignal": "uk-check"
   },
@@ -41133,11 +41628,16 @@
      "at": "2026-12-30T17:26:38.616Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:47.899Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:38.616Z",
+   "lastCheck": "2026-12-31T17:40:47.899Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:38.616Z",
+   "lastOk": "2026-12-31T17:40:47.899Z",
    "finalUrl": "https://tubitv.com/movies/100064767/ogboju-omo-2",
    "ukSignal": "uk-check"
   },
@@ -41297,11 +41797,16 @@
      "at": "2026-12-30T17:26:41.886Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:51.093Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:41.886Z",
+   "lastCheck": "2026-12-31T17:40:51.093Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:41.886Z",
+   "lastOk": "2026-12-31T17:40:51.093Z",
    "finalUrl": "https://tubitv.com/movies/100057486/love-wins",
    "ukSignal": "uk-check"
   },
@@ -41456,11 +41961,16 @@
      "at": "2026-12-30T17:26:45.437Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:54.419Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:45.437Z",
+   "lastCheck": "2026-12-31T17:40:54.419Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:45.437Z",
+   "lastOk": "2026-12-31T17:40:54.419Z",
    "finalUrl": "https://tubitv.com/movies/100036826/penance",
    "ukSignal": "uk-check"
   },
@@ -41615,11 +42125,16 @@
      "at": "2026-12-30T17:26:48.728Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:40:57.751Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:48.728Z",
+   "lastCheck": "2026-12-31T17:40:57.751Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:48.728Z",
+   "lastOk": "2026-12-31T17:40:57.751Z",
    "finalUrl": "https://tubitv.com/movies/100035921/united-african-republic",
    "ukSignal": "uk-check"
   },
@@ -41769,11 +42284,16 @@
      "at": "2026-12-30T17:26:52.271Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:01.606Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:52.271Z",
+   "lastCheck": "2026-12-31T17:41:01.606Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:52.271Z",
+   "lastOk": "2026-12-31T17:41:01.606Z",
    "finalUrl": "https://tubitv.com/movies/100064659/good-sin",
    "ukSignal": "uk-check"
   },
@@ -41923,11 +42443,16 @@
      "at": "2026-12-30T17:26:55.527Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:04.941Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:26:55.527Z",
+   "lastCheck": "2026-12-31T17:41:04.941Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:26:55.527Z",
+   "lastOk": "2026-12-31T17:41:04.941Z",
    "finalUrl": "https://tubitv.com/movies/100057416/the-right-girl",
    "ukSignal": "uk-check"
   },
@@ -42072,9 +42597,14 @@
      "at": "2026-12-30T17:26:59.114Z",
      "ok": false,
      "reason": "unavailable:content unavailable"
+    },
+    {
+     "at": "2026-12-31T17:41:08.385Z",
+     "ok": false,
+     "reason": "unavailable:content unavailable"
     }
    ],
-   "lastCheck": "2026-12-30T17:26:59.114Z",
+   "lastCheck": "2026-12-31T17:41:08.385Z",
    "lastReason": "unavailable:content unavailable"
   },
   "tubi:100048264": {
@@ -42208,11 +42738,16 @@
      "at": "2026-12-30T17:27:02.635Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:11.751Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:02.635Z",
+   "lastCheck": "2026-12-31T17:41:11.751Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:02.635Z",
+   "lastOk": "2026-12-31T17:41:11.751Z",
    "finalUrl": "https://tubitv.com/movies/100048264/bewail",
    "ukSignal": "uk-check"
   },
@@ -42347,11 +42882,16 @@
      "at": "2026-12-30T17:27:06.184Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:15.186Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:06.184Z",
+   "lastCheck": "2026-12-31T17:41:15.186Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:06.184Z",
+   "lastOk": "2026-12-31T17:41:15.186Z",
    "finalUrl": "https://tubitv.com/movies/100022634/dark-motive",
    "ukSignal": "uk-check"
   },
@@ -42486,11 +43026,16 @@
      "at": "2026-12-30T17:27:09.462Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:18.540Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:09.462Z",
+   "lastCheck": "2026-12-31T17:41:18.540Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:09.462Z",
+   "lastOk": "2026-12-31T17:41:18.540Z",
    "finalUrl": "https://tubitv.com/movies/100038119/withered",
    "ukSignal": "uk-check"
   },
@@ -42615,11 +43160,16 @@
      "at": "2026-12-30T17:25:42.543Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:39:50.919Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:25:42.543Z",
+   "lastCheck": "2026-12-31T17:39:50.919Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:25:42.543Z",
+   "lastOk": "2026-12-31T17:39:50.919Z",
    "finalUrl": "https://tubitv.com/movies/100057313/a-million-mercies",
    "ukSignal": "uk-check"
   },
@@ -42744,11 +43294,16 @@
      "at": "2026-12-30T17:27:13.001Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:22.155Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:13.001Z",
+   "lastCheck": "2026-12-31T17:41:22.155Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:13.001Z",
+   "lastOk": "2026-12-31T17:41:22.155Z",
    "finalUrl": "https://tubitv.com/movies/100038240/glitches-in-the-mind",
    "ukSignal": "uk-check"
   },
@@ -42868,11 +43423,16 @@
      "at": "2026-12-30T17:27:16.558Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:25.726Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:16.558Z",
+   "lastCheck": "2026-12-31T17:41:25.726Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:16.558Z",
+   "lastOk": "2026-12-31T17:41:25.726Z",
    "finalUrl": "https://tubitv.com/movies/100027188/equal-rights",
    "ukSignal": "uk-check"
   },
@@ -42992,11 +43552,16 @@
      "at": "2026-12-30T17:27:19.972Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:29.428Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:19.972Z",
+   "lastCheck": "2026-12-31T17:41:29.428Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:19.972Z",
+   "lastOk": "2026-12-31T17:41:29.428Z",
    "finalUrl": "https://tubitv.com/movies/100053142/the-job",
    "ukSignal": "uk-check"
   },
@@ -43116,11 +43681,16 @@
      "at": "2026-12-30T17:27:23.201Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:32.897Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:23.201Z",
+   "lastCheck": "2026-12-31T17:41:32.897Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:23.201Z",
+   "lastOk": "2026-12-31T17:41:32.897Z",
    "finalUrl": "https://tubitv.com/movies/100027190/all-for-bouquet",
    "ukSignal": "uk-check"
   },
@@ -43240,11 +43810,16 @@
      "at": "2026-12-30T17:27:26.765Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:36.259Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:26.765Z",
+   "lastCheck": "2026-12-31T17:41:36.259Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:26.765Z",
+   "lastOk": "2026-12-31T17:41:36.259Z",
    "finalUrl": "https://tubitv.com/movies/100065729/validation",
    "ukSignal": "uk-check"
   },
@@ -43364,11 +43939,16 @@
      "at": "2026-12-30T17:27:30.031Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:39.845Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:30.031Z",
+   "lastCheck": "2026-12-31T17:41:39.845Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:30.031Z",
+   "lastOk": "2026-12-31T17:41:39.845Z",
    "finalUrl": "https://tubitv.com/movies/100047581/crossroads-of-the-heart",
    "ukSignal": "uk-check"
   },
@@ -43488,11 +44068,16 @@
      "at": "2026-12-30T17:27:33.359Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:43.236Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:33.359Z",
+   "lastCheck": "2026-12-31T17:41:43.236Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:33.359Z",
+   "lastOk": "2026-12-31T17:41:43.236Z",
    "finalUrl": "https://tubitv.com/series/300000099/dark-moment",
    "ukSignal": "uk-check"
   },
@@ -43607,11 +44192,16 @@
      "at": "2026-12-30T17:27:36.917Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:46.747Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:36.917Z",
+   "lastCheck": "2026-12-31T17:41:46.747Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:36.917Z",
+   "lastOk": "2026-12-31T17:41:46.747Z",
    "finalUrl": "https://tubitv.com/movies/100044749/irreplaceable",
    "ukSignal": "uk-check"
   },
@@ -43726,11 +44316,16 @@
      "at": "2026-12-30T17:27:40.301Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:50.385Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:40.301Z",
+   "lastCheck": "2026-12-31T17:41:50.385Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:40.301Z",
+   "lastOk": "2026-12-31T17:41:50.385Z",
    "finalUrl": "https://tubitv.com/movies/100052754/secret-admirer",
    "ukSignal": "uk-check"
   },
@@ -43845,11 +44440,16 @@
      "at": "2026-12-30T17:27:43.846Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:53.997Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:43.846Z",
+   "lastCheck": "2026-12-31T17:41:53.997Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:43.846Z",
+   "lastOk": "2026-12-31T17:41:53.997Z",
    "finalUrl": "https://tubitv.com/movies/100022918/the-antique",
    "ukSignal": "uk-check"
   },
@@ -43964,11 +44564,16 @@
      "at": "2026-12-30T17:27:47.379Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:41:57.350Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:47.379Z",
+   "lastCheck": "2026-12-31T17:41:57.350Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:47.379Z",
+   "lastOk": "2026-12-31T17:41:57.350Z",
    "finalUrl": "https://tubitv.com/movies/100024106/the-big-fat-lie",
    "ukSignal": "uk-check"
   },
@@ -44083,9 +44688,14 @@
      "at": "2026-12-30T17:27:50.669Z",
      "ok": false,
      "reason": "unavailable:content unavailable"
+    },
+    {
+     "at": "2026-12-31T17:42:00.732Z",
+     "ok": false,
+     "reason": "unavailable:content unavailable"
     }
    ],
-   "lastCheck": "2026-12-30T17:27:50.669Z",
+   "lastCheck": "2026-12-31T17:42:00.732Z",
    "lastReason": "unavailable:content unavailable"
   },
   "tubi:709937": {
@@ -44199,9 +44809,14 @@
      "at": "2026-12-30T17:27:53.981Z",
      "ok": false,
      "reason": "unavailable:content unavailable"
+    },
+    {
+     "at": "2026-12-31T17:42:04.349Z",
+     "ok": false,
+     "reason": "unavailable:content unavailable"
     }
    ],
-   "lastCheck": "2026-12-30T17:27:53.981Z",
+   "lastCheck": "2026-12-31T17:42:04.349Z",
    "lastReason": "unavailable:content unavailable"
   },
   "tubi:100027180": {
@@ -44310,11 +44925,16 @@
      "at": "2026-12-30T17:27:57.243Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:07.994Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:27:57.243Z",
+   "lastCheck": "2026-12-31T17:42:07.994Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:27:57.243Z",
+   "lastOk": "2026-12-31T17:42:07.994Z",
    "finalUrl": "https://tubitv.com/movies/100027180/stand-by-me",
    "ukSignal": "uk-check"
   },
@@ -44419,11 +45039,16 @@
      "at": "2026-12-30T17:28:00.550Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:11.448Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:00.550Z",
+   "lastCheck": "2026-12-31T17:42:11.448Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:00.550Z",
+   "lastOk": "2026-12-31T17:42:11.448Z",
    "finalUrl": "https://tubitv.com/movies/100052475/akorede",
    "ukSignal": "uk-check"
   },
@@ -44528,11 +45153,16 @@
      "at": "2026-12-30T17:28:03.843Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:14.823Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:03.843Z",
+   "lastCheck": "2026-12-31T17:42:14.823Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:03.843Z",
+   "lastOk": "2026-12-31T17:42:14.823Z",
    "finalUrl": "https://tubitv.com/movies/100002012/stranded",
    "ukSignal": "uk-check"
   },
@@ -44637,9 +45267,14 @@
      "at": "2026-12-30T17:28:07.118Z",
      "ok": false,
      "reason": "unavailable:content unavailable"
+    },
+    {
+     "at": "2026-12-31T17:42:18.154Z",
+     "ok": false,
+     "reason": "unavailable:content unavailable"
     }
    ],
-   "lastCheck": "2026-12-30T17:28:07.118Z",
+   "lastCheck": "2026-12-31T17:42:18.154Z",
    "lastReason": "unavailable:content unavailable"
   },
   "tubi:100061367": {
@@ -44738,11 +45373,16 @@
      "at": "2026-12-30T17:28:10.295Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:21.521Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:10.295Z",
+   "lastCheck": "2026-12-31T17:42:21.521Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:10.295Z",
+   "lastOk": "2026-12-31T17:42:21.521Z",
    "finalUrl": "https://tubitv.com/movies/100061367/between-the-lines",
    "ukSignal": "uk-check"
   },
@@ -44837,11 +45477,16 @@
      "at": "2026-12-30T17:28:13.576Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:25.129Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:13.576Z",
+   "lastCheck": "2026-12-31T17:42:25.129Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:13.576Z",
+   "lastOk": "2026-12-31T17:42:25.129Z",
    "finalUrl": "https://tubitv.com/movies/100039719/tamar",
    "ukSignal": "uk-check"
   },
@@ -44936,11 +45581,16 @@
      "at": "2026-12-30T17:28:17.396Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:28.704Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:17.396Z",
+   "lastCheck": "2026-12-31T17:42:28.704Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:17.396Z",
+   "lastOk": "2026-12-31T17:42:28.704Z",
    "finalUrl": "https://tubitv.com/series/300015366/the-olive",
    "ukSignal": "uk-check"
   },
@@ -45035,11 +45685,16 @@
      "at": "2026-12-30T17:28:20.701Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:32.044Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:20.701Z",
+   "lastCheck": "2026-12-31T17:42:32.044Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:20.701Z",
+   "lastOk": "2026-12-31T17:42:32.044Z",
    "finalUrl": "https://tubitv.com/movies/100059443/stranded",
    "ukSignal": "uk-check"
   },
@@ -45134,11 +45789,16 @@
      "at": "2026-12-30T17:28:23.863Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:35.668Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:23.863Z",
+   "lastCheck": "2026-12-31T17:42:35.668Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:23.863Z",
+   "lastOk": "2026-12-31T17:42:35.668Z",
    "finalUrl": "https://tubitv.com/movies/100062161/hey-you",
    "ukSignal": "uk-check"
   },
@@ -45233,11 +45893,16 @@
      "at": "2026-12-30T17:28:27.173Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:39.105Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:27.173Z",
+   "lastCheck": "2026-12-31T17:42:39.105Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:27.173Z",
+   "lastOk": "2026-12-31T17:42:39.105Z",
    "finalUrl": "https://tubitv.com/movies/667597/2-1-girls",
    "ukSignal": "uk-check"
   },
@@ -45327,11 +45992,16 @@
      "at": "2026-12-30T17:28:30.793Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:42.320Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:30.793Z",
+   "lastCheck": "2026-12-31T17:42:42.320Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:30.793Z",
+   "lastOk": "2026-12-31T17:42:42.320Z",
    "finalUrl": "https://tubitv.com/movies/100047580/stuck",
    "ukSignal": "uk-check"
   },
@@ -45421,11 +46091,16 @@
      "at": "2026-12-30T17:28:34.329Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:45.651Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:34.329Z",
+   "lastCheck": "2026-12-31T17:42:45.651Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:34.329Z",
+   "lastOk": "2026-12-31T17:42:45.651Z",
    "finalUrl": "https://tubitv.com/movies/100021689/bigger-fish",
    "ukSignal": "uk-check"
   },
@@ -45510,11 +46185,16 @@
      "at": "2026-12-30T17:28:37.613Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:49.128Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:37.613Z",
+   "lastCheck": "2026-12-31T17:42:49.128Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:37.613Z",
+   "lastOk": "2026-12-31T17:42:49.128Z",
    "finalUrl": "https://tubitv.com/movies/100029526/i-am-nazzy",
    "ukSignal": "uk-check"
   },
@@ -45599,11 +46279,16 @@
      "at": "2026-12-30T17:28:40.881Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:52.475Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:40.881Z",
+   "lastCheck": "2026-12-31T17:42:52.475Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:40.881Z",
+   "lastOk": "2026-12-31T17:42:52.475Z",
    "finalUrl": "https://tubitv.com/movies/100027189/brown-sugar",
    "ukSignal": "uk-check"
   },
@@ -45683,11 +46368,16 @@
      "at": "2026-12-30T17:28:44.491Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:55.818Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:44.491Z",
+   "lastCheck": "2026-12-31T17:42:55.818Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:44.491Z",
+   "lastOk": "2026-12-31T17:42:55.818Z",
    "finalUrl": "https://tubitv.com/movies/100037545/shaping-us",
    "ukSignal": "uk-check"
   },
@@ -45767,11 +46457,16 @@
      "at": "2026-12-30T17:28:47.783Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:42:59.374Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:47.783Z",
+   "lastCheck": "2026-12-31T17:42:59.374Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:47.783Z",
+   "lastOk": "2026-12-31T17:42:59.374Z",
    "finalUrl": "https://tubitv.com/movies/100047582/i-married-a-crazy-man",
    "ukSignal": "uk-check"
   },
@@ -45851,11 +46546,16 @@
      "at": "2026-12-30T17:28:51.456Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:02.746Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:51.456Z",
+   "lastCheck": "2026-12-31T17:43:02.746Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:51.456Z",
+   "lastOk": "2026-12-31T17:43:02.746Z",
    "finalUrl": "https://tubitv.com/movies/100066806/bendel-girl",
    "ukSignal": "uk-check"
   },
@@ -45935,11 +46635,16 @@
      "at": "2026-12-30T17:28:55.003Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:06.130Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:55.003Z",
+   "lastCheck": "2026-12-31T17:43:06.130Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:55.003Z",
+   "lastOk": "2026-12-31T17:43:06.130Z",
    "finalUrl": "https://tubitv.com/movies/627972/the-visit",
    "ukSignal": "uk-check"
   },
@@ -46014,11 +46719,16 @@
      "at": "2026-12-30T17:20:14.194Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:34:18.025Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:20:14.194Z",
+   "lastCheck": "2026-12-31T17:34:18.025Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:20:14.194Z",
+   "lastOk": "2026-12-31T17:34:18.025Z",
    "finalUrl": "https://tubitv.com/movies/100057146/grease-to-grace",
    "ukSignal": "uk-check"
   },
@@ -46093,11 +46803,16 @@
      "at": "2026-12-30T17:28:58.281Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:09.482Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:28:58.281Z",
+   "lastCheck": "2026-12-31T17:43:09.482Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:28:58.281Z",
+   "lastOk": "2026-12-31T17:43:09.482Z",
    "finalUrl": "https://tubitv.com/movies/100060288/my-sanity",
    "ukSignal": "uk-check"
   },
@@ -46172,11 +46887,16 @@
      "at": "2026-12-30T17:29:01.585Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:12.869Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:01.585Z",
+   "lastCheck": "2026-12-31T17:43:12.869Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:01.585Z",
+   "lastOk": "2026-12-31T17:43:12.869Z",
    "finalUrl": "https://tubitv.com/movies/100052756/new-love",
    "ukSignal": "uk-check"
   },
@@ -46251,11 +46971,16 @@
      "at": "2026-12-30T17:29:04.888Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:16.189Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:04.888Z",
+   "lastCheck": "2026-12-31T17:43:16.189Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:04.888Z",
+   "lastOk": "2026-12-31T17:43:16.189Z",
    "finalUrl": "https://tubitv.com/movies/100066440/my-kids-i",
    "ukSignal": "uk-check"
   },
@@ -46325,11 +47050,16 @@
      "at": "2026-12-30T17:29:08.217Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:19.826Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:08.217Z",
+   "lastCheck": "2026-12-31T17:43:19.826Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:08.217Z",
+   "lastOk": "2026-12-31T17:43:19.826Z",
    "finalUrl": "https://tubitv.com/movies/100039718/roaring-fears",
    "ukSignal": "uk-check"
   },
@@ -46399,11 +47129,16 @@
      "at": "2026-12-30T17:29:11.528Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:23.442Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:11.528Z",
+   "lastCheck": "2026-12-31T17:43:23.442Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:11.528Z",
+   "lastOk": "2026-12-31T17:43:23.442Z",
    "finalUrl": "https://tubitv.com/movies/100023653/betrayal",
    "ukSignal": "uk-check"
   },
@@ -46468,11 +47203,16 @@
      "at": "2026-12-30T17:29:14.871Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:27.087Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:14.871Z",
+   "lastCheck": "2026-12-31T17:43:27.087Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:14.871Z",
+   "lastOk": "2026-12-31T17:43:27.087Z",
    "finalUrl": "https://tubitv.com/movies/100022904/atarodo",
    "ukSignal": "uk-check"
   },
@@ -46537,11 +47277,16 @@
      "at": "2026-12-30T17:29:18.376Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:30.586Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:18.376Z",
+   "lastCheck": "2026-12-31T17:43:30.586Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:18.376Z",
+   "lastOk": "2026-12-31T17:43:30.586Z",
    "finalUrl": "https://tubitv.com/movies/100048047/a-christmas-gift",
    "ukSignal": "uk-check"
   },
@@ -46606,11 +47351,16 @@
      "at": "2026-12-30T17:29:21.685Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:34.182Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:21.685Z",
+   "lastCheck": "2026-12-31T17:43:34.182Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:21.685Z",
+   "lastOk": "2026-12-31T17:43:34.182Z",
    "finalUrl": "https://tubitv.com/movies/100048261/aku",
    "ukSignal": "uk-check"
   },
@@ -46670,11 +47420,16 @@
      "at": "2026-12-30T17:30:30.282Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:48.376Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:30.282Z",
+   "lastCheck": "2026-12-31T17:44:48.376Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:30.282Z",
+   "lastOk": "2026-12-31T17:44:48.376Z",
    "finalUrl": "https://tubitv.com/movies/100025543/notorious",
    "ukSignal": "uk-check"
   },
@@ -46734,11 +47489,16 @@
      "at": "2026-12-30T17:30:33.820Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:51.614Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:33.820Z",
+   "lastCheck": "2026-12-31T17:44:51.614Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:33.820Z",
+   "lastOk": "2026-12-31T17:44:51.614Z",
    "finalUrl": "https://tubitv.com/movies/100064760/ogboju-omo",
    "ukSignal": "uk-check"
   },
@@ -46798,11 +47558,16 @@
      "at": "2026-12-30T17:30:37.616Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:55.213Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:37.616Z",
+   "lastCheck": "2026-12-31T17:44:55.213Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:37.616Z",
+   "lastOk": "2026-12-31T17:44:55.213Z",
    "finalUrl": "https://tubitv.com/movies/689073/judas",
    "ukSignal": "uk-check"
   },
@@ -46862,11 +47627,16 @@
      "at": "2026-12-30T17:30:40.906Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:58.530Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:40.906Z",
+   "lastCheck": "2026-12-31T17:44:58.530Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:40.906Z",
+   "lastOk": "2026-12-31T17:44:58.530Z",
    "finalUrl": "https://tubitv.com/movies/100034952/governor-s-plea",
    "ukSignal": "uk-check"
   },
@@ -46926,11 +47696,16 @@
      "at": "2026-12-30T17:30:44.175Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:01.923Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:44.175Z",
+   "lastCheck": "2026-12-31T17:45:01.923Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:44.175Z",
+   "lastOk": "2026-12-31T17:45:01.923Z",
    "finalUrl": "https://tubitv.com/movies/100024005/thorns-roses",
    "ukSignal": "uk-check"
   },
@@ -46990,11 +47765,16 @@
      "at": "2026-12-30T17:30:47.575Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:05.528Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:47.575Z",
+   "lastCheck": "2026-12-31T17:45:05.528Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:47.575Z",
+   "lastOk": "2026-12-31T17:45:05.528Z",
    "finalUrl": "https://tubitv.com/movies/100044860/dinobi",
    "ukSignal": "uk-check"
   },
@@ -47054,11 +47834,16 @@
      "at": "2026-12-30T17:30:50.970Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:09.123Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:50.970Z",
+   "lastCheck": "2026-12-31T17:45:09.123Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:50.970Z",
+   "lastOk": "2026-12-31T17:45:09.123Z",
    "finalUrl": "https://tubitv.com/movies/100033943/daughters-of-donald",
    "ukSignal": "uk-check"
   },
@@ -47118,11 +47903,16 @@
      "at": "2026-12-30T17:30:23.660Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:38.286Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:23.660Z",
+   "lastCheck": "2026-12-31T17:44:38.286Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:23.660Z",
+   "lastOk": "2026-12-31T17:44:38.286Z",
    "finalUrl": "https://tubitv.com/movies/100038061/breathless-moment",
    "ukSignal": "uk-check"
   },
@@ -47182,11 +47972,16 @@
      "at": "2026-12-30T17:30:54.247Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:12.694Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:54.247Z",
+   "lastCheck": "2026-12-31T17:45:12.694Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:54.247Z",
+   "lastOk": "2026-12-31T17:45:12.694Z",
    "finalUrl": "https://tubitv.com/movies/100034312/other-side-of-history",
    "ukSignal": "uk-check"
   },
@@ -47246,11 +48041,16 @@
      "at": "2026-12-30T17:30:57.601Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:16.124Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:57.601Z",
+   "lastCheck": "2026-12-31T17:45:16.124Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:57.601Z",
+   "lastOk": "2026-12-31T17:45:16.124Z",
    "finalUrl": "https://tubitv.com/movies/100034326/the-straight-path",
    "ukSignal": "uk-check"
   },
@@ -47310,11 +48110,16 @@
      "at": "2026-12-30T17:31:00.926Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:19.414Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:00.926Z",
+   "lastCheck": "2026-12-31T17:45:19.414Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:00.926Z",
+   "lastOk": "2026-12-31T17:45:19.414Z",
    "finalUrl": "https://tubitv.com/movies/100001107/blood-in-the-lagoon",
    "ukSignal": "uk-check"
   },
@@ -47374,11 +48179,16 @@
      "at": "2026-12-30T17:31:04.523Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:22.736Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:04.523Z",
+   "lastCheck": "2026-12-31T17:45:22.736Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:04.523Z",
+   "lastOk": "2026-12-31T17:45:22.736Z",
    "finalUrl": "https://tubitv.com/movies/635270/how-to-love",
    "ukSignal": "uk-check"
   },
@@ -47438,11 +48248,16 @@
      "at": "2026-12-30T17:30:02.593Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:17.169Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:02.593Z",
+   "lastCheck": "2026-12-31T17:44:17.169Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:02.593Z",
+   "lastOk": "2026-12-31T17:44:17.169Z",
    "finalUrl": "https://tubitv.com/movies/100067612/agony-in-love",
    "ukSignal": "uk-check"
   },
@@ -47502,11 +48317,16 @@
      "at": "2026-12-30T17:31:08.063Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:26.304Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:08.063Z",
+   "lastCheck": "2026-12-31T17:45:26.304Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:08.063Z",
+   "lastOk": "2026-12-31T17:45:26.304Z",
    "finalUrl": "https://tubitv.com/movies/100017043/the-marriage-fixer",
    "ukSignal": "uk-check"
   },
@@ -47566,11 +48386,16 @@
      "at": "2026-12-30T17:31:11.236Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:30.280Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:11.236Z",
+   "lastCheck": "2026-12-31T17:45:30.280Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:11.236Z",
+   "lastOk": "2026-12-31T17:45:30.280Z",
    "finalUrl": "https://tubitv.com/movies/100025713/troublous-weekend",
    "ukSignal": "uk-check"
   },
@@ -47630,11 +48455,16 @@
      "at": "2026-12-30T17:31:14.499Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:33.689Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:14.499Z",
+   "lastCheck": "2026-12-31T17:45:33.689Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:14.499Z",
+   "lastOk": "2026-12-31T17:45:33.689Z",
    "finalUrl": "https://tubitv.com/movies/715928/the-unknown",
    "ukSignal": "uk-check"
   },
@@ -47694,11 +48524,16 @@
      "at": "2026-12-30T17:31:17.838Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:37.052Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:17.838Z",
+   "lastCheck": "2026-12-31T17:45:37.052Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:17.838Z",
+   "lastOk": "2026-12-31T17:45:37.052Z",
    "finalUrl": "https://tubitv.com/movies/100038471/to-be-frank-with-you",
    "ukSignal": "uk-check"
   },
@@ -47758,11 +48593,16 @@
      "at": "2026-12-30T17:31:21.194Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:40.939Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:21.194Z",
+   "lastCheck": "2026-12-31T17:45:40.939Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:21.194Z",
+   "lastOk": "2026-12-31T17:45:40.939Z",
    "finalUrl": "https://tubitv.com/movies/100022913/silvertown",
    "ukSignal": "uk-check"
   },
@@ -47822,11 +48662,16 @@
      "at": "2026-12-30T17:31:24.745Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:44.276Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:24.745Z",
+   "lastCheck": "2026-12-31T17:45:44.276Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:24.745Z",
+   "lastOk": "2026-12-31T17:45:44.276Z",
    "finalUrl": "https://tubitv.com/movies/100007286/brothers-in-arms",
    "ukSignal": "uk-check"
   },
@@ -47886,11 +48731,16 @@
      "at": "2026-12-30T17:31:28.082Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:47.452Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:28.082Z",
+   "lastCheck": "2026-12-31T17:45:47.452Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:28.082Z",
+   "lastOk": "2026-12-31T17:45:47.452Z",
    "finalUrl": "https://tubitv.com/movies/100065223/aunty-maureen",
    "ukSignal": "uk-check"
   },
@@ -47950,11 +48800,16 @@
      "at": "2026-12-30T17:31:31.402Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:50.778Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:31.402Z",
+   "lastCheck": "2026-12-31T17:45:50.778Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:31.402Z",
+   "lastOk": "2026-12-31T17:45:50.778Z",
    "finalUrl": "https://tubitv.com/movies/100057353/weekend-getaway",
    "ukSignal": "uk-check"
   },
@@ -48014,11 +48869,16 @@
      "at": "2026-12-30T17:31:34.948Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:54.659Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:34.948Z",
+   "lastCheck": "2026-12-31T17:45:54.659Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:34.948Z",
+   "lastOk": "2026-12-31T17:45:54.659Z",
    "finalUrl": "https://tubitv.com/movies/627983/new-money",
    "ukSignal": "uk-check"
   },
@@ -48078,11 +48938,16 @@
      "at": "2026-12-30T17:31:38.223Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:45:58.025Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:38.223Z",
+   "lastCheck": "2026-12-31T17:45:58.025Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:38.223Z",
+   "lastOk": "2026-12-31T17:45:58.025Z",
    "finalUrl": "https://tubitv.com/movies/100022912/love-bane",
    "ukSignal": "uk-check"
   },
@@ -48142,11 +49007,16 @@
      "at": "2026-12-30T17:31:41.623Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:01.703Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:41.623Z",
+   "lastCheck": "2026-12-31T17:46:01.703Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:41.623Z",
+   "lastOk": "2026-12-31T17:46:01.703Z",
    "finalUrl": "https://tubitv.com/movies/100043051/i-have-decided",
    "ukSignal": "uk-check"
   },
@@ -48206,11 +49076,16 @@
      "at": "2026-12-30T17:31:44.909Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:05.025Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:44.909Z",
+   "lastCheck": "2026-12-31T17:46:05.025Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:44.909Z",
+   "lastOk": "2026-12-31T17:46:05.025Z",
    "finalUrl": "https://tubitv.com/movies/100039936/dangerous-twist-1",
    "ukSignal": "uk-check"
   },
@@ -48270,11 +49145,16 @@
      "at": "2026-12-30T17:31:48.229Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:08.342Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:48.229Z",
+   "lastCheck": "2026-12-31T17:46:08.342Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:48.229Z",
+   "lastOk": "2026-12-31T17:46:08.342Z",
    "finalUrl": "https://tubitv.com/movies/704769/over-her-dead-body",
    "ukSignal": "uk-check"
   },
@@ -48334,11 +49214,16 @@
      "at": "2026-12-30T17:31:51.769Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:11.700Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:51.769Z",
+   "lastCheck": "2026-12-31T17:46:11.700Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:51.769Z",
+   "lastOk": "2026-12-31T17:46:11.700Z",
    "finalUrl": "https://tubitv.com/movies/100033956/the-herbert-macaulay-affair",
    "ukSignal": "uk-check"
   },
@@ -48398,11 +49283,16 @@
      "at": "2026-12-30T17:31:55.043Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:15.025Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:55.043Z",
+   "lastCheck": "2026-12-31T17:46:15.025Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:55.043Z",
+   "lastOk": "2026-12-31T17:46:15.025Z",
    "finalUrl": "https://tubitv.com/movies/100019655/the-twins-killing-forest",
    "ukSignal": "uk-check"
   },
@@ -48462,11 +49352,16 @@
      "at": "2026-12-30T17:31:58.675Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:18.401Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:31:58.675Z",
+   "lastCheck": "2026-12-31T17:46:18.401Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:31:58.675Z",
+   "lastOk": "2026-12-31T17:46:18.401Z",
    "finalUrl": "https://tubitv.com/movies/621828/across-the-rising-sun",
    "ukSignal": "uk-check"
   },
@@ -48526,11 +49421,16 @@
      "at": "2026-12-30T17:32:01.871Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:21.730Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:01.871Z",
+   "lastCheck": "2026-12-31T17:46:21.730Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:01.871Z",
+   "lastOk": "2026-12-31T17:46:21.730Z",
    "finalUrl": "https://tubitv.com/movies/100022903/flawed",
    "ukSignal": "uk-check"
   },
@@ -48590,11 +49490,16 @@
      "at": "2026-12-30T17:32:05.235Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:25.133Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:05.235Z",
+   "lastCheck": "2026-12-31T17:46:25.133Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:05.235Z",
+   "lastOk": "2026-12-31T17:46:25.133Z",
    "finalUrl": "https://tubitv.com/movies/100031368/ekundayo-the-journey-to-the-beginning",
    "ukSignal": "uk-check"
   },
@@ -48654,11 +49559,16 @@
      "at": "2026-12-30T17:32:08.775Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:28.643Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:08.775Z",
+   "lastCheck": "2026-12-31T17:46:28.643Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:08.775Z",
+   "lastOk": "2026-12-31T17:46:28.643Z",
    "finalUrl": "https://tubitv.com/movies/100009052/blackout",
    "ukSignal": "uk-check"
   },
@@ -48718,11 +49628,16 @@
      "at": "2026-12-30T17:32:12.154Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:32.018Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:12.154Z",
+   "lastCheck": "2026-12-31T17:46:32.018Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:12.154Z",
+   "lastOk": "2026-12-31T17:46:32.018Z",
    "finalUrl": "https://tubitv.com/movies/100021637/koko-the-box-tv",
    "ukSignal": "uk-check"
   },
@@ -48782,11 +49697,16 @@
      "at": "2026-12-30T17:32:15.411Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:35.381Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:15.411Z",
+   "lastCheck": "2026-12-31T17:46:35.381Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:15.411Z",
+   "lastOk": "2026-12-31T17:46:35.381Z",
    "finalUrl": "https://tubitv.com/movies/100027175/wild-student",
    "ukSignal": "uk-check"
   },
@@ -48846,11 +49766,16 @@
      "at": "2026-12-30T17:32:18.963Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:38.727Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:18.963Z",
+   "lastCheck": "2026-12-31T17:46:38.727Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:18.963Z",
+   "lastOk": "2026-12-31T17:46:38.727Z",
    "finalUrl": "https://tubitv.com/movies/100046524/my-fake-celebrity-boyfriend",
    "ukSignal": "uk-check"
   },
@@ -48910,11 +49835,16 @@
      "at": "2026-12-30T17:32:22.526Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:42.101Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:22.526Z",
+   "lastCheck": "2026-12-31T17:46:42.101Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:22.526Z",
+   "lastOk": "2026-12-31T17:46:42.101Z",
    "finalUrl": "https://tubitv.com/movies/100062160/progressive-tailor-s-club",
    "ukSignal": "uk-check"
   },
@@ -48974,11 +49904,16 @@
      "at": "2026-12-30T17:32:25.865Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:45.463Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:25.865Z",
+   "lastCheck": "2026-12-31T17:46:45.463Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:25.865Z",
+   "lastOk": "2026-12-31T17:46:45.463Z",
    "finalUrl": "https://tubitv.com/movies/100023999/devil-s-missed-call",
    "ukSignal": "uk-check"
   },
@@ -49038,11 +49973,16 @@
      "at": "2026-12-30T17:32:29.132Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:48.847Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:29.132Z",
+   "lastCheck": "2026-12-31T17:46:48.847Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:29.132Z",
+   "lastOk": "2026-12-31T17:46:48.847Z",
    "finalUrl": "https://tubitv.com/movies/100021409/the-sibling-rivalry",
    "ukSignal": "uk-check"
   },
@@ -49102,11 +50042,16 @@
      "at": "2026-12-30T17:32:32.396Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:52.221Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:32.396Z",
+   "lastCheck": "2026-12-31T17:46:52.221Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:32.396Z",
+   "lastOk": "2026-12-31T17:46:52.221Z",
    "finalUrl": "https://tubitv.com/movies/100061369/not-just-marriage",
    "ukSignal": "uk-check"
   },
@@ -49166,11 +50111,16 @@
      "at": "2026-12-30T17:29:52.241Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:06.618Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:52.241Z",
+   "lastCheck": "2026-12-31T17:44:06.618Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:52.241Z",
+   "lastOk": "2026-12-31T17:44:06.618Z",
    "finalUrl": "https://tubitv.com/movies/100026929/ran-mi-lowo-help-me",
    "ukSignal": "uk-check"
   },
@@ -49230,11 +50180,16 @@
      "at": "2026-12-30T17:32:35.663Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:55.404Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:35.663Z",
+   "lastCheck": "2026-12-31T17:46:55.404Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:35.663Z",
+   "lastOk": "2026-12-31T17:46:55.404Z",
    "finalUrl": "https://tubitv.com/movies/100053131/save-julie",
    "ukSignal": "uk-check"
   },
@@ -49294,11 +50249,16 @@
      "at": "2026-12-30T17:32:39.099Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:46:58.732Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:39.099Z",
+   "lastCheck": "2026-12-31T17:46:58.732Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:39.099Z",
+   "lastOk": "2026-12-31T17:46:58.732Z",
    "finalUrl": "https://tubitv.com/movies/100046486/bird-in-a-cage",
    "ukSignal": "uk-check"
   },
@@ -49358,11 +50318,16 @@
      "at": "2026-12-30T17:32:42.701Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:02.354Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:42.701Z",
+   "lastCheck": "2026-12-31T17:47:02.354Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:42.701Z",
+   "lastOk": "2026-12-31T17:47:02.354Z",
    "finalUrl": "https://tubitv.com/movies/100065864/consequences",
    "ukSignal": "uk-check"
   },
@@ -49422,11 +50387,16 @@
      "at": "2026-12-30T17:32:46.249Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:05.983Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:46.249Z",
+   "lastCheck": "2026-12-31T17:47:05.983Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:46.249Z",
+   "lastOk": "2026-12-31T17:47:05.983Z",
    "finalUrl": "https://tubitv.com/movies/100063767/orphan-of-wits",
    "ukSignal": "uk-check"
   },
@@ -49486,11 +50456,16 @@
      "at": "2026-12-30T17:32:49.788Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:09.599Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:49.788Z",
+   "lastCheck": "2026-12-31T17:47:09.599Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:49.788Z",
+   "lastOk": "2026-12-31T17:47:09.599Z",
    "finalUrl": "https://tubitv.com/movies/100056838/waiting-for-love",
    "ukSignal": "uk-check"
   },
@@ -49550,11 +50525,16 @@
      "at": "2026-12-30T17:29:59.051Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:13.822Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:59.051Z",
+   "lastCheck": "2026-12-31T17:44:13.822Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:59.051Z",
+   "lastOk": "2026-12-31T17:44:13.822Z",
    "finalUrl": "https://tubitv.com/movies/100066348/follow-me-to-forever",
    "ukSignal": "uk-check"
   },
@@ -49614,11 +50594,16 @@
      "at": "2026-12-30T17:32:53.062Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:12.954Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:53.062Z",
+   "lastCheck": "2026-12-31T17:47:12.954Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:53.062Z",
+   "lastOk": "2026-12-31T17:47:12.954Z",
    "finalUrl": "https://tubitv.com/movies/100022865/married-by-mistake",
    "ukSignal": "uk-check"
   },
@@ -49678,11 +50663,16 @@
      "at": "2026-12-30T17:32:56.466Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:16.545Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:32:56.466Z",
+   "lastCheck": "2026-12-31T17:47:16.545Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:32:56.466Z",
+   "lastOk": "2026-12-31T17:47:16.545Z",
    "finalUrl": "https://tubitv.com/movies/100026638/may-29th",
    "ukSignal": "uk-check"
   },
@@ -49742,11 +50732,16 @@
      "at": "2026-12-30T17:33:00.091Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:19.955Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:00.091Z",
+   "lastCheck": "2026-12-31T17:47:19.955Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:00.091Z",
+   "lastOk": "2026-12-31T17:47:19.955Z",
    "finalUrl": "https://tubitv.com/movies/100022916/obey",
    "ukSignal": "uk-check"
   },
@@ -49806,11 +50801,16 @@
      "at": "2026-12-30T17:33:03.360Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:23.329Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:03.360Z",
+   "lastCheck": "2026-12-31T17:47:23.329Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:03.360Z",
+   "lastOk": "2026-12-31T17:47:23.329Z",
    "finalUrl": "https://tubitv.com/movies/100029528/happy-father-s-day",
    "ukSignal": "uk-check"
   },
@@ -49870,11 +50870,16 @@
      "at": "2026-12-30T17:33:06.656Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:26.941Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:06.656Z",
+   "lastCheck": "2026-12-31T17:47:26.941Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:06.656Z",
+   "lastOk": "2026-12-31T17:47:26.941Z",
    "finalUrl": "https://tubitv.com/movies/100022905/another-father-s-day",
    "ukSignal": "uk-check"
   },
@@ -49934,11 +50939,16 @@
      "at": "2026-12-30T17:33:09.921Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:30.368Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:09.921Z",
+   "lastCheck": "2026-12-31T17:47:30.368Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:09.921Z",
+   "lastOk": "2026-12-31T17:47:30.368Z",
    "finalUrl": "https://tubitv.com/movies/687600/lost-in-the-act",
    "ukSignal": "uk-check"
   },
@@ -49998,11 +51008,16 @@
      "at": "2026-12-30T17:33:13.231Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:33.797Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:13.231Z",
+   "lastCheck": "2026-12-31T17:47:33.797Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:13.231Z",
+   "lastOk": "2026-12-31T17:47:33.797Z",
    "finalUrl": "https://tubitv.com/movies/100033078/papa-joe",
    "ukSignal": "uk-check"
   },
@@ -50062,11 +51077,16 @@
      "at": "2026-12-30T17:33:16.765Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:37.281Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:16.765Z",
+   "lastCheck": "2026-12-31T17:47:37.281Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:16.765Z",
+   "lastOk": "2026-12-31T17:47:37.281Z",
    "finalUrl": "https://tubitv.com/movies/100029577/our-president-s-money",
    "ukSignal": "uk-check"
   },
@@ -50126,11 +51146,16 @@
      "at": "2026-12-30T17:33:20.519Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:40.859Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:20.519Z",
+   "lastCheck": "2026-12-31T17:47:40.859Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:20.519Z",
+   "lastOk": "2026-12-31T17:47:40.859Z",
    "finalUrl": "https://tubitv.com/movies/100048282/my-dear-wife-2",
    "ukSignal": "uk-check"
   },
@@ -50190,11 +51215,16 @@
      "at": "2026-12-30T17:33:23.834Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:44.593Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:23.834Z",
+   "lastCheck": "2026-12-31T17:47:44.593Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:23.834Z",
+   "lastOk": "2026-12-31T17:47:44.593Z",
    "finalUrl": "https://tubitv.com/movies/100050525/ima",
    "ukSignal": "uk-check"
   },
@@ -50254,11 +51284,16 @@
      "at": "2026-12-30T17:33:27.178Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:47.967Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:27.178Z",
+   "lastCheck": "2026-12-31T17:47:47.967Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:27.178Z",
+   "lastOk": "2026-12-31T17:47:47.967Z",
    "finalUrl": "https://tubitv.com/movies/458475/hurricane-in-the-rose-garden",
    "ukSignal": "uk-check"
   },
@@ -50318,11 +51353,16 @@
      "at": "2026-12-30T17:33:30.492Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:51.564Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:30.492Z",
+   "lastCheck": "2026-12-31T17:47:51.564Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:30.492Z",
+   "lastOk": "2026-12-31T17:47:51.564Z",
    "finalUrl": "https://tubitv.com/movies/100005474/broken-scepter",
    "ukSignal": "uk-check"
   },
@@ -50382,11 +51422,16 @@
      "at": "2026-12-30T17:33:33.792Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:54.910Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:33.792Z",
+   "lastCheck": "2026-12-31T17:47:54.910Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:33.792Z",
+   "lastOk": "2026-12-31T17:47:54.910Z",
    "finalUrl": "https://tubitv.com/movies/100005817/broken-will",
    "ukSignal": "uk-check"
   },
@@ -50446,11 +51491,16 @@
      "at": "2026-12-30T17:33:37.069Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:47:58.516Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:37.069Z",
+   "lastCheck": "2026-12-31T17:47:58.516Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:37.069Z",
+   "lastOk": "2026-12-31T17:47:58.516Z",
    "finalUrl": "https://tubitv.com/movies/100023844/enigma",
    "ukSignal": "uk-check"
   },
@@ -50510,11 +51560,16 @@
      "at": "2026-12-30T17:33:40.383Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:01.886Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:40.383Z",
+   "lastCheck": "2026-12-31T17:48:01.886Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:40.383Z",
+   "lastOk": "2026-12-31T17:48:01.886Z",
    "finalUrl": "https://tubitv.com/movies/683005/48-hours-marriage",
    "ukSignal": "uk-check"
   },
@@ -50574,11 +51629,16 @@
      "at": "2026-12-30T17:33:43.587Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:05.530Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:43.587Z",
+   "lastCheck": "2026-12-31T17:48:05.530Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:43.587Z",
+   "lastOk": "2026-12-31T17:48:05.530Z",
    "finalUrl": "https://tubitv.com/movies/100048269/decision",
    "ukSignal": "uk-check"
   },
@@ -50638,11 +51698,16 @@
      "at": "2026-12-30T17:33:46.856Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:09.122Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:46.856Z",
+   "lastCheck": "2026-12-31T17:48:09.122Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:46.856Z",
+   "lastOk": "2026-12-31T17:48:09.122Z",
    "finalUrl": "https://tubitv.com/movies/100026656/the-catechist",
    "ukSignal": "uk-check"
   },
@@ -50702,11 +51767,16 @@
      "at": "2026-12-30T17:33:50.140Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:12.556Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:50.140Z",
+   "lastCheck": "2026-12-31T17:48:12.556Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:50.140Z",
+   "lastOk": "2026-12-31T17:48:12.556Z",
    "finalUrl": "https://tubitv.com/movies/100022914/love-and-a-crowd",
    "ukSignal": "uk-check"
   },
@@ -50766,11 +51836,16 @@
      "at": "2026-12-30T17:33:53.419Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:15.894Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:53.419Z",
+   "lastCheck": "2026-12-31T17:48:15.894Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:53.419Z",
+   "lastOk": "2026-12-31T17:48:15.894Z",
    "finalUrl": "https://tubitv.com/movies/100065512/adam-bol",
    "ukSignal": "uk-check"
   },
@@ -50830,11 +51905,16 @@
      "at": "2026-12-30T17:30:06.031Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:20.610Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:06.031Z",
+   "lastCheck": "2026-12-31T17:44:20.610Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:06.031Z",
+   "lastOk": "2026-12-31T17:44:20.610Z",
    "finalUrl": "https://tubitv.com/movies/100065232/campus-saga",
    "ukSignal": "uk-check"
   },
@@ -50894,11 +51974,16 @@
      "at": "2026-12-30T17:33:56.711Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:19.311Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:33:56.711Z",
+   "lastCheck": "2026-12-31T17:48:19.311Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:33:56.711Z",
+   "lastOk": "2026-12-31T17:48:19.311Z",
    "finalUrl": "https://tubitv.com/movies/100047583/love-from-germany",
    "ukSignal": "uk-check"
   },
@@ -50958,11 +52043,16 @@
      "at": "2026-12-30T17:34:00.028Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:22.709Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:00.028Z",
+   "lastCheck": "2026-12-31T17:48:22.709Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:00.028Z",
+   "lastOk": "2026-12-31T17:48:22.709Z",
    "finalUrl": "https://tubitv.com/movies/100049076/different-strokes",
    "ukSignal": "uk-check"
   },
@@ -51022,11 +52112,16 @@
      "at": "2026-12-30T17:34:03.532Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:26.425Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:03.532Z",
+   "lastCheck": "2026-12-31T17:48:26.425Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:03.532Z",
+   "lastOk": "2026-12-31T17:48:26.425Z",
    "finalUrl": "https://tubitv.com/movies/100045999/house-of-lotanna",
    "ukSignal": "uk-check"
   },
@@ -51086,11 +52181,16 @@
      "at": "2026-12-30T17:34:07.079Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:29.728Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:07.079Z",
+   "lastCheck": "2026-12-31T17:48:29.728Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:07.079Z",
+   "lastOk": "2026-12-31T17:48:29.728Z",
    "finalUrl": "https://tubitv.com/movies/100022724/dangerous-affair",
    "ukSignal": "uk-check"
   },
@@ -51150,11 +52250,16 @@
      "at": "2026-12-30T17:29:42.158Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:55.985Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:42.158Z",
+   "lastCheck": "2026-12-31T17:43:55.985Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:42.158Z",
+   "lastOk": "2026-12-31T17:43:55.985Z",
    "finalUrl": "https://tubitv.com/movies/100033944/demon-inside",
    "ukSignal": "uk-check"
   },
@@ -51214,11 +52319,16 @@
      "at": "2026-12-30T17:34:10.596Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:33.314Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:10.596Z",
+   "lastCheck": "2026-12-31T17:48:33.314Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:10.596Z",
+   "lastOk": "2026-12-31T17:48:33.314Z",
    "finalUrl": "https://tubitv.com/movies/678302/once-upon-a-family",
    "ukSignal": "uk-check"
   },
@@ -51278,11 +52388,16 @@
      "at": "2026-12-30T17:34:14.170Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:36.530Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:14.170Z",
+   "lastCheck": "2026-12-31T17:48:36.530Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:14.170Z",
+   "lastOk": "2026-12-31T17:48:36.530Z",
    "finalUrl": "https://tubitv.com/movies/100044694/truth-or-die",
    "ukSignal": "uk-check"
   },
@@ -51342,11 +52457,16 @@
      "at": "2026-12-30T17:34:17.470Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:40.446Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:17.470Z",
+   "lastCheck": "2026-12-31T17:48:40.446Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:17.470Z",
+   "lastOk": "2026-12-31T17:48:40.446Z",
    "finalUrl": "https://tubitv.com/movies/559338/missing-staff",
    "ukSignal": "uk-check"
   },
@@ -51406,11 +52526,16 @@
      "at": "2026-12-30T17:34:21.149Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:44.092Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:21.149Z",
+   "lastCheck": "2026-12-31T17:48:44.092Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:21.149Z",
+   "lastOk": "2026-12-31T17:48:44.092Z",
    "finalUrl": "https://tubitv.com/movies/100062712/the-miracle-centre",
    "ukSignal": "uk-check"
   },
@@ -51470,11 +52595,16 @@
      "at": "2026-12-30T17:34:24.469Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:47.928Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:24.469Z",
+   "lastCheck": "2026-12-31T17:48:47.928Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:24.469Z",
+   "lastOk": "2026-12-31T17:48:47.928Z",
    "finalUrl": "https://tubitv.com/movies/100042962/funny-universe",
    "ukSignal": "uk-check"
   },
@@ -51534,11 +52664,16 @@
      "at": "2026-12-30T17:34:28.038Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:51.302Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:28.038Z",
+   "lastCheck": "2026-12-31T17:48:51.302Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:28.038Z",
+   "lastOk": "2026-12-31T17:48:51.302Z",
    "finalUrl": "https://tubitv.com/movies/100053153/unspoken",
    "ukSignal": "uk-check"
   },
@@ -51598,11 +52733,16 @@
      "at": "2026-12-30T17:34:31.582Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:54.670Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:31.582Z",
+   "lastCheck": "2026-12-31T17:48:54.670Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:31.582Z",
+   "lastOk": "2026-12-31T17:48:54.670Z",
    "finalUrl": "https://tubitv.com/movies/100056908/love-regardless",
    "ukSignal": "uk-check"
   },
@@ -51662,11 +52802,16 @@
      "at": "2026-12-30T17:34:34.942Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:48:58.269Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:34.942Z",
+   "lastCheck": "2026-12-31T17:48:58.269Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:34.942Z",
+   "lastOk": "2026-12-31T17:48:58.269Z",
    "finalUrl": "https://tubitv.com/movies/100003520/love-is-yellow",
    "ukSignal": "uk-check"
   },
@@ -51726,11 +52871,16 @@
      "at": "2026-12-30T17:29:24.962Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:37.779Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:24.962Z",
+   "lastCheck": "2026-12-31T17:43:37.779Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:24.962Z",
+   "lastOk": "2026-12-31T17:43:37.779Z",
    "finalUrl": "https://tubitv.com/movies/100061626/father-forgive-me",
    "ukSignal": "uk-check"
   },
@@ -51790,11 +52940,16 @@
      "at": "2026-12-30T17:34:38.513Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:01.627Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:38.513Z",
+   "lastCheck": "2026-12-31T17:49:01.627Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:38.513Z",
+   "lastOk": "2026-12-31T17:49:01.627Z",
    "finalUrl": "https://tubitv.com/movies/100041260/black-hole",
    "ukSignal": "uk-check"
   },
@@ -51854,11 +53009,16 @@
      "at": "2026-12-30T17:34:41.787Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:04.965Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:41.787Z",
+   "lastCheck": "2026-12-31T17:49:04.965Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:41.787Z",
+   "lastOk": "2026-12-31T17:49:04.965Z",
    "finalUrl": "https://tubitv.com/movies/100065227/bitter-pills",
    "ukSignal": "uk-check"
   },
@@ -51918,11 +53078,16 @@
      "at": "2026-12-30T17:34:44.967Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:08.585Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:44.967Z",
+   "lastCheck": "2026-12-31T17:49:08.585Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:44.967Z",
+   "lastOk": "2026-12-31T17:49:08.585Z",
    "finalUrl": "https://tubitv.com/movies/100022917/ordinary-couple",
    "ukSignal": "uk-check"
   },
@@ -51982,11 +53147,16 @@
      "at": "2026-12-30T17:34:48.503Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:12.497Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:48.503Z",
+   "lastCheck": "2026-12-31T17:49:12.497Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:48.503Z",
+   "lastOk": "2026-12-31T17:49:12.497Z",
    "finalUrl": "https://tubitv.com/movies/689008/boss-and-i",
    "ukSignal": "uk-check"
   },
@@ -52046,11 +53216,16 @@
      "at": "2026-12-30T17:29:31.511Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:45.127Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:31.511Z",
+   "lastCheck": "2026-12-31T17:43:45.127Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:31.511Z",
+   "lastOk": "2026-12-31T17:43:45.127Z",
    "finalUrl": "https://tubitv.com/movies/100061641/the-stand-up",
    "ukSignal": "uk-check"
   },
@@ -52110,11 +53285,16 @@
      "at": "2026-12-30T17:29:38.739Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:52.646Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:38.739Z",
+   "lastCheck": "2026-12-31T17:43:52.646Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:38.739Z",
+   "lastOk": "2026-12-31T17:43:52.646Z",
    "finalUrl": "https://tubitv.com/movies/100029581/old-habits",
    "ukSignal": "uk-check"
   },
@@ -52174,11 +53354,16 @@
      "at": "2026-12-30T17:34:52.415Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:16.094Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:52.415Z",
+   "lastCheck": "2026-12-31T17:49:16.094Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:52.415Z",
+   "lastOk": "2026-12-31T17:49:16.094Z",
    "finalUrl": "https://tubitv.com/movies/100020757/carpe-diem",
    "ukSignal": "uk-check"
   },
@@ -52238,11 +53423,16 @@
      "at": "2026-12-30T17:34:55.702Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:19.493Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:55.702Z",
+   "lastCheck": "2026-12-31T17:49:19.493Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:55.702Z",
+   "lastOk": "2026-12-31T17:49:19.493Z",
    "finalUrl": "https://tubitv.com/movies/100061673/when-we-let-go",
    "ukSignal": "uk-check"
   },
@@ -52302,11 +53492,16 @@
      "at": "2026-12-30T17:34:58.988Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:23.114Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:34:58.988Z",
+   "lastCheck": "2026-12-31T17:49:23.114Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:34:58.988Z",
+   "lastOk": "2026-12-31T17:49:23.114Z",
    "finalUrl": "https://tubitv.com/movies/100028055/cravings",
    "ukSignal": "uk-check"
   },
@@ -52366,11 +53561,16 @@
      "at": "2026-12-30T17:35:02.291Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:26.426Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:02.291Z",
+   "lastCheck": "2026-12-31T17:49:26.426Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:02.291Z",
+   "lastOk": "2026-12-31T17:49:26.426Z",
    "finalUrl": "https://tubitv.com/movies/100063989/7-days-in-a-coma",
    "ukSignal": "uk-check"
   },
@@ -52430,11 +53630,16 @@
      "at": "2026-12-30T17:35:05.817Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:30.059Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:05.817Z",
+   "lastCheck": "2026-12-31T17:49:30.059Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:05.817Z",
+   "lastOk": "2026-12-31T17:49:30.059Z",
    "finalUrl": "https://tubitv.com/movies/100033955/the-pretty-ones-are-the-loneliest",
    "ukSignal": "uk-check"
   },
@@ -52494,11 +53699,16 @@
      "at": "2026-12-30T17:35:09.117Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:33.421Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:09.117Z",
+   "lastCheck": "2026-12-31T17:49:33.421Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:09.117Z",
+   "lastOk": "2026-12-31T17:49:33.421Z",
    "finalUrl": "https://tubitv.com/movies/100027181/side-kick",
    "ukSignal": "uk-check"
   },
@@ -52558,11 +53768,16 @@
      "at": "2026-12-30T17:35:12.630Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:37.385Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:12.630Z",
+   "lastCheck": "2026-12-31T17:49:37.385Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:12.630Z",
+   "lastOk": "2026-12-31T17:49:37.385Z",
    "finalUrl": "https://tubitv.com/movies/100026639/madam-side-chick",
    "ukSignal": "uk-check"
   },
@@ -52622,11 +53837,16 @@
      "at": "2026-12-30T17:35:16.431Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:41.003Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:16.431Z",
+   "lastCheck": "2026-12-31T17:49:41.003Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:16.431Z",
+   "lastOk": "2026-12-31T17:49:41.003Z",
    "finalUrl": "https://tubitv.com/movies/100031390/he-only-fell",
    "ukSignal": "uk-check"
   },
@@ -52686,11 +53906,16 @@
      "at": "2026-12-30T17:35:19.728Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:44.385Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:19.728Z",
+   "lastCheck": "2026-12-31T17:49:44.385Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:19.728Z",
+   "lastOk": "2026-12-31T17:49:44.385Z",
    "finalUrl": "https://tubitv.com/movies/100039937/dangerous-twist-2",
    "ukSignal": "uk-check"
   },
@@ -52750,11 +53975,16 @@
      "at": "2026-12-30T17:30:09.541Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:23.809Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:09.541Z",
+   "lastCheck": "2026-12-31T17:44:23.809Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:09.541Z",
+   "lastOk": "2026-12-31T17:44:23.809Z",
    "finalUrl": "https://tubitv.com/movies/100065225/beulah",
    "ukSignal": "uk-check"
   },
@@ -52814,11 +54044,16 @@
      "at": "2026-12-30T17:35:23.312Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:47.729Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:23.312Z",
+   "lastCheck": "2026-12-31T17:49:47.729Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:23.312Z",
+   "lastOk": "2026-12-31T17:49:47.729Z",
    "finalUrl": "https://tubitv.com/movies/100066285/broken-but-breathing",
    "ukSignal": "uk-check"
   },
@@ -52878,11 +54113,16 @@
      "at": "2026-12-30T17:35:26.649Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:51.081Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:26.649Z",
+   "lastCheck": "2026-12-31T17:49:51.081Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:26.649Z",
+   "lastOk": "2026-12-31T17:49:51.081Z",
    "finalUrl": "https://tubitv.com/movies/100060276/the-con-game",
    "ukSignal": "uk-check"
   },
@@ -52942,11 +54182,16 @@
      "at": "2026-12-30T17:35:29.936Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:54.705Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:29.936Z",
+   "lastCheck": "2026-12-31T17:49:54.705Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:29.936Z",
+   "lastOk": "2026-12-31T17:49:54.705Z",
    "finalUrl": "https://tubitv.com/movies/100063990/double-date",
    "ukSignal": "uk-check"
   },
@@ -53006,11 +54251,16 @@
      "at": "2026-12-30T17:35:33.494Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:49:58.466Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:33.494Z",
+   "lastCheck": "2026-12-31T17:49:58.466Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:33.494Z",
+   "lastOk": "2026-12-31T17:49:58.466Z",
    "finalUrl": "https://tubitv.com/movies/100065230/borrowed-love",
    "ukSignal": "uk-check"
   },
@@ -53070,11 +54320,16 @@
      "at": "2026-12-30T17:35:37.196Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:01.819Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:37.196Z",
+   "lastCheck": "2026-12-31T17:50:01.819Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:37.196Z",
+   "lastOk": "2026-12-31T17:50:01.819Z",
    "finalUrl": "https://tubitv.com/movies/100065229/blood-line",
    "ukSignal": "uk-check"
   },
@@ -53134,11 +54389,16 @@
      "at": "2026-12-30T17:30:13.076Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:27.425Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:13.076Z",
+   "lastCheck": "2026-12-31T17:44:27.425Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:13.076Z",
+   "lastOk": "2026-12-31T17:44:27.425Z",
    "finalUrl": "https://tubitv.com/movies/100058458/when-the-music-fades",
    "ukSignal": "uk-check"
   },
@@ -53198,11 +54458,16 @@
      "at": "2026-12-30T17:35:40.513Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:05.188Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:40.513Z",
+   "lastCheck": "2026-12-31T17:50:05.188Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:40.513Z",
+   "lastOk": "2026-12-31T17:50:05.188Z",
    "finalUrl": "https://tubitv.com/movies/100020870/perfect-imperfection",
    "ukSignal": "uk-check"
   },
@@ -53262,11 +54527,16 @@
      "at": "2026-12-30T17:35:44.053Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:08.622Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:44.053Z",
+   "lastCheck": "2026-12-31T17:50:08.622Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:44.053Z",
+   "lastOk": "2026-12-31T17:50:08.622Z",
    "finalUrl": "https://tubitv.com/movies/100053307/the-setup",
    "ukSignal": "uk-check"
   },
@@ -53326,11 +54596,16 @@
      "at": "2026-12-30T17:35:47.622Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:11.992Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:47.622Z",
+   "lastCheck": "2026-12-31T17:50:11.992Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:47.622Z",
+   "lastOk": "2026-12-31T17:50:11.992Z",
    "finalUrl": "https://tubitv.com/movies/100021410/eater-of-lies",
    "ukSignal": "uk-check"
   },
@@ -53390,11 +54665,16 @@
      "at": "2026-12-30T17:35:50.914Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:15.395Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:50.914Z",
+   "lastCheck": "2026-12-31T17:50:15.395Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:50.914Z",
+   "lastOk": "2026-12-31T17:50:15.395Z",
    "finalUrl": "https://tubitv.com/movies/100065494/for-the-love-of-you",
    "ukSignal": "uk-check"
   },
@@ -53454,11 +54734,16 @@
      "at": "2026-12-30T17:30:20.264Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:34.619Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:20.264Z",
+   "lastCheck": "2026-12-31T17:44:34.619Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:20.264Z",
+   "lastOk": "2026-12-31T17:44:34.619Z",
    "finalUrl": "https://tubitv.com/movies/100048283/my-marriage",
    "ukSignal": "uk-check"
   },
@@ -53518,11 +54803,16 @@
      "at": "2026-12-30T17:35:54.218Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:18.703Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:54.218Z",
+   "lastCheck": "2026-12-31T17:50:18.703Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:54.218Z",
+   "lastOk": "2026-12-31T17:50:18.703Z",
    "finalUrl": "https://tubitv.com/movies/100065222/against-the-odds",
    "ukSignal": "uk-check"
   },
@@ -53582,11 +54872,16 @@
      "at": "2026-12-30T17:35:57.559Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:22.579Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:35:57.559Z",
+   "lastCheck": "2026-12-31T17:50:22.579Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:35:57.559Z",
+   "lastOk": "2026-12-31T17:50:22.579Z",
    "finalUrl": "https://tubitv.com/movies/100023854/snitch",
    "ukSignal": "uk-check"
   },
@@ -53646,11 +54941,16 @@
      "at": "2026-12-30T17:36:00.880Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:45.067Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:00.880Z",
+   "lastCheck": "2026-12-31T17:44:45.067Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:00.880Z",
+   "lastOk": "2026-12-31T17:44:45.067Z",
    "finalUrl": "https://tubitv.com/movies/100061373/feeling-butterflies",
    "ukSignal": "uk-check"
   },
@@ -53710,11 +55010,16 @@
      "at": "2026-12-30T17:36:04.022Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:26.262Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:04.022Z",
+   "lastCheck": "2026-12-31T17:50:26.262Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:04.022Z",
+   "lastOk": "2026-12-31T17:50:26.262Z",
    "finalUrl": "https://tubitv.com/movies/100061780/love-song",
    "ukSignal": "uk-check"
   },
@@ -53774,11 +55079,16 @@
      "at": "2026-12-30T17:36:07.388Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:29.949Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:07.388Z",
+   "lastCheck": "2026-12-31T17:50:29.949Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:07.388Z",
+   "lastOk": "2026-12-31T17:50:29.949Z",
    "finalUrl": "https://tubitv.com/movies/100013274/dera",
    "ukSignal": "uk-check"
   },
@@ -53838,11 +55148,16 @@
      "at": "2026-12-30T17:36:10.989Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:33.350Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:10.989Z",
+   "lastCheck": "2026-12-31T17:50:33.350Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:10.989Z",
+   "lastOk": "2026-12-31T17:50:33.350Z",
    "finalUrl": "https://tubitv.com/movies/100057027/under-the-eye",
    "ukSignal": "uk-check"
   },
@@ -53902,11 +55217,16 @@
      "at": "2026-12-30T17:36:14.535Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:37.236Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:14.535Z",
+   "lastCheck": "2026-12-31T17:50:37.236Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:14.535Z",
+   "lastOk": "2026-12-31T17:50:37.236Z",
    "finalUrl": "https://tubitv.com/movies/100057462/married-to-the-enemy",
    "ukSignal": "uk-check"
   },
@@ -53966,11 +55286,16 @@
      "at": "2026-12-30T17:30:26.981Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:41.633Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:26.981Z",
+   "lastCheck": "2026-12-31T17:44:41.633Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:26.981Z",
+   "lastOk": "2026-12-31T17:44:41.633Z",
    "finalUrl": "https://tubitv.com/movies/100060300/the-revealing",
    "ukSignal": "uk-check"
   },
@@ -54030,11 +55355,16 @@
      "at": "2026-12-30T17:36:17.844Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:40.837Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:17.844Z",
+   "lastCheck": "2026-12-31T17:50:40.837Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:17.844Z",
+   "lastOk": "2026-12-31T17:50:40.837Z",
    "finalUrl": "https://tubitv.com/movies/100065226/beyond-borders",
    "ukSignal": "uk-check"
   },
@@ -54094,11 +55424,16 @@
      "at": "2026-12-30T17:36:21.193Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:44.242Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:21.193Z",
+   "lastCheck": "2026-12-31T17:50:44.242Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:21.193Z",
+   "lastOk": "2026-12-31T17:50:44.242Z",
    "finalUrl": "https://tubitv.com/movies/100023474/trauma-in-paradise",
    "ukSignal": "uk-check"
   },
@@ -54158,11 +55493,16 @@
      "at": "2026-12-30T17:36:24.217Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:47.837Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:24.217Z",
+   "lastCheck": "2026-12-31T17:50:47.837Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:24.217Z",
+   "lastOk": "2026-12-31T17:50:47.837Z",
    "finalUrl": "https://tubitv.com/movies/100018507/the-odd-room-mates",
    "ukSignal": "uk-check"
   },
@@ -54222,11 +55562,16 @@
      "at": "2026-12-30T17:36:27.519Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:51.471Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:27.519Z",
+   "lastCheck": "2026-12-31T17:50:51.471Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:27.519Z",
+   "lastOk": "2026-12-31T17:50:51.471Z",
    "finalUrl": "https://tubitv.com/movies/100027187/holy-sisters",
    "ukSignal": "uk-check"
   },
@@ -54286,11 +55631,16 @@
      "at": "2026-12-30T17:36:30.944Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:54.846Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:30.944Z",
+   "lastCheck": "2026-12-31T17:50:54.846Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:30.944Z",
+   "lastOk": "2026-12-31T17:50:54.846Z",
    "finalUrl": "https://tubitv.com/movies/100023836/being-single",
    "ukSignal": "uk-check"
   },
@@ -54350,11 +55700,16 @@
      "at": "2026-12-30T17:36:34.545Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:50:58.182Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:34.545Z",
+   "lastCheck": "2026-12-31T17:50:58.182Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:34.545Z",
+   "lastOk": "2026-12-31T17:50:58.182Z",
    "finalUrl": "https://tubitv.com/movies/100059530/heavens-sent",
    "ukSignal": "uk-check"
   },
@@ -54414,11 +55769,16 @@
      "at": "2026-12-30T17:36:37.842Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:01.775Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:37.842Z",
+   "lastCheck": "2026-12-31T17:51:01.775Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:37.842Z",
+   "lastOk": "2026-12-31T17:51:01.775Z",
    "finalUrl": "https://tubitv.com/movies/100061493/desecration",
    "ukSignal": "uk-check"
   },
@@ -54478,11 +55838,16 @@
      "at": "2026-12-30T17:36:41.422Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:05.383Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:41.422Z",
+   "lastCheck": "2026-12-31T17:51:05.383Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:41.422Z",
+   "lastOk": "2026-12-31T17:51:05.383Z",
    "finalUrl": "https://tubitv.com/movies/100005095/bleeding-butterfly",
    "ukSignal": "uk-check"
   },
@@ -54542,11 +55907,16 @@
      "at": "2026-12-30T17:36:44.972Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:08.731Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:44.972Z",
+   "lastCheck": "2026-12-31T17:51:08.731Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:44.972Z",
+   "lastOk": "2026-12-31T17:51:08.731Z",
    "finalUrl": "https://tubitv.com/movies/100022691/an-anthem-in-grey",
    "ukSignal": "uk-check"
   },
@@ -54606,11 +55976,16 @@
      "at": "2026-12-30T17:36:48.659Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:12.413Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:48.659Z",
+   "lastCheck": "2026-12-31T17:51:12.413Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:48.659Z",
+   "lastOk": "2026-12-31T17:51:12.413Z",
    "finalUrl": "https://tubitv.com/movies/100065398/failed-marriage",
    "ukSignal": "uk-check"
   },
@@ -54670,11 +56045,16 @@
      "at": "2026-12-30T17:36:52.198Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:15.762Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:52.198Z",
+   "lastCheck": "2026-12-31T17:51:15.762Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:52.198Z",
+   "lastOk": "2026-12-31T17:51:15.762Z",
    "finalUrl": "https://tubitv.com/movies/100066478/heroes-villains",
    "ukSignal": "uk-check"
   },
@@ -54734,11 +56114,16 @@
      "at": "2026-12-30T17:36:55.723Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:19.102Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:55.723Z",
+   "lastCheck": "2026-12-31T17:51:19.102Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:55.723Z",
+   "lastOk": "2026-12-31T17:51:19.102Z",
    "finalUrl": "https://tubitv.com/movies/100066466/father-forgive-me-part-two",
    "ukSignal": "uk-check"
   },
@@ -54798,11 +56183,16 @@
      "at": "2026-12-30T17:36:59.075Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:22.942Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:36:59.075Z",
+   "lastCheck": "2026-12-31T17:51:22.942Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:36:59.075Z",
+   "lastOk": "2026-12-31T17:51:22.942Z",
    "finalUrl": "https://tubitv.com/movies/100064937/two-heartbeats",
    "ukSignal": "uk-check"
   },
@@ -54862,11 +56252,16 @@
      "at": "2026-12-30T17:37:02.633Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:26.483Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:02.633Z",
+   "lastCheck": "2026-12-31T17:51:26.483Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:02.633Z",
+   "lastOk": "2026-12-31T17:51:26.483Z",
    "finalUrl": "https://tubitv.com/movies/100061076/nineteen",
    "ukSignal": "uk-check"
   },
@@ -54926,11 +56321,16 @@
      "at": "2026-12-30T17:37:06.257Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:30.089Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:06.257Z",
+   "lastCheck": "2026-12-31T17:51:30.089Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:06.257Z",
+   "lastOk": "2026-12-31T17:51:30.089Z",
    "finalUrl": "https://tubitv.com/movies/100056865/deadly-revenge",
    "ukSignal": "uk-check"
   },
@@ -54990,11 +56390,16 @@
      "at": "2026-12-30T17:37:09.429Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:33.730Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:09.429Z",
+   "lastCheck": "2026-12-31T17:51:33.730Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:09.429Z",
+   "lastOk": "2026-12-31T17:51:33.730Z",
    "finalUrl": "https://tubitv.com/movies/100027185/in-the-dark",
    "ukSignal": "uk-check"
   },
@@ -55054,11 +56459,16 @@
      "at": "2026-12-30T17:37:12.839Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:36.976Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:12.839Z",
+   "lastCheck": "2026-12-31T17:51:36.976Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:12.839Z",
+   "lastOk": "2026-12-31T17:51:36.976Z",
    "finalUrl": "https://tubitv.com/movies/100048322/clem-clara",
    "ukSignal": "uk-check"
   },
@@ -55118,11 +56528,16 @@
      "at": "2026-12-30T17:37:16.378Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:40.602Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:16.378Z",
+   "lastCheck": "2026-12-31T17:51:40.602Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:16.378Z",
+   "lastOk": "2026-12-31T17:51:40.602Z",
    "finalUrl": "https://tubitv.com/movies/100015340/the-settler",
    "ukSignal": "uk-check"
   },
@@ -55182,11 +56597,16 @@
      "at": "2026-12-30T17:37:19.669Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:44.003Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:19.669Z",
+   "lastCheck": "2026-12-31T17:51:44.003Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:19.669Z",
+   "lastOk": "2026-12-31T17:51:44.003Z",
    "finalUrl": "https://tubitv.com/movies/598391/bag-of-love",
    "ukSignal": "uk-check"
   },
@@ -55246,11 +56666,16 @@
      "at": "2026-12-30T17:37:22.975Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:47.343Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:22.975Z",
+   "lastCheck": "2026-12-31T17:51:47.343Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:22.975Z",
+   "lastOk": "2026-12-31T17:51:47.343Z",
    "finalUrl": "https://tubitv.com/movies/694533/klashes",
    "ukSignal": "uk-check"
   },
@@ -55310,11 +56735,16 @@
      "at": "2026-12-30T17:37:26.427Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:50.708Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:26.427Z",
+   "lastCheck": "2026-12-31T17:51:50.708Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:26.427Z",
+   "lastOk": "2026-12-31T17:51:50.708Z",
    "finalUrl": "https://tubitv.com/movies/100057085/dreaming-of-america",
    "ukSignal": "uk-check"
   },
@@ -55374,11 +56804,16 @@
      "at": "2026-12-30T17:37:30.118Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:54.116Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:30.118Z",
+   "lastCheck": "2026-12-31T17:51:54.116Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:30.118Z",
+   "lastOk": "2026-12-31T17:51:54.116Z",
    "finalUrl": "https://tubitv.com/movies/100021725/father-of-today",
    "ukSignal": "uk-check"
   },
@@ -55438,11 +56873,16 @@
      "at": "2026-12-30T17:37:33.913Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:51:58.077Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:33.913Z",
+   "lastCheck": "2026-12-31T17:51:58.077Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:33.913Z",
+   "lastOk": "2026-12-31T17:51:58.077Z",
    "finalUrl": "https://tubitv.com/series/300000732/jemeji",
    "ukSignal": "uk-check"
   },
@@ -55502,11 +56942,16 @@
      "at": "2026-12-30T17:37:37.802Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:52:02.470Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:37.802Z",
+   "lastCheck": "2026-12-31T17:52:02.470Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:37.802Z",
+   "lastOk": "2026-12-31T17:52:02.470Z",
    "finalUrl": "https://tubitv.com/series/300000729/hush",
    "ukSignal": "uk-check"
   },
@@ -55566,11 +57011,16 @@
      "at": "2026-12-30T17:37:41.154Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:52:05.987Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:41.154Z",
+   "lastCheck": "2026-12-31T17:52:05.987Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:41.154Z",
+   "lastOk": "2026-12-31T17:52:05.987Z",
    "finalUrl": "https://tubitv.com/series/300002031/fatty-and-sons-autos",
    "ukSignal": "uk-check"
   },
@@ -55630,11 +57080,16 @@
      "at": "2026-12-30T17:37:44.813Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:52:10.028Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:44.813Z",
+   "lastCheck": "2026-12-31T17:52:10.028Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:44.813Z",
+   "lastOk": "2026-12-31T17:52:10.028Z",
    "finalUrl": "https://tubitv.com/series/300000790/my-siblings-and-i",
    "ukSignal": "uk-check"
   },
@@ -55694,11 +57149,16 @@
      "at": "2026-12-30T17:37:48.114Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:52:13.415Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:48.114Z",
+   "lastCheck": "2026-12-31T17:52:13.415Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:48.114Z",
+   "lastOk": "2026-12-31T17:52:13.415Z",
    "finalUrl": "https://tubitv.com/series/300004028/the-farmhouse",
    "ukSignal": "uk-check"
   },
@@ -55758,11 +57218,16 @@
      "at": "2026-12-30T17:37:51.817Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:52:17.279Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:51.817Z",
+   "lastCheck": "2026-12-31T17:52:17.279Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:51.817Z",
+   "lastOk": "2026-12-31T17:52:17.279Z",
    "finalUrl": "https://tubitv.com/series/300021355/diary-of-a-naija-girl",
    "ukSignal": "uk-check"
   },
@@ -55822,11 +57287,16 @@
      "at": "2026-12-30T17:37:55.141Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:52:20.636Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:55.141Z",
+   "lastCheck": "2026-12-31T17:52:20.636Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:55.141Z",
+   "lastOk": "2026-12-31T17:52:20.636Z",
    "finalUrl": "https://tubitv.com/series/300021104/inferno-runway",
    "ukSignal": "uk-check"
   },
@@ -55886,11 +57356,16 @@
      "at": "2026-12-30T17:37:58.574Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:52:24.117Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:37:58.574Z",
+   "lastCheck": "2026-12-31T17:52:24.117Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:37:58.574Z",
+   "lastOk": "2026-12-31T17:52:24.117Z",
    "finalUrl": "https://tubitv.com/series/300018713/secret-desires",
    "ukSignal": "uk-check"
   },
@@ -55950,11 +57425,16 @@
      "at": "2026-12-30T17:38:01.882Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:52:28.026Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:38:01.882Z",
+   "lastCheck": "2026-12-31T17:52:28.026Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:38:01.882Z",
+   "lastOk": "2026-12-31T17:52:28.026Z",
    "finalUrl": "https://tubitv.com/series/300017106/extras",
    "ukSignal": "uk-check"
   },
@@ -56014,11 +57494,16 @@
      "at": "2026-12-30T17:38:05.202Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:52:31.223Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:38:05.202Z",
+   "lastCheck": "2026-12-31T17:52:31.223Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:38:05.202Z",
+   "lastOk": "2026-12-31T17:52:31.223Z",
    "finalUrl": "https://tubitv.com/series/300022125/all-of-us",
    "ukSignal": "uk-check"
   },
@@ -56078,11 +57563,16 @@
      "at": "2026-12-30T17:38:08.535Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:52:35.168Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:38:08.535Z",
+   "lastCheck": "2026-12-31T17:52:35.168Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:38:08.535Z",
+   "lastOk": "2026-12-31T17:52:35.168Z",
    "finalUrl": "https://tubitv.com/series/300001181/awkward-things-about-losing-weight",
    "ukSignal": "uk-check"
   },
@@ -56142,11 +57632,16 @@
      "at": "2026-12-30T17:38:11.851Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:52:38.506Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:38:11.851Z",
+   "lastCheck": "2026-12-31T17:52:38.506Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:38:11.851Z",
+   "lastOk": "2026-12-31T17:52:38.506Z",
    "finalUrl": "https://tubitv.com/series/300018380/reverend-titus",
    "ukSignal": "uk-check"
   },
@@ -56206,11 +57701,16 @@
      "at": "2026-12-30T17:38:15.748Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:52:42.026Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:38:15.748Z",
+   "lastCheck": "2026-12-31T17:52:42.026Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:38:15.748Z",
+   "lastOk": "2026-12-31T17:52:42.026Z",
    "finalUrl": "https://tubitv.com/series/300017239/famous",
    "ukSignal": "uk-check"
   },
@@ -56270,11 +57770,16 @@
      "at": "2026-12-30T17:38:19.281Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:52:45.410Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:38:19.281Z",
+   "lastCheck": "2026-12-31T17:52:45.410Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:38:19.281Z",
+   "lastOk": "2026-12-31T17:52:45.410Z",
    "finalUrl": "https://tubitv.com/series/300020800/the-anomalous",
    "ukSignal": "uk-check"
   },
@@ -56334,11 +57839,16 @@
      "at": "2026-12-30T17:38:22.574Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:52:48.935Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:38:22.574Z",
+   "lastCheck": "2026-12-31T17:52:48.935Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:38:22.574Z",
+   "lastOk": "2026-12-31T17:52:48.935Z",
    "finalUrl": "https://tubitv.com/series/300019039/road-trip",
    "ukSignal": "uk-check"
   },
@@ -56388,11 +57898,16 @@
      "at": "2026-12-30T17:29:28.206Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:41.134Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:28.206Z",
+   "lastCheck": "2026-12-31T17:43:41.134Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:28.206Z",
+   "lastOk": "2026-12-31T17:43:41.134Z",
    "finalUrl": "https://tubitv.com/movies/100065260/love-and-trenches",
    "ukSignal": "uk-check"
   },
@@ -56437,11 +57952,16 @@
      "at": "2026-12-30T17:29:35.314Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:48.790Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:35.314Z",
+   "lastCheck": "2026-12-31T17:43:48.790Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:35.314Z",
+   "lastOk": "2026-12-31T17:43:48.790Z",
    "finalUrl": "https://tubitv.com/movies/100027076/twist-of-fate",
    "ukSignal": "uk-check"
   },
@@ -56481,11 +58001,16 @@
      "at": "2026-12-30T17:29:45.448Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:43:59.544Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:45.448Z",
+   "lastCheck": "2026-12-31T17:43:59.544Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:45.448Z",
+   "lastOk": "2026-12-31T17:43:59.544Z",
    "finalUrl": "https://tubitv.com/movies/100070022/my-wife-i",
    "ukSignal": "uk-check"
   },
@@ -56520,11 +58045,16 @@
      "at": "2026-12-30T17:29:48.969Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:02.876Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:48.969Z",
+   "lastCheck": "2026-12-31T17:44:02.876Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:48.969Z",
+   "lastOk": "2026-12-31T17:44:02.876Z",
    "finalUrl": "https://tubitv.com/movies/100057301/the-crazy-wife",
    "ukSignal": "uk-check"
   },
@@ -56554,11 +58084,16 @@
      "at": "2026-12-30T17:29:55.510Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:09.971Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:29:55.510Z",
+   "lastCheck": "2026-12-31T17:44:09.971Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:29:55.510Z",
+   "lastOk": "2026-12-31T17:44:09.971Z",
    "finalUrl": "https://tubitv.com/movies/100062604/love-and-pride",
    "ukSignal": "uk-check"
   },
@@ -56578,11 +58113,16 @@
      "at": "2026-12-30T17:30:16.605Z",
      "ok": true,
      "reason": null
+    },
+    {
+     "at": "2026-12-31T17:44:30.985Z",
+     "ok": true,
+     "reason": null
     }
    ],
-   "lastCheck": "2026-12-30T17:30:16.605Z",
+   "lastCheck": "2026-12-31T17:44:30.985Z",
    "lastReason": null,
-   "lastOk": "2026-12-30T17:30:16.605Z",
+   "lastOk": "2026-12-31T17:44:30.985Z",
    "finalUrl": "https://tubitv.com/movies/100064893/black-vault",
    "ukSignal": "uk-check"
   }
@@ -56590,10 +58130,10 @@
  "providers": {
   "tubi": {
    "score": 97,
-   "reliability30d": 95,
+   "reliability30d": 96,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 7826
+   "checks30d": 8039
   },
   "plex": {
    "score": 100,

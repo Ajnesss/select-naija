@@ -1,6 +1,6 @@
 # Select Naija coverage report
 
-Generated 2026-12-30T17:38:22.622Z. Links last verified 2026-12-30T17:38:22.578Z.
+Generated 2026-12-31T17:52:48.990Z. Links last verified 2026-12-31T17:52:48.939Z.
 A title counts as covered only if a verified Select Naija link is shown for it.
 
 ## Test catalogue by group
@@ -14,8 +14,8 @@ A title counts as covered only if a verified Select Naija link is shown for it.
 
 | Language | Catalogued | Covered | Coverage | Without TMDB/IMDb ID |
 | --- | --- | --- | --- | --- |
-| English | 15149 | 13513 | 89.2% | 14946 |
-| Yoruba | 2950 | 2842 | 96.3% | 2901 |
+| English | 15159 | 13520 | 89.2% | 14956 |
+| Yoruba | 2953 | 2844 | 96.3% | 2904 |
 | Igbo | 32 | 13 | 40.6% | 19 |
 | Hausa | 717 | 712 | 99.3% | 711 |
 | fr | 1 | 1 | 100% | 1 |
@@ -25,20 +25,20 @@ A title counts as covered only if a verified Select Naija link is shown for it.
 
 ## Stream health (YouTube)
 
-Videos checked through the official API: 36210 (2026-12-30T17:09:43.155Z).
+Videos checked through the official API: 36223 (2026-12-31T17:20:46.843Z).
 | API status | Videos |
 | --- | --- |
-| ok | 36167 |
+| ok | 36176 |
 | age | 37 |
-| gone | 6 |
+| gone | 10 |
 
-HD (720p or better, as YouTube reports it): 31271; SD: 4939.
-Playback in YouTube's official embedded player: played 0, failed 0, inconclusive 0, not yet tested 36167.
-Last playback run: 30 tested in 2 min ({"timeout":30}) — not applied, YouTube appeared to refuse the test server.
+HD (720p or better, as YouTube reports it): 31284; SD: 4939.
+Playback in YouTube's official embedded player: played 0, failed 0, inconclusive 0, not yet tested 36176.
+Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTube asks the test server to sign in ("confirm you are not a bot"), so playback cannot be confirmed from GitHub.
 
 ## Source breakdown (plays inside Nuvio)
 
-17023 playable titles; 16655 (97.8%) rely on YouTube alone.
+17032 playable titles; 16664 (97.8%) rely on YouTube alone.
 
 **Unique non-YouTube playable titles: 368** (titles with a working source other than YouTube: a file that plays in Nuvio, or the film's own page in a free UK service's app; searches, live channels, trailers and YouTube duplicates are not counted).
 
@@ -50,29 +50,29 @@ Last playback run: 30 tested in 2 min ({"timeout":30}) — not applied, YouTube 
 
 | Provider | Playable titles |
 | --- | --- |
-| YouTube | 16665 |
+| YouTube | 16674 |
 | Tubi | 352 |
 | Prime Video | 20 |
 | Plex | 14 |
 
 | Provider: channel | Playable titles |
 | --- | --- |
-| YouTube: Nigerian Movies Plus | 2711 |
-| YouTube: AFOREVO STAGE | 1827 |
+| YouTube: Nigerian Movies Plus | 2712 |
+| YouTube: AFOREVO STAGE | 1830 |
 | YouTube: Nollywoodpicturestv | 1659 |
-| YouTube: Okiki Tv+ | 1595 |
+| YouTube: Okiki Tv+ | 1598 |
 | YouTube: BTAtv | 1401 |
 | YouTube: ROCKCELLY NOLLYWOOD FILMS TV | 804 |
 | YouTube: Nollywood RealnollyTV | 660 |
 | YouTube: Uche Nancy tv | 639 |
-| YouTube: AFOREVO MAX TV | 463 |
+| YouTube: AFOREVO MAX TV | 465 |
 | YouTube: Amart Entertainment ltd | 442 |
 | Tubi: - | 352 |
 | YouTube: NollyReel | 352 |
-| YouTube: APATATV+ | 338 |
+| YouTube: APATATV+ | 337 |
 | YouTube: Sylvester Uwadiae TV | 251 |
 | YouTube: Damilola Mike-Bamiloye | 230 |
-| YouTube: RuthKadiri247 | 179 |
+| YouTube: RuthKadiri247 | 180 |
 | YouTube: LibraTv | 169 |
 | YouTube: Uchenna Mbunabo Tv | 164 |
 | YouTube: Global Update Movies Nollywood | 142 |
@@ -94,9 +94,9 @@ Last playback run: 30 tested in 2 min ({"timeout":30}) — not applied, YouTube 
 | YouTube: Uche Jombo Tv | 53 |
 | YouTube: Okiki Premium TV | 52 |
 | YouTube: BIODUNSTEPHEN TV | 50 |
-| YouTube: BOLAJI OGUNMOLA TV | 49 |
 | YouTube: LizzyGold Tv | 48 |
 | YouTube: wapTVchannel | 48 |
+| YouTube: BOLAJI OGUNMOLA TV | 48 |
 | YouTube: SANDRA OKUNZUWA TV | 46 |
 | YouTube: FAAN TV | 44 |
 | YouTube: EL'S NOLLY TV  | 41 |
@@ -136,10 +136,10 @@ Last playback run: 30 tested in 2 min ({"timeout":30}) — not applied, YouTube 
 | YouTube: Love Story Media | 14 |
 | YouTube: Bconceptnetwork | 13 |
 | YouTube: NdaniTV | 13 |
+| YouTube: ONLY GOOD FILMS TV | 13 |
 | YouTube: BAKORI TV | 12 |
 | YouTube: Uju Okoli Tv | 12 |
 | YouTube: ANIKE AMI TV | 12 |
-| YouTube: ONLY GOOD FILMS TV | 12 |
 | YouTube: Ini Edo Tv | 11 |
 | YouTube: Muy Authentic Tv | 11 |
 | YouTube: REDTV | 11 |
@@ -205,7 +205,7 @@ Last playback run: 30 tested in 2 min ({"timeout":30}) — not applied, YouTube 
 
 | Provider | Score | Reliability 30d | Accuracy | Freshness | Checks 30d |
 | --- | --- | --- | --- | --- | --- |
-| Tubi | 97 | 95% | 100% | 100% | 7826 |
+| Tubi | 97 | 96% | 100% | 100% | 8039 |
 | Plex | 100 | 100% | 100% | 100% | 33 |
 | Select Naija test file | 100 | 100% | 100% | 100% | 33 |
 | YouTube | 91 | 85% | 100% | 100% | 33 |
