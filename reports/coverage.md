@@ -1,6 +1,6 @@
 # Select Naija coverage report
 
-Generated 2026-12-31T17:52:48.990Z. Links last verified 2026-12-31T17:52:48.939Z.
+Generated 2027-01-01T18:01:10.068Z. Links last verified 2027-01-01T18:01:10.017Z.
 A title counts as covered only if a verified Select Naija link is shown for it.
 
 ## Test catalogue by group
@@ -14,8 +14,8 @@ A title counts as covered only if a verified Select Naija link is shown for it.
 
 | Language | Catalogued | Covered | Coverage | Without TMDB/IMDb ID |
 | --- | --- | --- | --- | --- |
-| English | 15159 | 13520 | 89.2% | 14956 |
-| Yoruba | 2953 | 2844 | 96.3% | 2904 |
+| English | 15166 | 13529 | 89.2% | 14965 |
+| Yoruba | 2953 | 2845 | 96.3% | 2905 |
 | Igbo | 32 | 13 | 40.6% | 19 |
 | Hausa | 717 | 712 | 99.3% | 711 |
 | fr | 1 | 1 | 100% | 1 |
@@ -25,49 +25,49 @@ A title counts as covered only if a verified Select Naija link is shown for it.
 
 ## Stream health (YouTube)
 
-Videos checked through the official API: 36223 (2026-12-31T17:20:46.843Z).
+Videos checked through the official API: 36234 (2027-01-01T17:35:08.371Z).
 | API status | Videos |
 | --- | --- |
-| ok | 36176 |
+| ok | 36187 |
 | age | 37 |
 | gone | 10 |
 
-HD (720p or better, as YouTube reports it): 31284; SD: 4939.
-Playback in YouTube's official embedded player: played 0, failed 0, inconclusive 0, not yet tested 36176.
+HD (720p or better, as YouTube reports it): 31294; SD: 4940.
+Playback in YouTube's official embedded player: played 0, failed 0, inconclusive 0, not yet tested 36187.
 Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTube asks the test server to sign in ("confirm you are not a bot"), so playback cannot be confirmed from GitHub.
 
 ## Source breakdown (plays inside Nuvio)
 
-17032 playable titles; 16664 (97.8%) rely on YouTube alone.
+17042 playable titles; 16673 (97.8%) rely on YouTube alone.
 
-**Unique non-YouTube playable titles: 368** (titles with a working source other than YouTube: a file that plays in Nuvio, or the film's own page in a free UK service's app; searches, live channels, trailers and YouTube duplicates are not counted).
+**Unique non-YouTube playable titles: 369** (titles with a working source other than YouTube: a file that plays in Nuvio, or the film's own page in a free UK service's app; searches, live channels, trailers and YouTube duplicates are not counted).
 
 | Independent provider | Playable titles |
 | --- | --- |
-| Tubi | 352 |
+| Tubi | 353 |
 | Prime Video | 20 |
 | Plex | 14 |
 
 | Provider | Playable titles |
 | --- | --- |
-| YouTube | 16674 |
-| Tubi | 352 |
+| YouTube | 16683 |
+| Tubi | 353 |
 | Prime Video | 20 |
 | Plex | 14 |
 
 | Provider: channel | Playable titles |
 | --- | --- |
-| YouTube: Nigerian Movies Plus | 2712 |
-| YouTube: AFOREVO STAGE | 1830 |
+| YouTube: Nigerian Movies Plus | 2715 |
+| YouTube: AFOREVO STAGE | 1831 |
 | YouTube: Nollywoodpicturestv | 1659 |
-| YouTube: Okiki Tv+ | 1598 |
+| YouTube: Okiki Tv+ | 1599 |
 | YouTube: BTAtv | 1401 |
 | YouTube: ROCKCELLY NOLLYWOOD FILMS TV | 804 |
 | YouTube: Nollywood RealnollyTV | 660 |
 | YouTube: Uche Nancy tv | 639 |
-| YouTube: AFOREVO MAX TV | 465 |
+| YouTube: AFOREVO MAX TV | 467 |
 | YouTube: Amart Entertainment ltd | 442 |
-| Tubi: - | 352 |
+| Tubi: - | 353 |
 | YouTube: NollyReel | 352 |
 | YouTube: APATATV+ | 337 |
 | YouTube: Sylvester Uwadiae TV | 251 |
@@ -77,8 +77,8 @@ Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTub
 | YouTube: Uchenna Mbunabo Tv | 164 |
 | YouTube: Global Update Movies Nollywood | 142 |
 | YouTube: OrjiTv | 121 |
-| YouTube: nollynetwork | 118 |
-| YouTube: AdaKirikiriTv | 118 |
+| YouTube: nollynetwork | 119 |
+| YouTube: AdaKirikiriTv | 119 |
 | YouTube: Omoni Oboli TV | 110 |
 | YouTube: MRLATINTV | 109 |
 | YouTube: Maurice Sam TV | 103 |
@@ -205,10 +205,10 @@ Last playback run: 30 tested in 0 min ({"error 150":30}) — not applied: YouTub
 
 | Provider | Score | Reliability 30d | Accuracy | Freshness | Checks 30d |
 | --- | --- | --- | --- | --- | --- |
-| Tubi | 97 | 96% | 100% | 100% | 8039 |
+| Tubi | 98 | 96% | 100% | 100% | 8249 |
 | Plex | 100 | 100% | 100% | 100% | 33 |
 | Select Naija test file | 100 | 100% | 100% | 100% | 33 |
-| YouTube | 91 | 85% | 100% | 100% | 33 |
+| YouTube | 93 | 88% | 100% | 100% | 33 |
 
 ## Gaps: test titles with no verified source
 

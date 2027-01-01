@@ -1,22 +1,22 @@
 {
- "playable": 17032,
- "youtubeOnly": 16664,
+ "playable": 17042,
+ "youtubeOnly": 16673,
  "youtubeShare": 97.8,
- "nonYoutube": 368,
+ "nonYoutube": 369,
  "nonYoutubeBySource": {
   "Plex": 14,
-  "Tubi": 352,
+  "Tubi": 353,
   "Prime Video": 20
  },
  "bySource": {
   "Plex": 14,
-  "Tubi": 352,
+  "Tubi": 353,
   "Prime Video": 20,
-  "YouTube": 16674
+  "YouTube": 16683
  },
  "byChannel": {
   "Plex: -": 14,
-  "Tubi: -": 352,
+  "Tubi: -": 353,
   "Prime Video: -": 20,
   "YouTube: Omoni Oboli TV": 110,
   "YouTube: APATATV+": 337,
@@ -36,12 +36,12 @@
   "YouTube: IBAKATV": 8,
   "YouTube: LibraTv": 169,
   "YouTube: OrjiTv": 121,
-  "YouTube: AFOREVO STAGE": 1830,
+  "YouTube: AFOREVO STAGE": 1831,
   "YouTube: Regina Daniels Tv": 4,
   "YouTube: Nollywoodpicturestv": 1659,
   "YouTube: Bconceptnetwork": 13,
   "YouTube: Neptune3 Studios": 21,
-  "YouTube: Nigerian Movies Plus": 2712,
+  "YouTube: Nigerian Movies Plus": 2715,
   "YouTube: ROCKCELLY NOLLYWOOD FILMS TV": 804,
   "YouTube: BTAtv": 1401,
   "YouTube: Global Update Movies Nollywood": 142,
@@ -66,7 +66,7 @@
   "YouTube: Okiki Premium TV": 52,
   "YouTube: YORUBAPLAY": 3,
   "YouTube: NollyReel": 352,
-  "YouTube: nollynetwork": 118,
+  "YouTube: nollynetwork": 119,
   "YouTube: EL'S NOLLY TV ": 41,
   "YouTube: Ali Nuhu": 54,
   "YouTube: Dorayi Films TV": 25,
@@ -105,17 +105,17 @@
   "YouTube: KOK TV": 9,
   "YouTube: KING TONTO DIKEH": 3,
   "YouTube: Royal Arts TV": 88,
-  "YouTube: AFOREVO MAX TV": 465,
+  "YouTube: AFOREVO MAX TV": 467,
   "YouTube: Sani Danja Tv": 4,
   "YouTube: MOUNTZIONFILMS": 3,
   "YouTube: THE PHILM REPUBLIC": 11,
   "YouTube: Amart Entertainment ltd": 442,
   "YouTube: LANCELOT IMASUEN TV (LITV)": 11,
-  "YouTube: Okiki Tv+": 1598,
+  "YouTube: Okiki Tv+": 1599,
   "YouTube: TECO BENSON TV": 23,
   "YouTube: Toyin Abraham TV": 17,
   "YouTube: Itelediconstudio": 10,
-  "YouTube: AdaKirikiriTv": 118,
+  "YouTube: AdaKirikiriTv": 119,
   "YouTube: Adakirikiri Studios ": 27,
   "YouTube: BIMBO OSHIN STUDIOS": 6,
   "YouTube: Accelerate TV": 7,
@@ -159,8 +159,8 @@
   "YouTube: AL-RAHUZ FILMS PRODUCTION LIMITED": 1,
   "YouTube: Kenomatv": 1
  },
- "generatedAt": "2026-12-31T17:52:48.990Z",
- "statusGeneratedAt": "2026-12-31T17:52:48.939Z",
+ "generatedAt": "2027-01-01T18:01:10.068Z",
+ "statusGeneratedAt": "2027-01-01T18:01:10.017Z",
  "groups": {
   "classics": {
    "total": 1,
@@ -175,15 +175,15 @@
  },
  "languages": {
   "en": {
-   "catalogued": 15159,
-   "covered": 13520,
-   "withoutTmdb": 14956,
+   "catalogued": 15166,
+   "covered": 13529,
+   "withoutTmdb": 14965,
    "coverage": 89.2
   },
   "yo": {
    "catalogued": 2953,
-   "covered": 2844,
-   "withoutTmdb": 2904,
+   "covered": 2845,
+   "withoutTmdb": 2905,
    "coverage": 96.3
   },
   "ig": {
@@ -225,11 +225,11 @@
  },
  "providers": {
   "tubi": {
-   "score": 97,
+   "score": 98,
    "reliability30d": 96,
    "accuracy": 100,
    "freshness": 100,
-   "checks30d": 8039
+   "checks30d": 8249
   },
   "plex": {
    "score": 100,
@@ -246,8 +246,8 @@
    "checks30d": 33
   },
   "youtube": {
-   "score": 91,
-   "reliability30d": 85,
+   "score": 93,
+   "reliability30d": 88,
    "accuracy": 100,
    "freshness": 100,
    "checks30d": 33
